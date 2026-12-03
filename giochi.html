@@ -211,7 +211,7 @@
                     </div>
 
                     <!-- La corte della commedia -->
-                    <div class="game-card item" data-materia="letteratura" data-type="online" data-title="La corte della commedia">
+                    <div class="game-card item" data-materia="letteratura" data-type="online" data-title="La corte della commedia" style="display: none;">
                         <div class="game-card-img"><img src="https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/assets/branding/games/corte-commedia-badge.png" alt="La corte della commedia Logo"></div>
                         <div class="game-card-content">
                             <div class="game-card-cat">Letteratura</div>
@@ -397,7 +397,7 @@
                     </div>
 
                     <!-- Travel Agency -->
-                    <div class="game-card item" data-materia="geografia" data-title="Travel Agency">
+                    <div class="game-card item" data-materia="geografia" data-title="Travel Agency" style="display: none;">
                         <div class="game-card-img"><img src="https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/assets/branding/games/travelagency-badge.png" alt="Travel Agency Logo"></div>
                         <div class="game-card-content">
                             <div class="game-card-cat">Geografia</div>
@@ -676,12 +676,12 @@
                 console.warn('Cache games_status non accessibile:', e);
             }
 
-            // Fallback timeout per garantire visibilità entro 400ms anche se Firestore è offline o lento
+            // Fallback timeout per garantire visibilità entro 2000ms anche se Firestore è offline o lento
             setTimeout(() => {
                 if (grid && grid.classList.contains('loading')) {
                     grid.classList.remove('loading');
                 }
-            }, 400);
+            }, 2000);
 
             if (typeof firebase !== 'undefined') {
                 const db = firebase.firestore();
@@ -697,6 +697,9 @@
                     } catch (e) {}
 
                     updateCardsUI(currentStatusMap);
+                    if (grid) grid.classList.remove('loading');
+                }, err => {
+                    console.warn('Notice listener games_status:', err.message);
                     if (grid) grid.classList.remove('loading');
                 });
             }

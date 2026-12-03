@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <link rel="stylesheet" href="style.css?v=20261121_cardfix">
+    <link rel="stylesheet" href="style.css?v=20261203_showcase">
     <style>
         .video-container {
             position: relative;
@@ -101,9 +101,64 @@
                     </div>
                 </div>
 
-                <div class="video-container" style="margin-top: 1rem; margin-bottom: 3rem; max-width: 900px;">
-                    <video src="assets/Video teaser/Teaser Fantaletteratura.mp4" controls autoplay muted loop preload="metadata" style="width:100%; height:100%; object-fit:cover;"></video>
-                </div>
+                <!-- Vetrina Funzionalità: Dentro FantaLetteratura -->
+                <section class="showcase-section" style="margin: 2rem 0 3rem 0; text-align: left; --showcase-accent: #4f46e5; --showcase-accent-dark: #3730a3; --showcase-accent-soft: #eef2ff; --showcase-accent-border: #c7d2fe;" aria-labelledby="fanta-showcase-title">
+                    <div class="showcase-header">
+                        <span class="showcase-eyebrow"><i class="ph-fill ph-sparkle"></i> Dentro FantaLetteratura</span>
+                        <h2 id="fanta-showcase-title">Guarda come funziona il Fanta-Campionato</h2>
+                        <p>Esplora le schermate reali della piattaforma: dalla formazione della squadra alle schede degli autori fino alla Sala Giochi per la LIM.</p>
+                    </div>
+                    <div class="showcase-grid">
+                        <article class="showcase-card">
+                            <button type="button" class="showcase-media-btn" data-showcase-src="assets/showcase/fantaletteratura/home-campionato.png" data-showcase-caption="Home FantaLetteratura con conto alla rovescia della giornata e accesso rapido" aria-label="Ingrandisci schermata Home FantaLetteratura">
+                                <img src="assets/showcase/fantaletteratura/home-campionato.png" alt="Schermata principale di FantaLetteratura con countdown delle giornate" loading="lazy">
+                                <span class="showcase-callout"><i class="ph-fill ph-trophy"></i> Qui segui le giornate del campionato</span>
+                                <span class="showcase-zoom-chip"><i class="ph-bold ph-magnifying-glass-plus"></i> <span>Ingrandisci</span></span>
+                            </button>
+                            <div class="showcase-body">
+                                <span class="showcase-step-tag">01 · Campionato Annuale</span>
+                                <h3 class="showcase-title">Un campionato vivo per tutto l'anno scolastico</h3>
+                                <p class="showcase-desc">Conto alla rovescia live delle giornate, squadre di classe, accesso sicuro tramite Codice Classe senza email personali e barra di navigazione immediata.</p>
+                            </div>
+                        </article>
+                        <article class="showcase-card">
+                            <button type="button" class="showcase-media-btn" data-showcase-src="assets/showcase/fantaletteratura/schede-autori.png" data-showcase-caption="Archivio Schede Autori diviso per epoche letterarie con ricerca istantanea" aria-label="Ingrandisci schermata Schede Autori">
+                                <img src="assets/showcase/fantaletteratura/schede-autori.png" alt="Schermata delle schede autori di FantaLetteratura con Foscolo, Leopardi e Manzoni" loading="lazy">
+                                <span class="showcase-callout"><i class="ph-fill ph-books"></i> Qui studi i profili di tutti gli autori</span>
+                                <span class="showcase-zoom-chip"><i class="ph-bold ph-magnifying-glass-plus"></i> <span>Ingrandisci</span></span>
+                            </button>
+                            <div class="showcase-body">
+                                <span class="showcase-step-tag">02 · Schede &amp; Studio</span>
+                                <h3 class="showcase-title">Schede illustrate per scegliere i 5 autori migliori</h3>
+                                <p class="showcase-desc">Filtra gli autori per epoca letteraria (Medioevo, Età Moderna, Contemporanea) e consulta biografia, opere e caratteristiche prima del Draft.</p>
+                            </div>
+                        </article>
+                        <article class="showcase-card">
+                            <button type="button" class="showcase-media-btn" data-showcase-src="assets/showcase/fantaletteratura/sala-giochi.png" data-showcase-caption="Sala Giochi Letteraria con 12 minigiochi didattici e Manche Completa" aria-label="Ingrandisci schermata Sala Giochi Letteraria">
+                                <img src="assets/showcase/fantaletteratura/sala-giochi.png" alt="Schermata della Sala Giochi Letteraria con Quiz, Impiccato, Cloze e Puzzle di Citazioni" loading="lazy">
+                                <span class="showcase-callout"><i class="ph-fill ph-game-controller"></i> Qui sfidi la classe con 12 minigiochi</span>
+                                <span class="showcase-zoom-chip"><i class="ph-bold ph-magnifying-glass-plus"></i> <span>Ingrandisci</span></span>
+                            </button>
+                            <div class="showcase-body">
+                                <span class="showcase-step-tag">03 · Sala Giochi LIM</span>
+                                <h3 class="showcase-title">Quiz, Impiccato, Cloze e Puzzle di Citazioni</h3>
+                                <p class="showcase-desc">Scegli un singolo autore o la modalità mista e lancia la Manche Completa per conquistare fino a 20 punti extra per la tua squadra.</p>
+                            </div>
+                        </article>
+                        <article class="showcase-card">
+                            <button type="button" class="showcase-media-btn" data-showcase-src="assets/showcase/fantaletteratura/regolamento-punti.png" data-showcase-caption="Regolamento ufficiale chiaro per docenti, classi e viandanti" aria-label="Ingrandisci schermata Regolamento FantaLetteratura">
+                                <img src="assets/showcase/fantaletteratura/regolamento-punti.png" alt="Schermata del Regolamento ufficiale di FantaLetteratura" loading="lazy">
+                                <span class="showcase-callout"><i class="ph-fill ph-scales"></i> Qui trovi regole, bonus e finestre di mercato</span>
+                                <span class="showcase-zoom-chip"><i class="ph-bold ph-magnifying-glass-plus"></i> <span>Ingrandisci</span></span>
+                            </button>
+                            <div class="showcase-body">
+                                <span class="showcase-step-tag">04 · Regole &amp; Equilibrio</span>
+                                <h3 class="showcase-title">Missioni, classifiche e benessere digitale</h3>
+                                <p class="showcase-desc">Regole trasparenti per squadre di classe e giocatori singoli, finestre di scambio durante l'anno e tutela integrata del diritto al riposo digitale.</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
 
                 <div style="margin-top: 1rem;">
                     <a href="play.html?game=fantaletteratura" class="btn btn-primary" style="font-size: 1.2rem; padding: 1rem 2.5rem; box-shadow: var(--shadow-md);"><i class="ph-bold ph-play" style="margin-right: 0.5rem;"></i> Vai al Gioco Online</a>
@@ -141,6 +196,7 @@
     <script src="js/firebase-init.js"></script>
     <script src="js/services/database.js"></script>
     <script src="script.js"></script>
+    <script src="js/showcase-lightbox.js?v=20261203"></script>
     <!-- Modali condivisi ecosistema Prof. Memmo -->
     <script src="https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/legal-modal.js?v=20260817c"></script>
 </body>

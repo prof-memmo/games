@@ -2198,7 +2198,7 @@
 
                         <button class="dropdown-pill-btn" id="btn-login-hub-dropdown"
                             style="background: #0284c7; color: #ffffff; font-weight: 800;"
-                            onclick="closeUserDropdown(); window.location.href='accedi.html';">
+                            onclick="closeUserDropdown(); goToUnifiedLogin();">
                             <i class="ph ph-sign-in"></i> Accedi tramite Hub
                         </button>
 
@@ -8885,6 +8885,28 @@ document.addEventListener('click', function(e) {
             if (dd) dd.classList.add('hidden');
         }
 
+        function goToUnifiedLogin() {
+            var isPrev = window.location.pathname.indexOf('/preview') !== -1;
+            var portalUrl = isPrev
+                ? 'https://prof-memmo.github.io/prof-memmo-gestione-siti/preview/portal.html?redirect=parla-con-me'
+                : 'https://prof-memmo.github.io/prof-memmo-gestione-siti/portal.html?redirect=parla-con-me';
+            window.location.href = portalUrl;
+        }
+
+        function logoutEcosistema() {
+            try {
+                if (typeof firebase !== 'undefined' && firebase.auth) {
+                    firebase.auth().signOut();
+                }
+            } catch (e) {}
+            try {
+                ['hub_user_name', 'hub_user_role', 'hub_user_avatar', 'hub_user_id', 'hub_user_email', 'hub_user_plan', 'hub_user_subscription', 'hub_user_class', 'pm_student_class', 'pm_student_name', 'pm_student_id', 'fanta_user_name', 'fanta_user_role', 'fanta_user_avatar', 'fanta_active_team_code', 'hub_user', 'corte_user', 'currentUser', 'user', 'teacherUser', 'eroi_user_profile', 'fanta_user', 'pm_oratore_user'].forEach(function(k) {
+                    localStorage.removeItem(k);
+                });
+            } catch (e) {}
+            window.location.reload();
+        }
+
         document.addEventListener('click', function(e) {
             var container = document.getElementById('header-user-container');
             if (container && !container.contains(e.target)) {
@@ -9014,6 +9036,7 @@ document.addEventListener('click', function(e) {
         }
 
         function goToPage(pageNum) {
+    if (!window._parlaAccessGranted) return;
     pageNum = parseInt(pageNum, 10);
     if (isNaN(pageNum) || pageNum < 1 || pageNum > totalPages) return;
     
@@ -25480,7 +25503,139 @@ function filterToc(query) {
 }
 
 window.addEventListener('resize', initCanvasDrawing);
-function initParlaConMe() {
+window._parlaAccessGranted = false;
+var _parlaNotebookBooted = false;
+var _parlaVerifyInFlight = false;
+
+function resolveParlaAuthContext(authUser) {
+    var urlClass = '';
+    try {
+        var params = new URLSearchParams(window.location.search);
+        urlClass = (params.get('class') || '').trim().toUpperCase();
+        if (urlClass) {
+            localStorage.setItem('hub_user_class', urlClass);
+            localStorage.setItem('pm_student_class', urlClass);
+        }
+    } catch (e) {}
+
+    var storedRole = '';
+    var storedClass = '';
+    try {
+        storedRole = (localStorage.getItem('hub_user_role') || '').toLowerCase();
+        storedClass = localStorage.getItem('hub_user_class') || localStorage.getItem('pm_student_class') || '';
+    } catch (e) {}
+
+    var user = authUser || ((typeof firebase !== 'undefined' && firebase.auth) ? firebase.auth().currentUser : null);
+    var isStudent = (user && ((user.uid && user.uid.indexOf('stud_') === 0) || (user.email && user.email.indexOf('@studente.profmemmo.it') !== -1))) || storedRole === 'studente';
+
+    return {
+        user: user || null,
+        role: isStudent ? 'studente' : undefined,
+        teamCode: urlClass || (isStudent ? storedClass : '')
+    };
+}
+
+function enforceParlaBackToCatalog() {
+    var backBtn = document.getElementById('pm-guard-btn-back');
+    if (backBtn) {
+        backBtn.href = 'giochi.html';
+        backBtn.textContent = 'Torna al Catalogo Giochi';
+        backBtn.onclick = null;
+    }
+}
+
+async function waitForParlaGuardReady() {
+    var started = Date.now();
+    while (Date.now() - started < 2500) {
+        if (window.HubSubscriptionGuard) {
+            if (!document.getElementById('pm-subscription-overlay') && typeof window.HubSubscriptionGuard.init === 'function') {
+                window.HubSubscriptionGuard.init();
+            }
+            if (window.HubSubscriptionGuard.currentAllowedPlans !== null) {
+                return true;
+            }
+        }
+        await new Promise(function(r) { setTimeout(r, 50); });
+    }
+    if (window.HubSubscriptionGuard && !document.getElementById('pm-subscription-overlay') && typeof window.HubSubscriptionGuard.init === 'function') {
+        window.HubSubscriptionGuard.init();
+    }
+    return !!window.HubSubscriptionGuard;
+}
+
+async function syncParlaHeaderUser(user) {
+    var defaultAvatar = 'https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/assets/branding/prof-memmo/prof-memmo-avatar.png';
+    if (!user) {
+        var elN0 = document.getElementById('header-user-name');
+        if (elN0) elN0.textContent = 'ACCEDI';
+        var elR0 = document.getElementById('header-user-role');
+        if (elR0) elR0.textContent = 'OSPITE';
+        var elA0 = document.getElementById('header-user-avatar-img');
+        if (elA0) elA0.src = defaultAvatar;
+        var elT0 = document.getElementById('dropdown-user-title');
+        if (elT0) elT0.textContent = 'OSPITE';
+        var elS0 = document.getElementById('dropdown-user-subtitle');
+        if (elS0) elS0.textContent = 'NON AUTENTICATO';
+        var btnL0 = document.getElementById('btn-login-hub-dropdown');
+        if (btnL0) btnL0.style.display = 'flex';
+        var btnE0 = document.getElementById('btn-logout-dropdown');
+        if (btnE0) btnE0.style.display = 'none';
+        return;
+    }
+
+    var email = (user.email || '').toLowerCase();
+    var isSuperAdmin = (email === 'prof.memmo@gmail.com');
+    var hubData = {};
+    try {
+        if (typeof firebase !== 'undefined' && firebase.firestore) {
+            var db = firebase.firestore();
+            var hubDoc = await db.collection('hub_users').doc(user.uid).get();
+            if (hubDoc.exists) {
+                hubData = hubDoc.data() || {};
+            } else {
+                var userDoc = await db.collection('users').doc(user.uid).get();
+                if (userDoc.exists) hubData = userDoc.data() || {};
+            }
+        }
+    } catch (e) {}
+
+    var isStudentVirtual = (user.uid && user.uid.indexOf('stud_') === 0) || (email && email.indexOf('@studente.profmemmo.it') !== -1);
+    var defaultRole = isStudentVirtual ? 'studente' : 'docente';
+    var name = hubData.nome || hubData.name || (hubData.anagrafica && hubData.anagrafica.nome) || hubData.displayName || user.displayName || (email ? email.split('@')[0] : (isStudentVirtual ? 'Studente' : 'Utente'));
+    var role = isSuperAdmin ? 'admin' : (hubData.role || hubData.ruolo || defaultRole);
+    var avatar = hubData.avatarUrl || hubData.avatar || (hubData.anagrafica && hubData.anagrafica.avatar) || hubData.photoURL || user.photoURL || defaultAvatar;
+
+    try {
+        localStorage.setItem('hub_user_name', name);
+        localStorage.setItem('hub_user_role', role);
+        localStorage.setItem('hub_user_avatar', avatar);
+        localStorage.setItem('hub_user_id', user.uid);
+        localStorage.setItem('hub_user_email', email);
+    } catch (e) {}
+
+    var isAdm = (role === 'admin' || isSuperAdmin);
+    var isStu = (role === 'studente' || role === 'student');
+    var roleBadge = isAdm ? 'AMMINISTRATORE' : (isStu ? 'STUDENTE' : 'DOCENTE');
+
+    var elN = document.getElementById('header-user-name');
+    if (elN) elN.textContent = name.toUpperCase();
+    var elR = document.getElementById('header-user-role');
+    if (elR) elR.textContent = roleBadge;
+    var elA = document.getElementById('header-user-avatar-img');
+    if (elA) elA.src = avatar;
+    var elT = document.getElementById('dropdown-user-title');
+    if (elT) elT.textContent = name.toUpperCase();
+    var elS = document.getElementById('dropdown-user-subtitle');
+    if (elS) elS.textContent = roleBadge;
+    var btnL = document.getElementById('btn-login-hub-dropdown');
+    if (btnL) btnL.style.display = 'none';
+    var btnE = document.getElementById('btn-logout-dropdown');
+    if (btnE) btnE.style.display = 'flex';
+}
+
+function bootParlaNotebook() {
+    if (_parlaNotebookBooted) return;
+    _parlaNotebookBooted = true;
     initCanvasDrawing();
     renderTocList();
     var targetPage = 1;
@@ -25498,7 +25653,48 @@ function initParlaConMe() {
     goToPage(targetPage);
     setTimeout(initCanvasDrawing, 300);
 }
+
+async function verifyParlaConMeAccess(authUser) {
+    if (_parlaVerifyInFlight) return window._parlaAccessGranted;
+    _parlaVerifyInFlight = true;
+    try {
+        var guardReady = await waitForParlaGuardReady();
+        if (!guardReady || typeof window.HubSubscriptionGuard.verifyAccess !== 'function') {
+            window._parlaAccessGranted = false;
+            return false;
+        }
+        var ctx = resolveParlaAuthContext(authUser);
+        var isAllowed = await window.HubSubscriptionGuard.verifyAccess(ctx);
+        if (!isAllowed) {
+            window._parlaAccessGranted = false;
+            _parlaNotebookBooted = false;
+            var bodyEl = document.getElementById('sheet-body-content');
+            if (bodyEl) bodyEl.innerHTML = '';
+            enforceParlaBackToCatalog();
+            return false;
+        }
+        window._parlaAccessGranted = true;
+        bootParlaNotebook();
+        return true;
+    } finally {
+        _parlaVerifyInFlight = false;
+    }
+}
+
+async function initParlaConMe() {
+    if (typeof firebase !== 'undefined' && firebase.auth) {
+        try {
+            firebase.auth().onAuthStateChanged(async function(user) {
+                await syncParlaHeaderUser(user);
+                await verifyParlaConMeAccess(user);
+            });
+            return;
+        } catch (e) {}
+    }
+    await verifyParlaConMeAccess(null);
+}
 window.addEventListener("hashchange", function() {
+    if (!window._parlaAccessGranted) return;
     if (window.location.hash) {
         var m = window.location.hash.match(/page[=-]?(\d+)/i);
         if (m) {

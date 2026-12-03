@@ -23,6 +23,16 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
     <script src="js/firebase-init.js?v=20260814_1225"></script>
 
+    <!-- Configurazione Hub & Protezione Abbonamenti -->
+    <script>window.HUB_GAME_ID = "il-mio-quaderno-alternativo";</script>
+    <script>
+      (function() {
+        var isPrev = window.location.pathname.indexOf('/preview') !== -1;
+        var cdnBase = isPrev ? 'https://prof-memmo.github.io/prof-memmo-gestione-siti/preview/shared/' : 'https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/';
+        document.write('<script src="' + cdnBase + 'hub-subscription-guard.js?v=20261203_quaderno_guard"><\/script>');
+      })();
+    </script>
+
     <style>
         :root {
             --reader-bg: #1e293b;
@@ -2479,23 +2489,122 @@
         let currentStudentId = initialStudent.id;
         let currentStudentName = initialStudent.name;
 
-        // --- CONTROLLO ACCESSO PIANO ECOSISTEMA & ANTEPRIMA READ-ONLY (Soluzione B) ---
+        // --- CONTROLLO ACCESSO CENTRALIZZATO (HubSubscriptionGuard — Lettore Blindato) ---
         const PREVIEW_MAX_PAGE = 15;
         let hasEcosistemaAccess = false;
+        let _quadernoPdfBooted = false;
+        let _quadernoVerifyInFlight = false;
+        let _quadernoPendingUser = undefined;
+        window._quadernoAccessGranted = false;
 
         function checkLocalEcosistemaAccess() {
-            try {
-                var email = (localStorage.getItem('hub_user_email') || '').toLowerCase();
-                if (email === 'prof.memmo@gmail.com') return true;
-                var role = (localStorage.getItem('hub_user_role') || '').toLowerCase();
-                if (role === 'admin' || role === 'superadmin') return true;
-                var plan = (localStorage.getItem('hub_user_plan') || localStorage.getItem('hub_user_subscription') || '').toLowerCase();
-                if (plan === 'ecosistema' || plan === 'docente_ecosistema') return true;
-            } catch (e) { }
-            return false;
+            return window._quadernoAccessGranted === true;
         }
 
-        hasEcosistemaAccess = checkLocalEcosistemaAccess();
+        function resolveQuadernoAuthContext(authUser) {
+            var urlClass = '';
+            try {
+                var params = new URLSearchParams(window.location.search);
+                urlClass = (params.get('class') || params.get('teamCode') || params.get('code') || '').trim().toUpperCase();
+                if (urlClass) {
+                    localStorage.setItem('hub_user_class', urlClass);
+                    localStorage.setItem('pm_student_class', urlClass);
+                }
+            } catch (e) { }
+
+            var storedRole = '';
+            var storedClass = '';
+            try {
+                storedRole = (localStorage.getItem('hub_user_role') || '').toLowerCase();
+                storedClass = localStorage.getItem('hub_user_class') || localStorage.getItem('pm_student_class') || '';
+            } catch (e) { }
+
+            var user = authUser || ((typeof firebase !== 'undefined' && firebase.auth) ? firebase.auth().currentUser : null);
+            var isStudent = (user && ((user.uid && user.uid.indexOf('stud_') === 0) || (user.email && user.email.indexOf('@studente.profmemmo.it') !== -1))) || storedRole === 'studente';
+
+            return {
+                user: user || null,
+                role: isStudent ? 'studente' : undefined,
+                teamCode: urlClass || (isStudent ? storedClass : '')
+            };
+        }
+
+        function enforceQuadernoGuardLinks() {
+            var backBtn = document.getElementById('pm-guard-btn-back');
+            if (backBtn) {
+                backBtn.href = 'quaderno-alternativo.html';
+                backBtn.textContent = 'Torna al Quaderno';
+                backBtn.onclick = null;
+            }
+            var ctaBtn = document.getElementById('pm-guard-cta-btn');
+            if (ctaBtn && ctaBtn.href && ctaBtn.href.indexOf('redirect=il-mio-quaderno-alternativo') !== -1) {
+                ctaBtn.href = ctaBtn.href.replace('redirect=il-mio-quaderno-alternativo', 'redirect=quaderno-reader');
+            }
+        }
+
+        async function waitForQuadernoGuardReady() {
+            var started = Date.now();
+            while (Date.now() - started < 2500) {
+                if (window.HubSubscriptionGuard) {
+                    if (!document.getElementById('pm-subscription-overlay') && typeof window.HubSubscriptionGuard.init === 'function') {
+                        window.HubSubscriptionGuard.init();
+                    }
+                    if (window.HubSubscriptionGuard.currentAllowedPlans !== null) {
+                        return true;
+                    }
+                }
+                await new Promise(function (r) { setTimeout(r, 50); });
+            }
+            if (window.HubSubscriptionGuard && !document.getElementById('pm-subscription-overlay') && typeof window.HubSubscriptionGuard.init === 'function') {
+                window.HubSubscriptionGuard.init();
+            }
+            return !!window.HubSubscriptionGuard;
+        }
+
+        function bootQuadernoPdf() {
+            if (_quadernoPdfBooted || !window._quadernoAccessGranted) return;
+            if (document.readyState === 'loading') return;
+            _quadernoPdfBooted = true;
+            loadPdf();
+        }
+
+        async function verifyQuadernoAccess(authUser) {
+            if (_quadernoVerifyInFlight) {
+                _quadernoPendingUser = authUser;
+                return window._quadernoAccessGranted;
+            }
+            _quadernoVerifyInFlight = true;
+            try {
+                var guardReady = await waitForQuadernoGuardReady();
+                if (!guardReady || typeof window.HubSubscriptionGuard.verifyAccess !== 'function') {
+                    window._quadernoAccessGranted = false;
+                    hasEcosistemaAccess = false;
+                    return false;
+                }
+                var ctx = resolveQuadernoAuthContext(authUser);
+                var isAllowed = await window.HubSubscriptionGuard.verifyAccess(ctx);
+                if (!isAllowed) {
+                    window._quadernoAccessGranted = false;
+                    hasEcosistemaAccess = false;
+                    _quadernoPdfBooted = false;
+                    enforceQuadernoGuardLinks();
+                    if (typeof updateAccessModeUI === 'function') updateAccessModeUI();
+                    return false;
+                }
+                window._quadernoAccessGranted = true;
+                hasEcosistemaAccess = true;
+                if (typeof updateAccessModeUI === 'function') updateAccessModeUI();
+                bootQuadernoPdf();
+                return true;
+            } finally {
+                _quadernoVerifyInFlight = false;
+                if (_quadernoPendingUser !== undefined) {
+                    var nextUser = _quadernoPendingUser;
+                    _quadernoPendingUser = undefined;
+                    verifyQuadernoAccess(nextUser);
+                }
+            }
+        }
 
         function openEcosistemaUpgradeModal(reason) {
             const modal = document.getElementById('ecosistema-upgrade-modal');
@@ -3887,13 +3996,15 @@
                         var btnLogout = document.getElementById('btn-logout-dropdown');
                         if (btnLogout) btnLogout.style.display = 'flex';
 
-                        // Aggiorna stato abbonamento Piano Ecosistema
-                        var plan = (hubData.abbonamento || hubData.subscription || hubData.plan || 'base').toLowerCase();
-                        var isEcosistema = (isSuperAdmin || role === 'admin' || role === 'superadmin' || plan === 'ecosistema' || plan === 'docente_ecosistema');
-                        hasEcosistemaAccess = isEcosistema;
-                        localStorage.setItem('hub_user_plan', plan);
-                        localStorage.setItem('hub_user_subscription', plan);
-                        if (typeof updateAccessModeUI === 'function') updateAccessModeUI();
+                        // Sincronizza piano utente in localStorage (non sovrascrive per gli studenti, che ereditano dal docente)
+                        if (!isStu) {
+                            var plan = (hubData.abbonamento || hubData.subscription || hubData.plan || 'base').toLowerCase();
+                            localStorage.setItem('hub_user_plan', plan);
+                            localStorage.setItem('hub_user_subscription', plan);
+                        }
+
+                        // Verifica accesso centralizzata tramite HubSubscriptionGuard (docenti, studenti di classe e Admin Master)
+                        await verifyQuadernoAccess(user);
 
                         // Sincronizza automaticamente il quaderno personale con l'identità autenticata
                         if (!currentStudentName || currentStudentName === 'Studente') {
@@ -3906,15 +4017,14 @@
                             if (typeof loadAnnotations === 'function') loadAnnotations();
                         }
                     } else {
-                        // Utente non loggato: reset a stato Ospite e Anteprima Read-Only
-                        hasEcosistemaAccess = false;
-                        if (typeof updateAccessModeUI === 'function') updateAccessModeUI();
+                        // Utente non loggato: delega blocco blindato a HubSubscriptionGuard
                         var btnLogin = document.getElementById('btn-login-hub-dropdown');
                         if (btnLogin) btnLogin.style.display = 'flex';
                         var btnProf = document.getElementById('btn-profile-dropdown');
                         if (btnProf) btnProf.style.display = 'none';
                         var btnLogout = document.getElementById('btn-logout-dropdown');
                         if (btnLogout) btnLogout.style.display = 'none';
+                        await verifyQuadernoAccess(null);
                     }
                 });
             } catch (e) {
@@ -3951,8 +4061,14 @@
             } catch(e) {}
         }
 
-        // Start
-        window.addEventListener('DOMContentLoaded', loadPdf);
+        // Start blindato: il caricamento PDF parte solo dopo verifica positiva di HubSubscriptionGuard
+        window.addEventListener('DOMContentLoaded', function () {
+            if (window._quadernoAccessGranted) {
+                bootQuadernoPdf();
+            } else if (typeof firebase === 'undefined' || !firebase.auth) {
+                verifyQuadernoAccess(null);
+            }
+        });
     </script>
     <!-- Modali condivisi ecosistema Prof. Memmo -->
     <script src="https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/legal-modal.js?v=20260817c"></script>

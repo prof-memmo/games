@@ -24,6 +24,7 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
     <script src="js/firebase-init.js"></script>
+    <script src="js/parla-con-me-i18n.js?v=20261206_full"></script>
 
     <!-- Configurazione Hub & Protezione Abbonamenti -->
     <script>window.HUB_GAME_ID = "parla-con-me";</script>
@@ -2137,6 +2138,92 @@
             user-select: none;
             pointer-events: none;
         }
+        .l2-header-trans {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #0369a1;
+            margin-top: 2px;
+            line-height: 1.25;
+            text-transform: none;
+            letter-spacing: normal;
+        }
+        .l2-dialogue-trans {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #0369a1;
+            background: rgba(224, 242, 254, 0.85);
+            border-radius: 8px;
+            padding: 3px 8px;
+            margin-top: 4px;
+            line-height: 1.3;
+            display: block;
+        }
+        .l2-reading-trans {
+            font-size: 0.80rem;
+            font-weight: 500;
+            font-style: italic;
+            color: #0369a1;
+            background: #f0f9ff;
+            border-left: 3px solid #0284c7;
+            border-radius: 6px;
+            padding: 4px 10px;
+            margin: 3px 0 4px 0;
+            line-height: 1.4;
+        }
+        .l2-reading-trans[dir="rtl"] {
+            border-left: none;
+            border-right: 3px solid #0284c7;
+            text-align: right;
+            font-style: normal;
+        }
+        .l2-block-trans {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #0369a1;
+            background: rgba(224, 242, 254, 0.72);
+            border: 1px solid #bae6fd;
+            border-radius: 7px;
+            padding: 2px 8px;
+            margin-top: 3px;
+            line-height: 1.3;
+            text-transform: none;
+            letter-spacing: normal;
+            display: block;
+        }
+        .l2-block-trans[dir="rtl"],
+        .l2-dialogue-trans[dir="rtl"],
+        .l2-header-trans[dir="rtl"],
+        .l2-feedback-trans[dir="rtl"] {
+            text-align: right;
+        }
+        .l2-btn-trans {
+            display: block;
+            font-size: 0.72em;
+            font-weight: 600;
+            opacity: 0.92;
+            margin-top: 1px;
+            line-height: 1.2;
+        }
+        .l2-feedback-trans {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #0369a1;
+            background: #e0f2fe;
+            border-radius: 8px;
+            padding: 3px 10px;
+            margin-top: 4px;
+            display: inline-block;
+            line-height: 1.3;
+        }
+        .l2-toc-trans {
+            display: block;
+            font-size: 0.68rem;
+            font-weight: 600;
+            color: #0369a1;
+            text-transform: none;
+            letter-spacing: normal;
+            margin-top: 1px;
+        }
 </style>
 </head>
 
@@ -2816,7 +2903,7 @@
         },
         "NON HO CAPITO": {
                 "en": "I did not understand",
-                "fr": "Je n\\",
+                "fr": "Je n'ai pas compris",
                 "es": "No he entendido",
                 "ar": "لم أفهم",
                 "uk": "Я не зрозумів",
@@ -2824,7 +2911,7 @@
         },
         "HO FINITO!": {
                 "en": "I am finished!",
-                "fr": "J\\",
+                "fr": "J'ai fini !",
                 "es": "¡He terminado!",
                 "ar": "لقد انتهيت!",
                 "uk": "Я закінчив!",
@@ -2832,7 +2919,7 @@
         },
         "HO BISOGNO DI AIUTO": {
                 "en": "I need help",
-                "fr": "J\\",
+                "fr": "J'ai besoin d'aide",
                 "es": "Necesito ayuda",
                 "ar": "أحتاج إلى مساعدة",
                 "uk": "Мені потрібна допомога",
@@ -2995,7 +3082,7 @@
                 "fr": "famille",
                 "es": "familia",
                 "ar": "عائلة",
-                "uk": "сім\\",
+                "uk": "сім'я",
                 "zh": "家庭"
         },
         "PASTA": {
@@ -3560,7 +3647,7 @@
         },
         "PER FAVORE": {
                 "en": "please",
-                "fr": "s\\",
+                "fr": "s'il te plaît",
                 "es": "por favor",
                 "ar": "من فضلك",
                 "uk": "будь ласка",
@@ -3720,7 +3807,7 @@
         },
         "BANCO": {
                 "en": "desk",
-                "fr": "banc d\\",
+                "fr": "banc d'école",
                 "es": "pupitre",
                 "ar": "مقعد دراسي",
                 "uk": "парта",
@@ -3835,7 +3922,7 @@
                 "fr": "cinq",
                 "es": "cinco",
                 "ar": "خمسة",
-                "uk": "п\\",
+                "uk": "п'ять",
                 "zh": "五"
         },
         "SEI": {
@@ -3867,7 +3954,7 @@
                 "fr": "neuf",
                 "es": "nueve",
                 "ar": "تسعة",
-                "uk": "дев\\",
+                "uk": "дев'ять",
                 "zh": "九"
         },
         "DIECI": {
@@ -4168,7 +4255,7 @@
         },
         "IL BAMBINO SCRIVE": {
                 "en": "The boy writes",
-                "fr": "L\\",
+                "fr": "L'enfant écrit",
                 "es": "El niño escribe",
                 "ar": "الطفل يكتب",
                 "uk": "Хлопчик пише",
@@ -4176,7 +4263,7 @@
         },
         "IO APRO LO ZAINO": {
                 "en": "I open the backpack",
-                "fr": "J\\",
+                "fr": "J'ouvre le sac à dos",
                 "es": "Yo abro la mochila",
                 "ar": "أنا أفتح الحقيبة",
                 "uk": "Я відкриваю рюкзак",
@@ -7921,9 +8008,60 @@
         }
 
                 var L2_WORD_DICTIONARY = TRANSLATIONS_DB;
+                var _PARLA_I18N_INDEX = null;
+
+        function normalizeI18nKey(raw) {
+            if (!raw) return '';
+            return raw.toString()
+                .replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]|[\u2600-\u27bf]|[\u2300-\u23ff]|[\u2b50-\u2b55]|\ufe0f|\u200d/g, ' ')
+                .replace(/[«»“”„]/g, '"')
+                .replace(/[’‘`]/g, "'")
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function _ensureI18nIndex() {
+            if (_PARLA_I18N_INDEX) return _PARLA_I18N_INDEX;
+            _PARLA_I18N_INDEX = {};
+            var src = window.PARLA_FULL_I18N || {};
+            var keys = Object.keys(src);
+            for (var i = 0; i < keys.length; i++) {
+                var k = keys[i];
+                var val = src[k];
+                var nk = normalizeI18nKey(k);
+                var lk = nk.toLowerCase();
+                _PARLA_I18N_INDEX[lk] = val;
+                var unq = lk.replace(/^["•·:\s]+|["•·:\s]+$/g, '').trim();
+                if (unq && !_PARLA_I18N_INDEX[unq]) _PARLA_I18N_INDEX[unq] = val;
+                var noAp = unq.replace(/'/g, ' ').replace(/\s+/g, ' ').trim();
+                if (noAp && !_PARLA_I18N_INDEX[noAp]) _PARLA_I18N_INDEX[noAp] = val;
+            }
+            return _PARLA_I18N_INDEX;
+        }
+
+        function getPhraseTranslation(rawText, lang) {
+            var targetLang = lang || currentHelpLang;
+            if (!rawText || !targetLang || targetLang === 'none') return null;
+            var src = window.PARLA_FULL_I18N || {};
+            var nk = normalizeI18nKey(rawText);
+            if (!nk) return null;
+            if (src[nk] && src[nk][targetLang]) return src[nk][targetLang];
+            var idx = _ensureI18nIndex();
+            var lk = nk.toLowerCase();
+            if (idx[lk] && idx[lk][targetLang]) return idx[lk][targetLang];
+            var unq = lk.replace(/^["•·:\s]+|["•·:\s]+$/g, '').trim();
+            if (unq && idx[unq] && idx[unq][targetLang]) return idx[unq][targetLang];
+            var noAp = unq.replace(/'/g, ' ').replace(/\s+/g, ' ').trim();
+            if (noAp && idx[noAp] && idx[noAp][targetLang]) return idx[noAp][targetLang];
+            return null;
+        }
 
         function getWordTranslation(rawText, lang) {
             if (!rawText || !lang || lang === 'none') return null;
+            // 0. Prima controlla corrispondenza esatta nel dizionario completo (frasi, meteo, bisogni, ecc.)
+            var exactFull = getPhraseTranslation(rawText, lang);
+            if (exactFull) return exactFull;
+
             var clean = rawText.toUpperCase().trim();
             clean = clean.replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]|[\u2600-\u27bf]|[\u2300-\u23ff]|[\u2b50-\u2b55]|\ufe0f/g, '').trim();
             clean = clean.replace(/[«»!?:;,"'’._\(\)\-\/]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -7968,126 +8106,169 @@
             return null;
         }
 
+        function _applyTextOrRestore(el, origKey, lang) {
+            if (!el) return;
+            if (!el.dataset.l2OrigText) {
+                el.dataset.l2OrigText = el.textContent;
+            }
+            if (!lang || lang === 'none') {
+                el.textContent = el.dataset.l2OrigText;
+                return;
+            }
+            var tr = getPhraseTranslation(origKey || el.dataset.l2OrigText, lang);
+            el.textContent = tr || el.dataset.l2OrigText;
+        }
+
+        function _applyAttrOrRestore(el, attrName, lang) {
+            if (!el || !el.hasAttribute(attrName)) return;
+            var dataKey = 'l2Orig_' + attrName.replace(/[^a-zA-Z0-9]/g, '_');
+            if (!el.dataset[dataKey]) {
+                el.dataset[dataKey] = el.getAttribute(attrName);
+            }
+            if (!lang || lang === 'none') {
+                el.setAttribute(attrName, el.dataset[dataKey]);
+                return;
+            }
+            var tr = getPhraseTranslation(el.dataset[dataKey], lang);
+            if (tr) el.setAttribute(attrName, tr);
+        }
+
+        function applyUiTranslations(lang) {
+            // Topbar buttons
+            var backSpan = document.querySelector('.reader-back-btn span');
+            _applyTextOrRestore(backSpan, 'Vetrina', lang);
+            _applyAttrOrRestore(document.querySelector('.reader-back-btn'), 'title', lang);
+
+            var secSpan = document.querySelector('#btn-change-section span');
+            _applyTextOrRestore(secSpan, 'Percorsi', lang);
+            _applyAttrOrRestore(document.getElementById('btn-change-section'), 'title', lang);
+
+            var tocSpan = document.querySelector('#btn-toggle-toc span');
+            _applyTextOrRestore(tocSpan, 'Indice', lang);
+            _applyAttrOrRestore(document.getElementById('btn-toggle-toc'), 'title', lang);
+
+            // Dock pagination & tooltips
+            var dockSchedaLbl = document.querySelector('.dock-page-box > span:first-child');
+            _applyTextOrRestore(dockSchedaLbl, 'Scheda', lang);
+            ['stage-prev', 'stage-next', 'sync-status-badge', 'btn-toggle-draw-mode', 'btn-lang-helper', 'btn-audio-speak', 'btn-fullscreen', 'btn-zoom-fit'].forEach(function(id) {
+                var el = document.getElementById(id);
+                _applyAttrOrRestore(el, 'data-tooltip', lang);
+                _applyAttrOrRestore(el, 'aria-label', lang);
+            });
+
+            // Drawing toolbar titles
+            document.querySelectorAll('#drawing-toolbar [title]').forEach(function(el) {
+                _applyAttrOrRestore(el, 'title', lang);
+            });
+
+            // Language popover header & disable button
+            var popHdr = document.querySelector('.lang-popover-header > span');
+            if (popHdr) {
+                if (!popHdr.dataset.l2OrigHtml) popHdr.dataset.l2OrigHtml = popHdr.innerHTML;
+                if (!lang || lang === 'none') {
+                    popHdr.innerHTML = popHdr.dataset.l2OrigHtml;
+                } else {
+                    var trHdr = getPhraseTranslation('Lingua di Aiuto', lang);
+                    if (trHdr) popHdr.innerHTML = '<i class="ph ph-translate" style="margin-right: 4px;"></i> ' + trHdr;
+                }
+            }
+            var noneSpan = document.querySelector('.lang-popover-item[data-lang="none"] span:last-child');
+            _applyTextOrRestore(noneSpan, 'Aiuto Disattivato', lang);
+
+            // TOC drawer header & search placeholder
+            _applyTextOrRestore(document.querySelector('.toc-title'), 'Indice del Quaderno', lang);
+            _applyAttrOrRestore(document.querySelector('.toc-close-btn'), 'title', lang);
+            var tocSearch = document.getElementById('toc-search');
+            _applyAttrOrRestore(tocSearch, 'placeholder', lang);
+        }
+
+        function _extractElementPureText(el) {
+            var clone = el.cloneNode(true);
+            clone.querySelectorAll('.l2-word-trans-pill, .subheadline-trans-pill, .guideline-trans-line, .l2-block-trans, .l2-dialogue-trans, .l2-reading-trans, .l2-header-trans, .l2-btn-trans, .l2-feedback-trans, .trans-badge').forEach(function(n) {
+                n.remove();
+            });
+            return (clone.textContent || '').replace(/\s+/g, ' ').trim();
+        }
+
         function applyDynamicHelpTranslations() {
             // Rimuovi vecchi badge dinamici
-            document.querySelectorAll('.subheadline-trans-pill').forEach(function(el) { el.remove(); });
-            document.querySelectorAll('.guideline-trans-line').forEach(function(el) { el.remove(); });
-            document.querySelectorAll('.l2-word-trans-pill').forEach(function(el) { el.remove(); });
+            document.querySelectorAll('.subheadline-trans-pill, .guideline-trans-line, .l2-word-trans-pill, .l2-block-trans, .l2-dialogue-trans, .l2-reading-trans, .l2-header-trans, .l2-btn-trans').forEach(function(el) { el.remove(); });
+            document.querySelectorAll('[data-l2-translated]').forEach(function(el) { el.removeAttribute('data-l2-translated'); });
+
+            // Aggiorna sempre l'interfaccia statica (ripristina italiano se 'none')
+            applyUiTranslations(currentHelpLang);
 
             if (currentHelpLang === 'none') return;
             var isRtl = (currentHelpLang === 'ar');
+            var sheetRoot = document.getElementById('sheet-body-content');
+            if (!sheetRoot) return;
 
-            // 1. Consegne e istruzioni (.page-subheadline)
-            var sub = document.querySelector('.page-subheadline');
-            if (sub) {
-                var text = sub.textContent.trim().toLowerCase();
-                var translated = '';
+            // 0. Titolo scheda (.page-headline)
+            sheetRoot.querySelectorAll('.page-headline').forEach(function(h) {
+                var tr = getPhraseTranslation(_extractElementPureText(h), currentHelpLang);
+                if (tr) {
+                    var div = document.createElement('div');
+                    div.className = 'l2-header-trans';
+                    if (isRtl) div.setAttribute('dir', 'rtl');
+                    div.textContent = '🌐 ' + tr;
+                    h.parentNode.insertBefore(div, h.nextSibling);
+                    h.setAttribute('data-l2-translated', '1');
+                }
+            });
 
-                if (text.indexOf('percorso') !== -1 || text.indexOf('quaderno') !== -1 || text.indexOf('scegli il') !== -1) {
-                    var map = {
-                        en: '📚 Choose your Italian learning notebook:',
-                        fr: '📚 Choisis ton cahier d\'apprentissage de l\'italien :',
-                        es: '📚 Elige tu cuaderno de aprendizaje de italiano:',
-                        ar: '📚 اختر كراستك لتعلم اللغة الإيطالية:',
-                        uk: '📚 Оберіть свій зошит для вивчення італійської мови:',
-                        zh: '📚 选择你的意大利语学习笔记本：'
-                    };
-                    translated = map[currentHelpLang] || '';
-                } else if (text.indexOf('ascolt') !== -1 || text.indexOf('voce') !== -1 || text.indexOf('pronuncia') !== -1 || text.indexOf('paragrafi') !== -1) {
-                    var map = {
-                        en: '🎧 Listen to the Italian text read with natural voice and tap paragraphs to replay:',
-                        fr: '🎧 Écoute le texte italien lu à voix naturelle et touche les paragraphes pour réécouter :',
-                        es: '🎧 Escucha la lectura en italiano con voz natural y toca los párrafos para escuchar de nuevo:',
-                        ar: '🎧 استمع إلى القراءة بصوت طبيعي والمس الفقرات لإعادة الاستماع:',
-                        uk: '🎧 Слухай текст природним голосом та торкайся абзаців для повторного прослуховування:',
-                        zh: '🎧 听自然人声朗读意大利语，点击段落可重复播放：'
-                    };
-                    translated = map[currentHelpLang] || '';
-                } else if (text.indexOf('ritratto') !== -1 || text.indexOf('disegna') !== -1) {
-                    var map = {
-                        en: '🎨 Draw your portrait in the box below using the digital pen.',
-                        fr: '🎨 Dessine ton portrait dans le cadre ci-dessous avec le stylo numérique.',
-                        es: '🎨 Dibuja tu autorretrato en el recuadro de abajo con el lápiz digital.',
-                        ar: '🎨 ارسم صورتك الشخصية في المربع أدناه باستخدام القلم الرقمي.',
-                        uk: '🎨 Намалюй свій портрет у рамці нижче цифровою ручкою.',
-                        zh: '🎨 在下方的框中用数码笔画出你的自画像。'
-                    };
-                    translated = map[currentHelpLang] || '';
-                } else if (text.indexOf('tocca') !== -1 || text.indexOf('risposta') !== -1 || text.indexOf('scegli') !== -1 || text.indexOf('guarda') !== -1) {
-                    var map = {
-                        en: '👉 Look at the picture and tap the correct answer.',
-                        fr: '👉 Regarde le dessin et touche la bonne réponse.',
-                        es: '👉 Mira el dibujo y toca la respuesta correcta.',
-                        ar: '👉 انظر إلى الصورة والمس الإجابة الصحيحة.',
-                        uk: '👉 Подивись на малюнок і вибери правильну відповідь.',
-                        zh: '👉 看图并点击正确答案。'
-                    };
-                    translated = map[currentHelpLang] || '';
-                } else if (text.indexOf('conta') !== -1) {
-                    var map = {
-                        en: '🔢 Count the objects and select the right number.',
-                        fr: '🔢 Compte les objets et sélectionne le bon nombre.',
-                        es: '🔢 Cuenta los objetos y selecciona el número correcto.',
-                        ar: '🔢 عدّ الأشياء واختر الرقم الصحيح.',
-                        uk: '🔢 Порахуй предмети та вибери правильне число.',
-                        zh: '🔢 数一数物品并选择正确的数字。'
-                    };
-                    translated = map[currentHelpLang] || '';
-                } else if (text.indexOf('color') !== -1) {
-                    var map = {
-                        en: '🎨 Look at the drawing and choose the right color.',
-                        fr: '🎨 Regarde le dessin et choisis la bonne couleur.',
-                        es: '🎨 Mira el dibujo y elige el color correcto.',
-                        ar: '🎨 انظر إلى الرسم واختر اللون الصحيح.',
-                        uk: '🎨 Подивись на малюнок і вибери правильний колір.',
-                        zh: '🎨 看图并选择正确的颜色。'
-                    };
-                    translated = map[currentHelpLang] || '';
-                } else if (text.indexOf('sillab') !== -1) {
-                    var map = {
-                        en: '🧩 Combine syllables together to read the word.',
-                        fr: '🧩 Assemble les syllabes pour lire le mot.',
-                        es: '🧩 Une las sílabas para leer la palabra.',
-                        ar: '🧩 اجمع المقاطع الصوتية لقراءة الكلمة.',
-                        uk: '🧩 З\'єднай склади, щоб прочитати слово.',
-                        zh: '🧩 拼读音节以阅读单词。'
-                    };
-                    translated = map[currentHelpLang] || '';
-                } else if (text.indexOf('doppie') !== -1) {
-                    var map = {
-                        en: '👂 Listen to double consonant sounds and trace the words below:',
-                        fr: '👂 Écoute le son des consonnes doubles et trace les mots ci-dessous :',
-                        es: '👂 Escucha el sonido de las consonantes dobles y traza las palabras abajo:',
-                        ar: '👂 استمع إلى نطق الحروف المشددة (المضاعفة) وتتبع الكلمات أدناه:',
-                        uk: '👂 Послухай вимову подвоєних приголосних та обведи слова нижче:',
-                        zh: '👂 听双辅音发音并在下方描出单词：'
-                    };
-                    translated = map[currentHelpLang] || '';
-                } else if (text.indexOf('bisogn') !== -1 || text.indexOf('maestra') !== -1) {
-                    var map = {
-                        en: '💬 Useful phrases to communicate your needs to the teacher.',
-                        fr: '💬 Phrases utiles pour exprimer tes besoins à l\'enseignante.',
-                        es: '💬 Frases útiles para comunicar tus necesidades a la maestra.',
-                        ar: '💬 عبارات مفيدة للتعبير عن احتياجاتك للمعلمة.',
-                        uk: '💬 Корисні фрази, щоб повідомити вчительці про свої потреби.',
-                        zh: '💬 向老师表达需求的常用句型。'
-                    };
-                    translated = map[currentHelpLang] || '';
+            // 1. Consegne e istruzioni (.page-subheadline) — prima lookup esatto, poi fallback generico
+            sheetRoot.querySelectorAll('.page-subheadline').forEach(function(sub) {
+                var rawSub = _extractElementPureText(sub);
+                var translated = getPhraseTranslation(rawSub, currentHelpLang) || '';
+
+                if (!translated) {
+                    var text = rawSub.toLowerCase();
+                    if (text.indexOf('percorso') !== -1 || text.indexOf('quaderno') !== -1 || text.indexOf('scegli il') !== -1) {
+                        var map = { en: '📚 Choose your Italian learning notebook:', fr: '📚 Choisis ton cahier d\'apprentissage de l\'italien :', es: '📚 Elige tu cuaderno de aprendizaje de italiano:', ar: '📚 اختر كراستك لتعلم اللغة الإيطالية:', uk: '📚 Оберіть свій зошит для вивчення італійської мови:', zh: '📚 选择你的意大利语学习笔记本：' };
+                        translated = map[currentHelpLang] || '';
+                    } else if (text.indexOf('ascolt') !== -1 || text.indexOf('voce') !== -1 || text.indexOf('pronuncia') !== -1 || text.indexOf('paragrafi') !== -1) {
+                        var map = { en: '🎧 Listen to the Italian text read with natural voice and tap paragraphs to replay:', fr: '🎧 Écoute le texte italien lu à voix naturelle et touche les paragraphes pour réécouter :', es: '🎧 Escucha la lectura en italiano con voz natural y toca los párrafos para escuchar de nuevo:', ar: '🎧 استمع إلى القراءة بصوت طبيعي والمس الفقرات لإعادة الاستماع:', uk: '🎧 Слухай текст природним голосом та торкайся абзаців для повторного прослуховування:', zh: '🎧 听自然人声朗读意大利语，点击段落可重复播放：' };
+                        translated = map[currentHelpLang] || '';
+                    } else if (text.indexOf('ritratto') !== -1 || text.indexOf('disegna') !== -1) {
+                        var map = { en: '🎨 Draw your portrait in the box below using the digital pen.', fr: '🎨 Dessine ton portrait dans le cadre ci-dessous avec le stylo numérique.', es: '🎨 Dibuja tu autorretrato en el recuadro de abajo con el lápiz digital.', ar: '🎨 ارسم صورتك الشخصية في المربع أدناه باستخدام القلم الرقمي.', uk: '🎨 Намалюй свій портрет у рамці нижче цифровою ручкою.', zh: '🎨 在下方的框中用数码笔画出你的自画像。' };
+                        translated = map[currentHelpLang] || '';
+                    } else if (text.indexOf('tocca') !== -1 || text.indexOf('risposta') !== -1 || text.indexOf('scegli') !== -1 || text.indexOf('guarda') !== -1) {
+                        var map = { en: '👉 Look at the picture and tap the correct answer.', fr: '👉 Regarde le dessin et touche la bonne réponse.', es: '👉 Mira el dibujo y toca la respuesta correcta.', ar: '👉 انظر إلى الصورة والمس الإجابة الصحيحة.', uk: '👉 Подивись на малюнок і вибери правильну відповідь.', zh: '👉 看图并点击正确答案。' };
+                        translated = map[currentHelpLang] || '';
+                    } else if (text.indexOf('conta') !== -1) {
+                        var map = { en: '🔢 Count the objects and select the right number.', fr: '🔢 Compte les objets et sélectionne le bon nombre.', es: '🔢 Cuenta los objetos y selecciona el número correcto.', ar: '🔢 عدّ الأشياء واختر الرقم الصحيح.', uk: '🔢 Порахуй предмети та вибери правильне число.', zh: '🔢 数一数物品并选择正确的数字。' };
+                        translated = map[currentHelpLang] || '';
+                    } else if (text.indexOf('color') !== -1) {
+                        var map = { en: '🎨 Look at the drawing and choose the right color.', fr: '🎨 Regarde le dessin et choisis la bonne couleur.', es: '🎨 Mira el dibujo y elige el color correcto.', ar: '🎨 انظر إلى الرسم واختر اللون الصحيح.', uk: '🎨 Подивись на малюнок і вибери правильний колір.', zh: '🎨 看图并选择正确的颜色。' };
+                        translated = map[currentHelpLang] || '';
+                    } else if (text.indexOf('sillab') !== -1) {
+                        var map = { en: '🧩 Combine syllables together to read the word.', fr: '🧩 Assemble les syllabes pour lire le mot.', es: '🧩 Une las sílabas para leer la palabra.', ar: '🧩 اجمع المقاطع الصوتية لقراءة الكلمة.', uk: '🧩 З\'єднай склади, щоб прочитати слово.', zh: '🧩 拼读音节以阅读单词。' };
+                        translated = map[currentHelpLang] || '';
+                    } else if (text.indexOf('doppie') !== -1) {
+                        var map = { en: '👂 Listen to double consonant sounds and trace the words below:', fr: '👂 Écoute le son des consonnes doubles et trace les mots ci-dessous :', es: '👂 Escucha el sonido de las consonantes dobles y traza las palabras abajo:', ar: '👂 استمع إلى نطق الحروف المشددة (المضاعفة) وتتبع الكلمات أدناه:', uk: '👂 Послухай вимову подвоєних приголосних та обведи слова нижче:', zh: '👂 听双辅音发音并在下方描出单词：' };
+                        translated = map[currentHelpLang] || '';
+                    } else if (text.indexOf('bisogn') !== -1 || text.indexOf('maestra') !== -1) {
+                        var map = { en: '💬 Useful phrases to communicate your needs to the teacher.', fr: '💬 Phrases utiles pour exprimer tes besoins à l\'enseignante.', es: '💬 Frases útiles para comunicar tus necesidades a la maestra.', ar: '💬 عبارات مفيدة للتعبير عن احتياجاتك للمعلمة.', uk: '💬 Корисні фрази, щоб повідомити вчительці про свої потреби.', zh: '💬 向老师表达需求的常用句型。' };
+                        translated = map[currentHelpLang] || '';
+                    }
                 }
 
                 if (translated) {
                     var transBox = document.createElement('div');
                     transBox.className = 'subheadline-trans-pill';
-                    transBox.style.cssText = 'font-size: 0.88rem; font-weight: 700; color: #0284c7; background: #e0f2fe; padding: 4px 14px; border-radius: 8px; margin: 4px auto 8px auto; display: inline-block; text-align: center;';
+                    transBox.style.cssText = 'font-size: 0.86rem; font-weight: 700; color: #0284c7; background: #e0f2fe; padding: 4px 14px; border-radius: 8px; margin: 4px auto 8px auto; display: inline-block; text-align: center;';
                     if (isRtl) transBox.setAttribute('dir', 'rtl');
-                    transBox.textContent = translated;
+                    transBox.textContent = '🌐 ' + translated;
                     sub.parentNode.insertBefore(transBox, sub.nextSibling);
+                    sub.setAttribute('data-l2-translated', '1');
                 }
-            }
+            });
 
             // 2. Linee guida scrittura (.writing-guideline-prompt)
-            document.querySelectorAll('.writing-guideline-prompt').forEach(function(promptEl) {
-                var map = {
+            sheetRoot.querySelectorAll('.writing-guideline-prompt').forEach(function(promptEl) {
+                var rawP = _extractElementPureText(promptEl);
+                var exactT = getPhraseTranslation(rawP, currentHelpLang);
+                var fallbackMap = {
                     en: 'Digital pen: trace the letters and words on the line below:',
                     fr: 'Stylo numérique : trace les lettres et les mots sur la ligne ci-dessous :',
                     es: 'Lápiz digital: traza las letras y palabras en la línea de abajo:',
@@ -8095,19 +8276,71 @@
                     uk: 'Цифрова ручка: обведи букви та слова на рядку нижче:',
                     zh: '数码笔：在下方的线上描出字母和单词：'
                 };
-                var t = map[currentHelpLang];
+                var t = exactT || fallbackMap[currentHelpLang];
                 if (t) {
                     var trans = document.createElement('div');
                     trans.className = 'guideline-trans-line';
-                    trans.style.cssText = 'font-size: 0.82rem; font-weight: 700; color: #0284c7; margin-top: 3px;';
+                    trans.style.cssText = 'font-size: 0.80rem; font-weight: 700; color: #0284c7; margin-top: 3px;';
                     if (isRtl) trans.setAttribute('dir', 'rtl');
                     trans.textContent = '🌐 ' + t;
                     promptEl.appendChild(trans);
+                    promptEl.setAttribute('data-l2-translated', '1');
+                }
+            });
+
+            // 2B. Paragrafi di lettura (Antologie A1, A2, B1 e Quaderni) — p[onclick*="speakWord"]
+            sheetRoot.querySelectorAll('p[onclick*="speakWord"]').forEach(function(pEl) {
+                var rawP = _extractElementPureText(pEl);
+                var tr = getPhraseTranslation(rawP, currentHelpLang);
+                if (tr) {
+                    var box = document.createElement('div');
+                    box.className = 'l2-reading-trans';
+                    if (isRtl) box.setAttribute('dir', 'rtl');
+                    box.textContent = '🌐 ' + tr;
+                    pEl.parentNode.insertBefore(box, pEl.nextSibling);
+                    pEl.setAttribute('data-l2-translated', '1');
+                }
+            });
+
+            // 2C. Dialoghi a fumetti (Amir, Sara, Maestra, Cuoco, ecc.)
+            sheetRoot.querySelectorAll('div[onclick*="speakWord"]').forEach(function(bubble) {
+                if (bubble.children.length === 2 && bubble.children[0].tagName === 'DIV' && bubble.children[1].tagName === 'DIV') {
+                    var quoteText = _extractElementPureText(bubble.children[1]);
+                    var tr = getPhraseTranslation(quoteText, currentHelpLang);
+                    if (!tr) {
+                        var oc = bubble.getAttribute('onclick') || '';
+                        var m = oc.match(/speakWord\s*\(\s*'([^']+)'/);
+                        if (m && m[1]) tr = getPhraseTranslation(m[1], currentHelpLang);
+                    }
+                    if (tr) {
+                        var dTrans = document.createElement('div');
+                        dTrans.className = 'l2-dialogue-trans';
+                        if (isRtl) dTrans.setAttribute('dir', 'rtl');
+                        dTrans.textContent = '🌐 ' + tr;
+                        bubble.appendChild(dTrans);
+                        bubble.setAttribute('data-l2-translated', '1');
+                        bubble.children[0].setAttribute('data-l2-translated', '1');
+                        bubble.children[1].setAttribute('data-l2-translated', '1');
+                    }
+                }
+            });
+
+            // 2D. Domande dei quiz (.exercise-prompt-pill)
+            sheetRoot.querySelectorAll('.exercise-prompt-pill').forEach(function(qEl) {
+                var rawQ = _extractElementPureText(qEl);
+                var tr = getPhraseTranslation(rawQ, currentHelpLang);
+                if (tr) {
+                    var qDiv = document.createElement('div');
+                    qDiv.className = 'l2-block-trans';
+                    if (isRtl) qDiv.setAttribute('dir', 'rtl');
+                    qDiv.textContent = '🌐 ' + tr;
+                    qEl.appendChild(qDiv);
+                    qEl.setAttribute('data-l2-translated', '1');
                 }
             });
 
             // 3. Mini-glossari (Quaderno 3, Antologia A1, A2, B1)
-            var allSpans = document.querySelectorAll('#sheet-body-content span');
+            var allSpans = sheetRoot.querySelectorAll('span');
             allSpans.forEach(function(sp) {
                 if (sp.querySelector('.l2-word-trans-pill')) return;
                 var fullText = sp.textContent || '';
@@ -8122,13 +8355,14 @@
                         if (isRtl) pill.setAttribute('dir', 'rtl');
                         pill.textContent = '🌐 ' + tr;
                         sp.appendChild(pill);
+                        sp.setAttribute('data-l2-translated', '1');
                     }
                 }
             });
 
-            // 4. Frasi utili per la scuola (.phrase-card-box)
-            document.querySelectorAll('.phrase-card-box').forEach(function(el) {
-                if (el.querySelector('.l2-word-trans-pill')) return;
+            // 4. Frasi utili per la scuola (.phrase-card-box) + descrizioni (.greet-desc, .phrase-sub)
+            sheetRoot.querySelectorAll('.phrase-card-box').forEach(function(el) {
+                if (el.querySelector('.l2-word-trans-pill') || el.querySelector('.trans-badge')) return;
                 var phraseEl = el.querySelector('.phrase-main') || el;
                 var tr = getWordTranslation(phraseEl.textContent, currentHelpLang);
                 if (tr) {
@@ -8138,61 +8372,75 @@
                     if (isRtl) pill.setAttribute('dir', 'rtl');
                     pill.textContent = '🌐 ' + tr;
                     var group = el.querySelector('.phrase-text-group');
-                    if (group) {
-                        group.appendChild(pill);
-                    } else {
-                        el.appendChild(pill);
-                    }
+                    if (group) group.appendChild(pill); else el.appendChild(pill);
+                    el.setAttribute('data-l2-translated', '1');
                 }
             });
 
-            // 5. Card lessicali con classi note (Vocali, Colori, Saluti, Oggetti Scuola, Corpo Umano, Esercizi, Sillabe)
-            document.querySelectorAll('.vowel-unit, .color-swatch-box, .greeting-card-open, .greeting-card, .school-item-card, .body-part-card, .exercise-card, .syllable-card-open, .audio-card').forEach(function(el) {
-                if (el.querySelector('.l2-word-trans-pill') || el.querySelector('.trans-badge')) return;
+            sheetRoot.querySelectorAll('.greet-desc, .phrase-sub').forEach(function(el) {
+                var tr = getPhraseTranslation(_extractElementPureText(el), currentHelpLang);
+                if (tr) {
+                    var span = document.createElement('span');
+                    span.className = 'l2-block-trans';
+                    span.style.cssText = 'font-size: 0.70rem; padding: 1px 6px; margin-top: 2px;';
+                    if (isRtl) span.setAttribute('dir', 'rtl');
+                    span.textContent = tr;
+                    el.parentNode.insertBefore(span, el.nextSibling);
+                    el.setAttribute('data-l2-translated', '1');
+                }
+            });
+
+            // 5. Card lessicali ed esercizi (.vowel-unit, .color-swatch-box, .greeting-card-open, .school-item-card, .body-part-card, .exercise-card, .syllable-card-open, .audio-card)
+            sheetRoot.querySelectorAll('.vowel-unit, .color-swatch-box, .greeting-card-open, .greeting-card, .school-item-card, .body-part-card, .exercise-card, .syllable-card-open, .audio-card').forEach(function(el) {
+                if (el.getAttribute('data-l2-translated') === '1') return;
+                if (el.querySelector('.l2-word-trans-pill') || el.querySelector('.trans-badge')) {
+                    el.setAttribute('data-l2-translated', '1');
+                    return;
+                }
                 var label = el.querySelector('.vowel-word, .color-label, .greeting-card-title, .school-item-label, .body-part-name') || el;
-                var tr = getWordTranslation(label.textContent, currentHelpLang);
+                var rawTxt = _extractElementPureText(label);
+                var tr = getPhraseTranslation(rawTxt, currentHelpLang) || getWordTranslation(rawTxt, currentHelpLang);
                 if (tr) {
                     var pill = document.createElement('span');
                     pill.className = 'l2-word-trans-pill';
                     if (isRtl) pill.setAttribute('dir', 'rtl');
                     pill.textContent = '🌐 ' + tr;
                     el.appendChild(pill);
+                    el.setAttribute('data-l2-translated', '1');
                 }
             });
 
             // 6. TUTTE LE CARD INTERATTIVE (div con onclick speakWord) in Quaderno 1 e 2
-            // Copre: le doppie (PA-LA / PAL-LA, CA-SA / CAS-SA), ambienti casa, la spesa, salute, trasporti, città, materie, tempo libero, raccolta differenziata!
-            var clickableCards = document.querySelectorAll('#sheet-body-content div[onclick*="speakWord"]');
+            var clickableCards = sheetRoot.querySelectorAll('div[onclick*="speakWord"]');
             clickableCards.forEach(function(card) {
-                if (card.querySelector('.l2-word-trans-pill') || card.querySelector('.trans-badge')) return;
-                var cardText = card.textContent.trim().toUpperCase();
-                // Ignora avatar dialoghi
+                if (card.getAttribute('data-l2-translated') === '1') return;
+                if (card.querySelector('.l2-word-trans-pill') || card.querySelector('.trans-badge') || card.querySelector('.l2-dialogue-trans')) {
+                    card.setAttribute('data-l2-translated', '1');
+                    return;
+                }
+                var cardText = _extractElementPureText(card).toUpperCase();
                 if (cardText === 'AMIR' || cardText === 'SARA' || cardText === 'MAESTRA') return;
 
-                var foundTr = null;
+                var foundTr = getPhraseTranslation(_extractElementPureText(card), currentHelpLang);
 
-                // Cerca negli elementi interni (span, strong, b)
-                var candidates = card.querySelectorAll('span, strong, b');
-                for (var i = 0; i < candidates.length; i++) {
-                    var st = candidates[i].textContent.trim();
-                    // Ignora etichette di conteggio o solo cifre (es. "1 L", "2 LL")
-                    if (st.length >= 2 && !st.match(/^[12]\s*[SLT]/i) && !st.match(/^\d+$/)) {
-                        foundTr = getWordTranslation(st, currentHelpLang);
-                        if (foundTr) break;
+                if (!foundTr) {
+                    var candidates = card.querySelectorAll('span, strong, b');
+                    for (var i = 0; i < candidates.length; i++) {
+                        var st = candidates[i].textContent.trim();
+                        if (st.length >= 2 && !st.match(/^[12]\s*[SLT]/i) && !st.match(/^\d+$/)) {
+                            foundTr = getPhraseTranslation(st, currentHelpLang) || getWordTranslation(st, currentHelpLang);
+                            if (foundTr) break;
+                        }
                     }
                 }
-
-                // Se non trovato, cerca nel testo dell'intera card
                 if (!foundTr) {
                     foundTr = getWordTranslation(card.textContent, currentHelpLang);
                 }
-
-                // Se non trovato, cerca nell'argomento di speakWord
                 if (!foundTr) {
                     var oc = card.getAttribute('onclick') || '';
                     var m = oc.match(/speakWord\s*\(\s*['"]([^'"]+)['"]/);
                     if (m && m[1]) {
-                        foundTr = getWordTranslation(m[1], currentHelpLang);
+                        foundTr = getPhraseTranslation(m[1], currentHelpLang) || getWordTranslation(m[1], currentHelpLang);
                     }
                 }
 
@@ -8203,6 +8451,67 @@
                     if (isRtl) pill.setAttribute('dir', 'rtl');
                     pill.textContent = '🌐 ' + foundTr;
                     card.appendChild(pill);
+                    card.setAttribute('data-l2-translated', '1');
+                }
+            });
+
+            // 7. Copertura universale: titoli h2/h3/h4, paragrafi descrittivi, callout/missioni, pulsanti, liste, punti elenco
+            sheetRoot.querySelectorAll('h2, h3, h4, p, button, li, td, th, .mode-pill, div').forEach(function(el) {
+                if (el.getAttribute('data-l2-translated') === '1') return;
+                if (el.closest('[data-l2-translated="1"]')) return;
+                if (el.classList.contains('l2-word-trans-pill') || el.classList.contains('subheadline-trans-pill') ||
+                    el.classList.contains('guideline-trans-line') || el.classList.contains('l2-block-trans') ||
+                    el.classList.contains('l2-dialogue-trans') || el.classList.contains('l2-reading-trans') ||
+                    el.classList.contains('l2-header-trans') || el.classList.contains('trans-badge')) return;
+                if (el.querySelector('.l2-word-trans-pill, .l2-block-trans, .l2-dialogue-trans, .l2-reading-trans, .l2-header-trans, .trans-badge, .subheadline-trans-pill, .guideline-trans-line')) return;
+
+                // Per i div, considera solo foglie senza contenitori di blocco annidati
+                if (el.tagName === 'DIV') {
+                    if (el.querySelector('div, p, ul, ol, table, h1, h2, h3, h4, button')) return;
+                    // Gestione elenchi puntati separati da <br> con "•"
+                    if (el.innerHTML.indexOf('•') !== -1 && el.innerHTML.indexOf('<br') !== -1) {
+                        var rawLines = el.innerHTML.split(/<br\s*\/?>/i);
+                        var translatedBullets = [];
+                        for (var b = 0; b < rawLines.length; b++) {
+                            var tmp = document.createElement('div');
+                            tmp.innerHTML = rawLines[b];
+                            var bTxt = (tmp.textContent || '').replace(/^\s*•\s*/, '').replace(/\s+/g, ' ').trim();
+                            if (bTxt.length > 3) {
+                                var bTr = getPhraseTranslation(bTxt, currentHelpLang);
+                                if (bTr) translatedBullets.push('• ' + bTr);
+                            }
+                        }
+                        if (translatedBullets.length > 0) {
+                            var bBox = document.createElement('div');
+                            bBox.className = 'l2-block-trans';
+                            if (isRtl) bBox.setAttribute('dir', 'rtl');
+                            bBox.innerHTML = '🌐 ' + translatedBullets.join('<br>');
+                            el.appendChild(bBox);
+                            el.setAttribute('data-l2-translated', '1');
+                        }
+                        return;
+                    }
+                }
+
+                var pure = _extractElementPureText(el);
+                if (!pure || pure.length < 3) return;
+                var tr = getPhraseTranslation(pure, currentHelpLang);
+                if (!tr) return;
+
+                if (el.tagName === 'BUTTON') {
+                    var bSpan = document.createElement('span');
+                    bSpan.className = 'l2-btn-trans';
+                    if (isRtl) bSpan.setAttribute('dir', 'rtl');
+                    bSpan.textContent = tr;
+                    el.appendChild(bSpan);
+                    el.setAttribute('data-l2-translated', '1');
+                } else {
+                    var box = document.createElement('div');
+                    box.className = 'l2-block-trans';
+                    if (isRtl) box.setAttribute('dir', 'rtl');
+                    box.textContent = '🌐 ' + tr;
+                    el.appendChild(box);
+                    el.setAttribute('data-l2-translated', '1');
                 }
             });
         }
@@ -8261,6 +8570,8 @@ function selectChildAvatar(avatarSrc, el) {
                 }
             }
             closeLangPopover();
+            applyUiTranslations(lang);
+            if (typeof renderTocList === 'function') renderTocList();
             goToPage(currentPage);
         }
 
@@ -8744,17 +9055,34 @@ document.addEventListener('click', function(e) {
             var parent = cardEl.parentElement;
             if (!parent) return;
             var feedbackBanner = parent.parentElement.querySelector('.exercise-feedback, .exercise-feedback-banner');
+            var isRtl = (currentHelpLang === 'ar');
 
             if (isCorrect) {
                 cardEl.classList.add('correct');
+                var itMsg = correctVoiceText || 'Bravissimo! Risposta Esatta! ⭐';
                 if (feedbackBanner) {
-                    feedbackBanner.innerHTML = '<span style="color: #10b981;">' + (correctVoiceText || 'Bravissimo! Risposta Esatta! ⭐') + '</span>';
+                    var trHtml = '';
+                    if (currentHelpLang !== 'none') {
+                        var trMsg = getPhraseTranslation(itMsg, currentHelpLang) || getPhraseTranslation('Bravissimo! Risposta Esatta!', currentHelpLang);
+                        if (trMsg) {
+                            trHtml = '<br><span class="l2-feedback-trans"' + (isRtl ? ' dir="rtl"' : '') + '>🌐 ' + trMsg + '</span>';
+                        }
+                    }
+                    feedbackBanner.innerHTML = '<span style="color: #10b981;">' + itMsg + '</span>' + trHtml;
                 }
                 speakWord(correctVoiceText || 'Bravissimo!', cardEl);
             } else {
                 cardEl.classList.add('wrong');
+                var itWrong = wrongVoiceText || 'Proviamo ancora! Ascolta bene... 💡';
                 if (feedbackBanner) {
-                    feedbackBanner.innerHTML = '<span style="color: #ef4444;">Proviamo ancora! Ascolta bene... 💡</span>';
+                    var trWrongHtml = '';
+                    if (currentHelpLang !== 'none') {
+                        var trWrong = getPhraseTranslation(itWrong, currentHelpLang) || getPhraseTranslation('Proviamo ancora! Ascolta bene...', currentHelpLang);
+                        if (trWrong) {
+                            trWrongHtml = '<br><span class="l2-feedback-trans"' + (isRtl ? ' dir="rtl"' : '') + '>🌐 ' + trWrong + '</span>';
+                        }
+                    }
+                    feedbackBanner.innerHTML = '<span style="color: #ef4444;">Proviamo ancora! Ascolta bene... 💡</span>' + trWrongHtml;
                 }
                 speakWord(wrongVoiceText || 'Riprova!', cardEl);
                 setTimeout(function() {
@@ -8846,11 +9174,14 @@ document.addEventListener('click', function(e) {
                 'antologia_b1': '📘 Antologia 3 (B1: Memoria & Classici)'
             };
             var secTitle = sectionNames[sec] || 'Percorso Attivo';
+            var secTitleTr = (currentHelpLang !== 'none') ? getPhraseTranslation(secTitle, currentHelpLang) : null;
+            var secTitleHtml = secTitle + (secTitleTr ? '<span class="l2-toc-trans"' + (currentHelpLang === 'ar' ? ' dir="rtl"' : '') + '>🌐 ' + secTitleTr + '</span>' : '');
+            var changeBtnLbl = (currentHelpLang !== 'none' && getPhraseTranslation('Cambia Percorso (Tutti i 4 Canali)', currentHelpLang)) || 'Cambia Percorso (Tutti i 4 Canali)';
 
             html += '<div style="margin-bottom: 12px; padding: 10px 12px; background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 12px; display: flex; flex-direction: column; gap: 8px;">' +
-                        '<div style="font-size: 0.82rem; font-weight: 800; color: #0f172a;">' + secTitle + '</div>' +
+                        '<div style="font-size: 0.82rem; font-weight: 800; color: #0f172a;">' + secTitleHtml + '</div>' +
                         '<button type="button" onclick="selectSection(\'hub\', 2); toggleTocDrawer();" style="display: flex; align-items: center; justify-content: center; gap: 6px; padding: 6px 12px; background: #0284c7; color: #ffffff; border: none; border-radius: 8px; font-size: 0.78rem; font-weight: 700; cursor: pointer;">' +
-                            '<i class="ph ph-squares-four"></i> Cambia Percorso (Tutti i 4 Canali)' +
+                            '<i class="ph ph-squares-four"></i> ' + changeBtnLbl +
                         '</button>' +
                     '</div>';
 
@@ -8860,13 +9191,27 @@ document.addEventListener('click', function(e) {
                 if (m.unit && m.unit !== lastUnit) {
                     lastUnit = m.unit;
                     var uLabel = (sec === "q1" || sec === "q2" || sec === "q3") ? ('TAPPA ' + m.unit + ' · ' + (m.unitName || '')) : (m.unitName || '');
+                    var uTrHtml = '';
+                    if (currentHelpLang !== 'none' && m.unitName) {
+                        var uTr = getPhraseTranslation(m.unitName, currentHelpLang);
+                        if (uTr) {
+                            uTrHtml = '<span class="l2-toc-trans"' + (currentHelpLang === 'ar' ? ' dir="rtl"' : '') + '>🌐 ' + uTr + '</span>';
+                        }
+                    }
                     html += '<div style="font-size: 0.74rem; font-weight: 800; color: #0284c7; text-transform: uppercase; letter-spacing: 0.8px; padding: 10px 14px 4px 14px; background: #f8fafc; border-radius: 8px; margin: 10px 0 4px 0; border-left: 3px solid #0284c7;">' +
-                                uLabel +
+                                uLabel + uTrHtml +
                             '</div>';
                 }
                 var isAct = (p === currentSectionPage) ? ' active' : '';
+                var itemTrHtml = '';
+                if (currentHelpLang !== 'none' && m.title) {
+                    var iTr = getPhraseTranslation(m.title, currentHelpLang);
+                    if (iTr) {
+                        itemTrHtml = '<span class="l2-toc-trans"' + (currentHelpLang === 'ar' ? ' dir="rtl"' : '') + '>' + iTr + '</span>';
+                    }
+                }
                 html += '<div class="toc-item' + isAct + '" onclick="goToSectionPage(\'' + sec + '\', ' + p + '); toggleTocDrawer();">' +
-                            '<span>' + m.label + '</span>' +
+                            '<span style="display:flex;flex-direction:column;"><span>' + m.label + '</span>' + itemTrHtml + '</span>' +
                             '<i class="ph ph-caret-right"></i>' +
                         '</div>';
             }
@@ -25259,7 +25604,7 @@ function stopAudio() {
     }
 }
 
-function speakWord(itText, triggerEl, dictKey) {
+function speakWord(itText, triggerEl, dictKey, skipHelpAudio) {
     if (!('speechSynthesis' in window)) return;
 
     var targetEl = triggerEl || (window.event ? window.event.currentTarget : null);
@@ -25294,10 +25639,20 @@ function speakWord(itText, triggerEl, dictKey) {
     // Se è attiva una lingua di aiuto e c'è una traduzione, pronunciala subito dopo l'italiano!
     var transText = '';
     var transLangCode = '';
-    if (currentHelpLang !== 'none' && dictKey && TRANSLATIONS_DB[dictKey]) {
-        var record = TRANSLATIONS_DB[dictKey];
-        if (record && record[currentHelpLang]) {
-            transText = record[currentHelpLang];
+    if (!skipHelpAudio && currentHelpLang !== 'none') {
+        var foundTrans = '';
+        if (dictKey) {
+            foundTrans = (typeof getPhraseTranslation === 'function' ? getPhraseTranslation(dictKey, currentHelpLang) : '') ||
+                         (typeof getWordTranslation === 'function' ? getWordTranslation(dictKey, currentHelpLang) : '');
+        }
+        if (!foundTrans && itText) {
+            foundTrans = (typeof getPhraseTranslation === 'function' ? getPhraseTranslation(itText, currentHelpLang) : '');
+            if (!foundTrans && itText.length <= 45 && typeof getWordTranslation === 'function') {
+                foundTrans = getWordTranslation(itText, currentHelpLang) || '';
+            }
+        }
+        if (foundTrans) {
+            transText = foundTrans;
             var langMap = { en: 'en-US', fr: 'fr-FR', es: 'es-ES', ar: 'ar-SA', uk: 'uk-UA', zh: 'zh-CN' };
             transLangCode = langMap[currentHelpLang] || currentHelpLang;
         }
@@ -25340,14 +25695,18 @@ function speakCurrentPage() {
     }
     var body = document.getElementById('sheet-body-content');
     if (body) {
-        var cleanText = body.innerText.replace(/[\n\r]+/g, '. ');
+        var clone = body.cloneNode(true);
+        clone.querySelectorAll('.l2-word-trans-pill, .subheadline-trans-pill, .guideline-trans-line, .l2-block-trans, .l2-dialogue-trans, .l2-reading-trans, .l2-header-trans, .l2-feedback-trans, .trans-badge').forEach(function(n) {
+            n.remove();
+        });
+        var cleanText = (clone.textContent || '').replace(/[\n\r]+/g, '. ').replace(/\s+/g, ' ').trim();
         var readAloudBtn = document.getElementById('btn-audio-speak') || document.getElementById('btn-read-aloud');
         if (readAloudBtn) {
             readAloudBtn.classList.add('active');
             var rIcon = readAloudBtn.querySelector('i');
             if (rIcon) rIcon.className = 'ph ph-stop-circle';
         }
-        speakWord(cleanText, readAloudBtn);
+        speakWord(cleanText, readAloudBtn, null, true);
     }
 }
 

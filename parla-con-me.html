@@ -8016,6 +8016,8 @@
                 .replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]|[\u2600-\u27bf]|[\u2300-\u23ff]|[\u2b50-\u2b55]|\ufe0f|\u200d/g, ' ')
                 .replace(/[«»“”„]/g, '"')
                 .replace(/[’‘`]/g, "'")
+                .replace(/\s+([.,;:!?])/g, '$1')
+                .replace(/"\s+([.,;:!?"])/g, '"$1')
                 .replace(/\s+/g, ' ')
                 .trim();
         }
@@ -15430,10 +15432,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🌿 Acerba = non ancora matura</span>
                             </div>
                         </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -15505,10 +15503,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🐢 Tartaruga = calma e costante</span>
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🏁 Traguardo = fine della corsa</span>
                             </div>
-                        </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -15582,10 +15576,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">❌ X rossa = punto del segreto</span>
                             </div>
                         </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -15657,10 +15647,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🪙 Moneta = oggetto di valore</span>
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🤝 Amicizia = legame tra compagni</span>
                             </div>
-                        </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -15734,10 +15720,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🕵️ Indagare = cercare indizi</span>
                             </div>
                         </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -15809,10 +15791,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🐈 Gattino = cucciolo di gatto</span>
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🛋️ Cuscino = morbido per riposare</span>
                             </div>
-                        </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -15886,10 +15864,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">💬 Gentile = che mostra affetto</span>
                             </div>
                         </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -15961,10 +15935,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🔦 Fari = luci potenti</span>
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🏅 Medaglia = premio di coraggio</span>
                             </div>
-                        </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -16038,10 +16008,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🖍️ Pennarelli = colori per disegnare</span>
                             </div>
                         </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -16113,10 +16079,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🥪 Merenda = cibo per la pausa</span>
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🥧 Condividere = dare una parte con affetto</span>
                             </div>
-                        </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -16190,10 +16152,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">👏 Complimento = parola gentile e incoraggiante</span>
                             </div>
                         </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -16265,10 +16223,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">✋ Impronta = calco della mano colorata</span>
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🖼️ Murale = grande disegno da parete</span>
                             </div>
-                        </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -16342,10 +16296,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🔒 Segreto = intimo e riservato</span>
                             </div>
                         </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -16417,10 +16367,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">☕ Cioccolata calda = bevanda dolce e fumante</span>
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🛋️ Calore = sensazione accogliente di affetto</span>
                             </div>
-                        </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -16494,10 +16440,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🤫 Silenzio = quiete che rispetta la natura</span>
                             </div>
                         </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -16569,10 +16511,6 @@ else if (currentPage === 3) {
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🎁 Dono prezioso = regalo che scalda il cuore</span>
                                 <span style="background: #ecfdf5; padding: 2px 8px; border-radius: 6px;">🤝 Amicizia = legame sincero di lealtà e cura</span>
                             </div>
-                        </div>
-
-                        <div style="background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #166534;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -19667,10 +19605,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">💼 Cartella = borsa per fogli e disegni</span>
                             </div>
                         </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -19743,10 +19677,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🔑 Ottone = metallo giallo lucido</span>
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🎀 Nastro = striscia di stoffa colorata</span>
                             </div>
-                        </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -19821,10 +19751,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🌟 Valorizzare = rendere più bello e importante</span>
                             </div>
                         </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -19897,10 +19823,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">📜 Pergamena = foglio ufficiale per diplomi</span>
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">👏 Applauso = battere le mani con gioia</span>
                             </div>
-                        </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -19975,10 +19897,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">💍 Anello = maniglia circolare di metallo</span>
                             </div>
                         </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -20051,10 +19969,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🔦 Torcia = lampada portatile per fare luce</span>
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🔢 Numeri romani = antichi numeri come I, V, X</span>
                             </div>
-                        </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -20129,10 +20043,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🕸️ Polvere = minuscole particelle di tempo</span>
                             </div>
                         </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -20205,10 +20115,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">✒️ Inchiostro = liquido per scrivere a mano</span>
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">⏳ Cento anni fa = un intero secolo passato</span>
                             </div>
-                        </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -20283,10 +20189,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">⭐ A forma di stella = con punte come un astro</span>
                             </div>
                         </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -20359,10 +20261,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🌌 Costellazione = gruppo di stelle con una forma</span>
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">📱 Registrare = memorizzare un suono sul tablet</span>
                             </div>
-                        </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -20437,10 +20335,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🛠️ Riparare = rimettere in funzione con cura</span>
                             </div>
                         </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -20513,10 +20407,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">💙 Cuore azzurro = messaggio di pura amicizia</span>
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🚀 Verso le stelle = viaggio nello spazio cosmico</span>
                             </div>
-                        </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -20591,10 +20481,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🏫 Compagno = amico che condivide la classe</span>
                             </div>
                         </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -20667,10 +20553,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🌊 Riflessi = luce che brilla sopra l’acqua</span>
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🖍️ Pastelli = colori intensi per disegnare</span>
                             </div>
-                        </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -20745,10 +20627,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🏆 Torneo = gara sportiva tra diverse classi</span>
                             </div>
                         </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -20821,10 +20699,6 @@ else if (currentPage === 3) {
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">🏠 Casa = luogo sicuro dove ci si sente amati</span>
                                 <span style="background: #fee2e2; padding: 2px 8px; border-radius: 6px;">❤️ Inclusione = accogliere e valorizzare ogni persona</span>
                             </div>
-                        </div>
-
-                        <div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #9f1239;">
-                            📖 <strong>Ascolto &amp; Lettura:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -24365,10 +24239,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🔒 Confidare = affidare un pensiero segreto</span>
                             </div>
                         </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -24441,10 +24311,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">💪 Tenacia = forza di non arrendersi</span>
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🧱 Fessura = piccola spaccatura nella pietra</span>
                             </div>
-                        </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -24519,10 +24385,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🛡️ Fedeltà = essere coerenti con i propri ideali</span>
                             </div>
                         </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -24595,10 +24457,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">📜 Memoria = il ricordo collettivo del passato</span>
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">💎 Dono = regalo prezioso per il futuro</span>
                             </div>
-                        </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -24673,10 +24531,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">📖 Autobiografia = racconto scritto della propria vita</span>
                             </div>
                         </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -24749,10 +24603,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🪟 Finestrino = piccola finestra di aereo o treno</span>
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">❄️ Pungente = freddo acuto e frizzante</span>
                             </div>
-                        </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -24827,10 +24677,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">😂 Barzelletta = breve racconto comico per ridere</span>
                             </div>
                         </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -24903,10 +24749,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🌈 Due culture = ricchezza di conoscere tradizioni diverse</span>
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">⭐ Identità = ciò che siamo nel profondo</span>
                             </div>
-                        </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -24981,10 +24823,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">✨ Sorbona = celebre università di Parigi</span>
                             </div>
                         </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -25057,10 +24895,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🚫 Razzismo = discriminazione ingiusta basata sull'origine</span>
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🗣️ I have a dream = 'Io ho un sogno'</span>
                             </div>
-                        </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -25135,10 +24969,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🇮🇹 Senatrice a vita = onorificenza concessa dalla Repubblica</span>
                             </div>
                         </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -25211,10 +25041,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🕊️ Nobel per la Pace = premio ai difensori della libertà umana</span>
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">📚 Istruzione = l'arma più potente contro l'ingiustizia</span>
                             </div>
-                        </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -25289,10 +25115,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">❤️ Essenziale = ciò che ha davvero valore nella vita</span>
                             </div>
                         </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -25365,10 +25187,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🐋 Balena = gigante del mare che inghiotte Geppetto</span>
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">❤️ Cuore generoso = amare e aiutare chi è debole</span>
                             </div>
-                        </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;
@@ -25443,10 +25261,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">⏱️ Fuso orario = differenza di ore tra i meridiani della Terra</span>
                             </div>
                         </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
-                        </div>
                     </div>
                 `;
             }
@@ -25519,10 +25333,6 @@ else if (currentPage === 3) {
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🛡️ Fra Cristoforo = frate coraggioso che difende i deboli</span>
                                 <span style="background: #cffafe; padding: 2px 8px; border-radius: 6px;">🕊️ Solidarietà = sostenersi a vicenda nelle prove</span>
                             </div>
-                        </div>
-
-                        <div style="background: #ecfeff; border: 1.5px solid #a5f3fc; border-radius: 10px; padding: 6px 14px; margin-top: 8px; text-align: center; font-size: 0.82rem; color: #0e7490;">
-                            📖 <strong>Lettura &amp; Ascolto B1:</strong> Riascolta il brano e osserva le parole del glossario prima di passare al quiz di comprensione!
                         </div>
                     </div>
                 `;

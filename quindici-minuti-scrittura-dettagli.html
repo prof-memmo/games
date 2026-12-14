@@ -12,45 +12,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <link rel="stylesheet" href="style.css?v=20261203_showcase">
-    <style>
-        .lab-pillars-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 1.25rem;
-            margin-top: 1.5rem;
-        }
-        .lab-pillar-card {
-            background: #ffffff;
-            border: 1px solid #fde68a;
-            border-radius: 14px;
-            padding: 1.35rem;
-            text-align: left;
-            box-shadow: 0 2px 8px rgba(180, 83, 9, 0.06);
-        }
-        .lab-pillar-icon {
-            width: 42px;
-            height: 42px;
-            border-radius: 10px;
-            background: #fffbeb;
-            color: #b45309;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.35rem;
-            margin-bottom: 0.75rem;
-        }
-        .lab-pillar-card h3 {
-            font-size: 1.05rem;
-            margin: 0 0 0.45rem 0;
-            color: var(--color-text);
-        }
-        .lab-pillar-card p {
-            font-size: 0.92rem;
-            line-height: 1.5;
-            color: var(--color-text-light);
-            margin: 0;
-        }
-    </style>
 </head>
 <body>
     <nav class="navbar">
@@ -101,33 +62,61 @@
                     </div>
                 </div>
 
-                <!-- Punti chiave del Laboratorio -->
+                <!-- Vetrina Funzionalità: Dentro 15 Minuti di Laboratorio -->
                 <section class="showcase-section" style="margin: 2rem 0 3rem 0; text-align: left; --showcase-accent: #b45309; --showcase-accent-dark: #92400e; --showcase-accent-soft: #fffbeb; --showcase-accent-border: #fde68a;" aria-labelledby="lab-showcase-title">
                     <div class="showcase-header">
-                        <span class="showcase-eyebrow"><i class="ph-fill ph-sparkle"></i> Struttura del Laboratorio</span>
-                        <h2 id="lab-showcase-title">Come funziona la routine quotidiana in classe</h2>
-                        <p>Ogni giornata dura circa 15 minuti: tre brevi esercizi mirati, correzione immediata guidata dal docente e sfida facoltativa per chi finisce prima.</p>
+                        <span class="showcase-eyebrow"><i class="ph-fill ph-sparkle"></i> Dentro 15 Minuti di Laboratorio</span>
+                        <h2 id="lab-showcase-title">Guarda come funziona la routine quotidiana alla LIM</h2>
+                        <p>Esplora le schermate reali del laboratorio: dalla scelta dei 4 percorsi al corsivo italiano per NAI, dalle slide LIM con Variante «Sfida +» fino alle soluzioni immediate per il docente e alla stampa A4.</p>
                     </div>
-                    <div class="lab-pillars-grid">
-                        <article class="lab-pillar-card">
-                            <span class="lab-pillar-icon"><i class="ph-fill ph-presentation-chart"></i></span>
-                            <h3>Slide LIM &amp; Soluzioni Immediate</h3>
-                            <p>Ogni scheda si sfoglia esercizio per esercizio senza distrazioni visive, con il pulsante dedicato al docente per mostrare le soluzioni estese e ragionate direttamente sulla LIM.</p>
+                    <div class="showcase-grid">
+                        <article class="showcase-card">
+                            <button type="button" class="showcase-media-btn" data-showcase-src="assets/showcase/quindici-minuti-scrittura/home-laboratorio.png" data-showcase-caption="Schermata iniziale di 15 Minuti di Laboratorio con i 4 percorsi: Modulo 0 NAI, Classe Prima, Classe Seconda e Classe Terza" aria-label="Ingrandisci schermata Home 15 Minuti di Laboratorio">
+                                <img src="assets/showcase/quindici-minuti-scrittura/home-laboratorio.png" alt="Schermata principale di 15 Minuti di Laboratorio con i quattro percorsi annuali" loading="lazy">
+                                <span class="showcase-callout"><i class="ph-fill ph-books"></i> Qui scegli il percorso della tua classe</span>
+                                <span class="showcase-zoom-chip"><i class="ph-bold ph-magnifying-glass-plus"></i> <span>Ingrandisci</span></span>
+                            </button>
+                            <div class="showcase-body">
+                                <span class="showcase-step-tag">01 · Home &amp; 4 Percorsi</span>
+                                <h3 class="showcase-title">Dall'alfabetizzazione NAI alla Terza Media</h3>
+                                <p class="showcase-desc">Quattro percorsi distinti e progressivi sempre a portata di clic: Modulo 0 (NAI e corsivo), Classe Prima (morfologia e verbi), Classe Seconda (analisi logica) e Classe Terza (periodo e stile).</p>
+                            </div>
                         </article>
-                        <article class="lab-pillar-card">
-                            <span class="lab-pillar-icon"><i class="ph-fill ph-lightning"></i></span>
-                            <h3>Variante «Sfida +» su ogni esercizio</h3>
-                            <p>Tutti gli esercizi includono una sfida opzionale di approfondimento con relativa soluzione estesa, per valorizzare i tempi differenziati della classe e il cooperative learning a coppie.</p>
+                        <article class="showcase-card">
+                            <button type="button" class="showcase-media-btn" data-showcase-src="assets/showcase/quindici-minuti-scrittura/modulo0-corsivo.png" data-showcase-caption="Modulo 0 Alfabetizzazione NAI: righe guida in corsivo scolastico italiano maiuscolo e minuscolo, illustrazioni visive e Variante Sfida +" aria-label="Ingrandisci schermata Modulo 0 Corsivo e Alfabetizzazione">
+                                <img src="assets/showcase/quindici-minuti-scrittura/modulo0-corsivo.png" alt="Schermata Modulo 0 Alfabetizzazione con le cinque vocali in stampato e corsivo italiano e illustrazioni" loading="lazy">
+                                <span class="showcase-callout"><i class="ph-fill ph-pen-nib"></i> Qui gli studenti NAI esercitano il corsivo guidato</span>
+                                <span class="showcase-zoom-chip"><i class="ph-bold ph-magnifying-glass-plus"></i> <span>Ingrandisci</span></span>
+                            </button>
+                            <div class="showcase-body">
+                                <span class="showcase-step-tag">02 · Modulo 0 NAI &amp; Corsivo</span>
+                                <h3 class="showcase-title">Corsivo scolastico italiano e illustrazioni guida</h3>
+                                <p class="showcase-desc">Un percorso dedicato all'accoglienza e all'alfabetizzazione con righe guida in corsivo maiuscolo e minuscolo, icone illustrate per il lessico quotidiano e stampa immediata su foglio A4.</p>
+                            </div>
                         </article>
-                        <article class="lab-pillar-card">
-                            <span class="lab-pillar-icon"><i class="ph-fill ph-pen-nib"></i></span>
-                            <h3>Modulo 0 NAI &amp; Corsivo Italiano</h3>
-                            <p>Percorso dedicato all'accoglienza e all'alfabetizzazione con righe guida in corsivo scolastico italiano (maiuscolo e minuscolo), 69 illustrazioni visive e prove orali guidate.</p>
+                        <article class="showcase-card">
+                            <button type="button" class="showcase-media-btn" data-showcase-src="assets/showcase/quindici-minuti-scrittura/slide-lim-sfida.png" data-showcase-caption="Vista Slide LIM passo-passo: un esercizio grande alla volta, analisi grammaticale per esteso senza abbreviazioni e Variante Sfida +" aria-label="Ingrandisci schermata Slide LIM e Variante Sfida +">
+                                <img src="assets/showcase/quindici-minuti-scrittura/slide-lim-sfida.png" alt="Schermata Slide LIM di Classe Prima con esercizio di analisi grammaticale per esteso e riquadro Sfida +" loading="lazy">
+                                <span class="showcase-callout"><i class="ph-fill ph-lightning"></i> Qui proietti un esercizio alla volta con la Sfida +</span>
+                                <span class="showcase-zoom-chip"><i class="ph-bold ph-magnifying-glass-plus"></i> <span>Ingrandisci</span></span>
+                            </button>
+                            <div class="showcase-body">
+                                <span class="showcase-step-tag">03 · Slide LIM &amp; Sfida +</span>
+                                <h3 class="showcase-title">Analisi senza abbreviazioni e doppia velocità</h3>
+                                <p class="showcase-desc">Ogni giornata scorre esercizio per esercizio (Slide 1, 2, 3) con caratteri grandi per la LIM. Il riquadro opzionale «Sfida +» offre un rilancio ragionato per chi finisce prima senza tempi morti.</p>
+                            </div>
                         </article>
-                        <article class="lab-pillar-card">
-                            <span class="lab-pillar-icon"><i class="ph-fill ph-printer"></i></span>
-                            <h3>Stampa A4 su Singolo Foglio</h3>
-                            <p>Il docente può stampare o salvare in PDF la singola scheda del giorno impaginata su una pagina A4 pulita, completa di spazi di scrittura e verifiche di fine modulo in 20 punti.</p>
+                        <article class="showcase-card">
+                            <button type="button" class="showcase-media-btn" data-showcase-src="assets/showcase/quindici-minuti-scrittura/soluzioni-docente.png" data-showcase-caption="Cooperative learning orale a coppie con pulsante Soluzioni Docente immediate, Soluzione Sfida +, Nota didattica e Stampa A4" aria-label="Ingrandisci schermata Soluzioni Docente e Orale a Coppie">
+                                <img src="assets/showcase/quindici-minuti-scrittura/soluzioni-docente.png" alt="Schermata Esercizio 3 Orale a coppie con Soluzione Docente, Soluzione Sfida + e Nota didattica attive" loading="lazy">
+                                <span class="showcase-callout"><i class="ph-fill ph-check-circle"></i> Qui riveli soluzioni, Sfida + e note docente alla LIM</span>
+                                <span class="showcase-zoom-chip"><i class="ph-bold ph-magnifying-glass-plus"></i> <span>Ingrandisci</span></span>
+                            </button>
+                            <div class="showcase-body">
+                                <span class="showcase-step-tag">04 · Orale, Soluzioni &amp; Stampa A4</span>
+                                <h3 class="showcase-title">Correzione immediata e foglio A4 su pagina unica</h3>
+                                <p class="showcase-desc">Con un clic il docente mostra la soluzione estesa, la soluzione della «Sfida +» e la nota didattica per il confronto a coppie; con «Stampa A4» esporta la scheda del giorno in un singolo foglio.</p>
+                            </div>
                         </article>
                     </div>
                 </section>
@@ -159,6 +148,7 @@
         </div>
     </footer>
     <script src="script.js"></script>
+    <script src="js/showcase-lightbox.js?v=20261203"></script>
     <script src="https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/legal-modal.js?v=20260817c"></script>
 </body>
 </html>

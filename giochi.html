@@ -396,6 +396,28 @@
                         </div>
                     </div>
 
+                    <!-- 15 Minuti di Laboratorio -->
+                    <div class="game-card item" data-materia="lingua" data-type="online" data-title="15 Minuti di Laboratorio">
+                        <div class="game-card-img"><img src="loghi/quindici-minuti-scrittura-badge.png" alt="15 Minuti di Laboratorio Logo"></div>
+                        <div class="game-card-content">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                                <div class="game-card-cat" style="margin-bottom: 0;">Riflessione sulla lingua</div>
+                                <span style="background: var(--color-primary); color: white; padding: 2px 8px; border-radius: 12px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">Laboratorio LIM</span>
+                            </div>
+                            <h3>15 Minuti di Laboratorio</h3>
+                            <p>Quindici minuti al giorno di grammatica, corsivo NAI, analisi completa e scrittura alla LIM o su scheda A4 stampabile con soluzioni immediate e Variante Sfida +.</p>
+                            <div class="game-meta-card">
+                                <div class="meta-item"><span>📚 Materia:</span> Italiano / Grammatica / NAI</div>
+                                <div class="meta-item"><span>👥 Giocatori:</span> Classe / Coppie / LIM</div>
+                                <div class="meta-item"><span>⏱️ Durata:</span> 15 min al giorno</div>
+                                <div class="meta-item"><span>🎯 Obiettivi:</span> Morfologia, analisi completa, lessico</div>
+                                <div class="meta-item"><span>👶 Classe/Età:</span> NAI e Sec. di 1° grado</div>
+                                <div class="meta-item"><span>🏫 Uso:</span> LIM, Quaderno, Stampa A4</div>
+                            </div>
+                            <a href="quindici-minuti-scrittura-dettagli.html" class="btn btn-primary" style="width: 100%; text-align: center; display: block; box-sizing: border-box;">Vedi dettagli</a>
+                        </div>
+                    </div>
+
                     <!-- Travel Agency -->
                     <div class="game-card item" data-materia="geografia" data-title="Travel Agency" style="display: none;">
                         <div class="game-card-img"><img src="https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/assets/branding/games/travelagency-badge.png" alt="Travel Agency Logo"></div>
@@ -497,7 +519,8 @@
                 'la ruota geografica': 'la-ruota-geografica',
                 'la roulette': 'la-ruota-geografica',
                 'fuori registro': 'fuori-registro',
-                'historygram': 'historygram'
+                'historygram': 'historygram',
+                '15 minuti di laboratorio': 'quindici-minuti-scrittura'
             };
 
             let currentFilter = 'tutti';
@@ -555,7 +578,7 @@
                                     btn.classList.remove('wip-link');
                                     btn.classList.remove('btn-outline');
                                     btn.classList.add('btn-primary');
-                                    btn.href = (gameId === 'historygram') ? 'historygram-dettagli.html' : (gameId === 'la-ruota-geografica') ? 'ruota-geografica-dettagli.html' : btn.href;
+                                    btn.href = (gameId === 'historygram') ? 'historygram-dettagli.html' : (gameId === 'la-ruota-geografica') ? 'ruota-geografica-dettagli.html' : (gameId === 'quindici-minuti-scrittura') ? 'quindici-minuti-scrittura-dettagli.html' : btn.href;
                                 }
                             }
                         }
@@ -629,7 +652,8 @@
                                     'l\'oratore': 'oratore-dettagli.html',
                                     'fuori registro': 'fuori-registro-dettagli.html',
                                     'historygram': 'historygram-dettagli.html',
-                                    'la ruota geografica': 'ruota-geografica-dettagli.html'
+                                    'la ruota geografica': 'ruota-geografica-dettagli.html',
+                                    '15 minuti di laboratorio': 'quindici-minuti-scrittura-dettagli.html'
                                 };
                                 if (linkMap[title]) {
                                     btn.href = linkMap[title];

@@ -725,7 +725,7 @@
                 </div>
             </div>
             <div id="header-action-buttons" style="display:flex; gap:8px; align-items:center; flex-shrink:0;">
-                <button class="btn-action-outline" onclick="apriModificaProfiloGlobale()" style="padding:8px 14px; border-radius:10px; border:1px solid #cbd5e1; background:white; font-weight:700; color:#334155; cursor:pointer; display:inline-flex; align-items:center; gap:6px; font-size:0.88rem;">
+                <button id="btn-edit-profile-global" class="btn-action-outline" onclick="apriModificaProfiloGlobale()" style="padding:8px 14px; border-radius:10px; border:1px solid #cbd5e1; background:white; font-weight:700; color:#334155; cursor:pointer; display:inline-flex; align-items:center; gap:6px; font-size:0.88rem;">
                     <i class="ph ph-pencil-simple"></i> Modifica
                 </button>
                 <button class="btn-logout" onclick="eseguiLogout()" style="padding:8px 14px; border-radius:10px; display:inline-flex; align-items:center; gap:6px; font-size:0.88rem;">
@@ -868,7 +868,7 @@
         </div>
 
         <!-- Card Preferenze Comunicazioni & Newsletter GDPR (A Tutta Larghezza, Discreta & Compatta) -->
-        <div style="margin-bottom: 2rem; padding: 14px 20px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.03); width: 100%; box-sizing: border-box;">
+        <div id="profile-newsletter-card" style="margin-bottom: 2rem; padding: 14px 20px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.03); width: 100%; box-sizing: border-box;">
             <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
                 <div style="flex: 1; min-width: 240px;">
                     <h4 style="font-size: 0.9rem; font-weight: 700; color: #334155; margin: 0 0 3px 0; display: flex; align-items: center; gap: 8px;">
@@ -1140,21 +1140,124 @@
             });
         });
 
+        function resolveStudentAvatarPath(rawAvatar) {
+            if (!rawAvatar || typeof rawAvatar !== 'string') return 'assets/avatars/6.png';
+            const trimmed = rawAvatar.trim();
+            if (!trimmed || trimmed === 'assets/avatar.png' || trimmed === '/assets/avatar.png') return 'assets/avatars/6.png';
+            if (trimmed.startsWith('http://') || trimmed.startsWith('https://')) return trimmed;
+            const clean = trimmed.replace(/^(\/?assets\/avatars\/|\/?shared\/assets\/avatars\/)/, '');
+            if (clean && !clean.includes('/')) {
+                return 'assets/avatars/' + (clean.endsWith('.png') ? clean : clean + '.png');
+            }
+            return trimmed;
+        }
+
+        function extractNormalizedPlan(docData) {
+            if (!docData || typeof docData !== 'object') return 'base';
+            if (docData.email && String(docData.email).toLowerCase() === 'prof.memmo@gmail.com') return 'docente_ecosistema';
+            const rawSub = docData.subscription;
+            const subStr = (typeof rawSub === 'string') ? rawSub : (rawSub && typeof rawSub === 'object' ? (rawSub.plan || rawSub.tier || '') : '');
+            return docData.abbonamento || subStr || docData.plan || 'base';
+        }
+
         async function caricaDatiProfilo(userId, isPreview) {
             const db = firebase.firestore();
             try {
                 const doc = await db.collection('hub_users').doc(userId).get();
-                let uData = doc.exists ? doc.data() : {};
+                let uData = doc.exists ? { ...doc.data() } : {};
 
                 const authUser = firebase.auth().currentUser;
-                const isStudentVirtual = (userId && userId.startsWith('stud_')) || (authUser && authUser.uid && authUser.uid.startsWith('stud_')) || (authUser && authUser.email && authUser.email.includes('@studente.profmemmo.it'));
-                const defaultRole = isStudentVirtual ? 'studente' : 'viandante';
-                const displayName = uData.nome || (authUser && authUser.displayName) || (isStudentVirtual ? 'Studente' : 'Utente Ecosistema');
-                const email = uData.email || (authUser && authUser.email) || 'Non disponibile';
-                const role = (uData.ruolo || uData.role || defaultRole).toLowerCase();
-                const plan = uData.abbonamento || uData.subscription || uData.plan || 'base';
-                const isAdminOverride = !!uData.admin_override;
-                const isSuperAdmin = email.toLowerCase() === 'prof.memmo@gmail.com';
+                const isStudentVirtual = (userId && userId.startsWith('stud_')) || (!isPreview && authUser && authUser.uid && authUser.uid.startsWith('stud_')) || (!isPreview && authUser && authUser.email && authUser.email.includes('@studente.profmemmo.it'));
+
+                if (isStudentVirtual) {
+                    let claimClassId = '';
+                    let claimStudentId = '';
+                    let claimTeacherId = '';
+                    if (!isPreview && authUser && typeof authUser.getIdTokenResult === 'function') {
+                        try {
+                            const tokRes = await authUser.getIdTokenResult();
+                            if (tokRes && tokRes.claims) {
+                                claimClassId = tokRes.claims.classId || '';
+                                claimStudentId = tokRes.claims.studentId || '';
+                                claimTeacherId = tokRes.claims.teacherId || '';
+                            }
+                        } catch (eTok) {}
+                    }
+                    const effectiveUid = userId || (authUser && authUser.uid) || '';
+                    if (effectiveUid.startsWith('stud_')) {
+                        const parts = effectiveUid.split('_');
+                        if (parts.length >= 3) {
+                            if (!claimClassId) claimClassId = parts[1];
+                            if (!claimStudentId) claimStudentId = parts.slice(2).join('_');
+                        }
+                    }
+
+                    let className = '';
+                    let classCode = '';
+                    let classSchool = '';
+                    let classCity = '';
+                    let slotName = '';
+                    let slotAvatar = '';
+                    let teacherPlan = 'base';
+
+                    if (claimClassId) {
+                        try {
+                            const cSnap = await db.collection('hub_classes').doc(claimClassId).get();
+                            if (cSnap.exists) {
+                                const cData = cSnap.data() || {};
+                                className = cData.name || '';
+                                classCode = cData.code || '';
+                                classSchool = cData.school || cData.scuola || '';
+                                classCity = cData.city || cData.citta || '';
+
+                                const studentsArr = Array.isArray(cData.students) ? cData.students : [];
+                                const slot = studentsArr.find(s => s && (
+                                    s.studentAuthUid === effectiveUid ||
+                                    (claimStudentId && s.studentId === claimStudentId)
+                                ));
+                                if (slot) {
+                                    slotName = slot.nickname || slot.name || '';
+                                    slotAvatar = slot.avatar || '';
+                                }
+
+                                const primaryTeacherEmail = (cData.teacherEmail || '').toLowerCase();
+                                const primaryTeacherId = cData.teacherId || (Array.isArray(cData.teacherIds) && cData.teacherIds[0]) || claimTeacherId || '';
+                                if (primaryTeacherEmail === 'prof.memmo@gmail.com') {
+                                    teacherPlan = 'docente_ecosistema';
+                                } else if (primaryTeacherId) {
+                                    try {
+                                        const tSnap = await db.collection('hub_users').doc(primaryTeacherId).get();
+                                        if (tSnap.exists) {
+                                            teacherPlan = extractNormalizedPlan(tSnap.data());
+                                        }
+                                    } catch (eTeacher) {}
+                                }
+                            }
+                        } catch (eClass) {
+                            console.warn("Lookup hub_classes studente virtuale:", eClass);
+                        }
+                    }
+
+                    const lsName = (!isPreview && localStorage.getItem('hub_user_name')) ? localStorage.getItem('hub_user_name').trim() : '';
+                    const lsAvatar = (!isPreview && localStorage.getItem('hub_user_avatar')) ? localStorage.getItem('hub_user_avatar').trim() : '';
+                    const lsClassCode = (!isPreview && (localStorage.getItem('hub_user_class') || localStorage.getItem('pm_student_class'))) ? (localStorage.getItem('hub_user_class') || localStorage.getItem('pm_student_class')).trim() : '';
+
+                    uData = {
+                        ...uData,
+                        _isStudentVirtual: true,
+                        _studentId: claimStudentId,
+                        _teacherPlan: teacherPlan,
+                        role: 'studente',
+                        nome: uData.nome || slotName || (!isPreview && authUser && authUser.displayName) || lsName || 'Studente',
+                        avatar: resolveStudentAvatarPath(uData.avatar || slotAvatar || lsAvatar),
+                        classId: claimClassId || uData.classId || '',
+                        className: className || uData.className || '',
+                        classCode: classCode || uData.classCode || lsClassCode || '',
+                        classe: className || uData.classe || classCode || lsClassCode || '',
+                        scuola: uData.scuola || uData.school || classSchool || '',
+                        citta: uData.citta || uData.city || classCity || ''
+                    };
+                }
 
                 renderUserData(doc, authUser, uData);
             } catch (e) {
@@ -1165,31 +1268,58 @@
         function renderUserData(doc, authUser, uDataOverride) {
             const uData = uDataOverride || (doc.exists ? doc.data() : {});
             const authUserCurrent = authUser || (window.firebase && firebase.auth && firebase.auth().currentUser);
-            const isStudentVirtual = (authUserCurrent && authUserCurrent.uid && authUserCurrent.uid.startsWith('stud_')) || (authUserCurrent && authUserCurrent.email && authUserCurrent.email.includes('@studente.profmemmo.it'));
+            const isStudentVirtual = !!uData._isStudentVirtual || (authUserCurrent && authUserCurrent.uid && authUserCurrent.uid.startsWith('stud_')) || (authUserCurrent && authUserCurrent.email && authUserCurrent.email.includes('@studente.profmemmo.it'));
             const defaultRole = isStudentVirtual ? 'studente' : 'viandante';
             const displayName = uData.nome || (authUser && authUser.displayName) || (isStudentVirtual ? 'Studente' : 'Utente Ecosistema');
             const email = uData.email || (authUser && authUser.email) || 'Non disponibile';
-            const isSuperAdmin = email.toLowerCase() === 'prof.memmo@gmail.com';
+            const isSuperAdmin = !isStudentVirtual && email.toLowerCase() === 'prof.memmo@gmail.com';
             window._currentIsSuperAdmin = isSuperAdmin;
             let effectiveRole = (uData.ruolo || uData.role || defaultRole).toLowerCase();
             if (isSuperAdmin) effectiveRole = 'docente';
 
-            const rawPlan = uData.abbonamento || uData.subscription || uData.plan || 'base';
+            const rawPlan = isStudentVirtual
+                ? (uData._teacherPlan || 'base')
+                : (uData.abbonamento || uData.subscription || uData.plan || 'base');
             const plan = isSuperAdmin ? 'docente_ecosistema' : rawPlan;
             const isAdminOverride = !!uData.admin_override;
 
+            // Render Scuola, Città e Classe di Appartenenza (preparati prima per etichetta pulita studente)
+            const scuolaVal = uData.scuola || uData.school || (uData.anagrafica && uData.anagrafica.scuola) || '';
+            const cittaVal = uData.citta || uData.city || (uData.anagrafica && uData.anagrafica.citta) || '';
+            const rawClasseCandidate = uData.className || uData.classe || (uData.anagrafica && uData.anagrafica.classe) || uData.classCode || (!isStudentVirtual ? uData.classId : '') || '';
+            const classeVal = (rawClasseCandidate && !/^[A-Za-z0-9]{20}$/.test(String(rawClasseCandidate).trim())) ? String(rawClasseCandidate).trim() : '';
+
             // Render Anagrafica
             document.getElementById('user-display-name').textContent = displayName;
-            document.getElementById('user-email').textContent = email;
+            const emailDisplay = isStudentVirtual
+                ? (classeVal ? `Account Studente · ${/^classe\b/i.test(classeVal) ? classeVal : 'Classe ' + classeVal}` : 'Account Studente')
+                : email;
+            document.getElementById('user-email').textContent = emailDisplay;
             
             // Render Avatar
             const avatarBox = document.getElementById('user-avatar-box');
-            if (uData.avatar && (uData.avatar.includes('/') || uData.avatar.includes('.png'))) {
-                avatarBox.innerHTML = `<img src="${uData.avatar}" alt="Avatar" style="width:100%; height:100%; border-radius:50%; object-fit:cover;">`;
+            const resolvedAvatar = isStudentVirtual ? resolveStudentAvatarPath(uData.avatar) : uData.avatar;
+            if (resolvedAvatar && (resolvedAvatar.includes('/') || resolvedAvatar.includes('.png'))) {
+                avatarBox.innerHTML = `<img src="${resolvedAvatar}" alt="Avatar" style="max-width:100%; max-height:100%; width:100%; height:100%; border-radius:50%; object-fit:cover; aspect-ratio:1/1;" onerror="this.onerror=null; this.src='assets/avatars/6.png';">`;
             } else {
                 const initials = displayName.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase() || 'U';
                 avatarBox.innerHTML = `<span id="user-avatar-initials">${initials}</span>`;
             }
+            if (isStudentVirtual) {
+                avatarBox.style.cursor = 'default';
+                avatarBox.removeAttribute('title');
+            } else {
+                avatarBox.style.cursor = 'pointer';
+                avatarBox.setAttribute('title', 'Clicca per cambiare avatar');
+            }
+
+            // Nascondi controlli non pertinenti per account virtuali gestiti dal docente
+            const btnEditGlobal = document.getElementById('btn-edit-profile-global');
+            if (btnEditGlobal) btnEditGlobal.style.display = isStudentVirtual ? 'none' : 'inline-flex';
+            const newsletterCard = document.getElementById('profile-newsletter-card');
+            if (newsletterCard) newsletterCard.style.display = isStudentVirtual ? 'none' : 'block';
+            const dangerZone = document.getElementById('profile-danger-zone');
+            if (dangerZone && !isPreviewMode) dangerZone.style.display = isStudentVirtual ? 'none' : 'flex';
 
             // Render Ruolo Badge
             const roleBadge = document.getElementById('user-role-badge');
@@ -1219,17 +1349,16 @@
                 if (classesSec) classesSec.style.display = 'none';
             }
 
-            // Render Scuola, Città e Classe di Appartenenza nell'Header
-            const scuolaVal = uData.scuola || uData.school || (uData.anagrafica && uData.anagrafica.scuola) || '';
-            const cittaVal = uData.citta || uData.city || (uData.anagrafica && uData.anagrafica.citta) || '';
-            const classeVal = uData.classe || uData.classId || (uData.anagrafica && uData.anagrafica.classe) || '';
-
+            const cityBadge = document.getElementById('header-city-badge');
             const elCityVal = document.getElementById('header-city-val');
             const schoolBadge = document.getElementById('header-school-badge');
             const schoolValEl = document.getElementById('header-school-val');
             const classBadge = document.getElementById('header-class-badge');
             const classValEl = document.getElementById('header-class-val');
 
+            if (cityBadge) {
+                cityBadge.style.display = (isStudentVirtual && !cittaVal) ? 'none' : 'inline-flex';
+            }
             if (elCityVal) {
                 elCityVal.textContent = cittaVal ? cittaVal : 'Città non specificata';
             }
@@ -1246,7 +1375,7 @@
                 }
                 if (classBadge) {
                     classBadge.style.display = classeVal ? 'inline-flex' : 'none';
-                    if (classValEl) classValEl.textContent = `Classe: ${classeVal}`;
+                    if (classValEl) classValEl.textContent = /^classe\b/i.test(classeVal) ? classeVal : `Classe: ${classeVal}`;
                 }
             } else {
                 if (schoolBadge) schoolBadge.style.display = 'none';
@@ -1260,7 +1389,14 @@
                 'docente_didattico': 'Docente Didattico',
                 'docente_ecosistema': 'Ecosistema Completo'
             };
-            document.getElementById('profile-plan-name').textContent = planLabels[plan] || plan;
+            const studentPlanLabels = {
+                'base': 'Accesso Classe · Formula Aperta',
+                'docente_didattico': 'Accesso Classe · Docente Didattico',
+                'docente_ecosistema': 'Accesso Classe · Ecosistema Completo'
+            };
+            document.getElementById('profile-plan-name').textContent = isStudentVirtual
+                ? (studentPlanLabels[plan] || 'Accesso Classe')
+                : (planLabels[plan] || plan);
 
             const tagAdmin = document.getElementById('profile-plan-tag');
             if (isSuperAdmin) {
@@ -1268,6 +1404,15 @@
                 tagAdmin.textContent = '👑 Super Admin';
                 tagAdmin.style.background = '#fef3c7';
                 tagAdmin.style.color = '#92400e';
+            } else if (isStudentVirtual) {
+                tagAdmin.style.display = 'inline-flex';
+                tagAdmin.style.alignItems = 'center';
+                tagAdmin.style.gap = '4px';
+                tagAdmin.style.whiteSpace = 'nowrap';
+                tagAdmin.style.flexShrink = '0';
+                tagAdmin.textContent = '🎓 Classe';
+                tagAdmin.style.background = '#eff6ff';
+                tagAdmin.style.color = '#1e40af';
             } else if (isAdminOverride) {
                 tagAdmin.style.display = 'inline-block';
                 tagAdmin.textContent = '⚙️ Admin Override';
@@ -1289,6 +1434,8 @@
 
             if (isSuperAdmin) {
                 expiryEl.innerHTML = '<strong>Scadenza:</strong> <span style="color:#b45309; font-weight:700;">👑 Nessuna scadenza (Super Amministratore).</span>';
+            } else if (isStudentVirtual) {
+                expiryEl.innerHTML = '<strong>Gestione:</strong> <span style="color:#059669; font-weight:700;">Piano collegato automaticamente alla classe del tuo docente.</span>';
             } else if (plan !== 'base') {
                 if (isExpired) {
                     expiryEl.innerHTML = `<strong>Scadenza:</strong> <span style="color:#ef4444; font-weight:700;">Scaduto il ${scadenzaFormatted}</span>.<br><a href="prezzi.html" class="btn" style="display:inline-block; margin-top:8px; background:#10b981; color:white; padding:6px 14px; font-size:0.85rem; border-radius:6px; text-decoration:none; font-weight:700;"><i class="fa-solid fa-arrows-rotate"></i> Rinnova Abbonamento</a>`;
@@ -1331,15 +1478,33 @@
                     'Tutti i futuri giochi completi e i materiali per un anno!'
                 ]
             };
+            const studentPlanFeaturesMap = {
+                'base': [
+                    'Fantaletteratura (attività della classe)',
+                    'Palestra di Riflessione (Analisi grammaticale, testi A1 e A2)',
+                    'Giochi e materiali della Formula Aperta'
+                ],
+                'docente_didattico': [
+                    'Fantaletteratura completo',
+                    'Palestra di Riflessione (Plus: analisi logica, testi B2-C2 e Cultura Generale)',
+                    'Ops Storia! e materiali abilitati per la tua classe'
+                ],
+                'docente_ecosistema': [
+                    'Accesso completo a tutti i giochi e i laboratori della tua classe',
+                    'Fantaletteratura, Palestra di Riflessione (Full), Ops Storia! e materiali didattici completi'
+                ]
+            };
 
             const featuresContainer = document.getElementById('profile-plan-features');
             if (featuresContainer) {
-                const list = planFeaturesMap[plan] || planFeaturesMap['base'];
-                const guaranteeLine = (plan === 'base') 
+                const list = isStudentVirtual
+                    ? (studentPlanFeaturesMap[plan] || studentPlanFeaturesMap['base'])
+                    : (planFeaturesMap[plan] || planFeaturesMap['base']);
+                const guaranteeLine = (!isStudentVirtual && plan === 'base') 
                     ? '<div style="margin-top: 10px; font-weight: 600; color: #059669; font-size: 0.85rem;"><i class="ph ph-shield-check"></i> ... e tutto ciò è sempre garantito in questo piano aperto.</div>'
                     : '';
                 featuresContainer.innerHTML = `
-                    <div style="font-weight: 700; font-size: 0.82rem; color: #334155; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Cosa include il tuo piano:</div>
+                    <div style="font-weight: 700; font-size: 0.82rem; color: #334155; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">${isStudentVirtual ? 'Attività abilitate per la tua classe:' : 'Cosa include il tuo piano:'}</div>
                     <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; font-size: 0.88rem; color: #1e293b;">
                         ${list.map((f, idx) => {
                             if (f.startsWith('HEADER:')) {
@@ -1353,7 +1518,7 @@
                 `;
             }
 
-            if (isSuperAdmin) {
+            if (isSuperAdmin || isStudentVirtual) {
                 const noteEl = document.getElementById('profile-plan-pedagogical-note');
                 if (noteEl) noteEl.style.display = 'none';
                 const btnRenew = document.getElementById('btn-renew-plan');
@@ -1366,7 +1531,7 @@
             const subData = uData.subscription || {};
             const btnRefund = document.getElementById('btn-profile-refund');
             if (btnRefund) {
-                const hasStripeSub = !!(subData.stripeSubscriptionId || uData.stripeSubscriptionId);
+                const hasStripeSub = !isStudentVirtual && !!(subData.stripeSubscriptionId || uData.stripeSubscriptionId);
                 const notRefunded = subData.status !== 'refunded';
                 let isWithin14Days = false;
 
@@ -1397,7 +1562,10 @@
             const gamesDesc = document.getElementById('profile-games-section-desc');
             const btnUpgrade = document.getElementById('btn-upgrade-plan-link');
             
-            if (plan === 'docente_ecosistema' || isSuperAdmin) {
+            if (isStudentVirtual) {
+                if (gamesDesc) gamesDesc.textContent = "Hai accesso ai giochi e ai materiali didattici abilitati per la tua classe. Esplora la pagina completa per iniziare le attività.";
+                if (btnUpgrade) btnUpgrade.style.display = 'none';
+            } else if (plan === 'docente_ecosistema' || isSuperAdmin) {
                 if (gamesDesc) gamesDesc.textContent = "Hai accesso a tutte le piattaforme e ai materiali didattici completi dell'Ecosistema. Esplora le schede, i regolamenti e avvia le attività.";
                 if (btnUpgrade) btnUpgrade.style.display = 'none';
             } else {
@@ -1544,6 +1712,8 @@
             const uData = window._currentUserData || {};
             const user = firebase.auth().currentUser;
             if (!user) return;
+            const isStudentVirtual = !!uData._isStudentVirtual || (user.uid && user.uid.startsWith('stud_')) || (user.email && user.email.includes('@studente.profmemmo.it'));
+            if (isStudentVirtual) return;
 
             const email = (uData.email || user.email || '').toLowerCase();
             const isSuperAdmin = email === 'prof.memmo@gmail.com';

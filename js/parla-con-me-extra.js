@@ -1204,11 +1204,1067 @@
         ]
     });
 
+    /* ======================================================================
+       BLOCCO 2 — QUADERNO 1 (A1) · UNITÀ 5–8 (ID 1017–1032)
+       ====================================================================== */
+
+    // --- UNITÀ 5: IL CORPO E LA VITA QUOTIDIANA (innesto dopo scheda 53) ---
+
+    registerSheet({
+        id: 1017,
+        unit: 5,
+        unitName: 'Il Corpo e la Vita Quotidiana',
+        title: 'DESCRIZIONE FISICA E DEL CARATTERE',
+        headerTitle: 'Descrizione Fisica e del Carattere',
+        label: 'Descrizione Fisica e del Carattere',
+        subheadline: 'Ascolta le parole per descrivere l\'aspetto fisico e il carattere di una persona, poi rispondi:',
+        infoBoxes: [
+            {
+                title: '👤 Aspetto Fisico',
+                lines: [
+                    { text: 'ALTO ≠ BASSO · SNELLO / MAGRO ≠ ROBUSTO', speak: 'Alto, basso. Snello, magro, robusto.' },
+                    { text: 'Capelli: biondi, neri, castani, rossi · lunghi, corti, lisci, ricci, mossi', speak: 'Capelli biondi, neri, castani, rossi; lunghi, corti, lisci, ricci, mossi.' },
+                    { text: 'Occhi: azzurri, verdi, marroni, neri · Porta gli occhiali.', speak: 'Occhi azzurri, verdi, marroni, neri. Porta gli occhiali.' }
+                ]
+            },
+            {
+                title: '💛 Il Carattere',
+                color: '#0d9488',
+                lines: [
+                    { text: 'SIMPATICO ≠ ANTIPATICO · SOLARE ≠ CUPO', speak: 'Simpatico, antipatico. Solare, cupo.' },
+                    { text: 'ATTIVO ≠ PIGRO · OTTIMISTA ≠ PESSIMISTA', speak: 'Attivo, pigro. Ottimista, pessimista.' },
+                    { text: 'Com\'è tua sorella? — È allegra, gentile e generosa.', speak: 'Com\'è tua sorella? È allegra, gentile e generosa.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Qual è il contrario di ALTO?',
+                emoji: '📏',
+                options: [
+                    { label: 'BASSO', ok: true, msg: 'Esatto! Il contrario di ALTO è BASSO!' },
+                    { label: 'LUNGO', ok: false, msg: 'LUNGO è il contrario di CORTO.' },
+                    { label: 'RICCIO', ok: false, msg: 'RICCIO descrive i capelli.' }
+                ]
+            },
+            {
+                prompt: 'Qual è il contrario di SIMPATICO?',
+                emoji: '😊',
+                options: [
+                    { label: 'ALLEGRO', ok: false, msg: 'ALLEGRO ha un significato positivo.' },
+                    { label: 'ANTIPATICO', ok: true, msg: 'Bravissimo! Simpatico è il contrario di ANTIPATICO!' },
+                    { label: 'OTTIMISTA', ok: false, msg: 'OTTIMISTA è chi vede il lato positivo.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Elena fa sempre sport e aiuta tutti: è molto ___."',
+                emoji: '🏃',
+                options: [
+                    { label: 'PIGRA', ok: false, msg: 'PIGRA è chi non ha voglia di fare attività.' },
+                    { label: 'ATTIVA', ok: true, msg: 'Perfetto! Elena è molto ATTIVA!' },
+                    { label: 'CUPA', ok: false, msg: 'CUPA indica tristezza.' }
+                ]
+            },
+            {
+                prompt: 'Quale frase descrive correttamente i capelli?',
+                emoji: '💇',
+                options: [
+                    { label: 'Ho i capelli castani e ricci.', ok: true, msg: 'Esatto! Con i capelli e gli occhi usiamo il verbo AVERE!' },
+                    { label: 'Sono i capelli azzurri.', ok: false, msg: 'Per i capelli si usa HO i capelli...' },
+                    { label: 'Ho gli occhi biondi.', ok: false, msg: 'Biondi si usa per i capelli, non per gli occhi!' }
+                ]
+            },
+            {
+                prompt: 'Qual è il contrario di CAPELLI LISCI?',
+                emoji: '➰',
+                options: [
+                    { label: 'CAPELLI RICCI', ok: true, msg: 'Ottimo! LISCI è il contrario di RICCI!' },
+                    { label: 'CAPELLI CHIARI', ok: false, msg: 'CHIARI indica il colore, non la forma.' },
+                    { label: 'CAPELLI CORTI', ok: false, msg: 'CORTI è il contrario di LUNGHI.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1018,
+        unit: 5,
+        unitName: 'Il Corpo e la Vita Quotidiana',
+        title: 'IGIENE PERSONALE E CURA DI SÉ',
+        headerTitle: 'Igiene Personale e Cura di Sé',
+        label: 'Igiene Personale e Cura di Sé',
+        subheadline: 'Ascolta gli oggetti e le azioni per l\'igiene quotidiana e rispondi alle domande:',
+        audioChips: [
+            { label: 'SPAZZOLINO', icon: '🪥', speak: 'Lo spazzolino' },
+            { label: 'DENTIFRICIO', icon: '🧴', speak: 'Il dentifricio' },
+            { label: 'SAPONE', icon: '🧼', speak: 'Il sapone' },
+            { label: 'SHAMPOO', icon: '🫧', speak: 'Lo shampoo' },
+            { label: 'ASCIUGAMANO', icon: '🧻', speak: 'L\'asciugamano' },
+            { label: 'LAVARSI I DENTI', icon: '😁', speak: 'Lavarsi i denti' },
+            { label: 'FARE LA DOCCIA', icon: '🚿', speak: 'Fare la doccia' },
+            { label: 'PETTINARSI', icon: '🪮', speak: 'Pettinarsi' }
+        ],
+        questions: [
+            {
+                prompt: 'Quando è buona abitudine lavarsi i denti?',
+                emoji: '🪥',
+                options: [
+                    { label: 'Dopo i pasti e prima di dormire', ok: true, msg: 'Bravissimo! I denti si lavano dopo i pasti e la sera!' },
+                    { label: 'Solo una volta al mese', ok: false, msg: 'I denti vanno lavati ogni giorno!' },
+                    { label: 'Prima di fare colazione e mai più', ok: false, msg: 'È importante lavarli dopo mangiato.' }
+                ]
+            },
+            {
+                prompt: 'Cosa usi insieme allo spazzolino per pulire i denti?',
+                emoji: '😁',
+                options: [
+                    { label: 'LO SHAMPOO', ok: false, msg: 'Lo shampoo serve per lavare i capelli.' },
+                    { label: 'IL DENTIFRICIO', ok: true, msg: 'Esatto! Spazzolino e dentifricio!' },
+                    { label: 'LA SCOPA', ok: false, msg: 'La scopa serve per pulire il pavimento.' }
+                ]
+            },
+            {
+                prompt: 'Cosa usi per lavare i capelli sotto la doccia?',
+                emoji: '🚿',
+                options: [
+                    { label: 'LO SHAMPOO', ok: true, msg: 'Perfetto! Per i capelli si usa lo shampoo!' },
+                    { label: 'IL PETTINE', ok: false, msg: 'Il pettine serve per pettinarsi, non per lavare.' },
+                    { label: 'IL TOVAGLIOLO', ok: false, msg: 'Il tovagliolo si usa a tavola.' }
+                ]
+            },
+            {
+                prompt: 'Quando bisogna sempre lavarsi bene le mani con il sapone?',
+                emoji: '🧼',
+                options: [
+                    { label: 'Prima di mangiare e dopo il bagno', ok: true, msg: 'Esatto! Mani pulite prima dei pasti e dopo il bagno!' },
+                    { label: 'Solo quando piove', ok: false, msg: 'Le mani si lavano più volte al giorno!' }
+                ]
+            },
+            {
+                prompt: 'Cosa usi dopo la doccia per asciugarti?',
+                emoji: '🛁',
+                options: [
+                    { label: 'L\'ASCIUGAMANO', ok: true, msg: 'Ottimo! L\'asciugamano serve per asciugare mani, viso e corpo!' },
+                    { label: 'LO SPAZZOLINO', ok: false, msg: 'Lo spazzolino è per i denti.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1019,
+        unit: 5,
+        unitName: 'Il Corpo e la Vita Quotidiana',
+        title: 'SENSAZIONI CON AVERE (FAME, SETE, SONNO...)',
+        headerTitle: 'Sensazioni con Avere (Fame, Sete, Sonno...)',
+        label: 'Sensazioni con Avere (Fame, Sete, Sonno...)',
+        subheadline: 'Ricorda: in italiano fame, sete, sonno, caldo, freddo e paura si esprimono sempre con il verbo AVERE!',
+        audioChips: [
+            { label: 'HO FAME', icon: '🍝', speak: 'Io ho fame' },
+            { label: 'HO SETE', icon: '💧', speak: 'Io ho sete' },
+            { label: 'HO SONNO', icon: '😴', speak: 'Io ho sonno' },
+            { label: 'HO CALDO', icon: '🥵', speak: 'Io ho caldo' },
+            { label: 'HO FREDDO', icon: '🥶', speak: 'Io ho freddo' },
+            { label: 'HO PAURA', icon: '😨', speak: 'Io ho paura' }
+        ],
+        questions: [
+            {
+                prompt: 'Vuoi bere un bicchiere d\'acqua fresca. Cosa dici?',
+                emoji: '💧',
+                options: [
+                    { label: 'HO SETE!', ok: true, msg: 'Esatto! Quando vuoi bere dici HO SETE!' },
+                    { label: 'SONO SETE!', ok: false, msg: 'In italiano si usa AVERE, non ESSERE!' },
+                    { label: 'HO SONNO!', ok: false, msg: 'HO SONNO si dice quando vuoi dormire.' }
+                ]
+            },
+            {
+                prompt: 'È mezzogiorno e vuoi mangiare un panino. Cosa dici?',
+                emoji: '🥪',
+                options: [
+                    { label: 'HO FREDDO!', ok: false, msg: 'HO FREDDO riguarda la temperatura.' },
+                    { label: 'HO FAME!', ok: true, msg: 'Bravissimo! Quando vuoi mangiare dici HO FAME!' },
+                    { label: 'HO PAURA!', ok: false, msg: 'HO PAURA si dice quando qualcosa ti spaventa.' }
+                ]
+            },
+            {
+                prompt: 'Fuori nevica e non hai il giubbotto. Cosa provi?',
+                emoji: '❄️',
+                options: [
+                    { label: 'HO CALDO!', ok: false, msg: 'Con la neve fa freddo, non caldo!' },
+                    { label: 'HO FREDDO!', ok: true, msg: 'Perfetto! Con la neve dici HO FREDDO!' }
+                ]
+            },
+            {
+                prompt: 'È mezzanotte e i tuoi occhi si chiudono. Cosa dici?',
+                emoji: '😴',
+                options: [
+                    { label: 'HO SONNO!', ok: true, msg: 'Esatto! Quando vuoi andare a letto dici HO SONNO!' },
+                    { label: 'HO SETE!', ok: false, msg: 'HO SETE è il bisogno di bere.' }
+                ]
+            },
+            {
+                prompt: 'Scegli la frase corretta per dire che fa molto caldo per te:',
+                emoji: '☀️',
+                options: [
+                    { label: 'Io sono caldo.', ok: false, msg: 'Attenzione! Si usa il verbo AVERE!' },
+                    { label: 'Io ho caldo.', ok: true, msg: 'Ottimo! In italiano si dice sempre IO HO CALDO!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1020,
+        unit: 5,
+        unitName: 'Il Corpo e la Vita Quotidiana',
+        title: 'MICRO-LETTURA A1: DUE COMPAGNI DI CLASSE',
+        headerTitle: 'Micro-Lettura A1: Due Compagni di Classe',
+        label: 'Micro-Lettura A1: Due Compagni di Classe',
+        subheadline: 'Ascolta il breve racconto toccando le frasi e rispondi alle domande di comprensione:',
+        infoBoxes: [
+            {
+                title: '📖 Lettura: Karim e Sofia',
+                color: '#0369a1',
+                lines: [
+                    { text: 'Karim e Sofia hanno undici anni e frequentano la stessa classe prima.', speak: 'Karim e Sofia hanno undici anni e frequentano la stessa classe prima.' },
+                    { text: 'Sofia è bassa, ha i capelli castani e lunghi, gli occhi marroni e porta gli occhiali blu.', speak: 'Sofia è bassa, ha i capelli castani e lunghi, gli occhi marroni e porta gli occhiali blu.' },
+                    { text: 'Karim è più alto di Sofia, ha i capelli neri e ricci ed è molto allegro e simpatico.', speak: 'Karim è più alto di Sofia, ha i capelli neri e ricci ed è molto allegro e simpatico.' },
+                    { text: 'Ogni mattina vanno a scuola a piedi insieme e dopo la ricreazione hanno sempre fame!', speak: 'Ogni mattina vanno a scuola a piedi insieme e dopo la ricreazione hanno sempre fame!' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Quanti anni hanno Karim e Sofia?',
+                emoji: '🎂',
+                options: [
+                    { label: 'UNDICI ANNI', ok: true, msg: 'Esatto! Entrambi hanno 11 anni!' },
+                    { label: 'NOVE ANNI', ok: false, msg: 'Rileggi la prima frase del brano.' },
+                    { label: 'QUATTORDICI ANNI', ok: false, msg: 'Rileggi: frequentano la prima media.' }
+                ]
+            },
+            {
+                prompt: 'Come sono i capelli di Karim?',
+                emoji: '👦',
+                options: [
+                    { label: 'Biondi e lisci', ok: false, msg: 'Rileggi la terza frase del racconto.' },
+                    { label: 'Neri e ricci', ok: true, msg: 'Bravissimo! Karim ha i capelli neri e ricci!' },
+                    { label: 'Castani e lunghi', ok: false, msg: 'Quelli sono i capelli di Sofia!' }
+                ]
+            },
+            {
+                prompt: 'Chi porta gli occhiali blu?',
+                emoji: '👓',
+                options: [
+                    { label: 'SOFIA', ok: true, msg: 'Perfetto! Sofia porta gli occhiali blu!' },
+                    { label: 'KARIM', ok: false, msg: 'Rileggi la seconda frase!' }
+                ]
+            },
+            {
+                prompt: 'Come vanno a scuola ogni mattina?',
+                emoji: '🚶',
+                options: [
+                    { label: 'A piedi insieme', ok: true, msg: 'Esatto! Vanno a scuola a piedi insieme!' },
+                    { label: 'In treno', ok: false, msg: 'Nel testo non c\'è il treno.' }
+                ]
+            }
+        ]
+    });
+
+    // --- UNITÀ 6: LA FAMIGLIA E LA CASA (innesto dopo scheda 60) ---
+
+    registerSheet({
+        id: 1021,
+        unit: 6,
+        unitName: 'La Famiglia e la Casa',
+        title: 'ARTICOLI DETERMINATIVI E APOSTROFO',
+        headerTitle: 'Articoli Determinativi e Apostrofo',
+        label: 'Articoli Determinativi e Apostrofo',
+        subheadline: 'Impara quando usare IL, LO, L\', LA, I, GLI, LE davanti ai nomi italiani:',
+        infoBoxes: [
+            {
+                title: '📌 Maschile (Singolare → Plurale)',
+                lines: [
+                    { text: 'IL → I (consonante): il fratello → i fratelli · il piatto → i piatti', speak: 'Il fratello, i fratelli. Il piatto, i piatti.' },
+                    { text: 'LO → GLI (z, s+cons., gn, ps): lo zaino → gli zaini · lo studente → gli studenti', speak: 'Lo zaino, gli zaini. Lo studente, gli studenti.' },
+                    { text: 'L\' → GLI (vocale): l\'albero → gli alberi · l\'amico → gli amici', speak: 'L\'albero, gli alberi. L\'amico, gli amici.' }
+                ]
+            },
+            {
+                title: '📌 Femminile (Singolare → Plurale)',
+                color: '#7c3aed',
+                lines: [
+                    { text: 'LA → LE (consonante): la casa → le case · la mano → le mani', speak: 'La casa, le case. La mano, le mani.' },
+                    { text: 'L\' → LE (vocale): l\'amica → le amiche · l\'ora → le ore', speak: 'L\'amica, le amiche. L\'ora, le ore.' },
+                    'Regola apostrofo: al singolare davanti a vocale LO e LA diventano L\'!'
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Quale articolo determinativo va davanti a ___ ZAINO?',
+                emoji: '🎒',
+                options: [
+                    { label: 'IL ZAINO', ok: false, msg: 'Davanti a Z al maschile singolare si usa LO!' },
+                    { label: 'LO ZAINO', ok: true, msg: 'Bravissimo! Davanti a Z si usa sempre LO: LO ZAINO!' },
+                    { label: 'LA ZAINO', ok: false, msg: 'Zaino è maschile.' }
+                ]
+            },
+            {
+                prompt: 'Quale articolo va davanti a ___ ALBERO?',
+                emoji: '🌳',
+                options: [
+                    { label: 'IL ALBERO', ok: false, msg: 'Albero inizia con vocale A: serve l\'apostrofo!' },
+                    { label: 'L\'ALBERO', ok: true, msg: 'Esatto! Davanti a vocale si usa l\'apostrofo: L\'ALBERO!' },
+                    { label: 'LO ALBERO', ok: false, msg: 'LO davanti a vocale prende l\'apostrofo.' }
+                ]
+            },
+            {
+                prompt: 'Qual è il plurale corretto di "L\'AMICO"?',
+                emoji: '🤝',
+                options: [
+                    { label: 'I AMICI', ok: false, msg: 'Davanti a vocale al plurale maschile si usa GLI!' },
+                    { label: 'GLI AMICI', ok: true, msg: 'Perfetto! L\'AMICO al plurale diventa GLI AMICI!' },
+                    { label: 'LE AMICI', ok: false, msg: 'Amici è maschile plurale.' }
+                ]
+            },
+            {
+                prompt: 'Quale articolo va davanti a ___ FRATELLO?',
+                emoji: '👦',
+                options: [
+                    { label: 'IL FRATELLO', ok: true, msg: 'Esatto! Fratello è maschile e inizia con F: IL FRATELLO!' },
+                    { label: 'LO FRATELLO', ok: false, msg: 'Con la F si usa IL, non LO.' },
+                    { label: 'L\'FRATELLO', ok: false, msg: 'L\'apostrofo si usa solo davanti a vocale.' }
+                ]
+            },
+            {
+                prompt: 'Quale articolo va davanti a ___ SPECCHIO?',
+                emoji: '🪞',
+                options: [
+                    { label: 'IL SPECCHIO', ok: false, msg: 'SP è S + consonante: serve LO!' },
+                    { label: 'LO SPECCHIO', ok: true, msg: 'Ottimo! Davanti a S + consonante si usa LO SPECCHIO!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1022,
+        unit: 6,
+        unitName: 'La Famiglia e la Casa',
+        title: 'ARTICOLI INDETERMINATIVI (UN, UNO, UNA, UN\')',
+        headerTitle: 'Articoli Indeterminativi (Un, Uno, Una, Un\')',
+        label: 'Articoli Indeterminativi (Un, Uno, Una, Un\')',
+        subheadline: 'Impara a scegliere UN, UNO, UNA o UN\' con l\'apostrofo SOLO al femminile:',
+        infoBoxes: [
+            {
+                title: '🔵 Maschile (MAI apostrofo!)',
+                lines: [
+                    { text: 'UN (consonante o vocale): un medico · un dottore · un amico · un albero', speak: 'Un medico, un dottore, un amico, un albero.' },
+                    { text: 'UNO (z, s+cons., gn, ps): uno zaino · uno studente · uno specchio', speak: 'Uno zaino, uno studente, uno specchio.' }
+                ]
+            },
+            {
+                title: '🟣 Femminile (apostrofo davanti a vocale!)',
+                color: '#7c3aed',
+                lines: [
+                    { text: 'UNA (consonante): una casa · una famiglia · una stanza', speak: 'Una casa, una famiglia, una stanza.' },
+                    { text: 'UN\' (vocale): un\'amica · un\'arancia · un\'isola', speak: 'Un\'amica, un\'arancia, un\'isola.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Scegli la forma CORRETTA per un ragazzo (maschile):',
+                emoji: '👦',
+                options: [
+                    { label: 'UN AMICO', ok: true, msg: 'Bravissimo! Con il maschile UN non vuole MAI l\'apostrofo!' },
+                    { label: 'UN\'AMICO', ok: false, msg: 'Errore frequente! Al maschile NON si mette l\'apostrofo!' }
+                ]
+            },
+            {
+                prompt: 'Scegli la forma CORRETTA per una ragazza (femminile):',
+                emoji: '👧',
+                options: [
+                    { label: 'UN AMICA', ok: false, msg: 'Amica è femminile: davanti a vocale serve l\'apostrofo!' },
+                    { label: 'UN\'AMICA', ok: true, msg: 'Esatto! Femminile + vocale = UN\'AMICA con l\'apostrofo!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "In classe c\'è ___ studente nuovo."',
+                emoji: '🧑‍🎓',
+                options: [
+                    { label: 'UN', ok: false, msg: 'Studente inizia con ST (s + consonante): serve UNO!' },
+                    { label: 'UNO', ok: true, msg: 'Perfetto! UNO studente, UNO zaino!' },
+                    { label: 'UNA', ok: false, msg: 'Studente è maschile.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Mio zio è ___ falegname bravo."',
+                emoji: '🪚',
+                options: [
+                    { label: 'UN', ok: true, msg: 'Esatto! UN falegname!' },
+                    { label: 'UNO', ok: false, msg: 'Falegname inizia con F: si usa UN.' },
+                    { label: 'UN\'', ok: false, msg: 'Falegname è maschile e inizia con consonante.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Sul tavolo c\'è ___ arancia dolce."',
+                emoji: '🍊',
+                options: [
+                    { label: 'UNA', ok: false, msg: 'Davanti alla vocale A si usa l\'apostrofo!' },
+                    { label: 'UN\'', ok: true, msg: 'Ottimo! UN\'arancia (femminile davanti a vocale)!' },
+                    { label: 'UNO', ok: false, msg: 'Arancia è femminile.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1023,
+        unit: 6,
+        unitName: 'La Famiglia e la Casa',
+        title: 'GLI AGGETTIVI POSSESSIVI E LA FAMIGLIA',
+        headerTitle: 'Gli Aggettivi Possessivi e la Famiglia',
+        label: 'Gli Aggettivi Possessivi e la Famiglia',
+        subheadline: 'Impara i possessivi (mio, tuo, suo, nostro, vostro, loro) e la regola speciale dei nomi di parentela:',
+        infoBoxes: [
+            {
+                title: '👨‍👩‍👧‍👦 Regola dei Familiari',
+                lines: [
+                    { text: 'Parenti al SINGOLARE → SENZA articolo: mia madre · mio padre · tuo fratello · sua nonna', speak: 'Mia madre, mio padre, tuo fratello, sua nonna.' },
+                    { text: 'Parenti al PLURALE → CON articolo: i miei fratelli · le tue sorelle · i nostri nonni', speak: 'I miei fratelli, le tue sorelle, i nostri nonni.' },
+                    { text: 'Con LORO → SEMPRE con articolo: la loro sorella · il loro zio', speak: 'La loro sorella, il loro zio.' }
+                ]
+            },
+            {
+                title: '🔑 Di chi è questo?',
+                color: '#0d9488',
+                lines: [
+                    { text: 'Questo è il mio quaderno. · Quella è la tua casa.', speak: 'Questo è il mio quaderno. Quella è la tua casa.' },
+                    { text: 'Mio cognato è il marito di mia sorella. · Mio cugino è il figlio di mio zio.', speak: 'Mio cognato è il marito di mia sorella. Mio cugino è il figlio di mio zio.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Quale forma è CORRETTA per un parente al singolare?',
+                emoji: '👩',
+                options: [
+                    { label: 'LA MIA MADRE', ok: false, msg: 'Con i parenti al singolare non si mette l\'articolo!' },
+                    { label: 'MIA MADRE', ok: true, msg: 'Esatto! Mia madre, mio padre, mio fratello: senza articolo!' }
+                ]
+            },
+            {
+                prompt: 'Quale forma è CORRETTA per i parenti al PLURALE?',
+                emoji: '👧👦',
+                options: [
+                    { label: 'MIEI FRATELLI', ok: false, msg: 'Al plurale l\'articolo torna sempre obbligatorio!' },
+                    { label: 'I MIEI FRATELLI', ok: true, msg: 'Bravissimo! Al plurale si usa sempre l\'articolo: I MIEI FRATELLI!' }
+                ]
+            },
+            {
+                prompt: 'Chi è "mio fratello"?',
+                emoji: '👦',
+                options: [
+                    { label: 'Il figlio di mia madre e di mio padre', ok: true, msg: 'Perfetto! Tuo fratello ha i tuoi stessi genitori!' },
+                    { label: 'Il figlio di mio zio', ok: false, msg: 'Il figlio di tuo zio è tuo cugino!' }
+                ]
+            },
+            {
+                prompt: 'Completa con LORO: "___ sorella frequenta la seconda media."',
+                emoji: '👧',
+                options: [
+                    { label: 'LA LORO', ok: true, msg: 'Esatto! Con LORO l\'articolo si mette sempre: LA LORO sorella!' },
+                    { label: 'LORO', ok: false, msg: 'Ricorda l\'eccezione: con LORO l\'articolo ci vuole sempre!' }
+                ]
+            },
+            {
+                prompt: 'Di chi è questa penna? (appartiene a te → TU)',
+                emoji: '🖊️',
+                options: [
+                    { label: 'È LA TUA PENNA', ok: true, msg: 'Ottimo! Penna è femminile singolare: LA TUA PENNA!' },
+                    { label: 'È IL TUO PENNA', ok: false, msg: 'Penna è femminile!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1024,
+        unit: 6,
+        unitName: 'La Famiglia e la Casa',
+        title: 'ORIENTARSI NELLO SPAZIO E PULIRE CASA',
+        headerTitle: 'Orientarsi nello Spazio e Pulire Casa',
+        label: 'Orientarsi nello Spazio e Pulire Casa',
+        subheadline: 'Ascolta le parole di posizione nello spazio e gli oggetti per tenere in ordine la casa:',
+        audioChips: [
+            { label: 'DENTRO / FUORI', icon: '📦', speak: 'Dentro e fuori' },
+            { label: 'SOPRA / SOTTO', icon: '⬆️', speak: 'Sopra e sotto' },
+            { label: 'DAVANTI / DIETRO', icon: '↔️', speak: 'Davanti e dietro' },
+            { label: 'VICINO / LONTANO', icon: '📍', speak: 'Vicino e lontano' },
+            { label: 'LA SCOPA', icon: '🧹', speak: 'La scopa' },
+            { label: 'LA SPUGNA', icon: '🧽', speak: 'La spugna' },
+            { label: 'IL DETERGENTE', icon: '🧴', speak: 'Il detergente' },
+            { label: 'IL PAVIMENTO', icon: '🏠', speak: 'Il pavimento' }
+        ],
+        questions: [
+            {
+                prompt: 'I libri sono chiusi ___ lo zaino:',
+                emoji: '🎒',
+                options: [
+                    { label: 'DENTRO', ok: true, msg: 'Esatto! I libri sono DENTRO lo zaino!' },
+                    { label: 'FUORI', ok: false, msg: 'FUORI è il contrario di DENTRO.' },
+                    { label: 'DIETRO', ok: false, msg: 'DIETRO indica una posizione alle spalle.' }
+                ]
+            },
+            {
+                prompt: 'Qual è il contrario di SOPRA?',
+                emoji: '⬇️',
+                options: [
+                    { label: 'VICINO', ok: false, msg: 'VICINO è il contrario di LONTANO.' },
+                    { label: 'SOTTO', ok: true, msg: 'Bravissimo! SOPRA è il contrario di SOTTO!' },
+                    { label: 'DAVANTI', ok: false, msg: 'DAVANTI è il contrario di DIETRO.' }
+                ]
+            },
+            {
+                prompt: 'Quale oggetto usi per spazzare le briciole dal pavimento?',
+                emoji: '🧹',
+                options: [
+                    { label: 'LA SCOPA', ok: true, msg: 'Perfetto! Con la scopa si spazza il pavimento!' },
+                    { label: 'IL CUSCINO', ok: false, msg: 'Il cuscino sta sul letto o sul divano.' },
+                    { label: 'LA FORCHETTA', ok: false, msg: 'La forchetta serve per mangiare.' }
+                ]
+            },
+            {
+                prompt: 'Cosa usi con l\'acqua e il detersivo per lavare i piatti?',
+                emoji: '🧽',
+                options: [
+                    { label: 'LA SPUGNA', ok: true, msg: 'Esatto! La spugna serve per lavare i piatti!' },
+                    { label: 'LA MATITA', ok: false, msg: 'La matita serve per scrivere.' }
+                ]
+            },
+            {
+                prompt: 'La scuola è a soli 2 minuti a piedi da casa tua: la scuola è ___!',
+                emoji: '🏫',
+                options: [
+                    { label: 'VICINA', ok: true, msg: 'Ottimo! Due minuti a piedi significa che è molto VICINA!' },
+                    { label: 'LONTANA', ok: false, msg: 'LONTANA significa a grande distanza.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1025,
+        unit: 6,
+        unitName: 'La Famiglia e la Casa',
+        title: 'MICRO-LETTURA A1: UNA DOMENICA DAI NONNI',
+        headerTitle: 'Micro-Lettura A1: Una Domenica dai Nonni',
+        label: 'Micro-Lettura A1: Una Domenica dai Nonni',
+        subheadline: 'Ascolta il breve testo sulla famiglia e la casa, poi rispondi alle 4 domande:',
+        infoBoxes: [
+            {
+                title: '📖 Lettura: La Casa dei Nonni',
+                color: '#0369a1',
+                lines: [
+                    { text: 'La famiglia di Dario è composta da quattro persone: sua madre, suo padre, sua sorella piccola e lui.', speak: 'La famiglia di Dario è composta da quattro persone: sua madre, suo padre, sua sorella piccola e lui.' },
+                    { text: 'La domenica vanno a trovare i nonni, che abitano in una casa luminosa fuori città.', speak: 'La domenica vanno a trovare i nonni, che abitano in una casa luminosa fuori città.' },
+                    { text: 'Dietro la casa c\'è un grande giardino con tre alberi di mele e un tavolo sotto il portico.', speak: 'Dietro la casa c\'è un grande giardino con tre alberi di mele e un tavolo sotto il portico.' },
+                    { text: 'Dario aiuta la nonna ad apparecchiare la tavola e sua sorella gioca con il gatto sul prato.', speak: 'Dario aiuta la nonna ad apparecchiare la tavola e sua sorella gioca con il gatto sul prato.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Da quante persone è composta la famiglia di Dario?',
+                emoji: '👨‍👩‍👧‍👦',
+                options: [
+                    { label: 'QUATTRO PERSONE', ok: true, msg: 'Esatto! Mamma, papà, sorella piccola e Dario: 4 persone!' },
+                    { label: 'DUE PERSONE', ok: false, msg: 'Rileggi la prima frase del brano.' },
+                    { label: 'SEI PERSONE', ok: false, msg: 'Conta bene i membri della famiglia.' }
+                ]
+            },
+            {
+                prompt: 'Dove abitano i nonni di Dario?',
+                emoji: '🏡',
+                options: [
+                    { label: 'In una casa luminosa fuori città', ok: true, msg: 'Bravissimo! Abitano fuori città!' },
+                    { label: 'In centro vicino alla stazione', ok: false, msg: 'Rileggi la seconda frase!' }
+                ]
+            },
+            {
+                prompt: 'Cosa c\'è DIETRO la casa dei nonni?',
+                emoji: '🌳',
+                options: [
+                    { label: 'Un grande giardino con alberi di mele', ok: true, msg: 'Perfetto! Dietro la casa c\'è il giardino con tre alberi di mele!' },
+                    { label: 'Una piscina coperta', ok: false, msg: 'Nel testo non c\'è una piscina.' }
+                ]
+            },
+            {
+                prompt: 'Come aiuta Dario sua nonna?',
+                emoji: '🍽️',
+                options: [
+                    { label: 'Apparecchia la tavola', ok: true, msg: 'Esatto! Dario aiuta la nonna ad apparecchiare!' },
+                    { label: 'Lava la macchina', ok: false, msg: 'Rileggi l\'ultima frase!' }
+                ]
+            }
+        ]
+    });
+
+    // --- UNITÀ 7: IL CIBO E LA MENSA (innesto dopo scheda 67) ---
+
+    registerSheet({
+        id: 1026,
+        unit: 7,
+        unitName: 'Il Cibo e la Mensa',
+        title: 'I PASTI, I GUSTI (MI PIACE) E ORDINARE',
+        headerTitle: 'I Pasti, i Gusti (Mi Piace) e Ordinare',
+        label: 'I Pasti, i Gusti (Mi Piace) e Ordinare',
+        subheadline: 'Impara i pasti della giornata, la differenza tra MI PIACE e MI PIACCIONO e come ordinare:',
+        infoBoxes: [
+            {
+                title: '🍽️ I Pasti e i Gusti',
+                lines: [
+                    { text: 'COLAZIONE (mattina) · PRANZO (mezzogiorno) · MERENDA (pomeriggio) · CENA (sera)', speak: 'Colazione, pranzo, merenda, cena.' },
+                    { text: 'SINGOLARE → MI PIACE: Mi piace la pasta. · Non mi piace il caffè.', speak: 'Mi piace la pasta. Non mi piace il caffè.' },
+                    { text: 'PLURALE → MI PIACCIONO: Mi piacciono i biscotti e le mele.', speak: 'Mi piacciono i biscotti e le mele.' }
+                ]
+            },
+            {
+                title: '☕ Dialogo: Ordinare al Bar / Mensa',
+                color: '#d97706',
+                lines: [
+                    { text: '— Buongiorno, cosa desidera? — Vorrei un panino e un\'acqua naturale, per favore.', speak: 'Buongiorno, cosa desidera? Vorrei un panino e un\'acqua naturale, per favore.' },
+                    { text: '— Ecco a te! — Grazie mille, quant\'è?', speak: 'Ecco a te! Grazie mille, quant\'è?' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Come si chiama il pasto che facciamo la mattina appena svegli?',
+                emoji: '🥐',
+                options: [
+                    { label: 'LA COLAZIONE', ok: true, msg: 'Esatto! Al mattino si fa colazione!' },
+                    { label: 'LA CENA', ok: false, msg: 'La cena si fa la sera.' },
+                    { label: 'IL PRANZO', ok: false, msg: 'Il pranzo si fa verso mezzogiorno / l\'una.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "A me ___ moltissimo la pizza!" (singolare)',
+                emoji: '🍕',
+                options: [
+                    { label: 'MI PIACE', ok: true, msg: 'Bravissimo! La pizza è singolare → MI PIACE!' },
+                    { label: 'MI PIACCIONO', ok: false, msg: 'MI PIACCIONO si usa solo con il plurale!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "A me ___ tantissimo gli spaghetti!" (plurale)',
+                emoji: '🍝',
+                options: [
+                    { label: 'MI PIACE', ok: false, msg: 'Gli spaghetti sono plurali!' },
+                    { label: 'MI PIACCIONO', ok: true, msg: 'Perfetto! Con i nomi plurali si usa MI PIACCIONO!' }
+                ]
+            },
+            {
+                prompt: 'Come ordini un succo di frutta in modo educato al bar?',
+                emoji: '🧃',
+                options: [
+                    { label: 'Dammi subito un succo!', ok: false, msg: 'È un tono troppo brusco! Usa la cortesia.' },
+                    { label: 'Vorrei un succo di frutta, per favore.', ok: true, msg: 'Esatto! "Vorrei..., per favore" è la formula gentile perfetta!' }
+                ]
+            },
+            {
+                prompt: 'Quando fai il pasto della sera con la famiglia si chiama:',
+                emoji: '🌙',
+                options: [
+                    { label: 'LA CENA', ok: true, msg: 'Ottimo! Il pasto della sera è la CENA!' },
+                    { label: 'LA MERENDA', ok: false, msg: 'La merenda è lo spuntino del pomeriggio.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1027,
+        unit: 7,
+        unitName: 'Il Cibo e la Mensa',
+        title: 'USI E COSTUMI A TAVOLA IN ITALIA',
+        headerTitle: 'Usi e Costumi a Tavola in Italia',
+        label: 'Usi e Costumi a Tavola in Italia',
+        subheadline: 'Scopri le buone abitudini e le regole di comportamento a tavola e in mensa in Italia:',
+        infoBoxes: [
+            {
+                title: '🍝 A Tavola in Italia (Conversazione 2° tipo)',
+                color: '#0d9488',
+                lines: [
+                    { text: 'Per mangiare la minestra si usa il cucchiaio; per la pasta si usa la forchetta.', speak: 'Per mangiare la minestra si usa il cucchiaio; per la pasta si usa la forchetta.' },
+                    { text: 'Il tovagliolo si usa per pulire la bocca e le mani, non il naso.', speak: 'Il tovagliolo si usa per pulire la bocca e le mani.' },
+                    { text: 'A tavola non si parla con la bocca piena e si lascia il posto in ordine.', speak: 'A tavola non si parla con la bocca piena e si lascia il posto in ordine.' },
+                    { text: 'Alla mensa si aspetta il proprio turno; al ristorante il totale da pagare si chiama CONTO.', speak: 'Alla mensa si aspetta il proprio turno; al ristorante il totale da pagare si chiama conto.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Per mangiare la minestra o la zuppa quale posata si usa?',
+                emoji: '🥄',
+                options: [
+                    { label: 'IL CUCCHIAIO', ok: true, msg: 'Esatto! Per la minestra si usa il cucchiaio!' },
+                    { label: 'LA FORCHETTA', ok: false, msg: 'La minestra è liquida: con la forchetta scivola via!' }
+                ]
+            },
+            {
+                prompt: 'A cosa serve il tovagliolo a tavola?',
+                emoji: '🍽️',
+                options: [
+                    { label: 'Per pulire la bocca e le mani', ok: true, msg: 'Bravissimo! Il tovagliolo serve per bocca e mani!' },
+                    { label: 'Per pulire le scarpe', ok: false, msg: 'No! Il tovagliolo resta sempre a tavola.' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama il totale che paghi alla fine del pasto al ristorante?',
+                emoji: '🧾',
+                options: [
+                    { label: 'IL CONTO', ok: true, msg: 'Perfetto! Al ristorante si chiede "Il conto, per favore!"' },
+                    { label: 'IL QUADRO', ok: false, msg: 'Il quadro sta appeso al muro!' }
+                ]
+            },
+            {
+                prompt: 'Alla mensa scolastica cosa è giusto fare nella fila?',
+                emoji: '🧑‍🤝‍🧑',
+                options: [
+                    { label: 'Aspettare con calma il proprio turno', ok: true, msg: 'Esatto! Si aspetta il proprio turno con rispetto!' },
+                    { label: 'Passare davanti a tutti gli altri', ok: false, msg: 'Saltare la fila non è rispettoso.' }
+                ]
+            },
+            {
+                prompt: 'Mentre si mangia a tavola è meglio...',
+                emoji: '🗣️',
+                options: [
+                    { label: 'Aspettare di finire il boccone prima di parlare', ok: true, msg: 'Ottimo! Non si parla con la bocca piena!' },
+                    { label: 'Parlare con la bocca piena e gridare', ok: false, msg: 'A tavola si parla con calma e a bocca vuota.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1028,
+        unit: 7,
+        unitName: 'Il Cibo e la Mensa',
+        title: 'ASCOLTO, APPUNTO E AZIONE: A TAVOLA!',
+        headerTitle: 'Ascolto, Appunto e Azione: A Tavola!',
+        label: 'Ascolto, Appunto e Azione: A Tavola!',
+        subheadline: 'Tocca ogni frase per ascoltarla, ripetila a voce alta e scegli la richiesta giusta a tavola:',
+        audioChips: [
+            { label: 'Posso sedermi?', icon: '🪑', speak: 'Posso sedermi?' },
+            { label: 'Puoi passarmi l\'acqua?', icon: '💧', speak: 'Puoi passarmi l\'acqua?' },
+            { label: 'Puoi passarmi lo zucchero?', icon: '🍬', speak: 'Puoi passarmi lo zucchero?' },
+            { label: 'Posso avere un coltello?', icon: '🔪', speak: 'Posso avere un coltello?' },
+            { label: 'Posso avere un altro piatto?', icon: '🍽️', speak: 'Posso avere un altro piatto?' },
+            { label: 'Posso mangiare una mela?', icon: '🍎', speak: 'Posso mangiare una mela?' },
+            { label: 'Puoi buttarlo nel cestino?', icon: '🗑️', speak: 'Puoi buttarlo nel cestino?' },
+            { label: 'Posso alzarmi un attimo?', icon: '🙋', speak: 'Posso alzarmi un attimo?' }
+        ],
+        questions: [
+            {
+                prompt: 'La bottiglia d\'acqua è lontana da te a tavola. Cosa chiedi al vicino?',
+                emoji: '💧',
+                options: [
+                    { label: 'Puoi passarmi l\'acqua, per favore?', ok: true, msg: 'Bravissimo! Richiesta chiara ed educata!' },
+                    { label: 'Posso scrivere alla lavagna?', ok: false, msg: 'Questa frase si usa in classe, non a tavola.' }
+                ]
+            },
+            {
+                prompt: 'Devi tagliare la carne ma ti manca una posata. Cosa chiedi?',
+                emoji: '🔪',
+                options: [
+                    { label: 'Posso avere un coltello, per favore?', ok: true, msg: 'Esatto! Per tagliare serve il coltello!' },
+                    { label: 'Posso avere una scopa?', ok: false, msg: 'La scopa non è una posata!' }
+                ]
+            },
+            {
+                prompt: 'Devi alzarti un momento da tavola prima che gli altri finiscano. Cosa dici?',
+                emoji: '🪑',
+                options: [
+                    { label: 'Scusate, posso alzarmi un attimo? Torno subito!', ok: true, msg: 'Perfetto! Chiedere permesso è molto educato!' },
+                    { label: 'Arrivederci all\'anno prossimo!', ok: false, msg: 'Devi alzarti solo un attimo!' }
+                ]
+            },
+            {
+                prompt: 'Hai una carta vuota da gettare via. Cosa chiedi?',
+                emoji: '🗑️',
+                options: [
+                    { label: 'Puoi buttarlo nel cestino, per favore?', ok: true, msg: 'Ottimo! I rifiuti vanno sempre nel cestino!' },
+                    { label: 'Puoi metterlo nel piatto?', ok: false, msg: 'La carta vuota non si mette nel piatto!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1029,
+        unit: 7,
+        unitName: 'Il Cibo e la Mensa',
+        title: 'AL SUPERMERCATO: QUANTITÀ E CONFEZIONI',
+        headerTitle: 'Al Supermercato: Quantità e Confezioni',
+        label: 'Al Supermercato: Quantità e Confezioni',
+        subheadline: 'Ascolta come si chiedono le quantità e le confezioni dei cibi al supermercato:',
+        audioChips: [
+            { label: 'UN CHILO DI PASTA', icon: '🍝', speak: 'Ho bisogno di un chilo di pasta' },
+            { label: 'UN LITRO DI LATTE', icon: '🥛', speak: 'Ho bisogno di un litro di latte' },
+            { label: 'UNA SCATOLA DI TONNO', icon: '🥫', speak: 'Ho bisogno di una scatola di tonno' },
+            { label: 'UN PACCO DI BISCOTTI', icon: '🍪', speak: 'Ho bisogno di un pacco di biscotti' },
+            { label: 'UN PEZZO DI FORMAGGIO', icon: '🧀', speak: 'Ho bisogno di un pezzo di formaggio' },
+            { label: 'UNA BOTTIGLIA D\'ACQUA', icon: '🍾', speak: 'Ho bisogno di una bottiglia d\'acqua' },
+            { label: 'DELLE UOVA', icon: '🥚', speak: 'Ho bisogno delle uova' },
+            { label: 'DEL SALE', icon: '🧂', speak: 'Ho bisogno del sale' }
+        ],
+        questions: [
+            {
+                prompt: 'Come si misura di solito il latte o l\'acqua?',
+                emoji: '🥛',
+                options: [
+                    { label: 'UN LITRO / UNA BOTTIGLIA', ok: true, msg: 'Esatto! I liquidi si misurano in litri e bottiglie!' },
+                    { label: 'UN METRO', ok: false, msg: 'Il metro misura la lunghezza!' }
+                ]
+            },
+            {
+                prompt: 'Come chiedi una confezione di tonno al supermercato?',
+                emoji: '🥫',
+                options: [
+                    { label: 'UNA SCATOLA DI TONNO', ok: true, msg: 'Bravissimo! Il tonno si vende in scatola!' },
+                    { label: 'UN LITRO DI TONNO', ok: false, msg: 'Il tonno non è un liquido!' }
+                ]
+            },
+            {
+                prompt: 'Completa la lista della spesa: "Ho bisogno di ___ di pasta."',
+                emoji: '🍝',
+                options: [
+                    { label: 'UN CHILO', ok: true, msg: 'Perfetto! Un chilo (o mezzo chilo) di pasta!' },
+                    { label: 'UNA BOTTIGLIA', ok: false, msg: 'La pasta non sta nella bottiglia.' }
+                ]
+            },
+            {
+                prompt: 'Dove metti la spesa mentre cammini nel supermercato?',
+                emoji: '🛒',
+                options: [
+                    { label: 'NEL CARRELLO O NEL CESTINO', ok: true, msg: 'Ottimo! Si usa il carrello o il cestino della spesa!' },
+                    { label: 'NELL\'ARMADIO', ok: false, msg: 'L\'armadio sta in camera da letto.' }
+                ]
+            }
+        ]
+    });
+
+    // --- UNITÀ 8: I VESTITI E L'ABBIGLIAMENTO (innesto dopo scheda 74) ---
+
+    registerSheet({
+        id: 1030,
+        unit: 8,
+        unitName: 'I Vestiti e l\'Abbigliamento',
+        title: 'VESTIRSI NELLE STAGIONI E NEI NEGOZI',
+        headerTitle: 'Vestirsi nelle Stagioni e nei Negozi',
+        label: 'Vestirsi nelle Stagioni e nei Negozi',
+        subheadline: 'Ascolta i capi per ogni occasione e le parole chiave dei negozi:',
+        infoBoxes: [
+            {
+                title: '🧥 Vestirsi per ogni occasione',
+                lines: [
+                    { text: 'Al mare / in piscina → costume da bagno · In palestra → tuta e scarpe da ginnastica', speak: 'Al mare il costume da bagno. In palestra la tuta e le scarpe da ginnastica.' },
+                    { text: 'In inverno (freddo) → cappotto, maglione, sciarpa · A letto → pigiama', speak: 'In inverno cappotto, maglione e sciarpa. A letto il pigiama.' },
+                    'Espressione italiana: "Vestirsi a cipolla" = mettere più strati leggeri.'
+                ]
+            },
+            {
+                title: '🛍️ Parole dei Negozi',
+                color: '#7c3aed',
+                lines: [
+                    { text: 'TAGLIE (S, M, L, XL) · CAMERINO · CASSA · SCONTO · BANCOMAT', speak: 'Taglie, camerino, cassa, sconto, bancomat.' },
+                    { text: 'Negozi: panificio (pane), libreria (libri), macelleria (carne), centro commerciale.', speak: 'Panificio, libreria, macelleria, centro commerciale.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Se vai al mare d\'estate cosa indossi per fare il bagno?',
+                emoji: '🏖️',
+                options: [
+                    { label: 'IL COSTUME DA BAGNO', ok: true, msg: 'Esatto! Al mare o in piscina si indossa il costume da bagno!' },
+                    { label: 'IL CAPPOTTO DI LANA', ok: false, msg: 'Il cappotto si usa d\'inverno quando fa molto freddo!' }
+                ]
+            },
+            {
+                prompt: 'Cosa indossi quando fai educazione fisica in palestra?',
+                emoji: '🏃',
+                options: [
+                    { label: 'LA TUTA E LE SCARPE DA GINNASTICA', ok: true, msg: 'Bravissimo! In palestra servono tuta e scarpe comode!' },
+                    { label: 'IL PIGIAMA', ok: false, msg: 'Il pigiama si usa per dormire!' }
+                ]
+            },
+            {
+                prompt: 'Dove entri in un negozio di vestiti per provare una maglietta?',
+                emoji: '👕',
+                options: [
+                    { label: 'NEL CAMERINO', ok: true, msg: 'Perfetto! I vestiti si provano nel camerino!' },
+                    { label: 'NEL PANIFICIO', ok: false, msg: 'Il panificio vende il pane!' }
+                ]
+            },
+            {
+                prompt: 'Cosa significa "FARE UNO SCONTO" in un negozio?',
+                emoji: '🏷️',
+                options: [
+                    { label: 'Abbassare il prezzo (pagare di meno)', ok: true, msg: 'Esatto! Con lo sconto il prezzo è più basso!' },
+                    { label: 'Raddoppiare il prezzo', ok: false, msg: 'Lo sconto riduce il prezzo!' }
+                ]
+            },
+            {
+                prompt: 'In quale negozio compri i libri?',
+                emoji: '📚',
+                options: [
+                    { label: 'IN LIBRERIA', ok: true, msg: 'Ottimo! I libri si comprano in libreria!' },
+                    { label: 'IN MACELLERIA', ok: false, msg: 'In macelleria si compra la carne.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1031,
+        unit: 8,
+        unitName: 'I Vestiti e l\'Abbigliamento',
+        title: 'DIMOSTRATIVI (QUESTO/QUELLO) E DOVERE',
+        headerTitle: 'Dimostrativi (Questo/Quello) e Dovere',
+        label: 'Dimostrativi (Questo/Quello) e Dovere',
+        subheadline: 'Impara a indicare oggetti vicini (QUESTO) o lontani (QUELLO) e a usare il verbo DOVERE:',
+        infoBoxes: [
+            {
+                title: '👉 QUESTO (vicino) vs QUELLO (lontano)',
+                lines: [
+                    { text: 'Vicino a me: QUESTO maglione · QUESTA giacca · QUESTI pantaloni · QUESTE scarpe', speak: 'Questo maglione, questa giacca, questi pantaloni, queste scarpe.' },
+                    { text: 'Lontano da me: QUEL cappello · QUELLA gonna · QUEI guanti · QUELLE calze', speak: 'Quel cappello, quella gonna, quei guanti, quelle calze.' }
+                ]
+            },
+            {
+                title: '✅ Verbo DOVERE (obbligo / necessità)',
+                color: '#0d9488',
+                lines: [
+                    { text: 'io devo · tu devi · lui/lei deve', speak: 'Io devo, tu devi, lui deve.' },
+                    { text: 'noi dobbiamo · voi dovete · loro devono', speak: 'Noi dobbiamo, voi dovete, loro devono.' },
+                    'Es.: Devo pagare alla cassa. · Posso provare questa felpa?'
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Tieni una giacca in mano (vicina a te). Cosa dici alla commessa?',
+                emoji: '🧥',
+                options: [
+                    { label: 'Posso provare QUESTA giacca?', ok: true, msg: 'Esatto! Giacca è femminile e vicina → QUESTA giacca!' },
+                    { label: 'Posso provare QUESTO giacca?', ok: false, msg: 'Giacca è femminile!' }
+                ]
+            },
+            {
+                prompt: 'Indichi delle scarpe lontane in vetrina. Quale dimostrativo usi?',
+                emoji: '👟',
+                options: [
+                    { label: 'QUELLE scarpe in vetrina', ok: true, msg: 'Bravissimo! Lontane e femminili plurali → QUELLE scarpe!' },
+                    { label: 'QUESTA scarpe in vetrina', ok: false, msg: 'Scarpe è plurale e sono lontane!' }
+                ]
+            },
+            {
+                prompt: 'Completa con DOVERE: "Fa molto freddo: io ___ mettere la sciarpa."',
+                emoji: '🧣',
+                options: [
+                    { label: 'DEVO', ok: true, msg: 'Perfetto! Io devo mettere la sciarpa!' },
+                    { label: 'DEVI', ok: false, msg: 'DEVI si usa con TU.' },
+                    { label: 'DEVONO', ok: false, msg: 'DEVONO si usa con LORO.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Noi ___ comprare le scarpe nuove per la palestra."',
+                emoji: '👟',
+                options: [
+                    { label: 'DOBBIAMO', ok: true, msg: 'Esatto! Con NOI si dice DOBBIAMO!' },
+                    { label: 'DEVO', ok: false, msg: 'DEVO si usa con IO.' }
+                ]
+            },
+            {
+                prompt: 'Indichi un maglione qui davanti a te (maschile singolare):',
+                emoji: '🧶',
+                options: [
+                    { label: 'QUESTO maglione', ok: true, msg: 'Ottimo! Maschile singolare vicino → QUESTO maglione!' },
+                    { label: 'QUESTE maglione', ok: false, msg: 'QUESTE è femminile plurale.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1032,
+        unit: 8,
+        unitName: 'I Vestiti e l\'Abbigliamento',
+        title: 'MICRO-LETTURA A1: IN NEGOZIO DI VESTITI',
+        headerTitle: 'Micro-Lettura A1: In Negozio di Vestiti',
+        label: 'Micro-Lettura A1: In Negozio di Vestiti',
+        subheadline: 'Ascolta il breve racconto sugli acquisti di abbigliamento e rispondi alle domande:',
+        infoBoxes: [
+            {
+                title: '📖 Lettura: La Felpa Nuova di Layla',
+                color: '#0369a1',
+                lines: [
+                    { text: 'Sabato mattina Layla entra in un negozio di abbigliamento con sua madre perché deve comprare una felpa per l\'autunno.', speak: 'Sabato mattina Layla entra in un negozio di abbigliamento con sua madre perché deve comprare una felpa per l\'autunno.' },
+                    { text: 'Vede una felpa verde con il cappuccio e chiede alla commessa: "Scusi, posso provare questa felpa taglia M?".', speak: 'Vede una felpa verde con il cappuccio e chiede alla commessa: Scusi, posso provare questa felpa taglia M?' },
+                    { text: 'Nel camerino la felpa le sta benissimo e costa 18 euro grazie allo sconto.', speak: 'Nel camerino la felpa le sta benissimo e costa diciotto euro grazie allo sconto.' },
+                    { text: 'La mamma paga alla cassa con il bancomat e Layla esce felice con il sacchetto in mano.', speak: 'La mamma paga alla cassa con il bancomat e Layla esce felice con il sacchetto in mano.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Cosa deve comprare Layla per l\'autunno?',
+                emoji: '🧥',
+                options: [
+                    { label: 'Una felpa', ok: true, msg: 'Esatto! Layla deve comprare una felpa!' },
+                    { label: 'Un costume da bagno', ok: false, msg: 'Rileggi la prima frase!' }
+                ]
+            },
+            {
+                prompt: 'Di che colore è la felpa scelta da Layla e che taglia prova?',
+                emoji: '🟢',
+                options: [
+                    { label: 'Verde, taglia M', ok: true, msg: 'Bravissimo! Una felpa verde taglia M!' },
+                    { label: 'Rossa, taglia XL', ok: false, msg: 'Rileggi la seconda frase del racconto!' }
+                ]
+            },
+            {
+                prompt: 'Quanto costa la felpa grazie allo sconto?',
+                emoji: '💶',
+                options: [
+                    { label: '18 EURO', ok: true, msg: 'Perfetto! Costa 18 euro con lo sconto!' },
+                    { label: '80 EURO', ok: false, msg: 'Attenzione al numero: 18, non 80!' }
+                ]
+            },
+            {
+                prompt: 'Come paga la mamma alla cassa?',
+                emoji: '💳',
+                options: [
+                    { label: 'Con il bancomat', ok: true, msg: 'Esatto! Paga con il bancomat alla cassa!' },
+                    { label: 'Non paga niente', ok: false, msg: 'Rileggi l\'ultima frase!' }
+                ]
+            }
+        ]
+    });
+
     // Registro degli innesti nel percorso di Quaderno 1 (A1)
     window.PARLA_EXTRA_INSERTS.q1 = [
         { after: 9,  ids: [1001, 1002, 1003] },             // Unità 1 · Accoglienza e Alfabeto
         { after: 22, ids: [1004, 1005, 1006, 1007, 1008] }, // Unità 2 · Comunicare e Conoscere
         { after: 30, ids: [1009, 1010, 1011, 1012, 1013] }, // Unità 3 · La Nostra Scuola
-        { after: 45, ids: [1014, 1015, 1016] }              // Unità 4 · Lettere e Sillabe
+        { after: 45, ids: [1014, 1015, 1016] },             // Unità 4 · Lettere e Sillabe
+        { after: 53, ids: [1017, 1018, 1019, 1020] },       // Unità 5 · Il Corpo e la Vita Quotidiana
+        { after: 60, ids: [1021, 1022, 1023, 1024, 1025] }, // Unità 6 · La Famiglia e la Casa
+        { after: 67, ids: [1026, 1027, 1028, 1029] },       // Unità 7 · Il Cibo e la Mensa
+        { after: 74, ids: [1030, 1031, 1032] }              // Unità 8 · I Vestiti e l'Abbigliamento
     ];
 })();

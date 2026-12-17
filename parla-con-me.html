@@ -25,6 +25,8 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
     <script src="js/firebase-init.js"></script>
     <script src="js/parla-con-me-i18n.js?v=20261206_full"></script>
+    <script src="js/parla-con-me-extra-i18n.js?v=20261217_b0"></script>
+    <script src="js/parla-con-me-extra.js?v=20261217_b0"></script>
 
     <!-- Configurazione Hub & Protezione Abbonamenti -->
     <script>window.HUB_GAME_ID = "parla-con-me";</script>
@@ -2538,42 +2540,115 @@
         var totalPages = 362;
         var currentQuaderno = parseInt(localStorage.getItem('l2_active_quaderno') || '1', 10);
 
+        var _PARLA_BASE_RANGES = {
+            hub: [1, 2],
+            q1: [3, 106],
+            antologia_a1: [107, 138],
+            q2: [139, 202],
+            antologia_a2: [203, 234],
+            q3: [235, 330],
+            antologia_b1: [331, 362]
+        };
+        var _PARLA_SECTION_FLOW = null;
+        var _PARLA_GLOBAL_MAP = null;
+
+        function _ensureParlaSectionFlow() {
+            if (_PARLA_SECTION_FLOW) return _PARLA_SECTION_FLOW;
+            _PARLA_SECTION_FLOW = {};
+            _PARLA_GLOBAL_MAP = {};
+            var extraInserts = window.PARLA_EXTRA_INSERTS || {};
+            var secs = ['hub', 'q1', 'antologia_a1', 'q2', 'antologia_a2', 'q3', 'antologia_b1'];
+            for (var s = 0; s < secs.length; s++) {
+                var sec = secs[s];
+                var range = _PARLA_BASE_RANGES[sec];
+                var inserts = extraInserts[sec] || [];
+                var afterMap = {};
+                var beforeStart = [];
+                for (var j = 0; j < inserts.length; j++) {
+                    var item = inserts[j];
+                    if (!item || !item.ids || !item.ids.length) continue;
+                    if (item.after === 0 || item.after === null || typeof item.after === 'undefined') {
+                        beforeStart = beforeStart.concat(item.ids);
+                    } else {
+                        if (!afterMap[item.after]) afterMap[item.after] = [];
+                        afterMap[item.after] = afterMap[item.after].concat(item.ids);
+                    }
+                }
+                var flow = [];
+                for (var b = 0; b < beforeStart.length; b++) flow.push(beforeStart[b]);
+                for (var id = range[0]; id <= range[1]; id++) {
+                    flow.push(id);
+                    if (afterMap[id]) {
+                        for (var k = 0; k < afterMap[id].length; k++) flow.push(afterMap[id][k]);
+                    }
+                }
+                _PARLA_SECTION_FLOW[sec] = flow;
+                for (var idx = 0; idx < flow.length; idx++) {
+                    _PARLA_GLOBAL_MAP[flow[idx]] = { sec: sec, pNum: idx + 1 };
+                }
+            }
+            return _PARLA_SECTION_FLOW;
+        }
+
+        function isValidParlaPage(gPage) {
+            gPage = parseInt(gPage, 10);
+            if (isNaN(gPage)) return false;
+            if (gPage >= 1 && gPage <= totalPages) return true;
+            _ensureParlaSectionFlow();
+            return !!(_PARLA_GLOBAL_MAP && _PARLA_GLOBAL_MAP[gPage]);
+        }
+
         function getSectionTotalPages(sec) {
-            if (sec === 'hub') return 2;
-            if (sec === 'q1') return 104;
-            if (sec === 'antologia_a1') return 32;
-            if (sec === 'q2') return 64;
-            if (sec === 'antologia_a2') return 32;
-            if (sec === 'q3') return 96;
-            if (sec === 'antologia_b1') return 32;
-            return 104;
+            var flows = _ensureParlaSectionFlow();
+            if (flows[sec]) return flows[sec].length;
+            return flows.q1 ? flows.q1.length : 104;
         }
 
         function sectionPageToGlobal(sec, pNum) {
             pNum = parseInt(pNum, 10) || 1;
-            if (sec === 'hub') return pNum;                // 1..2
-            if (sec === 'q1') return 2 + pNum;             // 3..106 (104 sheets)
-            if (sec === 'antologia_a1') return 106 + pNum; // 107..138 (32 sheets)
-            if (sec === 'q2') return 138 + pNum;           // 139..202 (64 sheets)
-            if (sec === 'antologia_a2') return 202 + pNum; // 203..234 (32 sheets)
-            if (sec === 'q3') return 234 + pNum;           // 235..330 (96 sheets)
-            if (sec === 'antologia_b1') return 330 + pNum; // 331..362 (32 sheets)
-            return pNum + 2;
+            var flows = _ensureParlaSectionFlow();
+            var list = flows[sec] || flows.q1;
+            if (!list || !list.length) return pNum + 2;
+            var clamped = Math.max(1, Math.min(pNum, list.length));
+            return list[clamped - 1];
         }
 
         function globalToSectionPage(gPage) {
             gPage = parseInt(gPage, 10) || 1;
-            if (gPage <= 2) return { sec: 'hub', pNum: gPage };
-            if (gPage >= 3 && gPage <= 106) return { sec: 'q1', pNum: gPage - 2 };
-            if (gPage >= 107 && gPage <= 138) return { sec: 'antologia_a1', pNum: gPage - 106 };
-            if (gPage >= 139 && gPage <= 202) return { sec: 'q2', pNum: gPage - 138 };
-            if (gPage >= 203 && gPage <= 234) return { sec: 'antologia_a2', pNum: gPage - 202 };
-            if (gPage >= 235 && gPage <= 330) return { sec: 'q3', pNum: gPage - 234 };
-            if (gPage >= 331 && gPage <= 362) return { sec: 'antologia_b1', pNum: gPage - 330 };
+            _ensureParlaSectionFlow();
+            if (_PARLA_GLOBAL_MAP && _PARLA_GLOBAL_MAP[gPage]) {
+                return { sec: _PARLA_GLOBAL_MAP[gPage].sec, pNum: _PARLA_GLOBAL_MAP[gPage].pNum };
+            }
             return { sec: 'hub', pNum: 1 };
         }
 
         function getSectionPageMeta(sec, pNum) {
+            pNum = parseInt(pNum, 10) || 1;
+            var gPage = sectionPageToGlobal(sec, pNum);
+            if (window.PARLA_EXTRA_SHEETS && window.PARLA_EXTRA_SHEETS[gPage]) {
+                var ex = window.PARLA_EXTRA_SHEETS[gPage];
+                return {
+                    unit: ex.unit,
+                    unitName: ex.unitName,
+                    title: ex.title,
+                    label: pNum + '. ' + (ex.label || ex.title)
+                };
+            }
+            var range = _PARLA_BASE_RANGES[sec];
+            var basePNum = (range && gPage >= range[0] && gPage <= range[1]) ? (gPage - range[0] + 1) : pNum;
+            var _meta = _getBaseSectionPageMeta(sec, basePNum);
+            if (_meta && pNum !== basePNum && _meta.label) {
+                return {
+                    unit: _meta.unit,
+                    unitName: _meta.unitName,
+                    title: _meta.title,
+                    label: pNum + '. ' + _meta.label.replace(/^\d+\.\s*/, '')
+                };
+            }
+            return _meta;
+        }
+
+        function _getBaseSectionPageMeta(sec, pNum) {
             pNum = parseInt(pNum, 10) || 1;
             if (sec === 'q3') {
                 var q3 = [
@@ -8025,18 +8100,21 @@
         function _ensureI18nIndex() {
             if (_PARLA_I18N_INDEX) return _PARLA_I18N_INDEX;
             _PARLA_I18N_INDEX = {};
-            var src = window.PARLA_FULL_I18N || {};
-            var keys = Object.keys(src);
-            for (var i = 0; i < keys.length; i++) {
-                var k = keys[i];
-                var val = src[k];
-                var nk = normalizeI18nKey(k);
-                var lk = nk.toLowerCase();
-                _PARLA_I18N_INDEX[lk] = val;
-                var unq = lk.replace(/^["•·:\s]+|["•·:\s]+$/g, '').trim();
-                if (unq && !_PARLA_I18N_INDEX[unq]) _PARLA_I18N_INDEX[unq] = val;
-                var noAp = unq.replace(/'/g, ' ').replace(/\s+/g, ' ').trim();
-                if (noAp && !_PARLA_I18N_INDEX[noAp]) _PARLA_I18N_INDEX[noAp] = val;
+            var sources = [window.PARLA_FULL_I18N || {}, window.PARLA_EXTRA_I18N || {}];
+            for (var s = 0; s < sources.length; s++) {
+                var src = sources[s];
+                var keys = Object.keys(src);
+                for (var i = 0; i < keys.length; i++) {
+                    var k = keys[i];
+                    var val = src[k];
+                    var nk = normalizeI18nKey(k);
+                    var lk = nk.toLowerCase();
+                    _PARLA_I18N_INDEX[lk] = val;
+                    var unq = lk.replace(/^["•·:\s]+|["•·:\s]+$/g, '').trim();
+                    if (unq && !_PARLA_I18N_INDEX[unq]) _PARLA_I18N_INDEX[unq] = val;
+                    var noAp = unq.replace(/'/g, ' ').replace(/\s+/g, ' ').trim();
+                    if (noAp && !_PARLA_I18N_INDEX[noAp]) _PARLA_I18N_INDEX[noAp] = val;
+                }
             }
             return _PARLA_I18N_INDEX;
         }
@@ -8045,8 +8123,10 @@
             var targetLang = lang || currentHelpLang;
             if (!rawText || !targetLang || targetLang === 'none') return null;
             var src = window.PARLA_FULL_I18N || {};
+            var extraSrc = window.PARLA_EXTRA_I18N || {};
             var nk = normalizeI18nKey(rawText);
             if (!nk) return null;
+            if (extraSrc[nk] && extraSrc[nk][targetLang]) return extraSrc[nk][targetLang];
             if (src[nk] && src[nk][targetLang]) return src[nk][targetLang];
             var idx = _ensureI18nIndex();
             var lk = nk.toLowerCase();
@@ -9385,7 +9465,7 @@ document.addEventListener('click', function(e) {
         function goToPage(pageNum) {
     if (!window._parlaAccessGranted) return;
     pageNum = parseInt(pageNum, 10);
-    if (isNaN(pageNum) || pageNum < 1 || pageNum > totalPages) return;
+    if (!isValidParlaPage(pageNum)) return;
     
     // Salva il disegno della scheda corrente prima di cambiare
     saveCurrentCanvas();
@@ -25371,6 +25451,23 @@ else if (currentPage === 3) {
                     </div>
                 `;
             }
+            else if (window.PARLA_EXTRA_SHEETS && window.PARLA_EXTRA_SHEETS[currentPage] && typeof window.PARLA_EXTRA_SHEETS[currentPage].render === 'function') {
+                body.innerHTML = window.PARLA_EXTRA_SHEETS[currentPage].render({
+                    pageId: currentPage,
+                    section: currentSection,
+                    sectionPage: currentSectionPage,
+                    sectionTotal: secTotal,
+                    savedName: savedName,
+                    renderSheetHeader: renderSheetHeader
+                });
+            }
+            if (window.PARLA_EXTRA_APPEND_TO_SHEET && typeof window.PARLA_EXTRA_APPEND_TO_SHEET[currentPage] === 'function') {
+                window.PARLA_EXTRA_APPEND_TO_SHEET[currentPage](body, {
+                    pageId: currentPage,
+                    section: currentSection,
+                    sectionPage: currentSectionPage
+                });
+            }
     
 } // Fine di goToPage(pageNum)
 
@@ -25818,7 +25915,7 @@ function bootParlaNotebook() {
             if (saved) targetPage = parseInt(saved, 10);
         }
     } catch(e) {}
-    if (isNaN(targetPage) || targetPage < 1 || targetPage > totalPages) targetPage = 1;
+    if (!isValidParlaPage(targetPage)) targetPage = 1;
     goToPage(targetPage);
     setTimeout(initCanvasDrawing, 300);
 }
@@ -25868,7 +25965,7 @@ window.addEventListener("hashchange", function() {
         var m = window.location.hash.match(/page[=-]?(\d+)/i);
         if (m) {
             var p = parseInt(m[1], 10);
-            if (!isNaN(p) && p >= 1 && p <= totalPages && p !== currentPage) {
+            if (isValidParlaPage(p) && p !== currentPage) {
                 goToPage(p);
             }
         }

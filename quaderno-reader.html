@@ -4250,18 +4250,32 @@
             if (dd) dd.classList.add('hidden');
         };
 
-        window.logoutEcosistema = function () {
+        window.logoutEcosistema = async function () {
+            try {
+                [
+                    'hub_user_name', 'hub_user_role', 'hub_user_avatar', 'hub_user_id', 'hub_user_email',
+                    'hub_user_plan', 'hub_user_subscription', 'hub_user_class',
+                    'pm_student_class', 'pm_student_name', 'pm_student_id',
+                    'pm_user_name', 'pm_user_role', 'pm_user_avatar',
+                    'fanta_user_name', 'fanta_user_role', 'fanta_user_avatar', 'fanta_active_team_code'
+                ].forEach(function (k) {
+                    localStorage.removeItem(k);
+                });
+            } catch (e) { }
             try {
                 if (typeof firebase !== 'undefined' && firebase.auth) {
-                    firebase.auth().signOut();
+                    await firebase.auth().signOut();
                 }
             } catch (e) { }
-            localStorage.removeItem('hub_user_name');
-            localStorage.removeItem('hub_user_role');
-            localStorage.removeItem('hub_user_avatar');
-            localStorage.removeItem('hub_user_id');
-            localStorage.removeItem('hub_user_email');
-            window.location.reload();
+            try {
+                var cleanUrl = new URL(window.location.href);
+                cleanUrl.searchParams.delete('class');
+                cleanUrl.searchParams.delete('teamCode');
+                cleanUrl.searchParams.delete('code');
+                window.location.replace(cleanUrl.toString());
+            } catch (e) {
+                window.location.reload();
+            }
         };
 
         document.addEventListener('click', function (e) {

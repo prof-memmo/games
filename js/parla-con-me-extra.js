@@ -6394,10 +6394,7 @@
             var wrap = document.createElement('div');
             wrap.className = 'parla-extra-antologia-wrap';
             wrap.style.cssText = 'max-width:760px;margin:10px auto 18px auto;width:100%;flex-shrink:0;';
-            var html = '<div style="display:flex;align-items:center;gap:8px;margin:4px 0 8px 0;">' +
-                '<span style="font-size:0.78rem;font-weight:800;letter-spacing:0.4px;text-transform:uppercase;color:' + accent + ';background:#f8fafc;border:1.5px solid ' + accent + ';border-radius:999px;padding:3px 12px;">✨ Altre 2 Domande sul Brano</span>' +
-                '</div>';
-            html += '<div class="exercise-container" style="gap:10px;width:100%;">';
+            var html = '<div class="exercise-container" style="gap:10px;width:100%;">';
             for (var i = 0; i < questions.length; i++) {
                 var q = questions[i];
                 var qNum = i + 2;

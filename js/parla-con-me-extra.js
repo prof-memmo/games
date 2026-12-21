@@ -2256,15 +2256,911 @@
         ]
     });
 
+    /* ======================================================================
+       BLOCCO 3 — QUADERNO 1 (A1) · UNITÀ 9–12 + VERIFICA A1 (ID 1033–1046)
+       ====================================================================== */
+
+    // --- UNITÀ 9: I GIORNI E IL TEMPO (innesto dopo scheda 81) ---
+
+    registerSheet({
+        id: 1033,
+        unit: 9,
+        unitName: 'I Giorni e il Tempo',
+        title: 'L\'OROLOGIO E CHIEDERE L\'ORA',
+        headerTitle: 'L\'Orologio e Chiedere l\'Ora',
+        label: 'L\'Orologio e Chiedere l\'Ora',
+        subheadline: 'Ascolta come si chiede e si dice l\'ora in italiano (formato 12 e 24 ore) e rispondi:',
+        infoBoxes: [
+            {
+                title: '🕒 Come si chiede e si dice l\'ora',
+                lines: [
+                    { text: 'Scusi, che ora è? / Che ore sono?', speak: 'Scusi, che ora è? Che ore sono?' },
+                    { text: 'È l\'una (1:00) · È mezzogiorno (12:00) · È mezzanotte (00:00)', speak: 'È l\'una. È mezzogiorno. È mezzanotte.' },
+                    { text: 'Sono le otto (8:00) · Sono le otto e un quarto (8:15) · Sono le otto e mezza (8:30)', speak: 'Sono le otto. Sono le otto e un quarto. Sono le otto e mezza.' },
+                    { text: 'Sono le nove meno un quarto (8:45) · Le 22:00 = le dieci di sera.', speak: 'Sono le nove meno un quarto. Le ventidue sono le dieci di sera.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Le 22:00 corrispondono alle dieci di sera o di mattina?',
+                emoji: '🌙',
+                options: [
+                    { label: 'ALLE DIECI DI SERA', ok: true, msg: 'Esatto! Nel formato 24 ore le 22:00 sono le dieci di sera!' },
+                    { label: 'ALLE DIECI DI MATTINA', ok: false, msg: 'Le dieci di mattina sono le 10:00!' }
+                ]
+            },
+            {
+                prompt: 'Che ora indicano "le 15 meno dieci"?',
+                emoji: '🕒',
+                options: [
+                    { label: 'LE 14:50', ok: true, msg: 'Bravissimo! Dieci minuti prima delle 15:00 sono le 14:50!' },
+                    { label: 'LE 15:10', ok: false, msg: 'Le 15:10 sono le 15 e dieci, non meno dieci!' }
+                ]
+            },
+            {
+                prompt: 'Come si legge l\'orario 8:30?',
+                emoji: '⏰',
+                options: [
+                    { label: 'Sono le otto e mezza', ok: true, msg: 'Perfetto! 30 minuti = e mezza!' },
+                    { label: 'Sono le otto e un quarto', ok: false, msg: 'Un quarto corrisponde a 15 minuti.' },
+                    { label: 'È mezzogiorno', ok: false, msg: 'Mezzogiorno sono le 12:00.' }
+                ]
+            },
+            {
+                prompt: 'Quale verbo si usa con L\'UNA (1:00)?',
+                emoji: '🕐',
+                options: [
+                    { label: 'È L\'UNA (singolare)', ok: true, msg: 'Esatto! Con l\'una, mezzogiorno e mezzanotte si usa È!' },
+                    { label: 'SONO L\'UNA (plurale)', ok: false, msg: 'L\'una è singolare: vuole È!' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama l\'orario 00:00 della notte?',
+                emoji: '🌌',
+                options: [
+                    { label: 'MEZZANOTTE', ok: true, msg: 'Ottimo! Le 00:00 sono MEZZANOTTE!' },
+                    { label: 'MEZZOGIORNO', ok: false, msg: 'Mezzogiorno sono le 12:00 del giorno.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1034,
+        unit: 9,
+        unitName: 'I Giorni e il Tempo',
+        title: 'LA SETTIMANA, I MESI E LE STAGIONI',
+        headerTitle: 'La Settimana, i Mesi e le Stagioni',
+        label: 'La Settimana, i Mesi e le Stagioni',
+        subheadline: 'Ascolta i 12 mesi divisi per stagione e rispondi alle domande sul calendario:',
+        audioChips: [
+            { label: 'PRIMAVERA', sub: 'Marzo · Aprile · Maggio', icon: '🌸', speak: 'Primavera: marzo, aprile, maggio' },
+            { label: 'ESTATE', sub: 'Giugno · Luglio · Agosto', icon: '☀️', speak: 'Estate: giugno, luglio, agosto' },
+            { label: 'AUTUNNO', sub: 'Settembre · Ottobre · Novembre', icon: '🍂', speak: 'Autunno: settembre, ottobre, novembre' },
+            { label: 'INVERNO', sub: 'Dicembre · Gennaio · Febbraio', icon: '❄️', speak: 'Inverno: dicembre, gennaio, febbraio' },
+            { label: 'GIORNO FERIALE', sub: 'Lavorativo (Lun-Sab)', icon: '🏫', speak: 'Giorno feriale' },
+            { label: 'GIORNO FESTIVO', sub: 'Domenica e feste', icon: '🎉', speak: 'Giorno festivo' },
+            { label: 'L\'ALTRO IERI', sub: 'Due giorni fa', icon: '⏪', speak: 'L\'altro ieri' },
+            { label: 'DOPODOMANI', sub: 'Fra due giorni', icon: '⏩', speak: 'Dopodomani' }
+        ],
+        questions: [
+            {
+                prompt: 'Qual è il giorno subito DOPO martedì?',
+                emoji: '📅',
+                options: [
+                    { label: 'LUNEDÌ', ok: false, msg: 'Lunedì viene PRIMA di martedì.' },
+                    { label: 'MERCOLEDÌ', ok: true, msg: 'Esatto! Lunedì, martedì, MERCOLEDÌ!' },
+                    { label: 'VENERDÌ', ok: false, msg: 'Venerdì viene dopo giovedì.' }
+                ]
+            },
+            {
+                prompt: 'La domenica è un giorno festivo o un giorno feriale?',
+                emoji: '🎉',
+                options: [
+                    { label: 'GIORNO FESTIVO', ok: true, msg: 'Bravissimo! La domenica è giorno festivo di riposo!' },
+                    { label: 'GIORNO FERIALE', ok: false, msg: 'I giorni feriali sono i giorni lavorativi.' }
+                ]
+            },
+            {
+                prompt: 'Qual è l\'ottavo mese dell\'anno (mese numero 8)?',
+                emoji: '☀️',
+                options: [
+                    { label: 'AGOSTO', ok: true, msg: 'Perfetto! Agosto è il mese numero 8!' },
+                    { label: 'OTTOBRE', ok: false, msg: 'Ottobre è il mese numero 10!' },
+                    { label: 'GIUGNO', ok: false, msg: 'Giugno è il mese numero 6.' }
+                ]
+            },
+            {
+                prompt: 'Quante ore ha un giorno intero (giorno + notte)?',
+                emoji: '🌍',
+                options: [
+                    { label: '24 ORE', ok: true, msg: 'Esatto! Un giorno completo ha 24 ore!' },
+                    { label: '12 ORE', ok: false, msg: '12 ore sono solo metà giornata.' }
+                ]
+            },
+            {
+                prompt: 'In quale stagione le giornate di luce sono più lunghe?',
+                emoji: '🏖️',
+                options: [
+                    { label: 'IN ESTATE', ok: true, msg: 'Ottimo! In estate il sole tramonta molto tardi!' },
+                    { label: 'IN INVERNO', ok: false, msg: 'In inverno fa buio molto presto.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1035,
+        unit: 9,
+        unitName: 'I Giorni e il Tempo',
+        title: 'LA GIORNATA TIPO E LA FREQUENZA',
+        headerTitle: 'La Giornata Tipo e la Frequenza',
+        label: 'La Giornata Tipo e la Frequenza',
+        subheadline: 'Impara a raccontare la tua giornata e a usare gli avverbi di frequenza (sempre, spesso, mai):',
+        infoBoxes: [
+            {
+                title: '🌅 Parti della Giornata',
+                lines: [
+                    { text: 'MATTINA: Mi sveglio alle 7:00, faccio colazione e vado a scuola.', speak: 'Mattina: mi sveglio alle sette, faccio colazione e vado a scuola.' },
+                    { text: 'POMERIGGIO: Pranzo, studio, faccio i compiti e gioco con gli amici.', speak: 'Pomeriggio: pranzo, studio, faccio i compiti e gioco con gli amici.' },
+                    { text: 'SERA e NOTTE: Ceno con la famiglia, leggo un libro e vado a dormire.', speak: 'Sera e notte: ceno con la famiglia, leggo un libro e vado a dormire.' }
+                ]
+            },
+            {
+                title: '📊 Avverbi di Frequenza',
+                color: '#0d9488',
+                lines: [
+                    { text: '100% SEMPRE · 75% SPESSO · 40% QUALCHE VOLTA · 15% RARAMENTE · 0% MAI', speak: 'Sempre, spesso, qualche volta, raramente, mai.' },
+                    { text: 'Es.: Vado sempre a scuola a piedi. · Non arrivo mai in ritardo.', speak: 'Vado sempre a scuola a piedi. Non arrivo mai in ritardo.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Quale avverbio significa "tutte le volte" (100%)?',
+                emoji: '💯',
+                options: [
+                    { label: 'SEMPRE', ok: true, msg: 'Esatto! SEMPRE indica il 100% delle volte!' },
+                    { label: 'MAI', ok: false, msg: 'MAI significa 0% (nessuna volta).' },
+                    { label: 'RARAMENTE', ok: false, msg: 'RARAMENTE significa poche volte.' }
+                ]
+            },
+            {
+                prompt: 'Quale avverbio è il contrario di SEMPRE?',
+                emoji: '0️⃣',
+                options: [
+                    { label: 'SPESSO', ok: false, msg: 'SPESSO significa molte volte.' },
+                    { label: 'MAI', ok: true, msg: 'Bravissimo! SEMPRE è il contrario di MAI!' }
+                ]
+            },
+            {
+                prompt: 'In quale parte della giornata si fa colazione?',
+                emoji: '🌅',
+                options: [
+                    { label: 'LA MATTINA', ok: true, msg: 'Perfetto! La colazione si fa la mattina!' },
+                    { label: 'LA NOTTE', ok: false, msg: 'Di notte si dorme!' }
+                ]
+            },
+            {
+                prompt: 'Completa correttamente la frase negativa con MAI: "Io ___ bevo ___ il caffè."',
+                emoji: '☕',
+                options: [
+                    { label: 'NON ... MAI', ok: true, msg: 'Esatto! In italiano con MAI dopo il verbo serve sempre NON: "Io non bevo mai il caffè"!' },
+                    { label: 'SÌ ... MAI', ok: false, msg: 'MAI vuole la negazione NON prima del verbo.' }
+                ]
+            },
+            {
+                prompt: 'Quando giochi a calcio 1 o 2 volte al mese, usi:',
+                emoji: '⚽',
+                options: [
+                    { label: 'QUALCHE VOLTA', ok: true, msg: 'Ottimo! "Qualche volta" significa ogni tanto!' },
+                    { label: 'OGNI ORA', ok: false, msg: '1-2 volte al mese è molto meno di ogni ora!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1036,
+        unit: 9,
+        unitName: 'I Giorni e il Tempo',
+        title: 'MICRO-LETTURA A1: LA SETTIMANA DI OMAR',
+        headerTitle: 'Micro-Lettura A1: La Settimana di Omar',
+        label: 'Micro-Lettura A1: La Settimana di Omar',
+        subheadline: 'Ascolta come è organizzata la settimana di Omar e rispondi alle domande:',
+        infoBoxes: [
+            {
+                title: '📖 Lettura: La Settimana di Omar',
+                color: '#0369a1',
+                lines: [
+                    { text: 'Omar ha dodici anni e frequenta la seconda media. Dal lunedì al venerdì si sveglia sempre alle 7:15.', speak: 'Omar ha dodici anni e frequenta la seconda media. Dal lunedì al venerdì si sveglia sempre alle sette e un quarto.' },
+                    { text: 'Le lezioni iniziano alle 8:00 e finiscono alle 14:00. Al pomeriggio fa prima i compiti e poi si rilassa.', speak: 'Le lezioni iniziano alle otto e finiscono alle quattordici. Al pomeriggio fa prima i compiti e poi si rilassa.' },
+                    { text: 'Il martedì e il giovedì pomeriggio va all\'allenamento di calcio con la sua squadra.', speak: 'Il martedì e il giovedì pomeriggio va all\'allenamento di calcio con la sua squadra.' },
+                    { text: 'Il sabato legge in biblioteca e la domenica pranza spesso con i nonni.', speak: 'Il sabato legge in biblioteca e la domenica pranza spesso con i nonni.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'A che ora si sveglia Omar nei giorni di scuola?',
+                emoji: '⏰',
+                options: [
+                    { label: 'Alle 7:15 (sette e un quarto)', ok: true, msg: 'Esatto! Si sveglia alle 7:15 dal lunedì al venerdì!' },
+                    { label: 'Alle 9:30', ok: false, msg: 'Rileggi la prima frase!' }
+                ]
+            },
+            {
+                prompt: 'In quali giorni Omar ha l\'allenamento di calcio?',
+                emoji: '⚽',
+                options: [
+                    { label: 'Martedì e giovedì', ok: true, msg: 'Bravissimo! Martedì e giovedì pomeriggio!' },
+                    { label: 'Lunedì e venerdì', ok: false, msg: 'Rileggi la terza frase del testo.' }
+                ]
+            },
+            {
+                prompt: 'Dove va Omar il sabato?',
+                emoji: '📚',
+                options: [
+                    { label: 'In biblioteca a leggere', ok: true, msg: 'Perfetto! Il sabato va in biblioteca!' },
+                    { label: 'Al supermercato', ok: false, msg: 'Rileggi l\'ultima frase!' }
+                ]
+            },
+            {
+                prompt: 'Cosa fa Omar per prima cosa nel pomeriggio dopo la scuola?',
+                emoji: '📝',
+                options: [
+                    { label: 'Fa i compiti', ok: true, msg: 'Esatto! Prima fa i compiti e poi si rilassa!' },
+                    { label: 'Va subito a dormire', ok: false, msg: 'Rileggi la seconda frase!' }
+                ]
+            }
+        ]
+    });
+
+    // --- UNITÀ 10: GLI ANIMALI (innesto dopo scheda 88) ---
+
+    registerSheet({
+        id: 1037,
+        unit: 10,
+        unitName: 'Gli Animali',
+        title: 'GRAMMATICA: GLI AGGETTIVI QUALIFICATIVI',
+        headerTitle: 'Grammatica: Gli Aggettivi Qualificativi',
+        label: 'Grammatica: Gli Aggettivi Qualificativi',
+        subheadline: 'Ricorda: l\'aggettivo si accorda sempre per genere (M/F) e numero (sing./plur.) con il nome!',
+        infoBoxes: [
+            {
+                title: '🎨 Aggettivi a 4 forme (-O / -A / -I / -E)',
+                lines: [
+                    { text: 'gatto nerO · gatta nerA · gatti nerI · gatte nerE', speak: 'Gatto nero, gatta nera, gatti neri, gatte nere.' },
+                    { text: 'maestro bravO · maestra bravA · maestri bravI · maestre bravE', speak: 'Maestro bravo, maestra brava, maestri bravi, maestre brave.' }
+                ]
+            },
+            {
+                title: '✨ Aggettivi a 2 forme (-E sing. / -I plur.)',
+                color: '#0d9488',
+                lines: [
+                    { text: 'cane fedelE · volpe fedelE · cani fedelI · volpi fedelI', speak: 'Cane fedele, volpe fedele, cani fedeli, volpi fedeli.' },
+                    { text: 'scuola grandE · libro grandE · scuole grandI · libri grandI', speak: 'Scuola grande, libro grande, scuole grandi, libri grandi.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa con l\'accordo corretto: "Una gatta ___" (femminile singolare)',
+                emoji: '🐈',
+                options: [
+                    { label: 'BIANCA', ok: true, msg: 'Esatto! Gatta è femminile singolare → BIANCA!' },
+                    { label: 'BIANCO', ok: false, msg: 'BIANCO è maschile singolare.' },
+                    { label: 'BIANCHE', ok: false, msg: 'BIANCHE è plurale.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Due scuole molto ___" (femminile plurale)',
+                emoji: '🏫',
+                options: [
+                    { label: 'GRANDE', ok: false, msg: 'GRANDE è singolare.' },
+                    { label: 'GRANDI', ok: true, msg: 'Bravissimo! Al plurale gli aggettivi in -E finiscono in -I: GRANDI!' },
+                    { label: 'GRANDA', ok: false, msg: 'La forma GRANDA non esiste in italiano standard.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "I cani sono animali molto ___." (maschile plurale)',
+                emoji: '🐶',
+                options: [
+                    { label: 'FEDELI', ok: true, msg: 'Perfetto! Cani (plurale) → FEDELI!' },
+                    { label: 'FEDELE', ok: false, msg: 'FEDELE è singolare.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Le farfalle sono ___." (femminile plurale)',
+                emoji: '🦋',
+                options: [
+                    { label: 'COLORATE', ok: true, msg: 'Esatto! Farfalle (femminile plurale) → COLORATE!' },
+                    { label: 'COLORATI', ok: false, msg: 'COLORATI è maschile plurale.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Il leone è un animale ___." (maschile singolare)',
+                emoji: '🦁',
+                options: [
+                    { label: 'FORTE', ok: true, msg: 'Ottimo! FORTE vale sia per il maschile sia per il femminile singolare!' },
+                    { label: 'FORTI', ok: false, msg: 'FORTI è plurale.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1038,
+        unit: 10,
+        unitName: 'Gli Animali',
+        title: 'I CONTRARI E L\'OPPOSTO',
+        headerTitle: 'I Contrari e l\'Opposto',
+        label: 'I Contrari e l\'Opposto',
+        subheadline: 'Ascolta le coppie di parole opposte e trova subito il contrario giusto in ogni frase:',
+        audioChips: [
+            { label: 'BUONO ≠ CATTIVO', speak: 'Buono, cattivo' },
+            { label: 'VELOCE ≠ LENTO', speak: 'Veloce, lento' },
+            { label: 'GIOVANE ≠ VECCHIO', speak: 'Giovane, vecchio' },
+            { label: 'APERTO ≠ CHIUSO', speak: 'Aperto, chiuso' },
+            { label: 'ACCESO ≠ SPENTO', speak: 'Acceso, spento' },
+            { label: 'PIENO ≠ VUOTO', speak: 'Pieno, vuoto' },
+            { label: 'NUOVO ≠ VECCHIO', speak: 'Nuovo, vecchio' },
+            { label: 'CHIARO ≠ SCURO', speak: 'Chiaro, scuro' }
+        ],
+        questions: [
+            {
+                prompt: 'La tartaruga è lenta. La lepre invece è...',
+                emoji: '🐇',
+                options: [
+                    { label: 'VELOCE', ok: true, msg: 'Esatto! Il contrario di LENTA è VELOCE!' },
+                    { label: 'VUOTA', ok: false, msg: 'VUOTA è il contrario di PIENA.' },
+                    { label: 'SPENTA', ok: false, msg: 'SPENTA è il contrario di ACCESA.' }
+                ]
+            },
+            {
+                prompt: 'Qual è l\'opposto di: "Il negozio è CHIUSO"?',
+                emoji: '🏪',
+                options: [
+                    { label: 'Il negozio è APERTO.', ok: true, msg: 'Bravissimo! CHIUSO è il contrario di APERTO!' },
+                    { label: 'Il negozio è BASSO.', ok: false, msg: 'BASSO è il contrario di ALTO.' }
+                ]
+            },
+            {
+                prompt: 'Qual è l\'opposto di: "La luce è ACCESA"?',
+                emoji: '💡',
+                options: [
+                    { label: 'La luce è SPENTA.', ok: true, msg: 'Perfetto! ACCESA è il contrario di SPENTA!' },
+                    { label: 'La luce è LENTA.', ok: false, msg: 'LENTA descrive la velocità.' }
+                ]
+            },
+            {
+                prompt: 'Qual è l\'opposto di: "Il piatto è PIENO"?',
+                emoji: '🍽️',
+                options: [
+                    { label: 'Il piatto è VUOTO.', ok: true, msg: 'Esatto! PIENO è il contrario di VUOTO!' },
+                    { label: 'Il piatto è GIOVANE.', ok: false, msg: 'GIOVANE indica l\'età.' }
+                ]
+            },
+            {
+                prompt: 'Qual è l\'opposto di: "Il cielo è SCURO"?',
+                emoji: '🌤️',
+                options: [
+                    { label: 'Il cielo è CHIARO.', ok: true, msg: 'Ottimo! SCURO è il contrario di CHIARO!' },
+                    { label: 'Il cielo è CATTIVO.', ok: false, msg: 'CATTIVO è il contrario di BUONO.' }
+                ]
+            }
+        ]
+    });
+
+    // --- UNITÀ 11: LE EMOZIONI (innesto dopo scheda 95) ---
+
+    registerSheet({
+        id: 1039,
+        unit: 11,
+        unitName: 'Le Emozioni',
+        title: 'AMICI, CRESCERE ED ESPRIMERE OPINIONI',
+        headerTitle: 'Amici, Crescere ed Esprimere Opinioni',
+        label: 'Amici, Crescere ed Esprimere Opinioni',
+        subheadline: 'Ascolta le fasi della vita e le espressioni semplici per dire la tua opinione con rispetto:',
+        infoBoxes: [
+            {
+                title: '🌱 Crescere: le età della vita',
+                lines: [
+                    { text: 'NEONATO → BAMBINO → RAGAZZO → ADULTO → ANZIANO', speak: 'Neonato, bambino, ragazzo, adulto, anziano.' },
+                    { text: 'Il mio migliore amico mi ascolta e mi aiuta quando ho difficoltà.', speak: 'Il mio migliore amico mi ascolta e mi aiuta quando ho difficoltà.' }
+                ]
+            },
+            {
+                title: '💬 Esprimere un\'Opinione',
+                color: '#7c3aed',
+                lines: [
+                    { text: 'Secondo me questo gioco è divertente. · Penso che sia una buona idea!', speak: 'Secondo me questo gioco è divertente. Penso che sia una buona idea!' },
+                    { text: 'Sono d\'accordo con te! · Non sono d\'accordo, perché preferisco leggere.', speak: 'Sono d\'accordo con te! Non sono d\'accordo, perché preferisco leggere.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Quale espressione usi per introdurre la tua opinione personale?',
+                emoji: '💭',
+                options: [
+                    { label: 'SECONDO ME...', ok: true, msg: 'Esatto! "Secondo me..." è perfetto per dire ciò che pensi!' },
+                    { label: 'BUON APPETITO!', ok: false, msg: 'Buon appetito si dice prima di mangiare.' }
+                ]
+            },
+            {
+                prompt: 'Un compagno propone una bella idea e tu la pensi come lui. Cosa dici?',
+                emoji: '👍',
+                options: [
+                    { label: 'SONO D\'ACCORDO CON TE!', ok: true, msg: 'Bravissimo! "Sono d\'accordo" significa avere la stessa opinione!' },
+                    { label: 'NON HO CAPITO L\'ORA.', ok: false, msg: 'Questa frase riguarda l\'orario.' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama una persona di 75 anni?',
+                emoji: '👴',
+                options: [
+                    { label: 'UN ANZIANO', ok: true, msg: 'Perfetto! Una persona di 75 anni è anziana!' },
+                    { label: 'UN NEONATO', ok: false, msg: 'Il neonato è un bambino appena nato!' }
+                ]
+            },
+            {
+                prompt: 'Quando NON sei d\'accordo con un amico, qual è il modo più educato?',
+                emoji: '🤝',
+                options: [
+                    { label: 'Non sono d\'accordo, secondo me è meglio fare così.', ok: true, msg: 'Ottimo! Si può esprimere un\'idea diversa con gentilezza!' },
+                    { label: 'Sbagli tutto, stai zitto!', ok: false, msg: 'In una discussione serve sempre rispetto!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1040,
+        unit: 11,
+        unitName: 'Le Emozioni',
+        title: 'PAURE, CORAGGIO E STATI D\'ANIMO',
+        headerTitle: 'Paure, Coraggio e Stati d\'Animo',
+        label: 'Paure, Coraggio e Stati d\'Animo',
+        subheadline: 'Ascolta gli aggettivi degli stati d\'animo e scegli l\'emozione giusta per ogni situazione:',
+        audioChips: [
+            { label: 'FELICE / CONTENTO', icon: '😄', speak: 'Felice, contento' },
+            { label: 'TRISTE', icon: '😢', speak: 'Triste' },
+            { label: 'TRANQUILLO', icon: '😌', speak: 'Tranquillo' },
+            { label: 'PREOCCUPATO', icon: '😟', speak: 'Preoccupato' },
+            { label: 'STUPITO', icon: '😲', speak: 'Stupito' },
+            { label: 'SPAVENTATO', icon: '😨', speak: 'Spaventato' },
+            { label: 'STANCO', icon: '🥱', speak: 'Stanco' },
+            { label: 'CORAGGIOSO', icon: '🦁', speak: 'Coraggioso' }
+        ],
+        questions: [
+            {
+                prompt: 'Hai corso per un\'ora in palestra e vuoi riposare. Come ti senti?',
+                emoji: '🥱',
+                options: [
+                    { label: 'STANCO / STANCA', ok: true, msg: 'Esatto! Dopo tanto sport ci sentiamo stanchi!' },
+                    { label: 'STUPITO / STUPITA', ok: false, msg: 'Stupito significa sorpreso.' }
+                ]
+            },
+            {
+                prompt: 'Domani c\'è una verifica difficile e pensi molto a come andrà. Sei...',
+                emoji: '😟',
+                options: [
+                    { label: 'PREOCCUPATO / PREOCCUPATA', ok: true, msg: 'Bravissimo! Quando un pensiero ci agita siamo preoccupati!' },
+                    { label: 'ANNOIATO / ANNOIATA', ok: false, msg: 'Annoiato è quando non c\'è niente da fare.' }
+                ]
+            },
+            {
+                prompt: 'Un amico ti fa una festa a sorpresa che non ti aspettavi! Sei...',
+                emoji: '😲',
+                options: [
+                    { label: 'STUPITO E FELICE', ok: true, msg: 'Perfetto! Le belle sorprese ci rendono stupiti e felici!' },
+                    { label: 'ARRABBIATO E TRISTE', ok: false, msg: 'Una bella festa a sorpresa porta gioia!' }
+                ]
+            },
+            {
+                prompt: 'Senti un rumore forte nel buio all\'improvviso. Come ti senti?',
+                emoji: '😨',
+                options: [
+                    { label: 'SPAVENTATO / SPAVENTATA', ok: true, msg: 'Esatto! Un rumore improvviso nel buio spaventa!' },
+                    { label: 'TRANQUILLO / TRANQUILLA', ok: false, msg: 'Tranquillo è l\'opposto di spaventato.' }
+                ]
+            },
+            {
+                prompt: 'Hai superato una prova difficile senza mollare! Sei stato...',
+                emoji: '🦁',
+                options: [
+                    { label: 'CORAGGIOSO', ok: true, msg: 'Ottimo! Chi affronta le difficoltà è coraggioso!' },
+                    { label: 'PIGRO', ok: false, msg: 'Pigro è chi non vuole impegnarsi.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1041,
+        unit: 11,
+        unitName: 'Le Emozioni',
+        title: 'MICRO-LETTURA A1: IL TEMPORALE DI NOTTE',
+        headerTitle: 'Micro-Lettura A1: Il Temporale di Notte',
+        label: 'Micro-Lettura A1: Il Temporale di Notte',
+        subheadline: 'Ascolta la pagina di diario sulle emozioni e rispondi alle 4 domande:',
+        infoBoxes: [
+            {
+                title: '📖 Lettura: Una Notte di Temporale',
+                color: '#0369a1',
+                lines: [
+                    { text: 'Ieri sera fuori c\'era un forte temporale: il vento soffiava forte e la pioggia batteva sui vetri.', speak: 'Ieri sera fuori c\'era un forte temporale: il vento soffiava forte e la pioggia batteva sui vetri.' },
+                    { text: 'Matteo era nel suo letto, sveglio e un po\' spaventato a causa dei tuoni rumorosi.', speak: 'Matteo era nel suo letto, sveglio e un po\' spaventato a causa dei tuoni rumorosi.' },
+                    { text: 'All\'improvviso il suo gatto Leo è saltato sul cuscino e ha iniziato a fare le fusa piano.', speak: 'All\'improvviso il suo gatto Leo è saltato sul cuscino e ha iniziato a fare le fusa piano.' },
+                    { text: 'Matteo ha sorriso, si è sentito subito tranquillo e si è addormentato sereno.', speak: 'Matteo ha sorriso, si è sentito subito tranquillo e si è addormentato sereno.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Che tempo faceva fuori ieri sera?',
+                emoji: '⛈️',
+                options: [
+                    { label: 'C\'era un forte temporale con vento e pioggia', ok: true, msg: 'Esatto! Vento forte, pioggia sui vetri e tuoni!' },
+                    { label: 'C\'era il sole caldo d\'estate', ok: false, msg: 'Rileggi la prima frase!' }
+                ]
+            },
+            {
+                prompt: 'Perché Matteo era un po\' spaventato?',
+                emoji: '😨',
+                options: [
+                    { label: 'A causa dei tuoni rumorosi', ok: true, msg: 'Bravissimo! I tuoni rumorosi lo tenevano sveglio!' },
+                    { label: 'Perché aveva perso lo zaino', ok: false, msg: 'Rileggi la seconda frase del brano!' }
+                ]
+            },
+            {
+                prompt: 'Chi è arrivato sul letto per fargli compagnia?',
+                emoji: '🐱',
+                options: [
+                    { label: 'Il suo gatto Leo', ok: true, msg: 'Perfetto! Il gatto Leo è saltato sul cuscino!' },
+                    { label: 'Un grande cane marrone', ok: false, msg: 'Nel testo c\'è il gatto Leo!' }
+                ]
+            },
+            {
+                prompt: 'Come si è sentito Matteo alla fine del racconto?',
+                emoji: '😌',
+                options: [
+                    { label: 'Tranquillo e sereno', ok: true, msg: 'Esatto! Ha sorriso e si è addormentato sereno!' },
+                    { label: 'Arrabbiato', ok: false, msg: 'Rileggi l\'ultima frase!' }
+                ]
+            }
+        ]
+    });
+
+    // --- UNITÀ 12: PRIME FRASI E CREATIVITÀ (innesto dopo 102 e dopo 105) ---
+
+    registerSheet({
+        id: 1042,
+        unit: 12,
+        unitName: 'Prime Frasi e Creatività',
+        title: 'PRESENTE DEI VERBI REGOLARI (-ARE, -ERE, -IRE)',
+        headerTitle: 'Presente dei Verbi Regolari (-are, -ere, -ire)',
+        label: 'Presente dei Verbi Regolari (-are, -ere, -ire)',
+        subheadline: 'Impara le 3 coniugazioni al presente e il gruppo speciale in -ISCO (capire, finire):',
+        infoBoxes: [
+            {
+                title: '📘 -ARE (PARLARE) · -ERE (LEGGERE)',
+                lines: [
+                    { text: 'PARLARE: parlo, parli, parla, parliamo, parlate, parlano', speak: 'Parlo, parli, parla, parliamo, parlate, parlano.' },
+                    { text: 'LEGGERE: leggo, leggi, legge, leggiamo, leggete, leggono', speak: 'Leggo, leggi, legge, leggiamo, leggete, leggono.' }
+                ]
+            },
+            {
+                title: '📗 -IRE (DORMIRE) e gruppo -ISCO (CAPIRE)',
+                color: '#0d9488',
+                lines: [
+                    { text: 'DORMIRE: dormo, dormi, dorme, dormiamo, dormite, dormono', speak: 'Dormo, dormi, dorme, dormiamo, dormite, dormono.' },
+                    { text: 'CAPIRE (-isco): capisco, capisci, capisce, capiamo, capite, capiscono', speak: 'Capisco, capisci, capisce, capiamo, capite, capiscono.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa con PARLARE: "Io ___ italiano con i miei compagni."',
+                emoji: '🗣️',
+                options: [
+                    { label: 'PARLO', ok: true, msg: 'Esatto! Con IO i verbi al presente finiscono sempre in -O: PARLO!' },
+                    { label: 'PARLI', ok: false, msg: 'PARLI si usa con TU.' },
+                    { label: 'PARLANO', ok: false, msg: 'PARLANO si usa con LORO.' }
+                ]
+            },
+            {
+                prompt: 'Completa con LEGGERE: "Noi ___ una storia in classe."',
+                emoji: '📖',
+                options: [
+                    { label: 'LEGGIAMO', ok: true, msg: 'Bravissimo! Con NOI tutti i verbi finiscono in -IAMO!' },
+                    { label: 'LEGGETE', ok: false, msg: 'LEGGETE si usa con VOI.' }
+                ]
+            },
+            {
+                prompt: 'Completa con DORMIRE: "I bambini ___ otto ore a notte."',
+                emoji: '😴',
+                options: [
+                    { label: 'DORMONO', ok: true, msg: 'Perfetto! Con LORO si dice DORMONO!' },
+                    { label: 'DORME', ok: false, msg: 'DORME è singolare (lui/lei).' }
+                ]
+            },
+            {
+                prompt: 'Completa con CAPIRE (-isco): "Adesso io ___ bene la lezione!"',
+                emoji: '💡',
+                options: [
+                    { label: 'CAPISCO', ok: true, msg: 'Esatto! CAPIRE è un verbo in -isco: IO CAPISCO!' },
+                    { label: 'CAPO', ok: false, msg: 'Capire usa il suffisso -ISCO: capisco!' }
+                ]
+            },
+            {
+                prompt: 'Completa con FINIRE (-isco): "La scuola ___ alle due."',
+                emoji: '🔔',
+                options: [
+                    { label: 'FINISCE', ok: true, msg: 'Ottimo! Lui/Lei/La scuola FINISCE!' },
+                    { label: 'FINISCO', ok: false, msg: 'FINISCO si usa con IO.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1043,
+        unit: 12,
+        unitName: 'Prime Frasi e Creatività',
+        title: 'PERSONE DEL VERBO, SOGGETTO E PREDICATO',
+        headerTitle: 'Persone del Verbo, Soggetto e Predicato',
+        label: 'Persone del Verbo, Soggetto e Predicato',
+        subheadline: 'Impara a riconoscere chi fa l\'azione (SOGGETTO) e qual è l\'azione (PREDICATO):',
+        infoBoxes: [
+            {
+                title: '🧩 Come è fatta una frase minima',
+                lines: [
+                    { text: 'SOGGETTO = chi fa l\'azione (persona, animale o cosa).', speak: 'Il soggetto è chi fa l\'azione.' },
+                    { text: 'PREDICATO = il verbo che spiega cosa fa o com\'è il soggetto.', speak: 'Il predicato è il verbo che spiega l\'azione.' },
+                    { text: 'Es.: "La maestra (SOGGETTO) spiega (PREDICATO) la lezione."', speak: 'La maestra spiega la lezione.' }
+                ]
+            },
+            {
+                title: '👥 Le 6 Persone del Verbo',
+                color: '#7c3aed',
+                lines: [
+                    { text: 'Singolare: 1ª IO · 2ª TU · 3ª LUI / LEI', speak: 'Singolare: io, tu, lui, lei.' },
+                    { text: 'Plurale: 1ª NOI · 2ª VOI · 3ª LORO', speak: 'Plurale: noi, voi, loro.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Nella frase "Sara legge un libro", chi è il SOGGETTO?',
+                emoji: '👧',
+                options: [
+                    { label: 'SARA', ok: true, msg: 'Esatto! SARA è la persona che compie l\'azione di leggere!' },
+                    { label: 'LEGGE', ok: false, msg: 'LEGGE è il predicato (il verbo).' },
+                    { label: 'UN LIBRO', ok: false, msg: 'Un libro è l\'oggetto che viene letto.' }
+                ]
+            },
+            {
+                prompt: 'Nella frase "Il cane corre nel parco", qual è il PREDICATO (verbo)?',
+                emoji: '🐶',
+                options: [
+                    { label: 'CORRE', ok: true, msg: 'Bravissimo! CORRE è il verbo (predicato)!' },
+                    { label: 'IL CANE', ok: false, msg: 'IL CANE è il soggetto.' }
+                ]
+            },
+            {
+                prompt: 'Quale pronome personale corrisponde a "Io e mio fratello"?',
+                emoji: '🧑‍🤝‍🧑',
+                options: [
+                    { label: 'NOI (1ª persona plurale)', ok: true, msg: 'Perfetto! Io + un\'altra persona = NOI!' },
+                    { label: 'VOI (2ª persona plurale)', ok: false, msg: 'VOI esclude IO.' },
+                    { label: 'LORO (3ª persona plurale)', ok: false, msg: 'LORO esclude IO.' }
+                ]
+            },
+            {
+                prompt: 'Quale pronome sostituisce "Marco e Giulia"?',
+                emoji: '👧👦',
+                options: [
+                    { label: 'LORO', ok: true, msg: 'Esatto! Due altre persone = LORO!' },
+                    { label: 'LUI', ok: false, msg: 'LUI è singolare (una sola persona).' }
+                ]
+            },
+            {
+                prompt: 'Nella frase "Gli studenti scrivono sul quaderno", qual è il SOGGETTO?',
+                emoji: '✍️',
+                options: [
+                    { label: 'GLI STUDENTI', ok: true, msg: 'Ottimo! GLI STUDENTI compiono l\'azione di scrivere!' },
+                    { label: 'SCRIVONO', ok: false, msg: 'SCRIVONO è il predicato (verbo).' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1044,
+        unit: 12,
+        unitName: 'Prime Frasi e Creatività',
+        title: 'MINI-DIZIONARIO A1: IL GENERE DEI NOMI UTILI',
+        headerTitle: 'Mini-Dizionario A1: Il Genere dei Nomi Utili',
+        label: 'Mini-Dizionario A1: Il Genere dei Nomi Utili',
+        subheadline: 'Ascolta e memorizza il genere (maschile o femminile) delle parole italiane più utili e insidiose:',
+        audioChips: [
+            { label: 'L\'ACQUA', sub: 'Femminile', icon: '💧', speak: 'L\'acqua, femminile' },
+            { label: 'L\'AEREO', sub: 'Maschile', icon: '✈️', speak: 'L\'aereo, maschile' },
+            { label: 'IL FIORE', sub: 'Maschile', icon: '🌸', speak: 'Il fiore, maschile' },
+            { label: 'LA FRUTTA', sub: 'Femminile', icon: '🍎', speak: 'La frutta, femminile' },
+            { label: 'IL LATTE', sub: 'Maschile', icon: '🥛', speak: 'Il latte, maschile' },
+            { label: 'LA NAVE', sub: 'Femminile', icon: '🚢', speak: 'La nave, femminile' },
+            { label: 'IL SOLE', sub: 'Maschile', icon: '☀️', speak: 'Il sole, maschile' },
+            { label: 'LA NOTTE', sub: 'Femminile', icon: '🌙', speak: 'La notte, femminile' },
+            { label: 'IL PROBLEMA', sub: 'Maschile!', icon: '🧩', speak: 'Il problema, maschile' },
+            { label: 'LA STAZIONE', sub: 'Femminile', icon: '🚉', speak: 'La stazione, femminile' }
+        ],
+        questions: [
+            {
+                prompt: 'Qual è l\'articolo giusto per ___ PROBLEMA?',
+                emoji: '🧩',
+                options: [
+                    { label: 'IL PROBLEMA (maschile)', ok: true, msg: 'Bravissimo! Anche se finisce in -A, PROBLEMA è MASCHILE!' },
+                    { label: 'LA PROBLEMA (femminile)', ok: false, msg: 'Attenzione all\'eccezione: IL PROBLEMA è maschile!' }
+                ]
+            },
+            {
+                prompt: 'Qual è il genere della parola FIORE?',
+                emoji: '🌸',
+                options: [
+                    { label: 'MASCHILE (il fiore)', ok: true, msg: 'Esatto! In italiano FIORE è maschile: IL FIORE!' },
+                    { label: 'FEMMINILE (la fiore)', ok: false, msg: 'FIORE è maschile: IL FIORE!' }
+                ]
+            },
+            {
+                prompt: 'Qual è l\'articolo giusto per ___ LATTE?',
+                emoji: '🥛',
+                options: [
+                    { label: 'IL LATTE (maschile)', ok: true, msg: 'Perfetto! IL LATTE è maschile!' },
+                    { label: 'LA LATTE (femminile)', ok: false, msg: 'In italiano LATTE è maschile!' }
+                ]
+            },
+            {
+                prompt: 'Qual è il genere della parola STAZIONE?',
+                emoji: '🚉',
+                options: [
+                    { label: 'FEMMINILE (la stazione)', ok: true, msg: 'Esatto! I nomi in -ZIONE sono sempre femminili!' },
+                    { label: 'MASCHILE (il stazione)', ok: false, msg: 'Tutti i nomi in -ZIONE sono femminili!' }
+                ]
+            },
+            {
+                prompt: 'Qual è il genere della parola NAVE?',
+                emoji: '🚢',
+                options: [
+                    { label: 'FEMMINILE (la nave)', ok: true, msg: 'Ottimo! LA NAVE è femminile!' },
+                    { label: 'MASCHILE (il nave)', ok: false, msg: 'NAVE è femminile: LA NAVE!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1045,
+        unit: 12,
+        unitName: 'Prime Frasi e Creatività',
+        title: 'VERIFICA COMPLETA A1 (PARTE 1: GRAMMATICA)',
+        headerTitle: 'Verifica Completa A1 (Parte 1: Grammatica)',
+        label: 'Verifica Completa A1 (Parte 1: Grammatica)',
+        subheadline: 'Controlla tutto quello che hai imparato nel Quaderno 1 con 5 prove di grammatica A1:',
+        questions: [
+            {
+                prompt: 'Scegli la frase scritta in modo 100% CORRETTO:',
+                emoji: '⭐',
+                options: [
+                    { label: 'Io ho tredici anni e sono egiziano.', ok: true, msg: 'Bravissimo! Età con AVERE, nazionalità con ESSERE!' },
+                    { label: 'Io sono tredici anni e ho egiziano.', ok: false, msg: 'Ricorda: AVERE per l\'età, ESSERE per la nazionalità!' }
+                ]
+            },
+            {
+                prompt: 'Quale coppia articolo + nome è CORRETTA?',
+                emoji: '🎒',
+                options: [
+                    { label: 'LO ZAINO · UN\'AMICA', ok: true, msg: 'Perfetto! LO davanti a Z, e UN\' con apostrofo al femminile!' },
+                    { label: 'IL ZAINO · UN\'AMICO', ok: false, msg: 'Con Z serve LO, e al maschile UN non vuole mai l\'apostrofo!' }
+                ]
+            },
+            {
+                prompt: 'Completa correttamente con il possessivo: "___ padre lavora in città e ___ fratelli studiano."',
+                emoji: '👨‍👩‍👧‍👦',
+                options: [
+                    { label: 'Mio / i miei', ok: true, msg: 'Esatto! Singolare senza articolo (mio padre), plurale con articolo (i miei fratelli)!' },
+                    { label: 'Il mio / miei', ok: false, msg: 'La regola è esattamente l\'opposto!' }
+                ]
+            },
+            {
+                prompt: 'Completa al presente: "Noi ___ bene l\'italiano e ___ tutti gli esercizi."',
+                emoji: '📘',
+                options: [
+                    { label: 'capiamo / finiamo', ok: true, msg: 'Ottimo! Con NOI i verbi in -isco non usano -isc-: capiamo, finiamo!' },
+                    { label: 'capisco / finisco', ok: false, msg: 'Capisco e finisco si usano con IO.' }
+                ]
+            },
+            {
+                prompt: 'Volgi al negativo in modo corretto: "A me piace la pioggia."',
+                emoji: '🌧️',
+                options: [
+                    { label: 'A me NON piace la pioggia.', ok: true, msg: 'Esatto! NON va subito prima del verbo PIACE!' },
+                    { label: 'A me piace NON la pioggia.', ok: false, msg: 'NON si mette prima del verbo!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1046,
+        unit: 12,
+        unitName: 'Prime Frasi e Creatività',
+        title: 'VERIFICA COMPLETA A1 (PARTE 2: VITA QUOTIDIANA)',
+        headerTitle: 'Verifica Completa A1 (Parte 2: Vita Quotidiana)',
+        label: 'Verifica Completa A1 (Parte 2: Vita Quotidiana)',
+        subheadline: 'Ultima prova del Quaderno 1: verifica orari, euro, scuola, sensazioni e cortesia!',
+        questions: [
+            {
+                prompt: 'Un libro costa 6 euro. Paghi con una banconota da 20 euro. Quanto è il resto?',
+                emoji: '💶',
+                options: [
+                    { label: '14 EURO', ok: true, msg: 'Bravissimo! 20 meno 6 fa 14 euro!' },
+                    { label: '16 EURO', ok: false, msg: 'Calcola bene: 20 - 6 = 14.' },
+                    { label: '26 EURO', ok: false, msg: 'Devi sottrarre 6 da 20.' }
+                ]
+            },
+            {
+                prompt: 'Sono le 19:30. Come lo dici a voce in modo naturale?',
+                emoji: '🕢',
+                options: [
+                    { label: 'Sono le sette e mezza di sera', ok: true, msg: 'Esatto! 19:30 = sette e mezza di sera!' },
+                    { label: 'Sono le nove di mattina', ok: false, msg: '19 meno 12 fa 7, di sera!' }
+                ]
+            },
+            {
+                prompt: 'Hai tanta sete dopo la palestra. Qual è la frase giusta per chiedere acqua?',
+                emoji: '💧',
+                options: [
+                    { label: 'Ho sete: posso bere un po\' d\'acqua, per favore?', ok: true, msg: 'Perfetto! "Ho sete" + richiesta gentile con "posso... per favore?"!' },
+                    { label: 'Sono sete: dammi acqua!', ok: false, msg: 'Si dice HO sete, ed è meglio chiedere con gentilezza!' }
+                ]
+            },
+            {
+                prompt: 'Sei in un negozio e tieni in mano una maglietta (vicina a te). Cosa chiedi?',
+                emoji: '👕',
+                options: [
+                    { label: 'Scusi, posso provare QUESTA maglietta in camerino?', ok: true, msg: 'Ottimo! Femminile vicino = QUESTA maglietta!' },
+                    { label: 'Scusi, posso provare QUESTO maglietta in panificio?', ok: false, msg: 'Maglietta è femminile e si prova in camerino!' }
+                ]
+            },
+            {
+                prompt: 'Qual è l\'insieme di tanti alberi (nome collettivo)?',
+                emoji: '🌲',
+                options: [
+                    { label: 'IL BOSCO', ok: true, msg: 'Fantastico! Hai superato tutta la Verifica Completa A1!' },
+                    { label: 'LA BIBLIOTECA', ok: false, msg: 'La biblioteca è un insieme di libri.' }
+                ]
+            }
+        ]
+    });
+
     // Registro degli innesti nel percorso di Quaderno 1 (A1)
     window.PARLA_EXTRA_INSERTS.q1 = [
-        { after: 9,  ids: [1001, 1002, 1003] },             // Unità 1 · Accoglienza e Alfabeto
-        { after: 22, ids: [1004, 1005, 1006, 1007, 1008] }, // Unità 2 · Comunicare e Conoscere
-        { after: 30, ids: [1009, 1010, 1011, 1012, 1013] }, // Unità 3 · La Nostra Scuola
-        { after: 45, ids: [1014, 1015, 1016] },             // Unità 4 · Lettere e Sillabe
-        { after: 53, ids: [1017, 1018, 1019, 1020] },       // Unità 5 · Il Corpo e la Vita Quotidiana
-        { after: 60, ids: [1021, 1022, 1023, 1024, 1025] }, // Unità 6 · La Famiglia e la Casa
-        { after: 67, ids: [1026, 1027, 1028, 1029] },       // Unità 7 · Il Cibo e la Mensa
-        { after: 74, ids: [1030, 1031, 1032] }              // Unità 8 · I Vestiti e l'Abbigliamento
+        { after: 9,   ids: [1001, 1002, 1003] },             // Unità 1 · Accoglienza e Alfabeto
+        { after: 22,  ids: [1004, 1005, 1006, 1007, 1008] }, // Unità 2 · Comunicare e Conoscere
+        { after: 30,  ids: [1009, 1010, 1011, 1012, 1013] }, // Unità 3 · La Nostra Scuola
+        { after: 45,  ids: [1014, 1015, 1016] },             // Unità 4 · Lettere e Sillabe
+        { after: 53,  ids: [1017, 1018, 1019, 1020] },       // Unità 5 · Il Corpo e la Vita Quotidiana
+        { after: 60,  ids: [1021, 1022, 1023, 1024, 1025] }, // Unità 6 · La Famiglia e la Casa
+        { after: 67,  ids: [1026, 1027, 1028, 1029] },       // Unità 7 · Il Cibo e la Mensa
+        { after: 74,  ids: [1030, 1031, 1032] },             // Unità 8 · I Vestiti e l'Abbigliamento
+        { after: 81,  ids: [1033, 1034, 1035, 1036] },       // Unità 9 · I Giorni e il Tempo
+        { after: 88,  ids: [1037, 1038] },                   // Unità 10 · Gli Animali
+        { after: 95,  ids: [1039, 1040, 1041] },             // Unità 11 · Le Emozioni
+        { after: 102, ids: [1042, 1043, 1044] },             // Unità 12 · Prime Frasi e Creatività
+        { after: 105, ids: [1045, 1046] }                    // Unità 12 · Verifica Completa A1
     ];
 })();

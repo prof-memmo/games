@@ -25894,5 +25894,4813 @@ window.PARLA_EXTRA_I18N = {
     "ar": "20 إقليماً، العاصمة روما (لاتسيو)، جبال الألب في الشمال، جزيرتان كبيرتان: صقلية وسردينيا",
     "uk": "20 регіонів, столиця Рим (Лаціо), Альпи на півночі, два великі острови: Сицилія та Сардинія",
     "zh": "20个大区，首都罗马（拉齐奥），北部为阿尔卑斯山，两大岛屿：西西里岛和撒丁岛"
+  },
+  "Esatto! Il grappolo è in alto sopra un pergolato nel cortile!": {
+    "en": "Correct! The bunch is high up on a pergola in the courtyard!",
+    "fr": "Exact ! La grappe est en haut sur une pergola dans la cour !",
+    "es": "¡Exacto! ¡El racimo está en lo alto de una pérgola en el patio!",
+    "ar": "صحيح! العنقود عالٍ فوق العريشة في ساحة المدرسة!",
+    "uk": "Правильно! Гроно високо над перголою у шкільному дворі!",
+    "zh": "正确！葡萄串高高地挂在院子的葡萄架上！"
+  },
+  "Rileggi il primo paragrafo: l'uva era molto in alto!": {
+    "en": "Reread the first paragraph: the grapes were very high up!",
+    "fr": "Relis le premier paragraphe : le raisin était très haut !",
+    "es": "¡Vuelve a leer el primer párrafo: las uvas estaban muy altas!",
+    "ar": "أعد قراءة الفقرة الأولى: العنب كان مرتفعاً جداً!",
+    "uk": "Перечитай перший абзац: виноград був дуже високо!",
+    "zh": "重读第一段：葡萄挂得非常高！"
+  },
+  "\"Acerba\" si usa per la frutta che non è ancora matura.": {
+    "en": "\"Acerba\" (unripe) is used for fruit that is not ripe yet.",
+    "fr": "« Acerba » (verte) s'utilise pour un fruit qui n'est pas encore mûr.",
+    "es": "\"Acerba\" (verde) se usa para la fruta que aún no está madura.",
+    "ar": "كلمة «Acerba» (فجّ) تُستخدم للفاكهة التي لم تنضج بعد.",
+    "uk": "Слово «Acerba» (незрілий) вживається для фруктів, які ще не дозріли.",
+    "zh": "“Acerba”（未熟的）用来形容还没有成熟的水果。"
+  },
+  "Bravissimo! Acerba è il contrario di matura!": {
+    "en": "Well done! Unripe is the opposite of ripe!",
+    "fr": "Bravo ! Verte (non mûre) est le contraire de mûre !",
+    "es": "¡Muy bien! ¡Verde es lo contrario de madura!",
+    "ar": "أحسنت! «فجّ» هو عكس «ناضج»!",
+    "uk": "Молодець! Незрілий — це антонім до стиглого!",
+    "zh": "太棒了！“未熟的”正是“成熟的”的反义词！"
+  },
+  "✨ Altre 2 Domande sul Brano": {
+    "en": "✨ 2 More Questions on the Passage",
+    "fr": "✨ 2 autres questions sur le texte",
+    "es": "✨ 2 preguntas más sobre el texto",
+    "ar": "✨ سؤالان إضافيان حول النص",
+    "uk": "✨ Ще 2 запитання до тексту",
+    "zh": "✨ 关于短文的另外2道题"
+  },
+  "Dentro una cesta sul pavimento": {
+    "en": "Inside a basket on the floor",
+    "fr": "Dans un panier sur le sol",
+    "es": "Dentro de una cesta en el suelo",
+    "ar": "داخل سلة على الأرض",
+    "uk": "У кошику на підлозі",
+    "zh": "在地板上的篮子里"
+  },
+  "Non ancora matura": {
+    "en": "Not ripe yet",
+    "fr": "Pas encore mûr",
+    "es": "Todavía no madura",
+    "ar": "لم تنضج بعد",
+    "uk": "Ще не дозрілий",
+    "zh": "还没有成熟"
+  },
+  "2. Dove si trova il grappolo d'uva che vede la volpe?": {
+    "en": "2. Where is the bunch of grapes that the fox sees?",
+    "fr": "2. Où se trouve la grappe de raisin que voit le renard ?",
+    "es": "2. ¿Dónde está el racimo de uvas que ve el zorro?",
+    "ar": "2. أين يوجد عنقود العنب الذي يراه الثعلب؟",
+    "uk": "2. Де знаходиться гроно винограду, яке бачить лисиця?",
+    "zh": "2. 狐狸看到的葡萄串在哪里？"
+  },
+  "Sopra un pergolato nel cortile della scuola": {
+    "en": "On top of a pergola in the school courtyard",
+    "fr": "Sur une pergola dans la cour de l'école",
+    "es": "Sobre una pérgola en el patio de la escuela",
+    "ar": "فوق عريشة في ساحة المدرسة",
+    "uk": "На перголі у шкільному дворі",
+    "zh": "在学校院子的葡萄架上"
+  },
+  "3. Nel testo, che cosa significa la parola \"ACERBA\"?": {
+    "en": "3. In the text, what does the word \"ACERBA\" mean?",
+    "fr": "3. Dans le texte, que signifie le mot « ACERBA » ?",
+    "es": "3. En el texto, ¿qué significa la palabra \"ACERBA\"?",
+    "ar": "3. في النص، ما معنى كلمة «ACERBA»؟",
+    "uk": "3. Що означає слово «ACERBA» у тексті?",
+    "zh": "3. 在文中，“ACERBA”这个词是什么意思？"
+  },
+  "Troppo calda da mangiare": {
+    "en": "Too hot to eat",
+    "fr": "Trop chaud pour être mangé",
+    "es": "Demasiado caliente para comer",
+    "ar": "ساخنة جداً للأكل",
+    "uk": "Надто гарячий, щоб їсти",
+    "zh": "太烫了没法吃"
+  },
+  "Rileggi il secondo paragrafo: la lepre era troppo sicura di sé!": {
+    "en": "Reread the second paragraph: the hare was too sure of itself!",
+    "fr": "Relis le deuxième paragraphe : le lièvre était trop sûr de lui !",
+    "es": "¡Vuelve a leer el segundo párrafo: la liebre estaba demasiado segura de sí misma!",
+    "ar": "أعد قراءة الفقرة الثانية: الأرنب كان واثقاً جداً بنفسه!",
+    "uk": "Перечитай другий абзац: заєць був надто впевнений у собі!",
+    "zh": "重读第二段：野兔太自信了！"
+  },
+  "Esatto! La lepre si addormenta e intanto la tartaruga la supera!": {
+    "en": "Correct! The hare falls asleep and meanwhile the tortoise passes it!",
+    "fr": "Exact ! Le lièvre s'endort et pendant ce temps la tortue le dépasse !",
+    "es": "¡Exacto! ¡La liebre se duerme y mientras tanto la tortuga la adelanta!",
+    "ar": "صحيح! ينام الأرنب وفي هذه الأثناء تتجاوزه السلحفاة!",
+    "uk": "Правильно! Заєць засинає, а тим часом черепаха його обганяє!",
+    "zh": "正确！野兔睡着了，这时乌龟超过了它！"
+  },
+  "Perfetto! Il traguardo della gara è il grande albero!": {
+    "en": "Perfect! The finish line of the race is the big tree!",
+    "fr": "Parfait ! La ligne d'arrivée de la course est le grand arbre !",
+    "es": "¡Perfecto! ¡La meta de la carrera es el gran árbol!",
+    "ar": "ممتاز! خط نهاية السباق هو الشجرة الكبيرة!",
+    "uk": "Чудово! Фініш змагання — велике дерево!",
+    "zh": "完美！比赛的终点就是那棵大树！"
+  },
+  "Rileggi la sfida proposta dalla tartaruga!": {
+    "en": "Reread the challenge proposed by the tortoise!",
+    "fr": "Relis le défi proposé par la tortue !",
+    "es": "¡Vuelve a leer el reto propuesto por la tortuga!",
+    "ar": "أعد قراءة التحدي الذي اقترحته السلحفاة!",
+    "uk": "Перечитай виклик, який запропонувала черепаха!",
+    "zh": "重读乌龟提出的挑战！"
+  },
+  "Si ferma a dormire all'ombra": {
+    "en": "It stops to sleep in the shade",
+    "fr": "Il s'arrête pour dormir à l'ombre",
+    "es": "Se detiene a dormir a la sombra",
+    "ar": "يتوقف لينام في الظل",
+    "uk": "Зупиняється поспати в тіні",
+    "zh": "停下来在阴凉处睡觉"
+  },
+  "Il fiume azzurro": {
+    "en": "The blue river",
+    "fr": "La rivière bleue",
+    "es": "El río azul",
+    "ar": "النهر الأزرق",
+    "uk": "Блакитна річка",
+    "zh": "蓝色的河流"
+  },
+  "2. Che cosa fa la lepre durante la gara, sicura di vincere?": {
+    "en": "2. What does the hare do during the race, sure of winning?",
+    "fr": "2. Que fait le lièvre pendant la course, sûr de gagner ?",
+    "es": "2. ¿Qué hace la liebre durante la carrera, segura de ganar?",
+    "ar": "2. ماذا يفعل الأرنب أثناء السباق وهو واثق من الفوز؟",
+    "uk": "2. Що робить заєць під час змагання, впевнений у перемозі?",
+    "zh": "2. 野兔确信自己会赢，在比赛中做了什么？"
+  },
+  "Chiede aiuto agli altri animali": {
+    "en": "It asks the other animals for help",
+    "fr": "Il demande de l'aide aux autres animaux",
+    "es": "Pide ayuda a los otros animales",
+    "ar": "يطلب المساعدة من الحيوانات الأخرى",
+    "uk": "Просить допомоги в інших тварин",
+    "zh": "向其他动物求助"
+  },
+  "3. Quale punto del bosco devono raggiungere per vincere la corsa?": {
+    "en": "3. Which spot in the woods must they reach to win the race?",
+    "fr": "3. Quel point de la forêt doivent-ils atteindre pour gagner la course ?",
+    "es": "3. ¿Qué punto del bosque deben alcanzar para ganar la carrera?",
+    "ar": "3. ما النقطة في الغابة التي يجب الوصول إليها للفوز بالسباق؟",
+    "uk": "3. Якої точки лісу вони мають дістатися, щоб виграти забіг?",
+    "zh": "3. 他们必须到达森林的哪个地点才能赢得比赛？"
+  },
+  "Il grande albero": {
+    "en": "The big tree",
+    "fr": "Le grand arbre",
+    "es": "El gran árbol",
+    "ar": "الشجرة الكبيرة",
+    "uk": "Велике дерево",
+    "zh": "那棵大树"
+  },
+  "Esatto! Mentre Amir si abbassa per prendere la palla, trova il foglio!": {
+    "en": "Correct! As Amir bends down to pick up the ball, he finds the sheet!",
+    "fr": "Exact ! En se baissant pour ramasser le ballon, Amir trouve la feuille !",
+    "es": "¡Exacto! ¡Al agacharse a recoger la pelota, Amir encuentra la hoja!",
+    "ar": "صحيح! بينما ينحني أمير لأخذ الكرة، يجد الورقة!",
+    "uk": "Правильно! Нахилившись за м'ячем, Амір знаходить аркуш!",
+    "zh": "正确！阿米尔弯腰捡球时发现了那张纸！"
+  },
+  "Rileggi il primo paragrafo: erano in cortile durante la ricreazione!": {
+    "en": "Reread the first paragraph: they were in the courtyard during recess!",
+    "fr": "Relis le premier paragraphe : ils étaient dans la cour pendant la récréation !",
+    "es": "¡Vuelve a leer el primer párrafo: estaban en el patio durante el recreo!",
+    "ar": "أعد قراءة الفقرة الأولى: كانا في الساحة أثناء الاستراحة!",
+    "uk": "Перечитай перший абзац: вони були на подвір'ї під час перерви!",
+    "zh": "重读第一段：他们课间休息时在院子里！"
+  },
+  "Guarda l'ultimo paragrafo: la X rossa è vicino a un grande albero!": {
+    "en": "Look at the last paragraph: the red X is near a big tree!",
+    "fr": "Regarde le dernier paragraphe : la croix rouge est près d'un grand arbre !",
+    "es": "¡Mira el último párrafo: la X roja está cerca de un gran árbol!",
+    "ar": "انظر إلى الفقرة الأخيرة: علامة X الحمراء قريبة من شجرة كبيرة!",
+    "uk": "Подивися на останній абзац: червоний хрестик біля великого дерева!",
+    "zh": "看最后一段：红叉在一棵大树旁边！"
+  },
+  "Bravissimo! Le frecce blu portano proprio alla X rossa vicino alla quercia!": {
+    "en": "Well done! The blue arrows lead right to the red X near the oak tree!",
+    "fr": "Bravo ! Les flèches bleues mènent justement à la croix rouge près du chêne !",
+    "es": "¡Muy bien! ¡Las flechas azules llevan justo a la X roja cerca del roble!",
+    "ar": "أحسنت! الأسهم الزرقاء تقود مباشرة إلى علامة X الحمراء قرب البلوطة!",
+    "uk": "Молодець! Сині стрілки ведуть саме до червоного хрестика біля дуба!",
+    "zh": "太棒了！蓝色箭头正好指向橡树旁的红叉！"
+  },
+  "Lo ricevono dal preside in classe": {
+    "en": "They receive it from the principal in class",
+    "fr": "Ils la reçoivent du directeur en classe",
+    "es": "La reciben del director en clase",
+    "ar": "يتسلمانها من المدير في الصف",
+    "uk": "Вони отримують її від директора у класі",
+    "zh": "他们在教室里从校长那里得到它"
+  },
+  "Un punto segreto vicino alla grande quercia": {
+    "en": "A secret spot near the great oak tree",
+    "fr": "Un endroit secret près du grand chêne",
+    "es": "Un punto secreto cerca del gran roble",
+    "ar": "نقطة سرية بالقرب من شجرة البلوط الكبيرة",
+    "uk": "Таємне місце біля великого дуба",
+    "zh": "大橡树附近的一个秘密地点"
+  },
+  "2. Come fanno Amir e Sara a scoprire il foglio arrotolato?": {
+    "en": "2. How do Amir and Sara discover the rolled-up paper?",
+    "fr": "2. Comment Amir et Sara découvrent-ils la feuille roulée ?",
+    "es": "2. ¿Cómo descubren Amir y Sara la hoja enrollada?",
+    "ar": "2. كيف يكتشف أمير وسارة الورقة الملفوفة؟",
+    "uk": "2. Як Амір і Сара знаходять згорнутий аркуш?",
+    "zh": "2. 阿米尔和萨拉是如何发现那张卷起来的纸的？"
+  },
+  "La loro palla rotola dietro una panchina di pietra": {
+    "en": "Their ball rolls behind a stone bench",
+    "fr": "Leur ballon roule derrière un banc en pierre",
+    "es": "Su pelota rueda detrás de un banco de piedra",
+    "ar": "تتدحرج كرتهما خلف مقعد حجري",
+    "uk": "Їхній м'яч закочується за кам'яну лавку",
+    "zh": "他们的球滚到了石凳后面"
+  },
+  "3. Che cosa indica la grande X rossa disegnata sulla mappa?": {
+    "en": "3. What does the big red X drawn on the map indicate?",
+    "fr": "3. Qu'indique la grande croix rouge dessinée sur la carte ?",
+    "es": "3. ¿Qué indica la gran X roja dibujada en el mapa?",
+    "ar": "3. إلى ماذا تشير علامة X الحمراء الكبيرة المرسومة على الخريطة؟",
+    "uk": "3. Що позначає великий червоний хрестик, намальований на карті?",
+    "zh": "3. 地图上画的大红叉表示什么？"
+  },
+  "L'uscita della palestra": {
+    "en": "The gym exit",
+    "fr": "La sortie du gymnase",
+    "es": "La salida del gimnasio",
+    "ar": "مخرج الصالة الرياضية",
+    "uk": "Вихід зі спортзалу",
+    "zh": "体育馆的出口"
+  },
+  "Esatto! È una scatola di metallo verde vicino alle radici della quercia!": {
+    "en": "Correct! It is a green metal box near the roots of the oak tree!",
+    "fr": "Exact ! C'est une boîte en métal vert près des racines du chêne !",
+    "es": "¡Exacto! ¡Es una caja de metal verde cerca de las raíces del roble!",
+    "ar": "صحيح! إنه صندوق معدني أخضر قرب جذور شجرة البلوط!",
+    "uk": "Правильно! Це зелена металева скринька біля коріння дуба!",
+    "zh": "正确！那是橡树根旁的一个绿色金属盒！"
+  },
+  "Rileggi il secondo paragrafo del racconto!": {
+    "en": "Reread the second paragraph of the story!",
+    "fr": "Relis le deuxième paragraphe du récit !",
+    "es": "¡Vuelve a leer el segundo párrafo del relato!",
+    "ar": "أعد قراءة الفقرة الثانية من القصة!",
+    "uk": "Перечитай другий абзац оповідання!",
+    "zh": "重读故事的第二段！"
+  },
+  "Rileggi l'ultimo paragrafo della storia!": {
+    "en": "Reread the last paragraph of the story!",
+    "fr": "Relis le dernier paragraphe de l'histoire !",
+    "es": "¡Vuelve a leer el último párrafo de la historia!",
+    "ar": "أعد قراءة الفقرة الأخيرة من القصة!",
+    "uk": "Перечитай останній абзац історії!",
+    "zh": "重读故事的最后一段！"
+  },
+  "Perfetto! Dentro ci sono vecchie foto, una moneta brillante e il messaggio!": {
+    "en": "Perfect! Inside there are old photos, a shiny coin, and the message!",
+    "fr": "Parfait ! À l'intérieur, il y a de vieilles photos, une pièce brillante et le message !",
+    "es": "¡Perfecto! ¡Dentro hay fotos antiguas, una moneda brillante y el mensaje!",
+    "ar": "ممتاز! بالداخل صور قديمة وعملة لامعة والرسالة!",
+    "uk": "Чудово! Всередині старі фотографії, блискуча монета й послання!",
+    "zh": "完美！里面有老照片、一枚闪亮的硬币和那张留言！"
+  },
+  "Gialla di plastica": {
+    "en": "Yellow plastic",
+    "fr": "Jaune en plastique",
+    "es": "Amarilla de plástico",
+    "ar": "صفراء من البلاستيك",
+    "uk": "Жовта пластикова",
+    "zh": "黄色的塑料盒"
+  },
+  "Una moneta brillante": {
+    "en": "A shiny coin",
+    "fr": "Une pièce brillante",
+    "es": "Una moneda brillante",
+    "ar": "عملة معدنية لامعة",
+    "uk": "Блискучу монету",
+    "zh": "一枚闪亮的硬币"
+  },
+  "2. Di che colore è la scatola di metallo che Amir scopre sotto la pietra piatta?": {
+    "en": "2. What color is the metal box that Amir discovers under the flat stone?",
+    "fr": "2. De quelle couleur est la boîte en métal qu'Amir découvre sous la pierre plate ?",
+    "es": "2. ¿De qué color es la caja de metal que Amir descubre bajo la piedra plana?",
+    "ar": "2. ما لون الصندوق المعدني الذي يكتشفه أمير تحت الحجر المسطح؟",
+    "uk": "2. Якого кольору металева скринька, яку Амір знаходить під пласким каменем?",
+    "zh": "2. 阿米尔在扁平石头下发现的金属盒是什么颜色的？"
+  },
+  "Verde, chiusa con un gancio": {
+    "en": "Green, closed with a clasp",
+    "fr": "Verte, fermée par un crochet",
+    "es": "Verde, cerrada con un gancho",
+    "ar": "أخضر، مغلق بخطاف",
+    "uk": "Зелена, зачинена на гачок",
+    "zh": "绿色的，用搭扣扣着"
+  },
+  "3. Quale oggetto brillante trovano nella scatola oltre alle fotografie e al messaggio?": {
+    "en": "3. Which shiny object do they find in the box besides the photos and message?",
+    "fr": "3. Quel objet brillant trouvent-ils dans la boîte en plus des photos et du message ?",
+    "es": "3. ¿Qué objeto brillante encuentran en la caja además de las fotos y el mensaje?",
+    "ar": "3. ما الشيء اللامع الذي يجدانه في الصندوق إلى جانب الصور والرسالة؟",
+    "uk": "3. Який блискучий предмет вони знаходять у скриньці окрім фотографій і послання?",
+    "zh": "3. 除了照片和留言，他们在盒子里还发现了什么闪亮的东西？"
+  },
+  "Una chiave d'argento": {
+    "en": "A silver key",
+    "fr": "Une clé en argent",
+    "es": "Una llave de plata",
+    "ar": "مفتاح فضي",
+    "uk": "Срібний ключ",
+    "zh": "一把银钥匙"
+  },
+  "Esatto! I banchi erano vuoti perché tutti mangiavano la merenda in corridoio!": {
+    "en": "Correct! The desks were empty because everyone was eating snacks in the hallway!",
+    "fr": "Exact ! Les bureaux étaient vides car tout le monde mangeait le goûter dans le couloir !",
+    "es": "¡Exacto! ¡Los pupitres estaban vacíos porque todos comían la merienda en el pasillo!",
+    "ar": "صحيح! كانت المقاعد فارغة لأن الجميع يتناولون الوجبة الخفيفة في الممر!",
+    "uk": "Правильно! Парти були порожні, бо всі їли перекус у коридорі!",
+    "zh": "正确！课桌都空着，因为大家都在走廊里吃点心！"
+  },
+  "Rileggi il primo paragrafo: era suonata la campanella della ricreazione!": {
+    "en": "Reread the first paragraph: the recess bell had rung!",
+    "fr": "Relis le premier paragraphe : la cloche de la récréation avait sonné !",
+    "es": "¡Vuelve a leer el primer párrafo: había sonado el timbre del recreo!",
+    "ar": "أعد قراءة الفقرة الأولى: كان قد رنّ جرس الاستراحة!",
+    "uk": "Перечитай перший абзац: продзвенів дзвінок на перерву!",
+    "zh": "重读第一段：课间休息的铃声响了！"
+  },
+  "Sara e Amir fanno i detective per scoprire chi ha preso l'astuccio!": {
+    "en": "Sara and Amir act like detectives to find out who took the pencil case!",
+    "fr": "Sara et Amir jouent aux détectives pour découvrir qui a pris la trousse !",
+    "es": "¡Sara y Amir hacen de detectives para descubrir quién cogió el estuche!",
+    "ar": "سارة وأمير يقومان بدور المحققين لاكتشاف من أخذ المقلمة!",
+    "uk": "Сара й Амір грають у детективів, щоб дізнатися, хто взяв пенал!",
+    "zh": "萨拉和阿米尔当起了侦探，想查出是谁拿走了铅笔盒！"
+  },
+  "Bravissimo! Indagare significa proprio cercare indizi!": {
+    "en": "Well done! To investigate means to look for clues!",
+    "fr": "Bravo ! Enquêter signifie bien chercher des indices !",
+    "es": "¡Muy bien! ¡Investigar significa justamente buscar pistas!",
+    "ar": "أحسنت! التحقيق يعني تماماً البحث عن الأدلة!",
+    "uk": "Молодець! Розслідувати якраз означає шукати підказки!",
+    "zh": "太棒了！“调查”正是寻找线索的意思！"
+  },
+  "Di notte, dopo la chiusura della scuola": {
+    "en": "At night, after the school closes",
+    "fr": "La nuit, après la fermeture de l'école",
+    "es": "Por la noche, después de cerrar la escuela",
+    "ar": "ليلاً، بعد إغلاق المدرسة",
+    "uk": "Вночі, після закриття школи",
+    "zh": "在晚上，学校关门之后"
+  },
+  "Cercare indizi per risolvere un mistero": {
+    "en": "To look for clues to solve a mystery",
+    "fr": "Chercher des indices pour résoudre un mystère",
+    "es": "Buscar pistas para resolver un misterio",
+    "ar": "البحث عن أدلة لحل لغز",
+    "uk": "Шукати підказки, щоб розгадати таємницю",
+    "zh": "寻找线索以解开谜团"
+  },
+  "2. Quando sparisce l'astuccio rosso di Luca?": {
+    "en": "2. When does Luca's red pencil case disappear?",
+    "fr": "2. Quand la trousse rouge de Luca disparaît-elle ?",
+    "es": "2. ¿Cuándo desaparece el estuche rojo de Luca?",
+    "ar": "2. متى تختفي مقلمة لوكا الحمراء؟",
+    "uk": "2. Коли зникає червоний пенал Луки?",
+    "zh": "2. 卢卡的红色铅笔盒是什么时候不见的？"
+  },
+  "Durante la ricreazione, mentre la classe è in corridoio": {
+    "en": "During recess, while the class is in the hallway",
+    "fr": "Pendant la récréation, tandis que la classe est dans le couloir",
+    "es": "Durante el recreo, mientras la clase está en el pasillo",
+    "ar": "أثناء الاستراحة، بينما الصف في الممر",
+    "uk": "Під час перерви, поки клас у коридорі",
+    "zh": "在课间休息时，全班都在走廊里的时候"
+  },
+  "3. Nel testo, che cosa significa il verbo \"INDAGARE\"?": {
+    "en": "3. In the text, what does the verb \"INDAGARE\" mean?",
+    "fr": "3. Dans le texte, que signifie le verbe « INDAGARE » ?",
+    "es": "3. En el texto, ¿qué significa el verbo \"INDAGARE\"?",
+    "ar": "3. في النص، ما معنى الفعل «INDAGARE»؟",
+    "uk": "3. Що означає дієслово «INDAGARE» у тексті?",
+    "zh": "3. 在文中，动词“INDAGARE”是什么意思？"
+  },
+  "Disegnare sulla lavagna": {
+    "en": "To draw on the blackboard",
+    "fr": "Dessiner au tableau",
+    "es": "Dibujar en la pizarra",
+    "ar": "الرسم على السبورة",
+    "uk": "Малювати на дошці",
+    "zh": "在黑板上画画"
+  },
+  "Rileggi il primo paragrafo: l'indizio porta verso un piccolo animale!": {
+    "en": "Reread the first paragraph: the clue leads toward a small animal!",
+    "fr": "Relis le premier paragraphe : l'indice mène vers un petit animal !",
+    "es": "¡Vuelve a leer el primer párrafo: la pista lleva hacia un pequeño animal!",
+    "ar": "أعد قراءة الفقرة الأولى: الدليل يقود نحو حيوان صغير!",
+    "uk": "Перечитай перший абзац: підказка веде до маленької тваринки!",
+    "zh": "重读第一段：线索指向一只小动物！"
+  },
+  "Esatto! Le piccole impronte di zampe sul davanzale rivelano l'ingresso del gattino!": {
+    "en": "Correct! The tiny paw prints on the windowsill reveal the kitten's entry!",
+    "fr": "Exact ! Les petites empreintes de pattes sur le rebord révèlent l'entrée du chaton !",
+    "es": "¡Exacto! ¡Las pequeñas huellas de patas en el alféizar revelan la entrada del gatito!",
+    "ar": "صحيح! آثار الأقدام الصغيرة على حافة النافذة تكشف دخول القط الصغير!",
+    "uk": "Правильно! Маленькі сліди лапок на підвіконні викривають кошеня!",
+    "zh": "正确！窗台上的小爪印暴露了小猫进来的行踪！"
+  },
+  "Perfetto! Pallina dormiva beata abbracciata all'astuccio!": {
+    "en": "Perfect! Pallina was sleeping peacefully hugging the pencil case!",
+    "fr": "Parfait ! Pallina dormait paisiblement en serrant la trousse !",
+    "es": "¡Perfecto! ¡Pallina dormía plácidamente abrazada al estuche!",
+    "ar": "ممتاز! كانت بالينا نائمة بسعادة وهي تحتضن المقلمة!",
+    "uk": "Чудово! Палліна солодко спала, обійнявши пенал!",
+    "zh": "完美！帕利纳正抱着铅笔盒甜甜地睡觉呢！"
+  },
+  "Rileggi il secondo e il terzo paragrafo!": {
+    "en": "Reread the second and third paragraphs!",
+    "fr": "Relis les deuxième et troisième paragraphes !",
+    "es": "¡Vuelve a leer el segundo y el tercer párrafo!",
+    "ar": "أعد قراءة الفقرتين الثانية والثالثة!",
+    "uk": "Перечитай другий і третій абзаци!",
+    "zh": "重读第二段和第三段！"
+  },
+  "Piccole impronte di zampe": {
+    "en": "Small paw prints",
+    "fr": "De petites empreintes de pattes",
+    "es": "Pequeñas huellas de patas",
+    "ar": "آثار أقدام صغيرة",
+    "uk": "Маленькі сліди лапок",
+    "zh": "小小的爪印"
+  },
+  "Sopra l'armadio, giocando con i pennarelli": {
+    "en": "On top of the cupboard, playing with the markers",
+    "fr": "Sur l'armoire, en jouant avec les feutres",
+    "es": "Encima del armario, jugando con los rotuladores",
+    "ar": "فوق الخزانة، يلعب بأقلام التلوين",
+    "uk": "На шафі, граючись фломастерами",
+    "zh": "在柜子顶上玩彩笔"
+  },
+  "2. Quale indizio nota Sara sul davanzale bianco della finestra aperta?": {
+    "en": "2. What clue does Sara notice on the white windowsill of the open window?",
+    "fr": "2. Quel indice Sara remarque-t-elle sur le rebord blanc de la fenêtre ouverte ?",
+    "es": "2. ¿Qué pista nota Sara en el alféizar blanco de la ventana abierta?",
+    "ar": "2. ما الدليل الذي تلاحظه سارة على حافة النافذة البيضاء المفتوحة؟",
+    "uk": "2. Яку підказку помічає Сара на білому підвіконні відчиненого вікна?",
+    "zh": "2. 萨拉在敞开的白色窗台上注意到了什么线索？"
+  },
+  "Un biglietto firmato": {
+    "en": "A signed note",
+    "fr": "Un mot signé",
+    "es": "Una nota firmada",
+    "ar": "ورقة موقّعة",
+    "uk": "Підписану записку",
+    "zh": "一张签了名的纸条"
+  },
+  "3. Dove si nascondeva Pallina e come usava l'astuccio di Luca?": {
+    "en": "3. Where was Pallina hiding and how was she using Luca's pencil case?",
+    "fr": "3. Où Pallina se cachait-elle et comment utilisait-elle la trousse de Luca ?",
+    "es": "3. ¿Dónde se escondía Pallina y cómo usaba el estuche de Luca?",
+    "ar": "3. أين كانت تختبئ بالينا وكيف كانت تستخدم مقلمة لوكا؟",
+    "uk": "3. Де ховалася Палліна і як вона використовувала пенал Луки?",
+    "zh": "3. 帕利纳藏在哪里，又是怎么用卢卡的铅笔盒的？"
+  },
+  "Dietro il calorifero, usandolo come soffice cuscino": {
+    "en": "Behind the radiator, using it as a soft pillow",
+    "fr": "Derrière le radiateur, en l'utilisant comme un doux coussin",
+    "es": "Detrás del radiador, usándolo como un suave cojín",
+    "ar": "خلف المدفأة، تستخدمها كوسادة ناعمة",
+    "uk": "За батареєю, використовуючи його як м'яку подушку",
+    "zh": "在暖气片后面，把它当成了柔软的枕头"
+  },
+  "Esatto! Roby è stato costruito dagli studenti più grandi nel laboratorio di tecnologia!": {
+    "en": "Correct! Roby was built by the older students in the technology lab!",
+    "fr": "Exact ! Roby a été construit par les élèves plus âgés au laboratoire de technologie !",
+    "es": "¡Exacto! ¡Roby fue construido por los alumnos mayores en el laboratorio de tecnología!",
+    "ar": "صحيح! بنى الطلاب الأكبر سناً روبي في مختبر التكنولوجيا!",
+    "uk": "Правильно! Робі змайстрували старшокласники у кабінеті технологій!",
+    "zh": "正确！罗比是高年级学生在科技实验室里造的！"
+  },
+  "Rileggi la prima frase del racconto!": {
+    "en": "Reread the first sentence of the story!",
+    "fr": "Relis la première phrase du récit !",
+    "es": "¡Vuelve a leer la primera frase del relato!",
+    "ar": "أعد قراءة الجملة الأولى من القصة!",
+    "uk": "Перечитай перше речення оповідання!",
+    "zh": "重读故事的第一句话！"
+  },
+  "Rileggi l'ultimo paragrafo: Roby è felicissimo!": {
+    "en": "Reread the last paragraph: Roby is overjoyed!",
+    "fr": "Relis le dernier paragraphe : Roby est ravi !",
+    "es": "¡Vuelve a leer el último párrafo: Roby está felicísimo!",
+    "ar": "أعد قراءة الفقرة الأخيرة: روبي سعيد جداً!",
+    "uk": "Перечитай останній абзац: Робі дуже щасливий!",
+    "zh": "重读最后一段：罗比非常开心！"
+  },
+  "Bravissimo! Gli occhi di Roby diventano verdi per mostrare gioia!": {
+    "en": "Well done! Roby's eyes turn green to show joy!",
+    "fr": "Bravo ! Les yeux de Roby deviennent verts pour montrer sa joie !",
+    "es": "¡Muy bien! ¡Los ojos de Roby se vuelven verdes para mostrar alegría!",
+    "ar": "أحسنت! تصبح عينا روبي خضراوين لإظهار الفرح!",
+    "uk": "Молодець! Очі Робі стають зеленими, показуючи радість!",
+    "zh": "太棒了！罗比的眼睛变成绿色以表达喜悦！"
+  },
+  "Un astronauta venuto dalla Luna": {
+    "en": "An astronaut who came from the Moon",
+    "fr": "Un astronaute venu de la Lune",
+    "es": "Un astronauta venido de la Luna",
+    "ar": "رائد فضاء جاء من القمر",
+    "uk": "Астронавт, який прилетів із Місяця",
+    "zh": "一位来自月球的宇航员"
+  },
+  "Verdi e felici": {
+    "en": "Green and happy",
+    "fr": "Verts et joyeux",
+    "es": "Verdes y felices",
+    "ar": "خضراوان وسعيدتان",
+    "uk": "Зелені й радісні",
+    "zh": "绿色且开心的"
+  },
+  "2. Chi ha costruito il piccolo robot blu Roby?": {
+    "en": "2. Who built the little blue robot Roby?",
+    "fr": "2. Qui a construit le petit robot bleu Roby ?",
+    "es": "2. ¿Quién construyó al pequeño robot azul Roby?",
+    "ar": "2. من بنى الروبوت الأزرق الصغير روبي؟",
+    "uk": "2. Хто змайстрував маленького синього робота Робі?",
+    "zh": "2. 是谁造了蓝色小机器人罗比？"
+  },
+  "Gli studenti più grandi della scuola": {
+    "en": "The older students of the school",
+    "fr": "Les élèves plus âgés de l'école",
+    "es": "Los alumnos mayores de la escuela",
+    "ar": "الطلاب الأكبر سناً في المدرسة",
+    "uk": "Старші учні школи",
+    "zh": "学校的高年级学生"
+  },
+  "3. Di che colore diventano gli occhi di Roby quando impara le parole gentili?": {
+    "en": "3. What color do Roby's eyes turn when he learns polite words?",
+    "fr": "3. De quelle couleur deviennent les yeux de Roby quand il apprend les mots gentils ?",
+    "es": "3. ¿De qué color se vuelven los ojos de Roby cuando aprende las palabras amables?",
+    "ar": "3. ما اللون الذي تصبح عليه عينا روبي عندما يتعلم الكلمات اللطيفة؟",
+    "uk": "3. Якого кольору стають очі Робі, коли він вивчає ввічливі слова?",
+    "zh": "3. 罗比学会礼貌用语后，他的眼睛变成了什么颜色？"
+  },
+  "Rossi e spenti": {
+    "en": "Red and dim",
+    "fr": "Rouges et éteints",
+    "es": "Rojos y apagados",
+    "ar": "حمراوان ومنطفئتان",
+    "uk": "Червоні й згаслі",
+    "zh": "红色且熄灭的"
+  },
+  "Esatto! Il temporale fa saltare la corrente elettrica!": {
+    "en": "Correct! The thunderstorm causes a power outage!",
+    "fr": "Exact ! L'orage fait sauter le courant électrique !",
+    "es": "¡Exacto! ¡La tormenta hace que se vaya la corriente eléctrica!",
+    "ar": "صحيح! العاصفة تسببت في انقطاع التيار الكهربائي!",
+    "uk": "Правильно! Через грозу зникає електроенергія!",
+    "zh": "正确！暴风雨导致停电了！"
+  },
+  "Rileggi la prima frase del brano!": {
+    "en": "Reread the first sentence of the passage!",
+    "fr": "Relis la première phrase du texte !",
+    "es": "¡Vuelve a leer la primera frase del texto!",
+    "ar": "أعد قراءة الجملة الأولى من النص!",
+    "uk": "Перечитай перше речення тексту!",
+    "zh": "重读短文的第一句话！"
+  },
+  "Rileggi l'ultima frase: è un premio speciale per il coraggio!": {
+    "en": "Reread the last sentence: it is a special prize for courage!",
+    "fr": "Relis la dernière phrase : c'est un prix spécial pour le courage !",
+    "es": "¡Vuelve a leer la última frase: es un premio especial por su valentía!",
+    "ar": "أعد قراءة الجملة الأخيرة: إنها جائزة خاصة للشجاعة!",
+    "uk": "Перечитай останнє речення: це особлива нагорода за сміливість!",
+    "zh": "重读最后一句话：那是一份嘉奖勇气的特别奖品！"
+  },
+  "Perfetto! La preside premia il coraggio di Roby con una medaglia d'onore!": {
+    "en": "Perfect! The principal rewards Roby's courage with a medal of honor!",
+    "fr": "Parfait ! La directrice récompense le courage de Roby par une médaille d'honneur !",
+    "es": "¡Perfecto! ¡La directora premia la valentía de Roby con una medalla de honor!",
+    "ar": "ممتاز! تكافئ المديرة شجاعة روبي بميدالية شرف!",
+    "uk": "Чудово! Директорка нагороджує сміливість Робі медаллю пошани!",
+    "zh": "完美！校长用一枚荣誉勋章嘉奖了罗比的勇气！"
+  },
+  "Perché qualcuno spegne gli interruttori per scherzo": {
+    "en": "Because someone turns off the switches as a joke",
+    "fr": "Parce que quelqu'un éteint les interrupteurs pour rire",
+    "es": "Porque alguien apaga los interruptores de broma",
+    "ar": "لأن أحدهم أطفأ المفاتيح على سبيل المزاح",
+    "uk": "Тому що хтось вимикає вимикачі жартома",
+    "zh": "因为有人开玩笑关掉了开关"
+  },
+  "Una medaglia d'onore": {
+    "en": "A medal of honor",
+    "fr": "Une médaille d'honneur",
+    "es": "Una medalla de honor",
+    "ar": "ميدالية شرف",
+    "uk": "Медаль пошани",
+    "zh": "一枚荣誉勋章"
+  },
+  "2. Perché all'improvviso diventa tutto buio nella scuola?": {
+    "en": "2. Why does everything suddenly go dark in the school?",
+    "fr": "2. Pourquoi tout devient-il soudain tout noir dans l'école ?",
+    "es": "2. ¿Por qué de repente se queda todo a oscuras en la escuela?",
+    "ar": "2. لماذا يصبح كل شيء مظلماً فجأة في المدرسة؟",
+    "uk": "2. Чому в школі раптом стає зовсім темно?",
+    "zh": "2. 为什么学校里突然一片漆黑？"
+  },
+  "Perché scoppia un forte temporale e va via la corrente": {
+    "en": "Because a strong thunderstorm breaks out and the power goes out",
+    "fr": "Parce qu'un fort orage éclate et le courant est coupé",
+    "es": "Porque estalla una fuerte tormenta y se va la corriente",
+    "ar": "لأن عاصفة قوية تهب وينقطع التيار الكهربائي",
+    "uk": "Тому що починається сильна гроза і зникає світло",
+    "zh": "因为突然下起大雷雨并且停电了"
+  },
+  "3. Che cosa regala la preside a Roby per ringraziarlo del suo aiuto?": {
+    "en": "3. What does the principal give Roby to thank him for his help?",
+    "fr": "3. Qu'offre la directrice à Roby pour le remercier de son aide ?",
+    "es": "3. ¿Qué le regala la directora a Roby para agradecerle su ayuda?",
+    "ar": "3. ماذا تهدي المديرة لروبي لتشكره على مساعدته؟",
+    "uk": "3. Що директорка дарує Робі на знак подяки за допомогу?",
+    "zh": "3. 校长送给罗比什么来感谢他的帮助？"
+  },
+  "Una nuova batteria blu": {
+    "en": "A new blue battery",
+    "fr": "Une nouvelle batterie bleue",
+    "es": "Una batería azul nueva",
+    "ar": "بطارية زرقاء جديدة",
+    "uk": "Нову синю батарею",
+    "zh": "一块新的蓝色电池"
+  },
+  "Esatto! È un po' emozionato e stringe la cartella con due mani!": {
+    "en": "Correct! He is a bit nervous and clutches his schoolbag with both hands!",
+    "fr": "Exact ! Il est un peu ému et serre son cartable à deux mains !",
+    "es": "¡Exacto! ¡Está un poco emocionado y agarra la cartera con las dos manos!",
+    "ar": "صحيح! إنه متوتر قليلاً ويمسك حقيبته بكلتا يديه!",
+    "uk": "Правильно! Він трохи хвилюється і міцно тримає портфель обома руками!",
+    "zh": "正确！他有点紧张，用双手紧紧抓着书包！"
+  },
+  "Rileggi il primo paragrafo del racconto!": {
+    "en": "Reread the first paragraph of the story!",
+    "fr": "Relis le premier paragraphe du récit !",
+    "es": "¡Vuelve a leer el primer párrafo del relato!",
+    "ar": "أعد قراءة الفقرة الأولى من القصة!",
+    "uk": "Перечитай перший абзац оповідання!",
+    "zh": "重读故事的第一段！"
+  },
+  "Al contrario, il gesto di Sara lo fa stare subito meglio!": {
+    "en": "On the contrary, Sara's gesture makes him feel better right away!",
+    "fr": "Au contraire, le geste de Sara le met tout de suite à l'aise !",
+    "es": "¡Al contrario, el gesto de Sara lo hace sentir mejor enseguida!",
+    "ar": "على العكس، لفتة سارة تجعله يشعر بتحسن فوراً!",
+    "uk": "Навпаки, жест Сари одразу допомагає йому почуватися краще!",
+    "zh": "恰恰相反，萨拉的举动立刻让他感觉好多了！"
+  },
+  "Bravissimo! L'accoglienza di Sara fa sparire subito la paura!": {
+    "en": "Well done! Sara's welcome makes his fear disappear immediately!",
+    "fr": "Bravo ! L'accueil de Sara fait tout de suite disparaître sa peur !",
+    "es": "¡Muy bien! ¡La bienvenida de Sara hace desaparecer el miedo enseguida!",
+    "ar": "أحسنت! ترحيب سارة يزيل الخوف فوراً!",
+    "uk": "Молодець! Привітність Сари миттєво розвіює страх!",
+    "zh": "太棒了！萨拉的热情欢迎立刻消除了他的害怕！"
+  },
+  "Entra correndo con un pallone": {
+    "en": "He runs in with a ball",
+    "fr": "Il entre en courant avec un ballon",
+    "es": "Entra corriendo con una pelota",
+    "ar": "يدخل راكضاً ومعه كرة",
+    "uk": "Забігає з м'ячем",
+    "zh": "拿着球跑进来"
+  },
+  "Sollevato, e ricambia con un sorriso": {
+    "en": "Relieved, and he smiles back",
+    "fr": "Soulagé, et il répond par un sourire",
+    "es": "Aliviado, y devuelve una sonrisa",
+    "ar": "مرتاح، ويبادلها بابتسامة",
+    "uk": "З полегшенням, і відповідає усмішкою",
+    "zh": "松了一口气，回报以微笑"
+  },
+  "2. Come si presenta Leo quando entra per la prima volta nella nuova classe?": {
+    "en": "2. How does Leo look when he enters the new class for the first time?",
+    "fr": "2. Comment se présente Leo lorsqu'il entre pour la première fois dans sa nouvelle classe ?",
+    "es": "2. ¿Cómo se presenta Leo cuando entra por primera vez en la clase nueva?",
+    "ar": "2. كيف يبدو ليو عندما يدخل الصف الجديد لأول مرة؟",
+    "uk": "2. Як виглядає Лео, коли вперше заходить у новий клас?",
+    "zh": "2. 莱奥第一次走进新教室时是什么样子的？"
+  },
+  "Indossa una maglietta rossa e tiene stretta la cartella": {
+    "en": "He wears a red T-shirt and holds his schoolbag tight",
+    "fr": "Il porte un t-shirt rouge et serre son cartable",
+    "es": "Lleva una camiseta roja y sujeta fuerte la cartera",
+    "ar": "يرتدي قميصاً أحمر ويمسك حقيبته بقوة",
+    "uk": "Він у червоній футболці й міцно тримає портфель",
+    "zh": "他穿着红色T恤，紧紧抱着书包"
+  },
+  "3. Come si sente Leo dopo l'invito affettuoso di Sara?": {
+    "en": "3. How does Leo feel after Sara's warm invitation?",
+    "fr": "3. Comment se sent Leo après l'invitation chaleureuse de Sara ?",
+    "es": "3. ¿Cómo se siente Leo tras la cariñosa invitación de Sara?",
+    "ar": "3. كيف يشعر ليو بعد دعوة سارة اللطيفة؟",
+    "uk": "3. Як почувається Лео після теплого запрошення Сари?",
+    "zh": "3. 收到萨拉热情的邀请后，莱奥感觉怎么样？"
+  },
+  "Arrabbiato e stanco": {
+    "en": "Angry and tired",
+    "fr": "En colère et fatigué",
+    "es": "Enfadado y cansado",
+    "ar": "غاضب ومتعب",
+    "uk": "Сердитий і втомлений",
+    "zh": "生气又疲惫"
+  },
+  "Esatto! Cerca nella tasca dello zaino ma la merenda non c'è!": {
+    "en": "Correct! He checks his backpack pocket, but his snack isn't there!",
+    "fr": "Exact ! Il cherche dans la poche de son sac mais son goûter n'y est pas !",
+    "es": "¡Exacto! ¡Busca en el bolsillo de la mochila pero la merienda no está!",
+    "ar": "صحيح! يبحث في جيب حقيبته لكن الوجبة الخفيفة غير موجودة!",
+    "uk": "Правильно! Він шукає в кишені рюкзака, але перекусу немає!",
+    "zh": "正确！他在书包口袋里找了，但是点心不在！"
+  },
+  "Rileggi il secondo paragrafo!": {
+    "en": "Reread the second paragraph!",
+    "fr": "Relis le deuxième paragraphe !",
+    "es": "¡Vuelve a leer el segundo párrafo!",
+    "ar": "أعد قراءة الفقرة الثانية!",
+    "uk": "Перечитай другий абзац!",
+    "zh": "重读第二段！"
+  },
+  "Rileggi l'ultimo paragrafo del racconto!": {
+    "en": "Reread the last paragraph of the story!",
+    "fr": "Relis le dernier paragraphe du récit !",
+    "es": "¡Vuelve a leer el último párrafo del relato!",
+    "ar": "أعد قراءة الفقرة الأخيرة من القصة!",
+    "uk": "Перечитай останній абзац оповідання!",
+    "zh": "重读故事的最后一段！"
+  },
+  "Perfetto! \"Metà per me e metà per te\": un bellissimo gesto di condivisione!": {
+    "en": "Perfect! \"Half for me and half for you\": a wonderful act of sharing!",
+    "fr": "Parfait ! « Moitié pour moi et moitié pour toi » : un magnifique geste de partage !",
+    "es": "¡Perfecto! \"Mitad para mí y mitad para ti\": ¡un hermoso gesto de compartir!",
+    "ar": "ممتاز! «نصف لي ونصف لك»: لفتة رائعة من المشاركة!",
+    "uk": "Чудово! «Половина мені й половина тобі» — прекрасний жест щедрості!",
+    "zh": "完美！“一半给我，一半给你”：多么美好的分享之举！"
+  },
+  "Perché ha perso il quaderno di italiano": {
+    "en": "Because he lost his Italian notebook",
+    "fr": "Parce qu'il a perdu son cahier d'italien",
+    "es": "Porque ha perdido el cuaderno de italiano",
+    "ar": "لأنه أضاع دفتر الإيطالية",
+    "uk": "Тому що загубив зошит з італійської",
+    "zh": "因为他弄丢了意大利语笔记本"
+  },
+  "Una fetta di torta alle mele spezzata a metà": {
+    "en": "A slice of apple pie broken in half",
+    "fr": "Une part de tarte aux pommes coupée en deux",
+    "es": "Un trozo de tarta de manzana partido por la mitad",
+    "ar": "قطعة من كعكة التفاح مقسومة إلى نصفين",
+    "uk": "Шматок яблучного пирога, поділений навпіл",
+    "zh": "掰成两半的一块苹果派"
+  },
+  "2. Perché Leo diventa triste al suono della campanella della ricreazione?": {
+    "en": "2. Why does Leo become sad when the recess bell rings?",
+    "fr": "2. Pourquoi Leo devient-il triste quand la cloche de la récréation sonne ?",
+    "es": "2. ¿Por qué se pone triste Leo al sonar el timbre del recreo?",
+    "ar": "2. لماذا يحزن ليو عند سماع جرس الاستراحة؟",
+    "uk": "2. Чому Лео стає сумним, коли дзвенить дзвінок на перерву?",
+    "zh": "2. 课间铃声响起时，莱奥为什么难过起来？"
+  },
+  "Perché ha dimenticato il suo panino a casa": {
+    "en": "Because he forgot his sandwich at home",
+    "fr": "Parce qu'il a oublié son sandwich à la maison",
+    "es": "Porque se ha olvidado su bocadillo en casa",
+    "ar": "لأنه نسي شطيرته في المنزل",
+    "uk": "Тому що забув бутерброд удома",
+    "zh": "因为他把三明治忘在家里了"
+  },
+  "3. Che tipo di merenda condivide Amina con Leo?": {
+    "en": "3. What kind of snack does Amina share with Leo?",
+    "fr": "3. Quel genre de goûter Amina partage-t-elle avec Leo ?",
+    "es": "3. ¿Qué tipo de merienda comparte Amina con Leo?",
+    "ar": "3. ما نوع الوجبة الخفيفة التي تشاركها أمينة مع ليو؟",
+    "uk": "3. Яким перекусом Аміна ділиться з Лео?",
+    "zh": "3. 阿米娜和莱奥分享了什么点心？"
+  },
+  "Una fetta di pizza": {
+    "en": "A slice of pizza",
+    "fr": "Une part de pizza",
+    "es": "Un trozo de pizza",
+    "ar": "قطعة بيتزا",
+    "uk": "Шматок піци",
+    "zh": "一块披萨"
+  },
+  "Esatto! Il maestro Carlo porta un pallone morbido per l'ora di motoria!": {
+    "en": "Correct! Teacher Carlo brings a soft ball for PE class!",
+    "fr": "Exact ! Le maître Carlo apporte un ballon mou pour le cours de sport !",
+    "es": "¡Exacto! ¡El maestro Carlo trae un balón blando para la clase de educación física!",
+    "ar": "صحيح! يُحضر الأستاذ كارلو كرة طرية لحصة التربية البدنية!",
+    "uk": "Правильно! Учитель Карло приносить м'який м'яч на урок фізкультури!",
+    "zh": "正确！卡洛老师带了一个软球来上体育课！"
+  },
+  "Rileggi la prima frase della storia!": {
+    "en": "Reread the first sentence of the story!",
+    "fr": "Relis la première phrase de l'histoire !",
+    "es": "¡Vuelve a leer la primera frase de la historia!",
+    "ar": "أعد قراءة الجملة الأولى من القصة!",
+    "uk": "Перечитай перше речення історії!",
+    "zh": "重读故事的第一句话！"
+  },
+  "Rileggi l'ultimo paragrafo: Marco nomina un animale molto veloce!": {
+    "en": "Reread the last paragraph: Marco mentions a very fast animal!",
+    "fr": "Relis le dernier paragraphe : Marco cite un animal très rapide !",
+    "es": "¡Vuelve a leer el último párrafo: Marco menciona un animal muy rápido!",
+    "ar": "أعد قراءة الفقرة الأخيرة: يذكر ماركو حيواناً سريعاً جداً!",
+    "uk": "Перечитай останній абзац: Марко називає дуже швидку тварину!",
+    "zh": "重读最后一段：马可提到了一种跑得非常快的动物！"
+  },
+  "Bravissimo! Marco grida: \"Bravo Leo, corri veloce come una lepre!\"": {
+    "en": "Well done! Marco shouts: \"Way to go Leo, you run as fast as a hare!\"",
+    "fr": "Bravo ! Marco crie : « Bravo Leo, tu cours vite comme un lièvre ! »",
+    "es": "¡Muy bien! ¡Marco grita: \"¡Bravo Leo, corres rápido como una liebre!\"!",
+    "ar": "أحسنت! يصيح ماركو: «برافو ليو، أنت تركض بسرعة الأرنب!»",
+    "uk": "Молодець! Марко кричить: «Браво, Лео, ти бігаєш швидко, як заєць!»",
+    "zh": "太棒了！马可喊道：“莱奥真棒，你跑得像野兔一样快！”"
+  },
+  "Durante l'ora di matematica": {
+    "en": "During math class",
+    "fr": "Pendant le cours de mathématiques",
+    "es": "Durante la clase de matemáticas",
+    "ar": "خلال حصة الرياضيات",
+    "uk": "Під час уроку математики",
+    "zh": "在数学课上"
+  },
+  "Che corre veloce come una lepre": {
+    "en": "That he runs as fast as a hare",
+    "fr": "Qu'il court vite comme un lièvre",
+    "es": "Que corre rápido como una liebre",
+    "ar": "أنه يركض بسرعة الأرنب",
+    "uk": "Що він бігає швидко, як заєць",
+    "zh": "他跑得像野兔一样快"
+  },
+  "2. Durante quale ora di lezione la classe esce in cortile con il maestro Carlo?": {
+    "en": "2. During which class period does the class go out to the courtyard with Teacher Carlo?",
+    "fr": "2. Pendant quel cours la classe sort-elle dans la cour avec le maître Carlo ?",
+    "es": "2. ¿Durante qué clase sale el grupo al patio con el maestro Carlo?",
+    "ar": "2. خلال أي حصة يخرج الصف إلى الساحة مع الأستاذ كارلو؟",
+    "uk": "2. Під час якого уроку клас виходить у двір із учителем Карло?",
+    "zh": "2. 全班是在哪节课时跟卡洛老师去院子里的？"
+  },
+  "Durante l'ora di motoria": {
+    "en": "During PE class",
+    "fr": "Pendant le cours d'éducation physique",
+    "es": "Durante la clase de educación física",
+    "ar": "خلال حصة التربية البدنية",
+    "uk": "Під час уроку фізкультури",
+    "zh": "在体育课上"
+  },
+  "3. Quale complimento dice Marco a Leo mentre gli lancia la palla?": {
+    "en": "3. What compliment does Marco give Leo while throwing him the ball?",
+    "fr": "3. Quel compliment Marco fait-il à Leo en lui lançant le ballon ?",
+    "es": "3. ¿Qué cumplido le dice Marco a Leo mientras le lanza la pelota?",
+    "ar": "3. ما المجاملة التي يقولها ماركو لليو أثناء رمي الكرة له؟",
+    "uk": "3. Який комплімент каже Марко Лео, кидаючи йому м'яч?",
+    "zh": "3. 马可传球给莱奥时夸了他什么？"
+  },
+  "Che disegna come un pittore": {
+    "en": "That he draws like a painter",
+    "fr": "Qu'il dessine comme un peintre",
+    "es": "Que dibuja como un pintor",
+    "ar": "أنه يرسم كرسّام",
+    "uk": "Що він малює, як художник",
+    "zh": "他画得像画家一样"
+  },
+  "Esatto! Creano un murale pieno di parole gentili e incoraggianti!": {
+    "en": "Correct! They create a mural full of kind and encouraging words!",
+    "fr": "Exact ! Ils créent une fresque pleine de mots gentils et encourageants !",
+    "es": "¡Exacto! ¡Crean un mural lleno de palabras amables y alentadoras!",
+    "ar": "صحيح! يصنعون جدارية مليئة بالكلمات اللطيفة والمشجعة!",
+    "uk": "Правильно! Вони створюють стінгазету, сповнену добрих і підбадьорливих слів!",
+    "zh": "正确！他们创作了一幅充满友善和鼓励话语的壁画！"
+  },
+  "Rileggi l'ultimo paragrafo del brano!": {
+    "en": "Reread the last paragraph of the passage!",
+    "fr": "Relis le dernier paragraphe du texte !",
+    "es": "¡Vuelve a leer el último párrafo del texto!",
+    "ar": "أعد قراءة الفقرة الأخيرة من النص!",
+    "uk": "Перечитай останній абзац тексту!",
+    "zh": "重读短文的最后一段！"
+  },
+  "La maestra vuole che tutti possano ammirarlo ogni giorno!": {
+    "en": "The teacher wants everyone to be able to admire it every day!",
+    "fr": "La maîtresse veut que tout le monde puisse l'admirer chaque jour !",
+    "es": "¡La maestra quiere que todos puedan admirarlo cada día!",
+    "ar": "تريد المعلمة أن يتمكن الجميع من الإعجاب به كل يوم!",
+    "uk": "Учителька хоче, щоб усі могли милуватися ним щодня!",
+    "zh": "老师希望每个人每天都能欣赏到它！"
+  },
+  "Perfetto! Diventa un meraviglioso murale sulla parete!": {
+    "en": "Perfect! It becomes a wonderful mural on the wall!",
+    "fr": "Parfait ! Cela devient une magnifique fresque sur le mur !",
+    "es": "¡Perfecto! ¡Se convierte en un maravilloso mural en la pared!",
+    "ar": "ممتاز! يصبح جدارية رائعة على الحائط!",
+    "uk": "Чудово! Він стає чудовим панно на стіні!",
+    "zh": "完美！它成了墙上一幅美妙的壁画！"
+  },
+  "I numeri delle tabelline": {
+    "en": "Multiplication table numbers",
+    "fr": "Les nombres des tables de multiplication",
+    "es": "Los números de las tablas de multiplicar",
+    "ar": "أرقام جداول الضرب",
+    "uk": "Числа таблиці множення",
+    "zh": "乘法表里的数字"
+  },
+  "Appeso alla parete dell'aula dalla maestra": {
+    "en": "Hung on the classroom wall by the teacher",
+    "fr": "Accroché au mur de la classe par la maîtresse",
+    "es": "Colgado en la pared del aula por la maestra",
+    "ar": "معلّق على جدار الصف من قِبل المعلمة",
+    "uk": "Повішений учителькою на стіну класу",
+    "zh": "被老师挂在教室墙上"
+  },
+  "2. Che cosa scrivono i bambini accanto alle impronte delle loro mani colorate?": {
+    "en": "2. What do the children write next to their colorful handprints?",
+    "fr": "2. Qu'écrivent les enfants à côté de leurs empreintes de mains colorées ?",
+    "es": "2. ¿Qué escriben los niños junto a las huellas de sus manos de colores?",
+    "ar": "2. ماذا يكتب الأطفال بجانب بصمات أيديهم الملوّنة؟",
+    "uk": "2. Що пишуть діти поруч із відбитками своїх кольорових долонь?",
+    "zh": "2. 孩子们在彩色手印旁边写了什么？"
+  },
+  "Parole d'oro come \"Grazie\", \"Ti aiuto\" e \"Sorridi!\"": {
+    "en": "Golden words like \"Thank you\", \"I'll help you\", and \"Smile!\"",
+    "fr": "Des mots en or comme « Merci », « Je t'aide » et « Souris ! »",
+    "es": "Palabras de oro como \"Gracias\", \"Te ayudo\" y \"¡Sonríe!\"",
+    "ar": "كلمات ذهبية مثل «شكراً» و«سأساعدك» و«ابتسم!»",
+    "uk": "Золоті слова на кшталт «Дякую», «Я тобі допоможу» та «Усміхнися!»",
+    "zh": "像“谢谢”、“我帮你”和“微笑！”这样的金色话语"
+  },
+  "3. Dove finisce il grande cartellone alla fine del lavoro di gruppo?": {
+    "en": "3. Where does the big poster end up at the end of the group activity?",
+    "fr": "3. Où finit la grande affiche à la fin du travail de groupe ?",
+    "es": "3. ¿Dónde acaba el gran cartel al final del trabajo en grupo?",
+    "ar": "3. أين ينتهي الملصق الكبير في نهاية العمل الجماعي؟",
+    "uk": "3. Де опиняється великий плакат наприкінці групової роботи?",
+    "zh": "3. 小组活动结束后，那张大海报最终放在了哪里？"
+  },
+  "Chiuso dentro un cassetto": {
+    "en": "Locked inside a drawer",
+    "fr": "Enfermé dans un tiroir",
+    "es": "Guardado dentro de un cajón",
+    "ar": "مغلق داخل درج",
+    "uk": "Зачинений у шухляді",
+    "zh": "锁在抽屉里"
+  },
+  "Esatto! Il papà gli ha regalato una penna blu che luccica al sole!": {
+    "en": "Correct! Dad gave him a blue pen that sparkles in the sun!",
+    "fr": "Exact ! Papa lui a offert un stylo bleu qui brille au soleil !",
+    "es": "¡Exacto! ¡Papá le ha regalado un bolígrafo azul que brilla al sol!",
+    "ar": "صحيح! أهداه والده قلماً أزرق يلمع في الشمس!",
+    "uk": "Правильно! Тато подарував йому синю ручку, що виблискує на сонці!",
+    "zh": "正确！爸爸送了他一支在阳光下闪闪发光的蓝色钢笔！"
+  },
+  "Rileggi il primo paragrafo della pagina di diario!": {
+    "en": "Reread the first paragraph of the diary entry!",
+    "fr": "Relis le premier paragraphe de la page du journal !",
+    "es": "¡Vuelve a leer el primer párrafo de la página del diario!",
+    "ar": "أعد قراءة الفقرة الأولى من صفحة المذكرات!",
+    "uk": "Перечитай перший абзац сторінки щоденника!",
+    "zh": "重读日记的第一段！"
+  },
+  "Rileggi il secondo paragrafo: è un traguardo di scrittura!": {
+    "en": "Reread the second paragraph: it is a writing milestone!",
+    "fr": "Relis le deuxième paragraphe : c'est un succès en écriture !",
+    "es": "¡Vuelve a leer el segundo párrafo: es un logro de escritura!",
+    "ar": "أعد قراءة الفقرة الثانية: إنه إنجاز في الكتابة!",
+    "uk": "Перечитай другий абзац: це досягнення в письмі!",
+    "zh": "重读第二段：那是一项书写上的成就！"
+  },
+  "Bravissimo! Tutti i compagni gli applaudono e si sente grande!": {
+    "en": "Well done! All his classmates applaud him and he feels grown up!",
+    "fr": "Bravo ! Tous ses camarades l'applaudissent et il se sent grand !",
+    "es": "¡Muy bien! ¡Todos sus compañeros le aplauden y se siente mayor!",
+    "ar": "أحسنت! يصفق له جميع زملائه ويشعر أنه كبر!",
+    "uk": "Молодець! Усі однокласники аплодують йому, і він почувається дорослим!",
+    "zh": "太棒了！所有同学都为他鼓掌，他觉得自己长大了！"
+  },
+  "La maestra di arte": {
+    "en": "The art teacher",
+    "fr": "La maîtresse d'art",
+    "es": "La maestra de arte",
+    "ar": "معلمة الرسم",
+    "uk": "Учителька малювання",
+    "zh": "美术老师"
+  },
+  "Scrive il suo nome in corsivo sulla lavagna tra gli applausi": {
+    "en": "He writes his name in cursive on the board to applause",
+    "fr": "Il écrit son prénom en cursive au tableau sous les applaudissements",
+    "es": "Escribe su nombre en cursiva en la pizarra entre aplausos",
+    "ar": "يكتب اسمه بخط متصل على السبورة وسط التصفيق",
+    "uk": "Пише своє ім'я прописними літерами на дошці під оплески",
+    "zh": "在掌声中在黑板上用手写体写下自己的名字"
+  },
+  "2. Chi ha regalato la penna blu luccicante al protagonista?": {
+    "en": "2. Who gave the sparkling blue pen to the main character?",
+    "fr": "2. Qui a offert le stylo bleu brillant au héros ?",
+    "es": "2. ¿Quién le regaló el bolígrafo azul brillante al protagonista?",
+    "ar": "2. من أهدى القلم الأزرق اللامع للبطل؟",
+    "uk": "2. Хто подарував головному героєві блискучу синю ручку?",
+    "zh": "2. 是谁送给主人公那支闪亮的蓝钢笔的？"
+  },
+  "3. Quale piccolo successo ottiene il protagonista a scuola quel giorno?": {
+    "en": "3. What small success does the main character achieve at school that day?",
+    "fr": "3. Quel petit succès le héros remporte-t-il à l'école ce jour-là ?",
+    "es": "3. ¿Qué pequeño éxito logra el protagonista en la escuela ese día?",
+    "ar": "3. ما النجاح الصغير الذي يحققه البطل في المدرسة ذلك اليوم؟",
+    "uk": "3. Якого маленького успіху досягає герой у школі того дня?",
+    "zh": "3. 主人公那天在学校取得了什么小小的成功？"
+  },
+  "Vince una gara di nuoto": {
+    "en": "He wins a swimming race",
+    "fr": "Il gagne une course de natation",
+    "es": "Gana una carrera de natación",
+    "ar": "يفوز في سباق سباحة",
+    "uk": "Виграє змагання з плавання",
+    "zh": "赢得了一场游泳比赛"
+  },
+  "Esatto! La nonna scalda il pomeriggio di pioggia con cioccolata e biscotti!": {
+    "en": "Correct! Grandma warms up the rainy afternoon with hot chocolate and cookies!",
+    "fr": "Exact ! Mamie réchauffe l'après-midi pluvieux avec du chocolat chaud et des biscuits !",
+    "es": "¡Exacto! ¡La abuela calienta la tarde lluviosa con chocolate y galletas!",
+    "ar": "صحيح! تدفئ الجدة المساء الممطر بالشوكولاتة الساخنة والبسكويت!",
+    "uk": "Правильно! Бабуся зігріває дощовий вечір гарячим шоколадом і печивом!",
+    "zh": "正确！奶奶用热巧克力和饼干温暖了这个雨天的下午！"
+  },
+  "Al contrario, le gocce battono forte sui vetri!": {
+    "en": "On the contrary, big drops beat loudly against the windowpanes!",
+    "fr": "Au contraire, les gouttes frappent fort sur les vitres !",
+    "es": "¡Al contrario, las gotas golpean fuerte en los cristales!",
+    "ar": "على العكس، القطرات تضرب بقوة على زجاج النافذة!",
+    "uk": "Навпаки, краплі сильно стукають у шибки!",
+    "zh": "恰恰相反，雨滴正猛烈地敲打着窗户玻璃！"
+  },
+  "Perfetto! \"A dirotto\" descrive una pioggia intensa e fitta!": {
+    "en": "Perfect! \"A dirotto\" (pouring) describes heavy, continuous rain!",
+    "fr": "Parfait ! « A dirotto » (à verse) décrit une pluie intense et continue !",
+    "es": "¡Perfecto! \"A dirotto\" (a cántaros) describe una lluvia intensa y continua!",
+    "ar": "ممتاز! «بغزارة» يصف مطراً شديداً ومتواصلاً!",
+    "uk": "Чудово! «Як із відра» описує сильний безперервний дощ!",
+    "zh": "完美！“倾盆而下”形容猛烈而持续的大雨！"
+  },
+  "Il fratellino più piccolo": {
+    "en": "The youngest little brother",
+    "fr": "Le plus jeune petit frère",
+    "es": "El hermanito más pequeño",
+    "ar": "الأخ الأصغر",
+    "uk": "Наймолодший братик",
+    "zh": "最小的弟弟"
+  },
+  "Piove in modo molto forte e continuo": {
+    "en": "It rains very hard and continuously",
+    "fr": "Il pleut très fort et sans arrêt",
+    "es": "Llueve muy fuerte y de forma continua",
+    "ar": "تمطر بقوة كبيرة وبشكل متواصل",
+    "uk": "Іде дуже сильний і безперервний дощ",
+    "zh": "下着非常大而且持续不断的雨"
+  },
+  "2. Chi prepara la cioccolata calda profumata con i biscotti alla cannella?": {
+    "en": "2. Who prepares the fragrant hot chocolate with cinnamon cookies?",
+    "fr": "2. Qui prépare le chocolat chaud parfumé avec les biscuits à la cannelle ?",
+    "es": "2. ¿Quién prepara el chocolate caliente aromático con galletas de canela?",
+    "ar": "2. من يُعدّ الشوكولاتة الساخنة العطرة مع بسكويت القرفة؟",
+    "uk": "2. Хто готує ароматний гарячий шоколад із коричним печивом?",
+    "zh": "2. 是谁准备了香喷喷的热巧克力和肉桂饼干？"
+  },
+  "La nonna": {
+    "en": "Grandma",
+    "fr": "La grand-mère",
+    "es": "La abuela",
+    "ar": "الجدة",
+    "uk": "Бабуся",
+    "zh": "奶奶"
+  },
+  "3. Che cosa significa l'espressione \"PIOVE A DIROTTO\" usata nel diario?": {
+    "en": "3. What does the expression \"PIOVE A DIROTTO\" used in the diary mean?",
+    "fr": "3. Que signifie l'expression « PIOVE A DIROTTO » utilisée dans le journal ?",
+    "es": "3. ¿Qué significa la expresión \"PIOVE A DIROTTO\" usada en el diario?",
+    "ar": "3. ما معنى العبارة «PIOVE A DIROTTO» المستخدمة في المذكرات؟",
+    "uk": "3. Що означає вираз «PIOVE A DIROTTO», вжитий у щоденнику?",
+    "zh": "3. 日记中用的“PIOVE A DIROTTO”是什么意思？"
+  },
+  "Cade appena una goccia di pioggia": {
+    "en": "Barely a single drop of rain falls",
+    "fr": "Il tombe à peine une goutte de pluie",
+    "es": "Apenas cae una gota de lluvia",
+    "ar": "لا تسقط سوى قطرة مطر واحدة بالكاد",
+    "uk": "Падає ледь одна крапля дощу",
+    "zh": "几乎只落下一滴雨"
+  },
+  "Esatto! Il silenzio permette di osservare gli animali del bosco con rispetto!": {
+    "en": "Correct! Silence lets you observe woodland animals respectfully!",
+    "fr": "Exact ! Le silence permet d'observer les animaux de la forêt avec respect !",
+    "es": "¡Exacto! ¡El silencio permite observar a los animales del bosque con respeto!",
+    "ar": "صحيح! الصمت يتيح مراقبة حيوانات الغابة باحترام!",
+    "uk": "Правильно! Тиша дозволяє з повагою спостерігати за лісовими тваринами!",
+    "zh": "正确！安静能让人带着尊重观察森林里的动物！"
+  },
+  "Rileggi il terzo paragrafo: erano su un sentiero nel bosco!": {
+    "en": "Reread the third paragraph: they were on a forest trail!",
+    "fr": "Relis le troisième paragraphe : ils étaient sur un sentier en forêt !",
+    "es": "¡Vuelve a leer el tercer párrafo: estaban en un sendero del bosque!",
+    "ar": "أعد قراءة الفقرة الثالثة: كانوا على ممر في الغابة!",
+    "uk": "Перечитай третій абзац: вони йшли лісовою стежкою!",
+    "zh": "重读第三段：他们走在森林的小路上！"
+  },
+  "Rileggi l'ultima frase: è il seme della quercia!": {
+    "en": "Reread the last sentence: it is the seed of the oak tree!",
+    "fr": "Relis la dernière phrase : c'est la graine du chêne !",
+    "es": "¡Vuelve a leer la última frase: es la semilla del roble!",
+    "ar": "أعد قراءة الجملة الأخيرة: إنها ثمرة شجرة البلوط!",
+    "uk": "Перечитай останнє речення: це плід дуба!",
+    "zh": "重读最后一句话：那是橡树的种子！"
+  },
+  "Bravissimo! Lo scoiattolo sgranocchiava una ghianda guardandoli curioso!": {
+    "en": "Well done! The squirrel was nibbling an acorn while watching them curiously!",
+    "fr": "Bravo ! L'écureuil grignotait un gland en les regardant avec curiosité !",
+    "es": "¡Muy bien! ¡La ardilla mordisqueaba una bellota mirándolos con curiosidad!",
+    "ar": "أحسنت! كان السنجاب يقضم ثمرة بلوط وينظر إليهم بفضول!",
+    "uk": "Молодець! Білочка гризла жолудь, із цікавістю дивлячись на них!",
+    "zh": "太棒了！松鼠正一边啃橡子，一边好奇地看着他们！"
+  },
+  "Perché stavano entrando in biblioteca": {
+    "en": "Because they were entering the library",
+    "fr": "Parce qu'ils entraient dans la bibliothèque",
+    "es": "Porque estaban entrando en la biblioteca",
+    "ar": "لأنهم كانوا يدخلون المكتبة",
+    "uk": "Тому що вони заходили до бібліотеки",
+    "zh": "因为他们正要走进图书馆"
+  },
+  "Una ghianda": {
+    "en": "An acorn",
+    "fr": "Un gland",
+    "es": "Una bellota",
+    "ar": "ثمرة بلوط",
+    "uk": "Жолудь",
+    "zh": "一颗橡子"
+  },
+  "2. Perché il protagonista mette un dito sulle labbra dicendo \"piano!\" a Toby?": {
+    "en": "2. Why does the narrator put a finger to his lips saying \"quiet!\" to Toby?",
+    "fr": "2. Pourquoi le héros met-il un doigt sur ses lèvres en disant « doucement ! » à Toby ?",
+    "es": "2. ¿Por qué el protagonista se pone un dedo en los labios diciendo \"¡despacio!\" a Toby?",
+    "ar": "2. لماذا يضع البطل إصبعه على شفتيه قائلاً لتوبي «بهدوء!»؟",
+    "uk": "2. Чому герой прикладає палець до губ, кажучи Тобі «тихо!»?",
+    "zh": "2. 为什么主人公把手指放在嘴唇上对托比说“小声点！”？"
+  },
+  "Perché Toby voleva abbaiare e avrebbe spaventato lo scoiattolo": {
+    "en": "Because Toby wanted to bark and would have scared the squirrel",
+    "fr": "Parce que Toby voulait aboyer et aurait effrayé l'écureuil",
+    "es": "Porque Toby quería ladrar y habría asustado a la ardilla",
+    "ar": "لأن توبي أراد أن ينبح وكان سيُخيف السنجاب",
+    "uk": "Тому що Тобі хотів загавкати й налякав би білочку",
+    "zh": "因为托比想汪汪叫，会把松鼠吓跑"
+  },
+  "3. Che cosa stava mangiando lo scoiattolo sopra il ramo?": {
+    "en": "3. What was the squirrel eating up on the branch?",
+    "fr": "3. Que mangeait l'écureuil sur la branche ?",
+    "es": "3. ¿Qué estaba comiendo la ardilla sobre la rama?",
+    "ar": "3. ماذا كان يأكل السنجاب فوق الغصن؟",
+    "uk": "3. Що їла білочка на гілці?",
+    "zh": "3. 松鼠在树枝上正吃着什么？"
+  },
+  "Una mela rossa": {
+    "en": "A red apple",
+    "fr": "Une pomme rouge",
+    "es": "Una manzana roja",
+    "ar": "تفاحة حمراء",
+    "uk": "Червоне яблуко",
+    "zh": "一个红苹果"
+  },
+  "Esatto! Con la scritta \"Grazie di essere mio amico!\"": {
+    "en": "Correct! With the note \"Thank you for being my friend!\"",
+    "fr": "Exact ! Avec la phrase « Merci d'être mon ami ! »",
+    "es": "¡Exacto! ¡Con la frase \"¡Gracias por ser mi amigo!\"!",
+    "ar": "صحيح! مع عبارة «شكراً لكونك صديقي!»",
+    "uk": "Правильно! З написом «Дякую, що ти мій друг!»",
+    "zh": "正确！上面写着“谢谢你做我的朋友！”"
+  },
+  "Rileggi il secondo paragrafo della pagina di diario!": {
+    "en": "Reread the second paragraph of the diary entry!",
+    "fr": "Relis le deuxième paragraphe de la page du journal !",
+    "es": "¡Vuelve a leer el segundo párrafo de la página del diario!",
+    "ar": "أعد قراءة الفقرة الثانية من صفحة المذكرات!",
+    "uk": "Перечитай другий абзац сторінки щоденника!",
+    "zh": "重读日记的第二段！"
+  },
+  "Vuole tenerlo sempre con sé tra i ricordi più cari!": {
+    "en": "He wants to keep it with him always among his dearest memories!",
+    "fr": "Il veut le garder toujours avec lui parmi ses souvenirs les plus chers !",
+    "es": "¡Quiere tenerlo siempre consigo entre sus recuerdos más queridos!",
+    "ar": "يريد أن يحتفظ به معه دائماً بين أعزّ ذكرياته!",
+    "uk": "Він хоче завжди тримати його поруч серед найдорожчих спогадів!",
+    "zh": "他想把它永远留在身边，作为最珍贵的回忆！"
+  },
+  "Perfetto! Così il ricordo di quell'amicizia resterà per sempre nel diario!": {
+    "en": "Perfect! That way the memory of that friendship will stay in the diary forever!",
+    "fr": "Parfait ! Ainsi le souvenir de cette amitié restera toujours dans le journal !",
+    "es": "¡Perfecto! ¡Así el recuerdo de esa amistad quedará para siempre en el diario!",
+    "ar": "ممتاز! هكذا ستبقى ذكرى تلك الصداقة إلى الأبد في المذكرات!",
+    "uk": "Чудово! Так спогад про цю дружбу назавжди залишиться в щоденнику!",
+    "zh": "完美！这样这份友谊的回忆就会永远留在日记里！"
+  },
+  "Un castello nel bosco con uno scoiattolo": {
+    "en": "A castle in the woods with a squirrel",
+    "fr": "Un château dans la forêt avec un écureuil",
+    "es": "Un castillo en el bosque con una ardilla",
+    "ar": "قلعة في الغابة مع سنجاب",
+    "uk": "Замок у лісі з білочкою",
+    "zh": "森林里有一只松鼠的城堡"
+  },
+  "Lo incolla direttamente sul suo diario": {
+    "en": "He glues it directly into his diary",
+    "fr": "Il le colle directement dans son journal",
+    "es": "Lo pega directamente en su diario",
+    "ar": "يلصقه مباشرة في مذكراته",
+    "uk": "Вклеює його просто у свій щоденник",
+    "zh": "他把它直接贴在了日记本里"
+  },
+  "2. Che cosa ha disegnato Leo nel regalo portato all'uscita da scuola?": {
+    "en": "2. What did Leo draw in the gift he brought after school?",
+    "fr": "2. Qu'a dessiné Leo dans le cadeau apporté à la sortie de l'école ?",
+    "es": "2. ¿Qué dibujó Leo en el regalo que trajo a la salida de la escuela?",
+    "ar": "2. ماذا رسم ليو في الهدية التي أحضرها عند الخروج من المدرسة؟",
+    "uk": "2. Що намалював Лео на подарунку, який приніс після школи?",
+    "zh": "2. 莱奥放学时带来的礼物上画了什么？"
+  },
+  "Loro due per mano sotto un arcobaleno con una dedica": {
+    "en": "The two of them holding hands under a rainbow with a dedication",
+    "fr": "Eux deux main dans la main sous un arc-en-ciel avec une dédicace",
+    "es": "Ellos dos de la mano bajo un arcoíris con una dedicatoria",
+    "ar": "هما الاثنان ممسكان بأيدي بعضهما تحت قوس قزح مع إهداء",
+    "uk": "Їх двох за руки під веселкою з присвятою",
+    "zh": "他们俩在彩虹下手拉手，还写着一段题词"
+  },
+  "3. Dove decide di conservare quel disegno prezioso il protagonista?": {
+    "en": "3. Where does the narrator decide to keep that precious drawing?",
+    "fr": "3. Où le héros décide-t-il de conserver ce précieux dessin ?",
+    "es": "3. ¿Dónde decide guardar ese valioso dibujo el protagonista?",
+    "ar": "3. أين يقرر البطل الاحتفاظ بذلك الرسم الثمين؟",
+    "uk": "3. Де головний герой вирішує зберігати цей цінний малюнок?",
+    "zh": "3. 主人公决定把这幅珍贵的画保存在哪里？"
+  },
+  "Lo lascia sul banco di scuola": {
+    "en": "He leaves it on the school desk",
+    "fr": "Il le laisse sur le bureau d'école",
+    "es": "Lo deja en el pupitre de la escuela",
+    "ar": "يتركه على مقعد المدرسة",
+    "uk": "Залишає його на шкільній парті",
+    "zh": "他把它留在课桌上"
+  },
+  "Esatto! Il quadro per il concorso scolastico era appeso nell'aula di arte!": {
+    "en": "Correct! The painting for the school contest was hanging in the art room!",
+    "fr": "Exact ! Le tableau pour le concours scolaire était accroché dans la salle d'art !",
+    "es": "¡Exacto! ¡El cuadro para el concurso escolar estaba colgado en el aula de arte!",
+    "ar": "صحيح! كانت اللوحة المخصصة لمسابقة المدرسة معلّقة في قاعة الفن!",
+    "uk": "Правильно! Картина для шкільного конкурсу висіла в кабінеті мистецтва!",
+    "zh": "正确！参加学校比赛的那幅画原本挂在美术教室里！"
+  },
+  "Rileggi la prima frase dell'episodio!": {
+    "en": "Reread the first sentence of the episode!",
+    "fr": "Relis la première phrase de l'épisode !",
+    "es": "¡Vuelve a leer la primera frase del episodio!",
+    "ar": "أعد قراءة الجملة الأولى من الحلقة!",
+    "uk": "Перечитай перше речення епізоду!",
+    "zh": "重读这一集的第一句话！"
+  },
+  "Rileggi l'ultima battuta di Luigi!": {
+    "en": "Reread Luigi's last remark!",
+    "fr": "Relis la dernière réplique de Luigi !",
+    "es": "¡Vuelve a leer la última frase de Luigi!",
+    "ar": "أعد قراءة كلام لويجي الأخير!",
+    "uk": "Перечитай останню репліку Луїджі!",
+    "zh": "重读路易吉最后说的话！"
+  },
+  "Bravissimo! È proprio quel dettaglio ad aprire l'indagine!": {
+    "en": "Well done! That very detail kicks off the investigation!",
+    "fr": "Bravo ! C'est précisément ce détail qui lance l'enquête !",
+    "es": "¡Muy bien! ¡Es precisamente ese detalle el que abre la investigación!",
+    "ar": "أحسنت! هذا التفصيل بالتحديد هو ما يفتح التحقيق!",
+    "uk": "Молодець! Саме ця деталь і запускає розслідування!",
+    "zh": "太棒了！正是这个细节拉开了调查的序幕！"
+  },
+  "Perché è uscito in fretta dall'aula con una grande cartella blu sotto il braccio": {
+    "en": "Because he hurried out of the room with a big blue folder under his arm",
+    "fr": "Parce qu'il est sorti en vitesse de la salle avec un grand carton bleu sous le bras",
+    "es": "Porque salió deprisa del aula con una gran carpeta azul bajo el brazo",
+    "ar": "لأنه خرج مسرعاً من القاعة ومعه ملف أزرق كبير تحت ذراعه",
+    "uk": "Тому що він поспіхом вийшов із класу з великою синьою текою під пахвою",
+    "zh": "因为他腋下夹着一个蓝色大文件夹匆匆走出了教室"
+  },
+  "2. In quale aula entrano Marco e Chiara quando si accorgono che il quadro è sparito?": {
+    "en": "2. Which classroom do Marco and Chiara enter when they notice the painting is gone?",
+    "fr": "2. Dans quelle salle Marco et Chiara entrent-ils lorsqu'ils remarquent la disparition du tableau ?",
+    "es": "2. ¿En qué aula entran Marco y Chiara cuando se dan cuenta de que falta el cuadro?",
+    "ar": "2. أي قاعة يدخلها ماركو وكيارا عندما يلاحظان اختفاء اللوحة؟",
+    "uk": "2. До якого кабінету заходять Марко і К'яра, коли помічають зникнення картини?",
+    "zh": "2. 马可和基娅拉发现画不见了时走进了哪间教室？"
+  },
+  "Nell'aula di arte": {
+    "en": "In the art room",
+    "fr": "Dans la salle d'art",
+    "es": "En el aula de arte",
+    "ar": "في قاعة الفن",
+    "uk": "У кабінет мистецтва",
+    "zh": "在美术教室里"
+  },
+  "3. Perché il comportamento del professor Rossi sembra misterioso al bidello Luigi?": {
+    "en": "3. Why does Professor Rossi's behavior seem mysterious to janitor Luigi?",
+    "fr": "3. Pourquoi le comportement du professeur Rossi semble-t-il mystérieux au concierge Luigi ?",
+    "es": "3. ¿Por qué le parece misterioso el comportamiento del profesor Rossi al conserje Luigi?",
+    "ar": "3. لماذا يبدو تصرف الأستاذ روسي غامضاً للحارس لويجي؟",
+    "uk": "3. Чому поведінка професора Россі здається загадковою сторожеві Луїджі?",
+    "zh": "3. 为什么罗西教授的举动在门卫路易吉看来很神秘？"
+  },
+  "Perché camminava molto lentamente cantando": {
+    "en": "Because he was walking very slowly while singing",
+    "fr": "Parce qu'il marchait très lentement en chantant",
+    "es": "Porque caminaba muy despacio cantando",
+    "ar": "لأنه كان يمشي ببطء شديد وهو يغني",
+    "uk": "Тому що він йшов дуже повільно й співав",
+    "zh": "因为他一边唱歌一边走得很慢"
+  },
+  "Esatto! I vecchi laboratori si trovano al piano seminterrato!": {
+    "en": "Correct! The old workshops are in the basement!",
+    "fr": "Exact ! Les anciens ateliers se trouvent au sous-sol !",
+    "es": "¡Exacto! ¡Los antiguos talleres están en el sótano!",
+    "ar": "صحيح! تقع الورش القديمة في الطابق السفلي!",
+    "uk": "Правильно! Старі майстерні розташовані в підвальному поверсі!",
+    "zh": "正确！旧实验室在地下室！"
+  },
+  "Rileggi il primo paragrafo!": {
+    "en": "Reread the first paragraph!",
+    "fr": "Relis le premier paragraphe !",
+    "es": "¡Vuelve a leer el primer párrafo!",
+    "ar": "أعد قراءة الفقرة الأولى!",
+    "uk": "Перечитай перший абзац!",
+    "zh": "重读第一段！"
+  },
+  "Rileggi il secondo paragrafo: vede qualcosa che brilla!": {
+    "en": "Reread the second paragraph: she sees something shining!",
+    "fr": "Relis le deuxième paragraphe : elle voit quelque chose qui brille !",
+    "es": "¡Vuelve a leer el segundo párrafo: ve algo que brilla!",
+    "ar": "أعد قراءة الفقرة الثانية: ترى شيئاً يلمع!",
+    "uk": "Перечитай другий абзац: вона бачить щось блискуче!",
+    "zh": "重读第二段：她看到有个闪闪发亮的东西！"
+  },
+  "Perfetto! Quel riflesso dorato era proprio la chiave d'ottone!": {
+    "en": "Perfect! That golden glint was the brass key itself!",
+    "fr": "Parfait ! Ce reflet doré était justement la clé en laiton !",
+    "es": "¡Perfecto! ¡Ese reflejo dorado era justamente la llave de latón!",
+    "ar": "ممتاز! ذلك البريق الذهبي كان المفتاح النحاسي بالضبط!",
+    "uk": "Чудово! Той золотистий відблиск і був латунним ключем!",
+    "zh": "完美！那道金色反光正是那把黄铜钥匙！"
+  },
+  "Sulla terrazza all'ultimo piano": {
+    "en": "On the top-floor terrace",
+    "fr": "Sur la terrasse au dernier étage",
+    "es": "En la terraza del último piso",
+    "ar": "على الشرفة في الطابق الأخير",
+    "uk": "На терасі на останньому поверсі",
+    "zh": "在顶楼的露台上"
+  },
+  "Un riflesso dorato e luccicante": {
+    "en": "A golden, sparkling reflection",
+    "fr": "Un reflet doré et scintillant",
+    "es": "Un reflejo dorado y brillante",
+    "ar": "بريق ذهبي لامع",
+    "uk": "Золотистий блискучий відблиск",
+    "zh": "一道闪闪发亮的金色反光"
+  },
+  "2. Dove si trova il vecchio laboratorio di falegnameria in cui arrivano i due amici?": {
+    "en": "2. Where is the old carpentry workshop that the two friends reach?",
+    "fr": "2. Où se trouve l'ancien atelier de menuiserie où arrivent les deux amis ?",
+    "es": "2. ¿Dónde se encuentra el antiguo taller de carpintería al que llegan los dos amigos?",
+    "ar": "2. أين تقع ورشة النجارة القديمة التي يصل إليها الصديقان؟",
+    "uk": "2. Де знаходиться стара столярна майстерня, до якої приходять друзі?",
+    "zh": "2. 两个朋友来到的旧木工坊在哪里？"
+  },
+  "Nel seminterrato della scuola": {
+    "en": "In the school basement",
+    "fr": "Au sous-sol de l'école",
+    "es": "En el sótano de la escuela",
+    "ar": "في الطابق السفلي للمدرسة",
+    "uk": "У підвалі школи",
+    "zh": "在学校的地下室里"
+  },
+  "3. Che cosa attira l'attenzione di Chiara sul pavimento di piastrelle grigie?": {
+    "en": "3. What catches Chiara's eye on the gray tiled floor?",
+    "fr": "3. Qu'est-ce qui attire l'attention de Chiara sur le sol en carreaux gris ?",
+    "es": "3. ¿Qué llama la atención de Chiara en el suelo de baldosas grises?",
+    "ar": "3. ما الذي يجذب انتباه كيارا على أرضية البلاط الرمادي؟",
+    "uk": "3. Що привертає увагу К'яри на підлозі із сірої плитки?",
+    "zh": "3. 灰色瓷砖地板上什么东西吸引了基娅拉的注意？"
+  },
+  "Una macchia di vernice blu": {
+    "en": "A stain of blue paint",
+    "fr": "Une tache de peinture bleue",
+    "es": "Una mancha de pintura azul",
+    "ar": "بقعة طلاء أزرق",
+    "uk": "Пляма синьої фарби",
+    "zh": "一块蓝色油漆污渍"
+  },
+  "Esatto! Stava lavorando al legno nel laboratorio di falegnameria!": {
+    "en": "Correct! He was working with wood in the carpentry workshop!",
+    "fr": "Exact ! Il travaillait le bois dans l'atelier de menuiserie !",
+    "es": "¡Exacto! ¡Estaba trabajando la madera en el taller de carpintería!",
+    "ar": "صحيح! كان يعمل على الخشب في ورشة النجارة!",
+    "uk": "Правильно! Він працював із деревом у столярній майстерні!",
+    "zh": "正确！他正在木工坊里做木工！"
+  },
+  "Il professore voleva fare una bella sorpresa agli studenti!": {
+    "en": "The teacher wanted to give the students a nice surprise!",
+    "fr": "Le professeur voulait faire une belle surprise aux élèves !",
+    "es": "¡El profesor quería darles una bonita sorpresa a los alumnos!",
+    "ar": "أراد الأستاذ أن يقدم مفاجأة جميلة للطلاب!",
+    "uk": "Учитель хотів зробити учням приємний сюрприз!",
+    "zh": "老师想给学生们一个美好的惊喜！"
+  },
+  "Bravissimo! La cornice d'oro serviva proprio a valorizzare il quadro!": {
+    "en": "Well done! The golden frame was meant to showcase the painting!",
+    "fr": "Bravo ! Le cadre doré servait justement à mettre le tableau en valeur !",
+    "es": "¡Muy bien! ¡El marco dorado servía justamente para realzar el cuadro!",
+    "ar": "أحسنت! كان الإطار الذهبي مخصصاً لإبراز جمال اللوحة!",
+    "uk": "Молодець! Золота рама мала підкреслити красу картини!",
+    "zh": "太棒了！金色画框正是用来衬托这幅画的！"
+  },
+  "Un cappotto invernale con la sciarpa": {
+    "en": "A winter coat with a scarf",
+    "fr": "Un manteau d'hiver avec une écharpe",
+    "es": "Un abrigo de invierno con bufanda",
+    "ar": "معطف شتوي مع وشاح",
+    "uk": "Зимове пальто із шарфом",
+    "zh": "一件冬季外套和一条围巾"
+  },
+  "Rendere qualcosa più bello, curato e importante": {
+    "en": "To make something nicer, more polished, and more valued",
+    "fr": "Rendre quelque chose plus beau, soigné et important",
+    "es": "Hacer algo más bonito, cuidado e importante",
+    "ar": "جعل شيء ما أجمل وأكثر عناية وأهمية",
+    "uk": "Зробити щось красивішим, охайнішим і значущішим",
+    "zh": "让某物显得更美观、精致且有价值"
+  },
+  "2. Che cosa indossa il professor Rossi quando Marco e Chiara aprono la porta?": {
+    "en": "2. What is Professor Rossi wearing when Marco and Chiara open the door?",
+    "fr": "2. Que porte le professeur Rossi quand Marco et Chiara ouvrent la porte ?",
+    "es": "2. ¿Qué lleva puesto el profesor Rossi cuando Marco y Chiara abren la puerta?",
+    "ar": "2. ماذا يرتدي الأستاذ روسي عندما يفتح ماركو وكيارا الباب؟",
+    "uk": "2. У що одягнений професор Россі, коли Марко і К'яра відчиняють двері?",
+    "zh": "2. 马可和基娅拉推开门时，罗西教授穿着什么？"
+  },
+  "Un grembiule da lavoro sotto una grande lampada": {
+    "en": "A work apron under a big lamp",
+    "fr": "Un tablier de travail sous une grande lampe",
+    "es": "Un delantal de trabajo bajo una gran lámpara",
+    "ar": "مريول عمل تحت مصباح كبير",
+    "uk": "Робочий фартух під великою лампою",
+    "zh": "在大灯下穿着一件工作围裙"
+  },
+  "3. Nel testo, che cosa significa il verbo \"VALORIZZARE\"?": {
+    "en": "3. In the text, what does the verb \"VALORIZZARE\" mean?",
+    "fr": "3. Dans le texte, que signifie le verbe « VALORIZZARE » ?",
+    "es": "3. En el texto, ¿qué significa el verbo \"VALORIZZARE\"?",
+    "ar": "3. في النص، ما معنى الفعل «VALORIZZARE»؟",
+    "uk": "3. Що означає дієслово «VALORIZZARE» у тексті?",
+    "zh": "3. 在文中，动词“VALORIZZARE”是什么意思？"
+  },
+  "Nascondere un oggetto per sempre": {
+    "en": "To hide an object forever",
+    "fr": "Cacher un objet pour toujours",
+    "es": "Esconder un objeto para siempre",
+    "ar": "إخفاء شيء إلى الأبد",
+    "uk": "Сховати предмет назавжди",
+    "zh": "把一件东西永远藏起来"
+  },
+  "Esatto! Il quadro con la cornice d'oro splende sulla parete d'onore dell'aula magna!": {
+    "en": "Correct! The gold-framed painting shines on the honor wall of the main hall!",
+    "fr": "Exact ! Le tableau au cadre doré brille sur le mur d'honneur du grand amphithéâtre !",
+    "es": "¡Exacto! ¡El cuadro con marco de oro brilla en la pared de honor del salón de actos!",
+    "ar": "صحيح! تتألق اللوحة بإطارها الذهبي على جدار الشرف في القاعة الكبرى!",
+    "uk": "Правильно! Картина в золотій рамі сяє на почесній стіні актової зали!",
+    "zh": "正确！镶着金框的画在礼堂的荣誉墙上熠熠生辉！"
+  },
+  "Rileggi le parole della preside sul palco!": {
+    "en": "Reread the principal's words on stage!",
+    "fr": "Relis les paroles de la directrice sur scène !",
+    "es": "¡Vuelve a leer las palabras de la directora en el escenario!",
+    "ar": "أعد قراءة كلمات المديرة على المنصة!",
+    "uk": "Перечитай слова директорки зі сцени!",
+    "zh": "重读校长在舞台上说的话！"
+  },
+  "Perfetto! Ecco perché ricevono medaglia e titolo di Detective!": {
+    "en": "Perfect! That's why they receive a medal and the title of Detectives!",
+    "fr": "Parfait ! C'est pourquoi ils reçoivent une médaille et le titre de Détectives !",
+    "es": "¡Perfecto! ¡Por eso reciben una medalla y el título de Detectives!",
+    "ar": "ممتاز! ولهذا يحصلان على الميدالية ولقب المحققين!",
+    "uk": "Чудово! Ось чому вони отримують медаль і звання Детективів!",
+    "zh": "完美！这就是他们获得勋章和侦探称号的原因！"
+  },
+  "Nel seminterrato": {
+    "en": "In the basement",
+    "fr": "Au sous-sol",
+    "es": "En el sótano",
+    "ar": "في الطابق السفلي",
+    "uk": "У підвалі",
+    "zh": "在地下室里"
+  },
+  "Spirito di osservazione, intelligenza e grande lealtà": {
+    "en": "Keen observation, intelligence, and great loyalty",
+    "fr": "Esprit d'observation, intelligence et grande loyauté",
+    "es": "Espíritu de observación, inteligencia y gran lealtad",
+    "ar": "قوة الملاحظة والذكاء والوفاء الكبير",
+    "uk": "Спостережливість, кмітливість і велику відданість",
+    "zh": "敏锐的观察力、智慧和极大的忠诚"
+  },
+  "2. In quale ambiente della scuola si svolge la grande mostra con studenti, genitori e insegnanti?": {
+    "en": "2. In which room of the school does the big exhibition with students, parents, and teachers take place?",
+    "fr": "2. Dans quelle salle de l'école a lieu la grande exposition avec élèves, parents et enseignants ?",
+    "es": "2. ¿En qué espacio de la escuela se celebra la gran exposición con alumnos, padres y profesores?",
+    "ar": "2. في أي قاعة بالمدرسة يقام المعرض الكبير بحضور الطلاب والأهل والمعلمين؟",
+    "uk": "2. У якому приміщенні школи проходить велика виставка з учнями, батьками й учителями?",
+    "zh": "2. 有学生、家长和老师参加的大型展览在学校的哪个地方举行？"
+  },
+  "Nell'aula magna": {
+    "en": "In the main hall / auditorium",
+    "fr": "Dans le grand auditorium / salle polyvalente",
+    "es": "En el salón de actos",
+    "ar": "في القاعة الكبرى",
+    "uk": "В актовій залі",
+    "zh": "在学校大礼堂里"
+  },
+  "3. Quali qualità di Marco e Chiara elogia la preside davanti a tutta la scuola?": {
+    "en": "3. Which qualities of Marco and Chiara does the principal praise in front of the whole school?",
+    "fr": "3. Quelles qualités de Marco et Chiara la directrice loue-t-elle devant toute l'école ?",
+    "es": "3. ¿Qué cualidades de Marco y Chiara elogia la directora delante de toda la escuela?",
+    "ar": "3. ما الصفات التي تمدحها المديرة في ماركو وكيارا أمام المدرسة كلها؟",
+    "uk": "3. Які якості Марко й К'яри хвалить директорка перед усією школою?",
+    "zh": "3. 校长在全校师生面前表扬了马可和基娅拉的哪些品质？"
+  },
+  "Solo la velocità nella corsa": {
+    "en": "Only their running speed",
+    "fr": "Uniquement leur vitesse à la course",
+    "es": "Solo su velocidad corriendo",
+    "ar": "سرعتهما في الجري فقط",
+    "uk": "Лише швидкість бігу",
+    "zh": "仅仅是跑步的速度"
+  },
+  "Esatto! Stavano rastrellando foglie secche vicino al vecchio muro di pietra!": {
+    "en": "Correct! They were raking dry leaves near the old stone wall!",
+    "fr": "Exact ! Ils ratissaient les feuilles mortes près du vieux mur en pierre !",
+    "es": "¡Exacto! ¡Estaban rastrillando hojas secas cerca del viejo muro de piedra!",
+    "ar": "صحيح! كانا يجمعان الأوراق الجافة قرب الجدار الحجري القديم!",
+    "uk": "Правильно! Вони згрібали сухе листя біля старої кам'яної стіни!",
+    "zh": "正确！他们正在古老的石墙旁耙干树叶！"
+  },
+  "Rileggi il secondo paragrafo: è un suono preciso!": {
+    "en": "Reread the second paragraph: it's a very specific sound!",
+    "fr": "Relis le deuxième paragraphe : c'est un bruit bien précis !",
+    "es": "¡Vuelve a leer el segundo párrafo: es un sonido muy concreto!",
+    "ar": "أعد قراءة الفقرة الثانية: إنه صوت محدد!",
+    "uk": "Перечитай другий абзац: ідеться про конкретний звук!",
+    "zh": "重读第二段：那是一种很具体的声音！"
+  },
+  "Bravissimo! Quel suono metallico apparteneva alla vecchia botola di ferro!": {
+    "en": "Well done! That metallic clank came from the old iron trapdoor!",
+    "fr": "Bravo ! Ce bruit métallique venait de la vieille trappe en fer !",
+    "es": "¡Muy bien! ¡Ese sonido metálico pertenecía a la vieja trampilla de hierro!",
+    "ar": "أحسنت! ذلك الصوت المعدني كان صادراً من الباب الحديدي القديم!",
+    "uk": "Молодець! Той металевий звук належав старому залізному люку!",
+    "zh": "太棒了！那声金属响声来自那扇旧铁活板门！"
+  },
+  "Durante una partita di calcio in cortile": {
+    "en": "During a soccer game in the courtyard",
+    "fr": "Pendant un match de football dans la cour",
+    "es": "Durante un partido de fútbol en el patio",
+    "ar": "أثناء مباراة كرة قدم في الساحة",
+    "uk": "Під час футбольного матчу на подвір'ї",
+    "zh": "在院子里踢足球的时候"
+  },
+  "Il rastrello sbatte contro un ostacolo duro producendo un suono metallico": {
+    "en": "The rake hits a hard obstacle making a metallic sound",
+    "fr": "Le râteau heurte un obstacle dur en faisant un bruit métallique",
+    "es": "El rastrillo choca contra un obstáculo duro produciendo un sonido metálico",
+    "ar": "تصطدم المجرفة بعائق صلب محدثةً صوتاً معدنياً",
+    "uk": "Граблі вдаряються об тверду перешкоду, видаючи металевий звук",
+    "zh": "耙子撞到硬物发出金属响声"
+  },
+  "2. Durante quale attività pomeridiana Marco e Chiara fanno la loro scoperta?": {
+    "en": "2. During which afternoon activity do Marco and Chiara make their discovery?",
+    "fr": "2. Pendant quelle activité de l'après-midi Marco et Chiara font-ils leur découverte ?",
+    "es": "2. ¿Durante qué actividad de la tarde hacen su descubrimiento Marco y Chiara?",
+    "ar": "2. خلال أي نشاط مسائي يقوم ماركو وكيارا باكتشافهما؟",
+    "uk": "2. Під час якого післяобіднього заняття Марко і К'яра роблять своє відкриття?",
+    "zh": "2. 马可和基娅拉是在哪项下午活动中有了这个发现？"
+  },
+  "Durante il laboratorio di botanica nell'orto della scuola": {
+    "en": "During the botany workshop in the school garden",
+    "fr": "Pendant l'atelier de botanique dans le potager de l'école",
+    "es": "Durante el taller de botánica en el huerto escolar",
+    "ar": "خلال ورشة علم النبات في حديقة المدرسة",
+    "uk": "Під час гуртка ботаніки на шкільному городі",
+    "zh": "在学校菜园的植物学实践课上"
+  },
+  "3. Come si accorge Marco che c'è qualcosa di insolito sotto le foglie e l'edera?": {
+    "en": "3. How does Marco notice something unusual under the leaves and ivy?",
+    "fr": "3. Comment Marco remarque-t-il quelque chose d'inhabituel sous les feuilles et le lierre ?",
+    "es": "3. ¿Cómo se da cuenta Marco de que hay algo inusual bajo las hojas y la hiedra?",
+    "ar": "3. كيف يلاحظ ماركو وجود شيء غير عادي تحت الأوراق واللبلاب؟",
+    "uk": "3. Як Марко помічає щось незвичне під листям і плющем?",
+    "zh": "3. 马可是怎么察觉到树叶和常春藤下面有不寻常的东西的？"
+  },
+  "Vede una luce rossa lampeggiare": {
+    "en": "He sees a red light flashing",
+    "fr": "Il voit une lumière rouge clignoter",
+    "es": "Ve una luz roja parpadeando",
+    "ar": "يرى ضوءاً أحمر يومض",
+    "uk": "Бачить миготливе червоне світло",
+    "zh": "他看到一盏红灯在闪烁"
+  },
+  "Esatto! Accendono la torcia dello smartphone per scendere con prudenza!": {
+    "en": "Correct! They turn on the smartphone flashlight to go down carefully!",
+    "fr": "Exact ! Ils allument la lampe torche du smartphone pour descendre prudemment !",
+    "es": "¡Exacto! ¡Encienden la linterna del móvil para bajar con prudencia!",
+    "ar": "صحيح! يشعلان مصباح الهاتف الذكي للنزول بحذر!",
+    "uk": "Правильно! Вони вмикають ліхтарик смартфона, щоб обережно спуститися!",
+    "zh": "正确！他们打开智能手机手电筒小心翼翼地走下去！"
+  },
+  "Rileggi il secondo paragrafo: è un luogo sotterraneo antico!": {
+    "en": "Reread the second paragraph: it is an ancient underground place!",
+    "fr": "Relis le deuxième paragraphe : c'est un lieu souterrain ancien !",
+    "es": "¡Vuelve a leer el segundo párrafo: es un lugar subterráneo antiguo!",
+    "ar": "أعد قراءة الفقرة الثانية: إنه مكان قديم تحت الأرض!",
+    "uk": "Перечитай другий абзац: це давнє підземне місце!",
+    "zh": "重读第二段：那是一个古老的地下空间！"
+  },
+  "Perfetto! Un dettaglio descrittivo che rende viva l'avventura!": {
+    "en": "Perfect! A descriptive detail that brings the adventure to life!",
+    "fr": "Parfait ! Un détail descriptif qui rend l'aventure vivante !",
+    "es": "¡Perfecto! ¡Un detalle descriptivo que da vida a la aventura!",
+    "ar": "ممتاز! تفصيل وصفي يجعل المغامرة نابضة بالحياة!",
+    "uk": "Чудово! Описова деталь, яка оживляє пригоду!",
+    "zh": "完美！一个让冒险栩栩如生的细节描写！"
+  },
+  "Una candela trovata nell'orto": {
+    "en": "A candle found in the garden",
+    "fr": "Une bougie trouvée dans le potager",
+    "es": "Una vela encontrada en el huerto",
+    "ar": "شمعة وجداها في الحديقة",
+    "uk": "Свічку, знайдену на городі",
+    "zh": "在菜园里找到的一支蜡烛"
+  },
+  "L'aria è fresca e profuma di muschio antico": {
+    "en": "The air is cool and smells of ancient moss",
+    "fr": "L'air est frais et sent la mousse ancienne",
+    "es": "El aire es fresco y huele a musgo antiguo",
+    "ar": "الهواء منعش ويفوح برائحة الطحلب القديم",
+    "uk": "Повітря прохолодне й пахне давнім мохом",
+    "zh": "空气凉爽，散发着古老青苔的气息"
+  },
+  "2. Che cosa usano Marco e Chiara per illuminare la scala di pietra e il corridoio sotterraneo?": {
+    "en": "2. What do Marco and Chiara use to light up the stone stairs and underground corridor?",
+    "fr": "2. Qu'utilisent Marco et Chiara pour éclairer l'escalier en pierre et le couloir souterrain ?",
+    "es": "2. ¿Qué usan Marco y Chiara para iluminar la escalera de piedra y el pasillo subterráneo?",
+    "ar": "2. ماذا يستخدم ماركو وكيارا لإضاءة الدرج الحجري والممر تحت الأرض؟",
+    "uk": "2. Чим Марко і К'яра освітлюють кам'яні сходи й підземний коридор?",
+    "zh": "2. 马可和基娅拉用什么照亮石梯和地下走廊？"
+  },
+  "La torcia luminosa dello smartphone": {
+    "en": "The bright flashlight of the smartphone",
+    "fr": "La lampe torche lumineuse du smartphone",
+    "es": "La linterna luminosa del smartphone",
+    "ar": "مصباح الهاتف الذكي المضيء",
+    "uk": "Яскравий ліхтарик смартфона",
+    "zh": "智能手机明亮的手电筒"
+  },
+  "3. Com'è l'atmosfera nella galleria sotterranea che attraversa le fondamenta dell'edificio?": {
+    "en": "3. What is the atmosphere like in the underground tunnel crossing the building's foundations?",
+    "fr": "3. Quelle est l'atmosphère dans la galerie souterraine qui traverse les fondations du bâtiment ?",
+    "es": "3. ¿Cómo es el ambiente en la galería subterránea que atraviesa los cimientos del edificio?",
+    "ar": "3. كيف هو الجو في النفق الأرضي الذي يمر عبر أساسات المبنى؟",
+    "uk": "3. Яка атмосфера панує в підземній галереї під фундаментом будівлі?",
+    "zh": "3. 穿过建筑地基的地下隧道里气氛如何？"
+  },
+  "Calda e piena di fumo": {
+    "en": "Hot and full of smoke",
+    "fr": "Chaude et pleine de fumée",
+    "es": "Cálida y llena de humo",
+    "ar": "حار ومليء بالدخان",
+    "uk": "Спекотна й повна диму",
+    "zh": "炎热且烟雾弥漫"
+  },
+  "Esatto! La stanza è rischiarata dall'alto da una grata in ferro!": {
+    "en": "Correct! The room is lit from above by an iron grate!",
+    "fr": "Exact ! La pièce est éclairée d'en haut par une grille en fer !",
+    "es": "¡Exacto! ¡La sala está iluminada desde arriba por una reja de hierro!",
+    "ar": "صحيح! الغرفة مضاءة من الأعلى عبر شبكة حديدية!",
+    "uk": "Правильно! Кімната освітлюється зверху через залізну решітку!",
+    "zh": "正确！房间是由上方的一扇铁格栅照亮的！"
+  },
+  "Rileggi l'ultima frase: è un documento di oltre un secolo fa!": {
+    "en": "Reread the last sentence: it is a document from over a century ago!",
+    "fr": "Relis la dernière phrase : c'est un document vieux de plus d'un siècle !",
+    "es": "¡Vuelve a leer la última frase: es un documento de hace más de un siglo!",
+    "ar": "أعد قراءة الجملة الأخيرة: إنها وثيقة يعود عمرها إلى أكثر من قرن!",
+    "uk": "Перечитай останнє речення: це документ понад столітньої давнини!",
+    "zh": "重读最后一句话：那是一份一个多世纪前的文献！"
+  },
+  "Bravissimo! Il diario storico del maestro Giovanni è del 1920!": {
+    "en": "Well done! Teacher Giovanni's historical diary is from 1920!",
+    "fr": "Bravo ! Le journal historique du maître Giovanni date de 1920 !",
+    "es": "¡Muy bien! ¡El diario histórico del maestro Giovanni es de 1920!",
+    "ar": "أحسنت! مذكرات الأستاذ جيوفاني التاريخية تعود لعام 1920!",
+    "uk": "Молодець! Історичний щоденник учителя Джованні датується 1920 роком!",
+    "zh": "太棒了！乔瓦尼老师的历史日记写于1920年！"
+  },
+  "Da una grande finestra sul giardino": {
+    "en": "From a large window overlooking the garden",
+    "fr": "D'une grande fenêtre sur le jardin",
+    "es": "De una gran ventana que da al jardín",
+    "ar": "من نافذة كبيرة تطل على الحديقة",
+    "uk": "З великого вікна, що виходить у сад",
+    "zh": "从一扇朝向花园的大窗户"
+  },
+  "Al 1920": {
+    "en": "To 1920",
+    "fr": "À 1920",
+    "es": "A 1920",
+    "ar": "إلى عام 1920",
+    "uk": "До 1920 року",
+    "zh": "1920年"
+  },
+  "2. Da dove arriva la luce nella piccola stanza circolare alla fine del corridoio?": {
+    "en": "2. Where does the light come from in the small circular room at the end of the corridor?",
+    "fr": "2. D'où vient la lumière dans la petite pièce circulaire au bout du couloir ?",
+    "es": "2. ¿De dónde llega la luz en la pequeña sala circular al final del pasillo?",
+    "ar": "2. من أين يأتي الضوء في الغرفة الدائرية الصغيرة بنهاية الممر؟",
+    "uk": "2. Звідки надходить світло до маленької круглої кімнати в кінці коридору?",
+    "zh": "2. 走廊尽头那间小圆屋里的光是从哪里来的？"
+  },
+  "Da una grata in ferro posta in alto": {
+    "en": "From an iron grate set high up",
+    "fr": "D'une grille en fer placée en haut",
+    "es": "De una reja de hierro situada en lo alto",
+    "ar": "من شبكة حديدية موضوعة في الأعلى",
+    "uk": "Із залізної решітки, розташованої вгорі",
+    "zh": "从高处的一扇铁格栅"
+  },
+  "3. A quale anno risale il diario storico del maestro Giovanni avvolto nel panno di lino?": {
+    "en": "3. What year does Teacher Giovanni's historical diary wrapped in linen date back to?",
+    "fr": "3. De quelle année date le journal historique du maître Giovanni enveloppé dans du lin ?",
+    "es": "3. ¿De qué año data el diario histórico del maestro Giovanni envuelto en lino?",
+    "ar": "3. إلى أي عام تعود مذكرات الأستاذ جيوفاني التاريخية الملفوفة بقطعة كتان؟",
+    "uk": "3. Яким роком датується історичний щоденник учителя Джованні, загорнутий у лляну тканину?",
+    "zh": "3. 用亚麻布包着的乔瓦尼老师的历史日记是哪一年的？"
+  },
+  "Al 2010": {
+    "en": "To 2010",
+    "fr": "À 2010",
+    "es": "A 2010",
+    "ar": "إلى عام 2010",
+    "uk": "До 2010 року",
+    "zh": "2010年"
+  },
+  "Esatto! Il restauratore sa come proteggere e sfogliare documenti antichi senza rovinarli!": {
+    "en": "Correct! The restorer knows how to protect and turn the pages of old documents without damaging them!",
+    "fr": "Exact ! Le restaurateur sait protéger et feuilleter des documents anciens sans les abîmer !",
+    "es": "¡Exacto! ¡El restaurador sabe cómo proteger y hojear documentos antiguos sin dañarlos!",
+    "ar": "صحيح! يعرف المرمّم كيف يحمي الوثائق القديمة ويتصفحها دون إتلافها!",
+    "uk": "Правильно! Реставратор знає, як захистити й гортати давні документи, не пошкодивши їх!",
+    "zh": "正确！修复师知道如何保护并翻阅古旧文献而不损坏它们！"
+  },
+  "Perfetto! È una testimonianza preziosa della storia della scuola!": {
+    "en": "Perfect! It is a precious testimony of the school's history!",
+    "fr": "Parfait ! C'est un témoignage précieux de l'histoire de l'école !",
+    "es": "¡Perfecto! ¡Es un testimonio valioso de la historia de la escuela!",
+    "ar": "ممتاز! إنها شهادة ثمينة على تاريخ المدرسة!",
+    "uk": "Чудово! Це цінне свідчення історії школи!",
+    "zh": "完美！这是学校历史的珍贵见证！"
+  },
+  "Un fotografo sportivo": {
+    "en": "A sports photographer",
+    "fr": "Un photographe sportif",
+    "es": "Un fotógrafo deportivo",
+    "ar": "مصور رياضي",
+    "uk": "Спортивний фотограф",
+    "zh": "一名体育摄影师"
+  },
+  "Lettere e disegni a china della scuola di cento anni fa": {
+    "en": "Letters and ink drawings of the school from a hundred years ago",
+    "fr": "Des lettres et des dessins à l'encre de Chine de l'école d'il y a cent ans",
+    "es": "Cartas y dibujos a tinta china de la escuela de hace cien años",
+    "ar": "رسائل ورسومات بالحبر الصيني للمدرسة قبل مئة عام",
+    "uk": "Листи й малюнки тушшю зі школи сторічної давнини",
+    "zh": "一百年前学校的信件和墨水画"
+  },
+  "2. Chi viene chiamato dalla dirigente scolastica per proteggere le pagine ingiallite del diario?": {
+    "en": "2. Who is called by the school principal to protect the yellowed pages of the diary?",
+    "fr": "2. Qui la chef d'établissement appelle-t-elle pour protéger les pages jaunies du journal ?",
+    "es": "2. ¿A quién llama la directora para proteger las páginas amarillentas del diario?",
+    "ar": "2. من تستدعي مديرة المدرسة لحماية صفحات المذكرات المصفرة؟",
+    "uk": "2. Кого викликає директорка школи, щоб зберегти пожовклі сторінки щоденника?",
+    "zh": "2. 校长请谁来保护日记发黄的书页？"
+  },
+  "Un maestro restauratore": {
+    "en": "A master restorer",
+    "fr": "Un maître restaurateur",
+    "es": "Un maestro restaurador",
+    "ar": "خبير ترميم",
+    "uk": "Майстра-реставратора",
+    "zh": "一位修复大师"
+  },
+  "3. Che cosa contiene il diario del maestro Giovanni oltre ai racconti commoventi?": {
+    "en": "3. What does Teacher Giovanni's diary contain besides moving stories?",
+    "fr": "3. Que contient le journal du maître Giovanni en plus des récits émouvants ?",
+    "es": "3. ¿Qué contiene el diario del maestro Giovanni además de relatos conmovedores?",
+    "ar": "3. ماذا تحتوي مذكرات الأستاذ جيوفاني بالإضافة إلى القصص المؤثرة؟",
+    "uk": "3. Що містить щоденник учителя Джованні окрім зворушливих розповідей?",
+    "zh": "3. 除了感人的故事，乔瓦尼老师的日记里还有什么？"
+  },
+  "Solo ricevute della mensa": {
+    "en": "Only cafeteria receipts",
+    "fr": "Uniquement des reçus de cantine",
+    "es": "Solo recibos del comedor",
+    "ar": "إيصالات المقصف فقط",
+    "uk": "Лише квитанції їдальні",
+    "zh": "只有食堂的收据"
+  },
+  "Esatto! Erano lì per una lezione di scienze sulle nuvole!": {
+    "en": "Correct! They were there for a science lesson on clouds!",
+    "fr": "Exact ! Ils étaient là pour un cours de sciences sur les nuages !",
+    "es": "¡Exacto! ¡Estaban allí para una clase de ciencias sobre las nubes!",
+    "ar": "صحيح! كانوا هناك لحصة علوم حول السحب!",
+    "uk": "Правильно! Вони були там на уроці природознавства про хмари!",
+    "zh": "正确！他们去那里是为了上一节关于云彩的科学课！"
+  },
+  "Rileggi l'ultima frase del racconto!": {
+    "en": "Reread the last sentence of the story!",
+    "fr": "Relis la dernière phrase du récit !",
+    "es": "¡Vuelve a leer la última frase del relato!",
+    "ar": "أعد قراءة الجملة الأخيرة من القصة!",
+    "uk": "Перечитай останнє речення оповідання!",
+    "zh": "重读故事的最后一句话！"
+  },
+  "Bravissimo! Un piccolo ospite davvero speciale!": {
+    "en": "Well done! A truly special little guest!",
+    "fr": "Bravo ! Un petit invité vraiment spécial !",
+    "es": "¡Muy bien! ¡Un pequeño invitado realmente especial!",
+    "ar": "أحسنت! ضيف صغير مميز حقاً!",
+    "uk": "Молодець! Справді особливий маленький гість!",
+    "zh": "太棒了！一位非常特别的小客人！"
+  },
+  "Per fare una festa di fine anno": {
+    "en": "To have an end-of-year party",
+    "fr": "Pour faire une fête de fin d'année",
+    "es": "Para hacer una fiesta de fin de curso",
+    "ar": "لإقامة حفلة نهاية العام",
+    "uk": "Щоб влаштувати свято закінчення року",
+    "zh": "为了举办年终派对"
+  },
+  "A forma di stella, con circuiti sottili e ali trasparenti": {
+    "en": "Star-shaped, with thin circuits and transparent wings",
+    "fr": "En forme d'étoile, avec des circuits fins et des ailes transparentes",
+    "es": "En forma de estrella, con circuitos finos y alas transparentes",
+    "ar": "على شكل نجمة، بدوائر دقيقة وأجنحة شفافة",
+    "uk": "У формі зірки, з тонкими мікросхемами та прозорими крилами",
+    "zh": "星形的，带有精细电路和透明翅膀"
+  },
+  "2. Perché la classe era salita sulla terrazza dell'osservatorio durante la lezione di scienze?": {
+    "en": "2. Why had the class gone up to the observatory terrace during science class?",
+    "fr": "2. Pourquoi la classe était-elle montée sur la terrasse de l'observatoire pendant le cours de sciences ?",
+    "es": "2. ¿Por qué había subido la clase a la terraza del observatorio durante la clase de ciencias?",
+    "ar": "2. لماذا صعد الصف إلى شرفة المرصد خلال حصة العلوم؟",
+    "uk": "2. Чому клас піднявся на терасу обсерваторії під час уроку природознавства?",
+    "zh": "2. 科学课时全班为什么登上天文台露台？"
+  },
+  "Per osservare le formazioni nuvolose": {
+    "en": "To observe cloud formations",
+    "fr": "Pour observer les formations nuageuses",
+    "es": "Para observar las formaciones nubosas",
+    "ar": "لمراقبة تشكيلات السحب",
+    "uk": "Щоб спостерігати за хмарними утвореннями",
+    "zh": "为了观察云层的形态"
+  },
+  "3. Quale forma particolare ha il piccolo drone argentato scoperto dietro le antenne?": {
+    "en": "3. What special shape does the little silver drone discovered behind the antennas have?",
+    "fr": "3. Quelle forme particulière a le petit drone argenté découvert derrière les antennes ?",
+    "es": "3. ¿Qué forma particular tiene el pequeño dron plateado descubierto detrás de las antenas?",
+    "ar": "3. ما الشكل المميز للطائرة المسيّرة الفضية الصغيرة المكتشفة خلف الهوائيات؟",
+    "uk": "3. Яку особливу форму має маленький сріблястий дрон, знайдений за антенами?",
+    "zh": "3. 在天线后面发现的银色小无人机是什么特别形状的？"
+  },
+  "A forma di cubo nero": {
+    "en": "Shaped like a black cube",
+    "fr": "En forme de cube noir",
+    "es": "En forma de cubo negro",
+    "ar": "على شكل مكعب أسود",
+    "uk": "У формі чорного куба",
+    "zh": "黑色立方体形状"
+  },
+  "Esatto! Usa un vero linguaggio musicale di suoni cristallini!": {
+    "en": "Correct! It uses a real musical language of crystal-clear sounds!",
+    "fr": "Exact ! Il utilise un vrai langage musical aux sons cristallins !",
+    "es": "¡Exacto! ¡Usa un verdadero lenguaje musical de sonidos cristalinos!",
+    "ar": "صحيح! يستخدم لغة موسيقية حقيقية بأصوات صافية!",
+    "uk": "Правильно! Він користується справжньою музичною мовою кришталевих звуків!",
+    "zh": "正确！它使用一种清澈动听的音乐语言！"
+  },
+  "Rileggi il primo paragrafo dell'episodio!": {
+    "en": "Reread the first paragraph of the episode!",
+    "fr": "Relis le premier paragraphe de l'épisode !",
+    "es": "¡Vuelve a leer el primer párrafo del episodio!",
+    "ar": "أعد قراءة الفقرة الأولى من الحلقة!",
+    "uk": "Перечитай перший абзац епізоду!",
+    "zh": "重读这一集的第一段！"
+  },
+  "Perfetto! Al centro della mappa luminosa appare proprio Orione!": {
+    "en": "Perfect! Right in the center of the glowing map appears Orion!",
+    "fr": "Parfait ! Au centre de la carte lumineuse apparaît justement Orion !",
+    "es": "¡Perfecto! ¡En el centro del mapa luminoso aparece justamente Orión!",
+    "ar": "ممتاز! في وسط الخريطة المضيئة تظهر كوكبة أوريون تحديداً!",
+    "uk": "Чудово! У центрі світлої карти з'являється саме Оріон!",
+    "zh": "完美！发光星图正中央出现的正是猎户座！"
+  },
+  "Rileggi l'ultima frase del brano!": {
+    "en": "Reread the last sentence of the passage!",
+    "fr": "Relis la dernière phrase du texte !",
+    "es": "¡Vuelve a leer la última frase del texto!",
+    "ar": "أعد قراءة الجملة الأخيرة من النص!",
+    "uk": "Перечитай останнє речення тексту!",
+    "zh": "重读短文的最后一句话！"
+  },
+  "Scrive frasi in italiano su un foglio": {
+    "en": "It writes Italian sentences on a sheet of paper",
+    "fr": "Il écrit des phrases en italien sur une feuille",
+    "es": "Escribe frases en italiano en una hoja",
+    "ar": "يكتب جملاً بالإيطالية على ورقة",
+    "uk": "Пише фрази італійською на аркуші",
+    "zh": "在纸上写意大利语句子"
+  },
+  "Il pianeta Saturno": {
+    "en": "The planet Saturn",
+    "fr": "La planète Saturne",
+    "es": "El planeta Saturno",
+    "ar": "كوكب زحل",
+    "uk": "Планета Сатурн",
+    "zh": "土星"
+  },
+  "2. Come comunica il piccolo drone dal momento che non usa parole umane?": {
+    "en": "2. How does the little drone communicate since it does not use human words?",
+    "fr": "2. Comment le petit drone communique-t-il puisqu'il n'utilise pas de mots humains ?",
+    "es": "2. ¿Cómo se comunica el pequeño dron ya que no usa palabras humanas?",
+    "ar": "2. كيف يتواصل الدرون الصغير بما أنه لا يستخدم كلمات بشرية؟",
+    "uk": "2. Як спілкується маленький дрон, оскільки не вживає людських слів?",
+    "zh": "2. 小无人机不使用人类语言，那它如何交流？"
+  },
+  "Vibra ed emette una sequenza melodica di note musicali": {
+    "en": "It vibrates and emits a melodic sequence of musical notes",
+    "fr": "Il vibre et émet une suite mélodique de notes de musique",
+    "es": "Vibra y emite una secuencia melódica de notas musicales",
+    "ar": "يهتز ويصدر سلسلة لحنية من النغمات الموسيقية",
+    "uk": "Він вібрує й видає мелодійну послідовність музичних нот",
+    "zh": "它振动并发出一连串悦耳的音符"
+  },
+  "3. Quale celebre costellazione brilla al centro della mappa stellare sul tablet?": {
+    "en": "3. Which famous constellation shines at the center of the star map on the tablet?",
+    "fr": "3. Quelle célèbre constellation brille au centre de la carte stellaire sur la tablette ?",
+    "es": "3. ¿Qué famosa constelación brilla en el centro del mapa estelar en la tableta?",
+    "ar": "3. أي كوكبة شهيرة تتألق في وسط خريطة النجوم على الجهاز اللوحي؟",
+    "uk": "3. Яке відоме сузір'я сяє в центрі зоряної карти на планшеті?",
+    "zh": "3. 平板电脑星图中央闪耀着哪个著名的星座？"
+  },
+  "La costellazione di Orione": {
+    "en": "The constellation of Orion",
+    "fr": "La constellation d'Orion",
+    "es": "La constelación de Orión",
+    "ar": "كوكبة أوريون (الجبار)",
+    "uk": "Сузір'я Оріона",
+    "zh": "猎户座"
+  },
+  "Esatto! Aveva subito danni durante la tempesta ed era rimasto senza energia!": {
+    "en": "Correct! It had been damaged during the storm and ran low on power!",
+    "fr": "Exact ! Il avait subi des dégâts pendant la tempête et n'avait presque plus d'énergie !",
+    "es": "¡Exacto! ¡Había sufrido daños durante la tormenta y se había quedado sin energía!",
+    "ar": "صحيح! تعرّض لأضرار أثناء العاصفة وكاد ينفد من الطاقة!",
+    "uk": "Правильно! Він зазнав пошкоджень під час бурі й майже розрядився!",
+    "zh": "正确！它在暴风雨中受了损，电量也快耗尽了！"
+  },
+  "Serve un metallo che conduca bene la corrente elettrica!": {
+    "en": "You need a metal that conducts electric current well!",
+    "fr": "Il faut un métal qui conduise bien le courant électrique !",
+    "es": "¡Se necesita un metal que conduzca bien la corriente eléctrica!",
+    "ar": "نحتاج إلى معدن يوصّل التيار الكهربائي جيداً!",
+    "uk": "Потрібен метал, який добре проводить електричний струм!",
+    "zh": "需要一种导电性能良好的金属！"
+  },
+  "Bravissimo! Il rame è un ottimo conduttore elettrico!": {
+    "en": "Well done! Copper is an excellent electrical conductor!",
+    "fr": "Bravo ! Le cuivre est un excellent conducteur électrique !",
+    "es": "¡Muy bien! ¡El cobre es un excelente conductor eléctrico!",
+    "ar": "أحسنت! النحاس موصل ممتاز للكهرباء!",
+    "uk": "Молодець! Мідь — чудовий провідник електрики!",
+    "zh": "太棒了！铜是一种极好的导电体！"
+  },
+  "Perché il drone voleva dormire": {
+    "en": "Because the drone wanted to sleep",
+    "fr": "Parce que le drone voulait dormir",
+    "es": "Porque el dron quería dormir",
+    "ar": "لأن الدرون أراد أن ينام",
+    "uk": "Тому що дрон хотів спати",
+    "zh": "因为无人机想睡觉"
+  },
+  "Un sottile filo di rame": {
+    "en": "A thin copper wire",
+    "fr": "Un fin fil de cuivre",
+    "es": "Un fino hilo de cobre",
+    "ar": "سلك نحاسي رفيع",
+    "uk": "Тонкий мідний дріт",
+    "zh": "一根细铜丝"
+  },
+  "2. Perché la luce azzurra del drone comincia ad affievolirsi?": {
+    "en": "2. Why does the drone's blue light begin to fade?",
+    "fr": "2. Pourquoi la lumière bleue du drone commence-t-elle à faiblir ?",
+    "es": "2. ¿Por qué empieza a debilitarse la luz azul del dron?",
+    "ar": "2. لماذا يبدأ الضوء الأزرق للدرون في الخفوت؟",
+    "uk": "2. Чому блакитне світло дрона починає слабшати?",
+    "zh": "2. 为什么无人机的蓝光开始变暗？"
+  },
+  "Perché la micro-batteria è quasi scarica e l'antenna si è piegata nella tempesta": {
+    "en": "Because the micro-battery is nearly dead and the antenna bent in the storm",
+    "fr": "Parce que la micro-batterie est presque déchargée et l'antenne s'est tordue dans la tempête",
+    "es": "Porque la microbatería está casi agotada y la antena se dobló en la tormenta",
+    "ar": "لأن البطارية الدقيقة أوشكت على النفاد والهوائي انثنى في العاصفة",
+    "uk": "Тому що мікробатарея майже розрядилася, а антена зігнулася під час бурі",
+    "zh": "因为微型电池快没电了，天线也在暴风雨中弯了"
+  },
+  "3. Quale materiale usano Marco e Chiara nel laboratorio di tecnologia per riparare l'antenna?": {
+    "en": "3. What material do Marco and Chiara use in the technology lab to repair the antenna?",
+    "fr": "3. Quel matériau Marco et Chiara utilisent-ils au laboratoire de technologie pour réparer l'antenne ?",
+    "es": "3. ¿Qué material usan Marco y Chiara en el laboratorio de tecnología para reparar la antena?",
+    "ar": "3. ما المادة التي يستخدمها ماركو وكيارا في مختبر التكنولوجيا لإصلاح الهوائي؟",
+    "uk": "3. Який матеріал використовують Марко і К'яра в кабінеті технологій для ремонту антени?",
+    "zh": "3. 马可和基娅拉在科技实验室里用什么材料修理天线？"
+  },
+  "Un pezzo di carta colorata": {
+    "en": "A piece of colored paper",
+    "fr": "Un morceau de papier coloré",
+    "es": "Un trozo de papel de colores",
+    "ar": "قطعة ورق ملوّن",
+    "uk": "Шматок кольорового паперу",
+    "zh": "一张彩色纸"
+  },
+  "Esatto! Le micro-celle del pannello solare lo hanno ricaricato del tutto!": {
+    "en": "Correct! The solar panel micro-cells fully recharged it!",
+    "fr": "Exact ! Les micro-cellules du panneau solaire l'ont complètement rechargé !",
+    "es": "¡Exacto! ¡Las microceldas del panel solar lo han recargado por completo!",
+    "ar": "صحيح! قامت الخلايا الدقيقة في اللوح الشمسي بإعادة شحنه بالكامل!",
+    "uk": "Правильно! Мікроелементи сонячної панелі повністю його зарядили!",
+    "zh": "正确！太阳能板的微电池把它完全充满了电！"
+  },
+  "Perfetto! Un gesto di gratitudine e amicizia prima di tornare tra le stelle!": {
+    "en": "Perfect! A gesture of gratitude and friendship before returning to the stars!",
+    "fr": "Parfait ! Un geste de gratitude et d'amitié avant de repartir vers les étoiles !",
+    "es": "¡Perfecto! ¡Un gesto de gratitud y amistad antes de volver a las estrellas!",
+    "ar": "ممتاز! لفتة امتنان وصداقة قبل العودة إلى النجوم!",
+    "uk": "Чудово! Жест вдячності й дружби перед поверненням до зірок!",
+    "zh": "完美！飞回星空之前表达感激与友谊的举动！"
+  },
+  "All'alba, collegato a una presa elettrica": {
+    "en": "At dawn, plugged into an electrical outlet",
+    "fr": "À l'aube, branché sur une prise électrique",
+    "es": "Al alba, enchufado a una toma eléctrica",
+    "ar": "عند الفجر، موصولاً بمقبس كهربائي",
+    "uk": "На світанку, підключеним до розетки",
+    "zh": "黎明时分，插在电源插座上"
+  },
+  "Una freccia rossa": {
+    "en": "A red arrow",
+    "fr": "Une flèche rouge",
+    "es": "Una flecha roja",
+    "ar": "سهم أحمر",
+    "uk": "Червона стрілка",
+    "zh": "一个红色箭头"
+  },
+  "2. In quale momento della giornata e grazie a quale energia il drone torna a volare?": {
+    "en": "2. At what time of day and thanks to what energy does the drone fly again?",
+    "fr": "2. À quel moment de la journée et grâce à quelle énergie le drone repart-il en vol ?",
+    "es": "2. ¿En qué momento del día y gracias a qué energía vuelve a volar el dron?",
+    "ar": "2. في أي وقت من اليوم وبفضل أي طاقة يعود الدرون للطيران؟",
+    "uk": "2. У яку пору дня і завдяки якій енергії дрон знову злітає?",
+    "zh": "2. 无人机在一天中的什么时候、依靠什么能量重新起飞？"
+  },
+  "Al tramonto, dopo essersi ricaricato con il calore del sole": {
+    "en": "At sunset, after recharging from the sun's warmth",
+    "fr": "Au coucher du soleil, après s'être rechargé grâce à la chaleur du soleil",
+    "es": "Al atardecer, tras recargarse con el calor del sol",
+    "ar": "عند الغروب، بعد أن شحن نفسه بحرارة الشمس",
+    "uk": "На заході сонця, зарядившись від сонячного тепла",
+    "zh": "在日落时分，靠太阳的热量充满电后"
+  },
+  "3. Quale simbolo luminoso accompagna la scritta di saluto del robot nel cielo?": {
+    "en": "3. Which glowing symbol accompanies the robot's farewell message in the sky?",
+    "fr": "3. Quel symbole lumineux accompagne le message d'adieu du robot dans le ciel ?",
+    "es": "3. ¿Qué símbolo luminoso acompaña el mensaje de despedida del robot en el cielo?",
+    "ar": "3. ما الرمز المضيء الذي يرافق رسالة وداع الروبوت في السماء؟",
+    "uk": "3. Який світний символ супроводжує прощальний напис робота в небі?",
+    "zh": "3. 机器人在天空中投射的告别字样伴随着什么发光标志？"
+  },
+  "Un grande cuore azzurro luminoso": {
+    "en": "A big glowing blue heart",
+    "fr": "Un grand cœur bleu lumineux",
+    "es": "Un gran corazón azul luminoso",
+    "ar": "قلب أزرق كبير مضيء",
+    "uk": "Велике світне блакитне серце",
+    "zh": "一颗发光的大蓝心"
+  },
+  "Esatto! Arrivare in una scuola nuova e grande mette sempre un po' di timidezza!": {
+    "en": "Correct! Arriving at a big new school always makes you a bit shy!",
+    "fr": "Exact ! Arriver dans une grande école nouvelle rend toujours un peu timide !",
+    "es": "¡Exacto! ¡Llegar a una escuela nueva y grande siempre da un poco de timidez!",
+    "ar": "صحيح! الوصول إلى مدرسة جديدة وكبيرة يثير دائماً بعض الخجل!",
+    "uk": "Правильно! Прихід до нової великої школи завжди викликає легку сором'язливість!",
+    "zh": "正确！刚到一所陌生的大校总会让人有点害羞！"
+  },
+  "Rileggi il secondo paragrafo: era arrivato in città solo il giorno prima!": {
+    "en": "Reread the second paragraph: he had arrived in town just the day before!",
+    "fr": "Relis le deuxième paragraphe : il n'était arrivé en ville que la veille !",
+    "es": "¡Vuelve a leer el segundo párrafo: había llegado a la ciudad solo el día anterior!",
+    "ar": "أعد قراءة الفقرة الثانية: لقد وصل إلى المدينة في اليوم السابق فقط!",
+    "uk": "Перечитай другий абзац: він приїхав до міста лише напередодні!",
+    "zh": "重读第二段：他前一天才刚来到这座城市！"
+  },
+  "Bravissimo! Un piccolo gesto di accoglienza cambia subito la giornata!": {
+    "en": "Well done! A small welcoming gesture immediately transforms the day!",
+    "fr": "Bravo ! Un petit geste d'accueil change aussitôt la journée !",
+    "es": "¡Muy bien! ¡Un pequeño gesto de bienvenida cambia enseguida el día!",
+    "ar": "أحسنت! لفتة ترحيب صغيرة تغيّر اليوم فوراً!",
+    "uk": "Молодець! Маленький жест гостинності миттєво змінює день!",
+    "zh": "太棒了！一个小小的欢迎举动立刻改变了一整天！"
+  },
+  "Già esperto di tutte le aule della scuola": {
+    "en": "Already familiar with every room in the school",
+    "fr": "Déjà expert de toutes les salles de l'école",
+    "es": "Ya experto en todas las aulas de la escuela",
+    "ar": "خبير بالفعل بجميع قاعات المدرسة",
+    "uk": "Уже добре знає всі кабінети школи",
+    "zh": "已经熟悉学校的每一间教室"
+  },
+  "Aspettano la fine della settimana per parlargli": {
+    "en": "They wait until the end of the week to talk to him",
+    "fr": "Ils attendent la fin de la semaine pour lui parler",
+    "es": "Esperan al final de la semana para hablarle",
+    "ar": "ينتظرون نهاية الأسبوع للتحدث معه",
+    "uk": "Чекають кінця тижня, щоб заговорити з ним",
+    "zh": "他们等到周末才跟他说话"
+  },
+  "2. Come si sente Samir nei primi minuti dentro la nuova classe?": {
+    "en": "2. How does Samir feel during his first few minutes in the new class?",
+    "fr": "2. Comment Samir se sent-il dans les premières minutes dans sa nouvelle classe ?",
+    "es": "2. ¿Cómo se siente Samir en los primeros minutos en la clase nueva?",
+    "ar": "2. كيف يشعر سمير في الدقائق الأولى داخل الصف الجديد؟",
+    "uk": "2. Як почувається Самір у перші хвилини в новому класі?",
+    "zh": "2. 萨米尔刚进新教室的前几分钟感觉如何？"
+  },
+  "Timido e un po' sperduto, con lo sguardo verso il pavimento": {
+    "en": "Shy and a bit lost, looking down at the floor",
+    "fr": "Timide et un peu perdu, le regard vers le sol",
+    "es": "Tímido y un poco perdido, mirando hacia el suelo",
+    "ar": "خجول وتائه قليلاً، ينظر نحو الأرض",
+    "uk": "Сором'язливим і трохи розгубленим, опустивши погляд у підлогу",
+    "zh": "害羞且有些不知所措，低头看着地板"
+  },
+  "3. Che cosa fanno subito Marco e Chiara per farlo sentire accolto?": {
+    "en": "3. What do Marco and Chiara immediately do to make him feel welcome?",
+    "fr": "3. Que font aussitôt Marco et Chiara pour qu'il se sente accueilli ?",
+    "es": "3. ¿Qué hacen enseguida Marco y Chiara para hacerlo sentir acogido?",
+    "ar": "3. ماذا يفعل ماركو وكيارا فوراً لجعله يشعر بالترحيب؟",
+    "uk": "3. Що одразу роблять Марко і К'яра, щоб він відчув себе бажаним?",
+    "zh": "3. 马可和基娅拉立刻做了什么来让他感受到欢迎？"
+  },
+  "Gli fanno cenno di sedersi vicino a loro e gli offrono di fargli vedere la scuola": {
+    "en": "They motion for him to sit near them and offer to show him the school",
+    "fr": "Ils lui font signe de s'asseoir près d'eux et lui proposent de lui faire visiter l'école",
+    "es": "Le hacen señas para sentarse cerca y se ofrecen a enseñarle la escuela",
+    "ar": "يشيران له بالجلوس قربهما ويعرضان عليه تعريفه بالمدرسة",
+    "uk": "Вони кличуть його сісти поруч і пропонують показати школу",
+    "zh": "他们示意他坐到身边，并主动带他参观学校"
+  },
+  "Esatto! Per questo Samir sceglie un luogo pieno di ricordi speciali!": {
+    "en": "Correct! That's why Samir chooses a place full of special memories!",
+    "fr": "Exact ! C'est pourquoi Samir choisit un lieu plein de souvenirs spéciaux !",
+    "es": "¡Exacto! ¡Por eso Samir elige un lugar lleno de recuerdos especiales!",
+    "ar": "صحيح! لهذا يختار سمير مكاناً مليئاً بالذكريات المميزة!",
+    "uk": "Правильно! Тому Самір обирає місце, сповнене особливих спогадів!",
+    "zh": "正确！所以萨米尔选了一个充满特别回忆的地方！"
+  },
+  "Samir ha usato i pastelli con grande bravura!": {
+    "en": "Samir used the pastels with great skill!",
+    "fr": "Samir a utilisé les pastels avec beaucoup de talent !",
+    "es": "¡Samir ha usado los pasteles con gran maestría!",
+    "ar": "استخدم سمير ألوان الباستيل ببراعة كبيرة!",
+    "uk": "Самір використав пастель із великою майстерністю!",
+    "zh": "萨米尔用蜡笔画得非常出色！"
+  },
+  "Perfetto! Il talento artistico di Samir conquista tutta la classe!": {
+    "en": "Perfect! Samir's artistic talent wins over the whole class!",
+    "fr": "Parfait ! Le talent artistique de Samir conquiert toute la classe !",
+    "es": "¡Perfecto! ¡El talento artístico de Samir conquista a toda la clase!",
+    "ar": "ممتاز! موهبة سمير الفنية تكسب إعجاب الصف كله!",
+    "uk": "Чудово! Художній талант Саміра підкорює весь клас!",
+    "zh": "完美！萨米尔的艺术才华征服了全班！"
+  },
+  "Copiare una carta geografica in bianco e nero": {
+    "en": "To copy a black-and-white map",
+    "fr": "Copier une carte géographique en noir et blanc",
+    "es": "Copiar un mapa en blanco y negro",
+    "ar": "نسخ خريطة جغرافية بالأبيض والأسود",
+    "uk": "Перемалювати чорно-білу географічну карту",
+    "zh": "临摹一张黑白地图"
+  },
+  "Le alte torri del castello sul mare blu e i riflessi d'oro sull'acqua": {
+    "en": "The tall towers of the castle on the blue sea and golden reflections on the water",
+    "fr": "Les hautes tours du château sur la mer bleue et les reflets d'or sur l'eau",
+    "es": "Las altas torres del castillo sobre el mar azul y los reflejos dorados en el agua",
+    "ar": "الأبراج العالية للقلعة فوق البحر الأزرق والانعكاسات الذهبية على الماء",
+    "uk": "Високі вежі замку над синім морем і золоті відблиски на воді",
+    "zh": "蓝色海面上城堡的高塔和水面上的金色倒影"
+  },
+  "2. Quale consegna speciale assegna il professore durante la lezione di arte?": {
+    "en": "2. What special assignment does the teacher give during art class?",
+    "fr": "2. Quelle consigne spéciale le professeur donne-t-il pendant le cours d'art ?",
+    "es": "2. ¿Qué tarea especial asigna el profesor durante la clase de arte?",
+    "ar": "2. ما الواجب الخاص الذي يطلبه الأستاذ خلال حصة الفن؟",
+    "uk": "2. Яке особливе завдання дає вчитель на уроці мистецтва?",
+    "zh": "2. 美术课上老师布置了什么特别的作业？"
+  },
+  "Disegnare a colori un luogo importante che portano nel cuore": {
+    "en": "To draw in color an important place they carry in their heart",
+    "fr": "Dessiner en couleurs un lieu important qu'ils portent dans leur cœur",
+    "es": "Dibujar en color un lugar importante que llevan en el corazón",
+    "ar": "رسم مكان مهم يحملونه في قلوبهم بالألوان",
+    "uk": "Намалювати в кольорі важливе місце, яке вони бережуть у серці",
+    "zh": "用彩色画出心中一个重要的地方"
+  },
+  "3. Quali dettagli colpiscono i compagni che si radunano intorno al banco di Samir?": {
+    "en": "3. Which details amaze the classmates gathering around Samir's desk?",
+    "fr": "3. Quels détails frappent les camarades rassemblés autour du bureau de Samir ?",
+    "es": "3. ¿Qué detalles impresionan a los compañeros reunidos alrededor del pupitre de Samir?",
+    "ar": "3. ما التفاصيل التي تدهش الزملاء المجتمعين حول مقعد سمير؟",
+    "uk": "3. Які деталі вражають однокласників, що зібралися біля парти Саміра?",
+    "zh": "3. 围在萨米尔课桌旁的同学们被哪些细节打动了？"
+  },
+  "Solo uno schizzo veloce a matita": {
+    "en": "Just a quick pencil sketch",
+    "fr": "Juste une esquisse rapide au crayon",
+    "es": "Solo un boceto rápido a lápiz",
+    "ar": "مجرد رسم سريع بقلم الرصاص",
+    "uk": "Лише швидкий ескіз олівцем",
+    "zh": "只是一幅潦草的铅笔素描"
+  },
+  "Esatto! Venerdì pomeriggio la palestra è piena di striscioni per le seconde!": {
+    "en": "Correct! Friday afternoon the gym is full of banners for the 2nd-year classes!",
+    "fr": "Exact ! Vendredi après-midi le gymnase est plein de banderoles pour les classes de cinquième !",
+    "es": "¡Exacto! ¡El viernes por la tarde el gimnasio está lleno de pancartas para los segundos!",
+    "ar": "صحيح! عصر الجمعة تمتلئ الصالة باللافتات لصفوف السنة الثانية!",
+    "uk": "Правильно! У п'ятницю ввечері спортзал повен плакатів на підтримку других класів!",
+    "zh": "正确！周五下午体育馆里挂满了给二年级班加油的横幅！"
+  },
+  "Al contrario, Samir dà grande forza a tutta la squadra!": {
+    "en": "On the contrary, Samir gives great strength to the whole team!",
+    "fr": "Au contraire, Samir donne une grande force à toute l'équipe !",
+    "es": "¡Al contrario, Samir da mucha fuerza a todo el equipo!",
+    "ar": "على العكس، يمنح سمير قوة كبيرة للفريق كله!",
+    "uk": "Навпаки, Самір надає великої сили всій команді!",
+    "zh": "恰恰相反，萨米尔给了全队巨大的力量！"
+  },
+  "Bravissimo! Il suo incoraggiamento guida la squadra alla vittoria!": {
+    "en": "Well done! His encouragement leads the team to victory!",
+    "fr": "Bravo ! Ses encouragements mènent l'équipe à la victoire !",
+    "es": "¡Muy bien! ¡Su ánimo guía al equipo hacia la victoria!",
+    "ar": "أحسنت! تشجيعه يقود الفريق إلى الفوز!",
+    "uk": "Молодець! Його підбадьорення веде команду до перемоги!",
+    "zh": "太棒了！他的鼓舞带领球队赢得了胜利！"
+  },
+  "Tra i professori e i genitori": {
+    "en": "Between the teachers and the parents",
+    "fr": "Entre les professeurs et les parents",
+    "es": "Entre los profesores y los padres",
+    "ar": "بين المعلمين وأولياء الأمور",
+    "uk": "Між учителями та батьками",
+    "zh": "在老师和家长之间"
+  },
+  "Incita tutti con coraggio e distribuisce passaggi precisi ai compagni": {
+    "en": "He cheers everyone on bravely and makes accurate passes to his teammates",
+    "fr": "Il encourage tout le monde avec courage et fait des passes précises à ses coéquipiers",
+    "es": "Anima a todos con valentía y da pases precisos a sus compañeros",
+    "ar": "يشجع الجميع بشجاعة ويوزع تمريرات دقيقة لزملائه",
+    "uk": "Сміливо підбадьорює всіх і роздає точні передачі товаришам",
+    "zh": "勇敢地鼓舞大家，并给队友送出精准的传球"
+  },
+  "2. Tra quali classi si gioca la finalissima del torneo di pallavolo in palestra?": {
+    "en": "2. Between which classes is the volleyball tournament final played in the gym?",
+    "fr": "2. Entre quelles classes se joue la grande finale du tournoi de volley au gymnase ?",
+    "es": "2. ¿Entre qué clases se juega la gran final del torneo de voleibol en el gimnasio?",
+    "ar": "2. بين أي صفوف تُقام المباراة النهائية لبطولة الكرة الطائرة في الصالة؟",
+    "uk": "2. Між якими класами проходить фінал турніру з волейболу в спортзалі?",
+    "zh": "2. 体育馆里的排球赛总决赛是在哪些班级之间进行的？"
+  },
+  "Tra le classi seconde": {
+    "en": "Between the second-year classes",
+    "fr": "Entre les classes de deuxième année",
+    "es": "Entre las clases de segundo",
+    "ar": "بين صفوف السنة الثانية",
+    "uk": "Між другими класами",
+    "zh": "在二年级各班之间"
+  },
+  "3. Come reagisce Samir quando all'inizio la squadra sbaglia qualche ricezione?": {
+    "en": "3. How does Samir react when the team misses a few receptions at the start?",
+    "fr": "3. Comment Samir réagit-il lorsque l'équipe rate quelques réceptions au début ?",
+    "es": "3. ¿Cómo reacciona Samir cuando al principio el equipo falla algunas recepciones?",
+    "ar": "3. كيف يتصرف سمير عندما يخطئ الفريق في بعض الاستقبالات في البداية؟",
+    "uk": "3. Як реагує Самір, коли на початку команда припускається кількох помилок у прийомі?",
+    "zh": "3. 比赛刚开始球队接球出现失误时，萨米尔是怎么反应的？"
+  },
+  "Si arrabbia ed esce dal campo": {
+    "en": "He gets angry and leaves the court",
+    "fr": "Il se met en colère et quitte le terrain",
+    "es": "Se enfada y sale de la cancha",
+    "ar": "يغضب ويخرج من الملعب",
+    "uk": "Сердиться й виходить із майданчика",
+    "zh": "他生气并离开了球场"
+  },
+  "Esatto! Accanto al castello di Samir e ai ritratti di tutta la classe!": {
+    "en": "Correct! Next to Samir's castle and the portraits of the whole class!",
+    "fr": "Exact ! À côté du château de Samir et des portraits de toute la classe !",
+    "es": "¡Exacto! ¡Junto al castillo de Samir y los retratos de toda la clase!",
+    "ar": "صحيح! بجانب قلعة سمير وصور جميع زملاء الصف!",
+    "uk": "Правильно! Поруч із замком Саміра та портретами всього класу!",
+    "zh": "正确！就在萨米尔的城堡和全班同学的肖像旁边！"
+  },
+  "Inclusione è l'esatto contrario dell'esclusione!": {
+    "en": "Inclusion is the exact opposite of exclusion!",
+    "fr": "L'inclusion est exactement le contraire de l'exclusion !",
+    "es": "¡La inclusión es exactamente lo contrario de la exclusión!",
+    "ar": "الاندماج هو العكس تماماً للإقصاء!",
+    "uk": "Інклюзія — це повна протилежність виключенню!",
+    "zh": "包容恰恰是排斥的反义词！"
+  },
+  "Perfetto! È il cuore di tutta la storia di Samir!": {
+    "en": "Perfect! It is the heart of Samir's whole story!",
+    "fr": "Parfait ! C'est le cœur de toute l'histoire de Samir !",
+    "es": "¡Perfecto! ¡Es el corazón de toda la historia de Samir!",
+    "ar": "ممتاز! هذا هو جوهر قصة سمير كلها!",
+    "uk": "Чудово! Це головна думка всієї історії Саміра!",
+    "zh": "完美！这正是萨米尔整个故事的核心！"
+  },
+  "\"Vietato giocare nel cortile!\"": {
+    "en": "\"Playing in the courtyard is forbidden!\"",
+    "fr": "« Interdit de jouer dans la cour ! »",
+    "es": "\"¡Prohibido jugar en el patio!\"",
+    "ar": "«ممنوع اللعب في الساحة!»",
+    "uk": "«У дворі грати заборонено!»",
+    "zh": "“禁止在院子里玩耍！”"
+  },
+  "Accogliere e valorizzare ogni persona nella comunità": {
+    "en": "To welcome and value every person in the community",
+    "fr": "Accueillir et valoriser chaque personne dans la communauté",
+    "es": "Acoger y valorar a cada persona en la comunidad",
+    "ar": "استقبال كل شخص في المجتمع وتقديره",
+    "uk": "Приймати й цінувати кожну людину в спільноті",
+    "zh": "接纳并重视社区里的每一个人"
+  },
+  "2. Quale grande scritta appare al centro del murale inaugurato l'ultimo giorno di scuola?": {
+    "en": "2. What large slogan appears in the center of the mural unveiled on the last day of school?",
+    "fr": "2. Quelle grande inscription figure au centre de la fresque inaugurée le dernier jour d'école ?",
+    "es": "2. ¿Qué gran frase aparece en el centro del mural inaugurado el último día de clase?",
+    "ar": "2. ما العبارة الكبيرة التي تظهر في وسط الجدارية المُفتتحة في آخر يوم دراسي؟",
+    "uk": "2. Який великий напис з'являється в центрі муралу, відкритого в останній день школи?",
+    "zh": "2. 学期最后一天揭幕的壁画中央写着哪句大标语？"
+  },
+  "\"Tutti diversi, ma tutti uniti!\"": {
+    "en": "\"All different, yet all united!\"",
+    "fr": "« Tous différents, mais tous unis ! »",
+    "es": "\"¡Todos diferentes, pero todos unidos!\"",
+    "ar": "«جميعنا مختلفون، لكننا جميعاً متحدون!»",
+    "uk": "«Усі різні, але всі єдині!»",
+    "zh": "“各不相同，却紧密团结！”"
+  },
+  "3. Nel testo, che cosa significa la parola \"INCLUSIONE\"?": {
+    "en": "3. In the text, what does the word \"INCLUSIONE\" mean?",
+    "fr": "3. Dans le texte, que signifie le mot « INCLUSIONE » ?",
+    "es": "3. En el texto, ¿qué significa la palabra \"INCLUSIONE\"?",
+    "ar": "3. في النص، ما معنى كلمة «INCLUSIONE»؟",
+    "uk": "3. Що означає слово «INCLUSIONE» у тексті?",
+    "zh": "3. 在文中，“INCLUSIONE”（包容）一词是什么意思？"
+  },
+  "Chiudere le porte a chi viene da fuori": {
+    "en": "To close doors to newcomers",
+    "fr": "Fermer les portes à ceux qui viennent d'ailleurs",
+    "es": "Cerrar las puertas a quienes vienen de fuera",
+    "ar": "إغلاق الأبواب في وجه القادمين من الخارج",
+    "uk": "Зачиняти двері перед тими, хто приїжджає здалеку",
+    "zh": "对外来者关上大门"
+  },
+  "Esatto! La metafora del \"fiorire\" esprime la gioia di padroneggiare la lingua!": {
+    "en": "Correct! The metaphor of \"blossoming\" expresses the joy of mastering the language!",
+    "fr": "Exact ! La métaphore de « fleurir » exprime la joie de maîtriser la langue !",
+    "es": "¡Exacto! ¡La metáfora de \"florecer\" expresa la alegría de dominar el idioma!",
+    "ar": "صحيح! استعارة «التفتح» تعبّر عن فرحة إتقان اللغة!",
+    "uk": "Правильно! Метафора «розквітати» передає радість від опанування мови!",
+    "zh": "正确！“绽放”的比喻表达了掌握语言时的喜悦！"
+  },
+  "Rileggi il secondo paragrafo: è un'immagine positiva di crescita!": {
+    "en": "Reread the second paragraph: it is a positive image of growth!",
+    "fr": "Relis le deuxième paragraphe : c'est une image positive de croissance !",
+    "es": "¡Vuelve a leer el segundo párrafo: es una imagen positiva de crecimiento!",
+    "ar": "أعد قراءة الفقرة الثانية: إنها صورة إيجابية للنمو!",
+    "uk": "Перечитай другий абзац: це позитивний образ зростання!",
+    "zh": "重读第二段：那是一个积极成长的画面！"
+  },
+  "La sera i rumori della città si calmano gradualmente!": {
+    "en": "In the evening the city noises gradually quiet down!",
+    "fr": "Le soir, les bruits de la ville s'apaisent progressivement !",
+    "es": "¡Por la noche los ruidos de la ciudad se calman poco a poco!",
+    "ar": "في المساء تهدأ ضوضاء المدينة تدريجياً!",
+    "uk": "Увечері міський шум поступово стихає!",
+    "zh": "傍晚时分，城市的喧嚣逐渐平静下来！"
+  },
+  "Bravissimo! Affievolirsi indica un suono o una luce che cala piano!": {
+    "en": "Well done! \"Affievolirsi\" describes a sound or light slowly fading!",
+    "fr": "Bravo ! « Affievolirsi » désigne un son ou une lumière qui faiblit doucement !",
+    "es": "¡Muy bien! \"Affievolirsi\" indica un sonido o una luz que baja suavemente!",
+    "ar": "أحسنت! «يخفت» يشير إلى صوت أو ضوء يتلاشى ببطء!",
+    "uk": "Молодець! «Affievolirsi» означає звук або світло, що поступово слабшає!",
+    "zh": "太棒了！“逐渐减弱”形容声音或光线慢慢变弱！"
+  },
+  "Dice che è pesante come un macigno di ferro": {
+    "en": "He says it is as heavy as an iron boulder",
+    "fr": "Il dit qu'elle est lourde comme un rocher de fer",
+    "es": "Dice que es pesada como una roca de hierro",
+    "ar": "يقول إنها ثقيلة كصخرة من حديد",
+    "uk": "Каже, що вона важка, як залізна брила",
+    "zh": "他说它像一块大铁石一样沉重"
+  },
+  "Diminuire lentamente d'intensità fino a diventare più deboli": {
+    "en": "To slowly decrease in intensity until becoming fainter",
+    "fr": "Diminuer lentement d'intensité jusqu'à devenir plus faible",
+    "es": "Disminuir lentamente de intensidad hasta volverse más débil",
+    "ar": "أن يتناقص ببطء في الشدة حتى يصبح أضعف",
+    "uk": "Повільно зменшуватися за силою, стаючи слабшим",
+    "zh": "强度慢慢减弱，直到变得微弱"
+  },
+  "2. Quale immagine poetica usa il protagonista per descrivere il suo rapporto con la nuova lingua?": {
+    "en": "2. What poetic image does the narrator use to describe his relationship with the new language?",
+    "fr": "2. Quelle image poétique le héros utilise-t-il pour décrire sa relation avec la nouvelle langue ?",
+    "es": "2. ¿Qué imagen poética usa el protagonista para describir su relación con el nuevo idioma?",
+    "ar": "2. ما الصورة الشعرية التي يستخدمها البطل لوصف علاقته باللغة الجديدة؟",
+    "uk": "2. Який поетичний образ використовує герой, описуючи своє ставлення до нової мови?",
+    "zh": "2. 主人公用什么诗意的比喻来形容自己与新语言的关系？"
+  },
+  "Dice che prima sembrava difficile e ora la sente \"fiorire sulle sue labbra\"": {
+    "en": "He says it once seemed hard and now he feels it \"blossom on his lips\"",
+    "fr": "Il dit qu'elle semblait difficile avant et que maintenant il la sent « fleurir sur ses lèvres »",
+    "es": "Dice que antes parecía difícil y ahora la siente \"florecer en sus labios\"",
+    "ar": "يقول إنها بدت صعبة سابقاً والآن يشعر بها «تتفتح على شفتيه»",
+    "uk": "Каже, що раніше вона здавалася важкою, а тепер «розквітає на його вустах»",
+    "zh": "他说起初觉得很难，现在感到它在“唇边绽放”"
+  },
+  "3. Che cosa significa il verbo \"AFFIEVOLIRSI\" riferito ai rumori del traffico la sera?": {
+    "en": "3. What does the verb \"AFFIEVOLIRSI\" mean when referring to evening traffic noise?",
+    "fr": "3. Que signifie le verbe « AFFIEVOLIRSI » à propos des bruits du trafic le soir ?",
+    "es": "3. ¿Qué significa el verbo \"AFFIEVOLIRSI\" referido a los ruidos del tráfico por la tarde?",
+    "ar": "3. ما معنى الفعل «AFFIEVOLIRSI» عند الحديث عن ضوضاء المرور مساءً؟",
+    "uk": "3. Що означає дієслово «AFFIEVOLIRSI» стосовно вечірнього шуму транспорту?",
+    "zh": "3. 用来形容傍晚交通噪音的动词“AFFIEVOLIRSI”是什么意思？"
+  },
+  "Diventare sempre più assordanti": {
+    "en": "To become increasingly deafening",
+    "fr": "Devenir de plus en plus assourdissant",
+    "es": "Volverse cada vez más ensordecedores",
+    "ar": "أن تصبح أكثر صخباً وإزعاجاً",
+    "uk": "Ставати дедалі оглушливішими",
+    "zh": "变得越来越震耳欲聋"
+  },
+  "Esatto! Un momento di stanchezza emotiva che il germoglio riesce a illuminare!": {
+    "en": "Correct! A moment of emotional fatigue that the sprout manages to brighten!",
+    "fr": "Exact ! Un moment de fatigue émotionnelle que la pousse réussit à illuminer !",
+    "es": "¡Exacto! ¡Un momento de cansancio emocional que el brote logra iluminar!",
+    "ar": "صحيح! لحظة تعب عاطفي ينجح البرعم في إنارتها!",
+    "uk": "Правильно! Хвилина емоційної втоми, яку проросток здатен освітити!",
+    "zh": "正确！正是那株嫩芽点亮了他情绪低落的时刻！"
+  },
+  "Rileggi la prima frase della pagina di diario!": {
+    "en": "Reread the first sentence of the diary page!",
+    "fr": "Relis la première phrase de la page du journal !",
+    "es": "¡Vuelve a leer la primera frase de la página del diario!",
+    "ar": "أعد قراءة الجملة الأولى من صفحة المذكرات!",
+    "uk": "Перечитай перше речення сторінки щоденника!",
+    "zh": "重读日记的第一句话！"
+  },
+  "Il piccolo germoglio che rompe l'asfalto rappresenta grande determinazione!": {
+    "en": "The tiny sprout breaking through the asphalt symbolizes great determination!",
+    "fr": "La petite pousse qui perce l'asphalte représente une grande détermination !",
+    "es": "¡El pequeño brote que rompe el asfalto representa una gran determinación!",
+    "ar": "البرعم الصغير الذي يشق الإسفلت يرمز إلى عزيمة كبيرة!",
+    "uk": "Маленький проросток, що пробиває асфальт, символізує велику рішучість!",
+    "zh": "冲破沥青的小嫩芽象征着巨大的毅力！"
+  },
+  "Perfetto! Tenacia è proprio la costanza nel superare le difficoltà!": {
+    "en": "Perfect! Tenacity is indeed persistence in overcoming difficulties!",
+    "fr": "Parfait ! La ténacité, c'est bien la persévérance pour surmonter les difficultés !",
+    "es": "¡Perfecto! ¡La tenacidad es justamente la constancia para superar las dificultades!",
+    "ar": "ممتاز! المثابرة هي تماماً الإصرار على تجاوز الصعوبات!",
+    "uk": "Чудово! Наполегливість — це саме витривалість у подоланні труднощів!",
+    "zh": "完美！“坚韧”正是克服困难的恒心！"
+  },
+  "Perché aveva litigato con tutti gli amici": {
+    "en": "Because he had argued with all his friends",
+    "fr": "Parce qu'il s'était disputé avec tous ses amis",
+    "es": "Porque había discutido con todos sus amigos",
+    "ar": "لأنه تشاجر مع جميع أصدقائه",
+    "uk": "Тому що посварився з усіма друзями",
+    "zh": "因为他和所有朋友吵架了"
+  },
+  "La forza costante di resistere e non arrendersi davanti agli ostacoli": {
+    "en": "The steady strength to endure and not give up before obstacles",
+    "fr": "La force constante de résister et de ne pas abandonner face aux obstacles",
+    "es": "La fuerza constante de resistir y no rendirse ante los obstáculos",
+    "ar": "القوة المستمرة على الصمود وعدم الاستسلام أمام العقبات",
+    "uk": "Постійна сила вистояти й не здаватися перед перешкодами",
+    "zh": "面对障碍时坚持不懈、永不放弃的力量"
+  },
+  "2. Perché il protagonista descrive quella giornata di novembre come \"grigia e faticosa\"?": {
+    "en": "2. Why does the narrator describe that November day as \"gray and tiring\"?",
+    "fr": "2. Pourquoi le héros décrit-il cette journée de novembre comme « grise et fatigante » ?",
+    "es": "2. ¿Por qué el protagonista describe ese día de noviembre como \"gris y agotador\"?",
+    "ar": "2. لماذا يصف البطل ذلك اليوم من نوفمبر بأنه «رمادي ومتعب»؟",
+    "uk": "2. Чому герой описує той листопадовий день як «сірий і виснажливий»?",
+    "zh": "2. 主人公为什么把那个十一月的日子形容为“灰暗而疲惫”？"
+  },
+  "Per una verifica andata così così e un po' di nostalgia per chi è lontano": {
+    "en": "Because of a so-so test and some longing for loved ones far away",
+    "fr": "À cause d'un contrôle moyen et d'un peu de nostalgie pour ceux qui sont loin",
+    "es": "Por un examen regular y un poco de nostalgia por quienes están lejos",
+    "ar": "بسبب اختبار لم يكن ممتازاً وبعض الحنين لمن هم بعيدون",
+    "uk": "Через посередню контрольну й трохи туги за тими, хто далеко",
+    "zh": "因为一次考得一般的测验，还有对远方亲友的一丝思念"
+  },
+  "3. Nel testo, quale significato ha il sostantivo \"TENACIA\"?": {
+    "en": "3. In the text, what meaning does the noun \"TENACIA\" have?",
+    "fr": "3. Dans le texte, quel sens a le nom « TENACIA » ?",
+    "es": "3. En el texto, ¿qué significado tiene el sustantivo \"TENACIA\"?",
+    "ar": "3. في النص، ما معنى الاسم «TENACIA»؟",
+    "uk": "3. Яке значення має іменник «TENACIA» у тексті?",
+    "zh": "3. 在文中，名词“TENACIA”（坚韧）是什么意思？"
+  },
+  "La paura di provare cose nuove": {
+    "en": "The fear of trying new things",
+    "fr": "La peur d'essayer de nouvelles choses",
+    "es": "El miedo a probar cosas nuevas",
+    "ar": "الخوف من تجربة أشياء جديدة",
+    "uk": "Страх пробувати щось нове",
+    "zh": "害怕尝试新事物"
+  },
+  "Esatto! Chiede al sé futuro se ama ancora disegnare e raccontare storie!": {
+    "en": "Correct! He asks his future self if he still loves drawing and telling stories!",
+    "fr": "Exact ! Il demande à son futur moi s'il aime encore dessiner et raconter des histoires !",
+    "es": "¡Exacto! ¡Le pregunta a su yo futuro si todavía le gusta dibujar y contar historias!",
+    "ar": "صحيح! يسأل نفسه في المستقبل إن كان لا يزال يحب الرسم ورواية القصص!",
+    "uk": "Правильно! Він запитує майбутнього себе, чи все ще любить малювати й розповідати історії!",
+    "zh": "正确！他问未来的自己是否依然热爱画画和讲故事！"
+  },
+  "Rileggi il secondo paragrafo della lettera!": {
+    "en": "Reread the second paragraph of the letter!",
+    "fr": "Relis le deuxième paragraphe de la lettre !",
+    "es": "¡Vuelve a leer el segundo párrafo de la carta!",
+    "ar": "أعد قراءة الفقرة الثانية من الرسالة!",
+    "uk": "Перечитай другий абзац листа!",
+    "zh": "重读这封信的第二段！"
+  },
+  "Rileggi l'ultimo paragrafo: vuole restare coerente con i suoi valori!": {
+    "en": "Reread the last paragraph: he wants to stay true to his values!",
+    "fr": "Relis le dernier paragraphe : il veut rester fidèle à ses valeurs !",
+    "es": "¡Vuelve a leer el último párrafo: quiere ser coherente con sus valores!",
+    "ar": "أعد قراءة الفقرة الأخيرة: يريد أن يبقى وفياً لقيمه!",
+    "uk": "Перечитай останній абзац: він хоче залишатися вірним своїм цінностям!",
+    "zh": "重读最后一段：他想始终忠于自己的价值观！"
+  },
+  "Bravissimo! Un vero patto di fedeltà ai propri ideali!": {
+    "en": "Well done! A true pact of faithfulness to one's ideals!",
+    "fr": "Bravo ! Un véritable pacte de fidélité envers ses idéaux !",
+    "es": "¡Muy bien! ¡Un verdadero pacto de fidelidad a sus ideales!",
+    "ar": "أحسنت! عهد حقيقي بالوفاء للمبادئ!",
+    "uk": "Молодець! Справжня обітниця вірності власним ідеалам!",
+    "zh": "太棒了！一份忠于理想的真诚约定！"
+  },
+  "La passione per le automobili da corsa e gli scacchi": {
+    "en": "A passion for race cars and chess",
+    "fr": "La passion pour les voitures de course et les échecs",
+    "es": "La pasión por los coches de carreras y el ajedrez",
+    "ar": "الشغف بسيارات السباق والشطرنج",
+    "uk": "Захоплення гоночними авто та шахами",
+    "zh": "对赛车和国际象棋的热爱"
+  },
+  "Di non perdere curiosità e solidarietà e di restare sempre fedele al proprio cuore": {
+    "en": "Not to lose curiosity and solidarity, and always stay true to his heart",
+    "fr": "De ne pas perdre sa curiosité ni sa solidarité et de rester fidèle à son cœur",
+    "es": "No perder la curiosidad ni la solidaridad y ser siempre fiel a su corazón",
+    "ar": "ألا يفقد الفضول والتضامن وأن يبقى دائماً وفياً لقلبه",
+    "uk": "Не втратити допитливість і солідарність та завжди бути вірним своєму серцю",
+    "zh": "不要失去好奇心和团结精神，永远忠于自己的内心"
+  },
+  "2. Quali due passioni del presente spera di aver mantenuto vive da adulto?": {
+    "en": "2. Which two present passions does he hope to keep alive as an adult?",
+    "fr": "2. Quelles deux passions actuelles espère-t-il garder vivantes à l'âge adulte ?",
+    "es": "2. ¿Qué dos pasiones actuales espera mantener vivas de adulto?",
+    "ar": "2. ما الشغفان الحاليان اللذان يأمل أن يبقيا حيين عندما يكبر؟",
+    "uk": "2. Які два теперішні захоплення він сподівається зберегти дорослим?",
+    "zh": "2. 他希望长大后还能保持哪两项现在的热爱？"
+  },
+  "La passione per il disegno e per le storie": {
+    "en": "The passion for drawing and for stories",
+    "fr": "La passion pour le dessin et les histoires",
+    "es": "La pasión por el dibujo y por las historias",
+    "ar": "الشغف بالرسم وبالقصص",
+    "uk": "Захоплення малюванням та історіями",
+    "zh": "对画画和故事的热爱"
+  },
+  "3. Quale promessa finale chiede il protagonista al proprio futuro sé?": {
+    "en": "3. What final promise does the narrator ask of his future self?",
+    "fr": "3. Quelle promesse finale le héros demande-t-il à son futur moi ?",
+    "es": "3. ¿Qué promesa final le pide el protagonista a su yo futuro?",
+    "ar": "3. ما الوعد الأخير الذي يطلبه البطل من نفسه في المستقبل؟",
+    "uk": "3. Якої фінальної обіцянки герой просить у майбутнього себе?",
+    "zh": "3. 主人公最后要求未来的自己做出什么承诺？"
+  },
+  "Di dimenticare i compagni di scuola": {
+    "en": "To forget his schoolmates",
+    "fr": "D'oublier ses camarades d'école",
+    "es": "Olvidar a sus compañeros de escuela",
+    "ar": "أن ينسى زملاء المدرسة",
+    "uk": "Забути шкільних друзів",
+    "zh": "忘掉学校里的同学们"
+  },
+  "Esatto! Il diario di Anna Frank è una testimonianza universale di memoria!": {
+    "en": "Correct! Anne Frank's diary is a universal testimony of memory!",
+    "fr": "Exact ! Le journal d'Anne Frank est un témoignage universel de mémoire !",
+    "es": "¡Exacto! ¡El diario de Ana Frank es un testimonio universal de memoria!",
+    "ar": "صحيح! مذكرات آن فرانك شهادة عالمية للذاكرة!",
+    "uk": "Правильно! Щоденник Анни Франк — це всесвітнє свідчення пам'яті!",
+    "zh": "正确！《安妮日记》是全人类记忆的见证！"
+  },
+  "Rileggi il secondo paragrafo del brano!": {
+    "en": "Reread the second paragraph of the passage!",
+    "fr": "Relis le deuxième paragraphe du texte !",
+    "es": "¡Vuelve a leer el segundo párrafo del texto!",
+    "ar": "أعد قراءة الفقرة الثانية من النص!",
+    "uk": "Перечитай другий абзац тексту!",
+    "zh": "重读短文的第二段！"
+  },
+  "Al contrario, rileggersi permette di vedere il proprio percorso!": {
+    "en": "On the contrary, rereading yourself lets you see your own growth!",
+    "fr": "Au contraire, se relire permet de voir son propre parcours !",
+    "es": "¡Al contrario, releerse permite ver el propio recorrido!",
+    "ar": "على العكس، إعادة قراءة ما كتبته تتيح لك رؤية مسار نموك!",
+    "uk": "Навпаки, перечитування дозволяє побачити власний шлях!",
+    "zh": "恰恰相反，重读日记能看到自己的成长轨迹！"
+  },
+  "Perfetto! Il diario funge da specchio della propria crescita!": {
+    "en": "Perfect! A diary acts as a mirror of one's own growth!",
+    "fr": "Parfait ! Le journal sert de miroir à sa propre croissance !",
+    "es": "¡Perfecto! ¡El diario sirve de espejo del propio crecimiento!",
+    "ar": "ممتاز! المذكرات تعمل كمرآة لنمو الإنسان!",
+    "uk": "Чудово! Щоденник слугує дзеркалом власного дорослішання!",
+    "zh": "完美！日记就像一面映照自己成长的镜子！"
+  },
+  "Il diario di Cristoforo Colombo": {
+    "en": "Christopher Columbus's diary",
+    "fr": "Le journal de Christophe Colomb",
+    "es": "El diario de Cristóbal Colón",
+    "ar": "مذكرات كريستوفر كولومبوس",
+    "uk": "Щоденник Христофора Колумба",
+    "zh": "克里斯托弗·哥伦布的日记"
+  },
+  "Si accorge di quanto è cresciuto e cambiato nel tempo": {
+    "en": "He notices how much he has grown and changed over time",
+    "fr": "Il se rend compte à quel point il a grandi et changé avec le temps",
+    "es": "Se da cuenta de cuánto ha crecido y cambiado con el tiempo",
+    "ar": "يدرك كم كبر وتغيّر مع مرور الوقت",
+    "uk": "Помічає, наскільки він виріс і змінився з часом",
+    "zh": "他发现自己随着时间成长和改变了很多"
+  },
+  "2. Quale celebre diario storico viene citato nel brano come \"faro di memoria per l'umanità\"?": {
+    "en": "2. Which famous historical diary is cited in the passage as a \"beacon of memory for humanity\"?",
+    "fr": "2. Quel célèbre journal historique est cité comme « phare de mémoire pour l'humanité » ?",
+    "es": "2. ¿Qué famoso diario histórico se cita en el texto como \"faro de memoria para la humanidad\"?",
+    "ar": "2. ما المذكرات التاريخية الشهيرة المذكورة في النص كـ«منارة ذاكرة للإنسانية»؟",
+    "uk": "2. Який відомий історичний щоденник згадано як «маяк пам'яті для людства»?",
+    "zh": "2. 文中引用了哪部著名历史日记作为“全人类记忆的灯塔”？"
+  },
+  "Il diario di Anna Frank": {
+    "en": "The Diary of Anne Frank",
+    "fr": "Le Journal d'Anne Frank",
+    "es": "El diario de Ana Frank",
+    "ar": "مذكرات آن فرانك",
+    "uk": "Щоденник Анни Франк",
+    "zh": "《安妮日记》"
+  },
+  "3. Che cosa nota il protagonista sfogliando le prime pagine che aveva scritto mesi prima?": {
+    "en": "3. What does the narrator notice while leafing through the first pages he wrote months earlier?",
+    "fr": "3. Que remarque le héros en feuilletant les premières pages écrites des mois plus tôt ?",
+    "es": "3. ¿Qué nota el protagonista al hojear las primeras páginas que escribió meses atrás?",
+    "ar": "3. ماذا يلاحظ البطل عند تصفح الصفحات الأولى التي كتبها قبل أشهر؟",
+    "uk": "3. Що помічає герой, гортаючи перші сторінки, написані місяці тому?",
+    "zh": "3. 主人公翻看几个月前写的最初几页时注意到了什么？"
+  },
+  "Che non è cambiato assolutamente nulla": {
+    "en": "That absolutely nothing has changed",
+    "fr": "Que rien n'a absolument changé",
+    "es": "Que no ha cambiado absolutamente nada",
+    "ar": "أنه لم يتغير أي شيء على الإطلاق",
+    "uk": "Що абсолютно нічого не змінилося",
+    "zh": "什么都没有改变"
+  },
+  "Esatto! Vista, olfatto e udito rendono vivissima la memoria dell'infanzia!": {
+    "en": "Correct! Sight, smell, and hearing make childhood memories come alive!",
+    "fr": "Exact ! La vue, l'odorat et l'ouïe rendent la mémoire d'enfance très vivante !",
+    "es": "¡Exacto! ¡Vista, olfato y oído hacen muy vivo el recuerdo de la infancia!",
+    "ar": "صحيح! البصر والشم والسمع تجعل ذاكرة الطفولة نابضة بالحياة!",
+    "uk": "Правильно! Зір, нюх і слух роблять спогади дитинства надзвичайно живими!",
+    "zh": "正确！视觉、嗅觉和听觉让童年记忆栩栩如生！"
+  },
+  "Qui \"radici\" è usato in senso figurato per parlare dell'identità!": {
+    "en": "Here \"roots\" is used figuratively to talk about identity!",
+    "fr": "Ici « racines » est utilisé au sens figuré pour parler d'identité !",
+    "es": "¡Aquí \"raíces\" se usa en sentido figurado para hablar de la identidad!",
+    "ar": "هنا تُستخدم كلمة «الجذور» بمعنى مجازي للحديث عن الهوية!",
+    "uk": "Тут слово «коріння» вжите в переносному значенні, щоб говорити про ідентичність!",
+    "zh": "这里的“根”是比喻用法，指的是身份认同！"
+  },
+  "Bravissimo! Le radici sono il legame vivo con la nostra storia!": {
+    "en": "Well done! Roots are the living bond with our personal history!",
+    "fr": "Bravo ! Les racines sont le lien vivant avec notre histoire !",
+    "es": "¡Muy bien! ¡Las raíces son el vínculo vivo con nuestra historia!",
+    "ar": "أحسنت! الجذور هي الرابط الحي بتاريخنا!",
+    "uk": "Молодець! Коріння — це живий зв'язок із нашою історією!",
+    "zh": "太棒了！根就是与我们历史相连的鲜活纽带！"
+  },
+  "Il rumore della metropolitana e i grattacieli di vetro": {
+    "en": "The sound of the subway and glass skyscrapers",
+    "fr": "Le bruit du métro et les gratte-ciel en verre",
+    "es": "El ruido del metro y los rascacielos de cristal",
+    "ar": "ضوضاء المترو وناطحات السحاب الزجاجية",
+    "uk": "Шум метро та скляні хмарочоси",
+    "zh": "地铁的噪音和玻璃摩天大楼"
+  },
+  "Le origini familiari, i canti, le tradizioni e gli affetti che ci fanno crescere": {
+    "en": "Family origins, songs, traditions, and love that help us grow",
+    "fr": "Les origines familiales, les chants, les traditions et l'affection qui nous font grandir",
+    "es": "Los orígenes familiares, los cantos, las tradiciones y los afectos que nos hacen crecer",
+    "ar": "الأصول العائلية والأغاني والتقاليد والمحبة التي تنمّينا",
+    "uk": "Родинне походження, пісні, традиції та любов, які допомагають нам рости",
+    "zh": "陪伴我们成长的家庭渊源、歌谣、传统与亲情"
+  },
+  "2. Quali ricordi sensoriali della casa natale riaffiorano nel racconto autobiografico?": {
+    "en": "2. What sensory memories of the childhood home resurface in the autobiography?",
+    "fr": "2. Quels souvenirs sensoriels de la maison natale resurgissent dans l'autobiographie ?",
+    "es": "2. ¿Qué recuerdos sensoriales de la casa natal resurgen en el relato autobiográfico?",
+    "ar": "2. ما الذكريات الحسية للبيت الأم التي تعود في السيرة الذاتية؟",
+    "uk": "2. Які чуттєві спогади про рідний дім спливають в автобіографії?",
+    "zh": "2. 这篇自传中浮现出关于故居的哪些感官记忆？"
+  },
+  "Il cortile assolato, il profumo del pane appena sfornato e la voce del nonno": {
+    "en": "The sunny courtyard, the scent of freshly baked bread, and Grandpa's voice",
+    "fr": "La cour ensoleillée, l'odeur du pain tout juste sorti du four et la voix du grand-père",
+    "es": "El patio soleado, el aroma del pan recién horneado y la voz del abuelo",
+    "ar": "الفناء المشمس ورائحة الخبز الطازج وصوت الجد",
+    "uk": "Сонячне подвір'я, аромат свіжоспеченого хліба та голос дідуся",
+    "zh": "阳光明媚的院子、刚出炉的面包香和爷爷的声音"
+  },
+  "3. Nel contesto del brano, che cosa simboleggiano le \"RADICI\"?": {
+    "en": "3. In the context of the passage, what do \"ROOTS\" symbolize?",
+    "fr": "3. Dans le contexte du texte, que symbolisent les « RACINES » ?",
+    "es": "3. En el contexto del texto, ¿qué simbolizan las \"RAÍCES\"?",
+    "ar": "3. في سياق النص، إلى ماذا ترمز «الجذور»؟",
+    "uk": "3. Що символізує «КОРІННЯ» у контексті тексту?",
+    "zh": "3. 在本文语境中，“根”（RADICI）象征着什么？"
+  },
+  "Solo le piante del giardino di casa": {
+    "en": "Only the plants in the home garden",
+    "fr": "Seulement les plantes du jardin familial",
+    "es": "Solo las plantas del jardín de casa",
+    "ar": "نباتات حديقة المنزل فقط",
+    "uk": "Лише рослини в домашньому саду",
+    "zh": "仅仅是家里花园的植物"
+  },
+  "Esatto! Il dettaglio delle nuvole sotto il finestrino fa capire subito che è in volo!": {
+    "en": "Correct! The detail of clouds beneath the window immediately shows he is flying!",
+    "fr": "Exact ! Le détail des nuages sous le hublot montre tout de suite qu'il est en vol !",
+    "es": "¡Exacto! ¡El detalle de las nubes bajo la ventanilla muestra enseguida que está volando!",
+    "ar": "صحيح! تفصيل الغيوم تحت النافذة يوضح فوراً أنه في الطائرة!",
+    "uk": "Правильно! Деталь із хмарами під ілюмінатором одразу показує, що він летить!",
+    "zh": "正确！舷窗下方云层的细节立刻说明他正在坐飞机！"
+  },
+  "Rileggi il secondo paragrafo del testo!": {
+    "en": "Reread the second paragraph of the text!",
+    "fr": "Relis le deuxième paragraphe du texte !",
+    "es": "¡Vuelve a leer el segundo párrafo del texto!",
+    "ar": "أعد قراءة الفقرة الثانية من النص!",
+    "uk": "Перечитай другий абзац тексту!",
+    "zh": "重读短文的第二段！"
+  },
+  "Perfetto! Hai colto tutti i contrasti visivi e sensoriali dell'arrivo!": {
+    "en": "Perfect! You caught all the visual and sensory contrasts of his arrival!",
+    "fr": "Parfait ! Tu as saisi tous les contrastes visuels et sensoriels de l'arrivée !",
+    "es": "¡Perfecto! ¡Has captado todos los contrastes visuales y sensoriales de la llegada!",
+    "ar": "ممتاز! التقطتَ كل التباينات البصرية والحسية عند الوصول!",
+    "uk": "Чудово! Ти помітив усі візуальні та чуттєві контрасти прибуття!",
+    "zh": "完美！你捕捉到了初到时所有的视觉和感官对比！"
+  },
+  "In bicicletta lungo la costa": {
+    "en": "By bicycle along the coast",
+    "fr": "À vélo le long de la côte",
+    "es": "En bicicleta por la costa",
+    "ar": "بالدراجة على طول الساحل",
+    "uk": "Велосипедом уздовж узбережжя",
+    "zh": "沿着海岸骑自行车"
+  },
+  "Le spiagge tropicali e il caldo estivo": {
+    "en": "Tropical beaches and summer heat",
+    "fr": "Les plages tropicales et la chaleur d'été",
+    "es": "Las playas tropicales y el calor veraniego",
+    "ar": "الشواطئ الاستوائية وحر الصيف",
+    "uk": "Тропічні пляжі й літня спека",
+    "zh": "热带海滩和夏日炎热"
+  },
+  "2. Con quale mezzo di trasporto compie il grande viaggio verso l'Italia il protagonista?": {
+    "en": "2. By what means of transport does the narrator make the big journey to Italy?",
+    "fr": "2. Par quel moyen de transport le héros fait-il le grand voyage vers l'Italie ?",
+    "es": "2. ¿Con qué medio de transporte realiza el protagonista el gran viaje a Italia?",
+    "ar": "2. بأي وسيلة نقل يقوم البطل برحلته الكبرى إلى إيطاليا؟",
+    "uk": "2. Яким видом транспорту головний герой здійснює велику подорож до Італії?",
+    "zh": "2. 主人公乘坐什么交通工具踏上前往意大利的大旅行？"
+  },
+  "In aereo, guardando dal finestrino la terra allontanarsi sotto le nuvole": {
+    "en": "By airplane, watching the land fade beneath the clouds from the window",
+    "fr": "En avion, en regardant par le hublot la terre s'éloigner sous les nuages",
+    "es": "En avión, mirando por la ventanilla alejarse la tierra bajo las nubes",
+    "ar": "بالطائرة، ينظر من النافذة إلى الأرض تبتعد تحت الغيوم",
+    "uk": "Літаком, дивлячись у віконце, як земля віддаляється під хмарами",
+    "zh": "坐飞机，透过舷窗看着大地在云层下渐渐远去"
+  },
+  "3. Quali tre elementi colpiscono il protagonista appena arrivato in Italia?": {
+    "en": "3. Which three elements strike the narrator as soon as he arrives in Italy?",
+    "fr": "3. Quels trois éléments frappent le héros dès son arrivée en Italie ?",
+    "es": "3. ¿Qué tres elementos llaman la atención del protagonista al llegar a Italia?",
+    "ar": "3. ما العناصر الثلاثة التي تدهش البطل فور وصوله إلى إيطاليا؟",
+    "uk": "3. Які три речі вражають героя одразу після прибуття до Італії?",
+    "zh": "3. 主人公刚到意大利时，哪三个元素给他留下了深刻印象？"
+  },
+  "I tetti di tegole rosse, i cartelli in una lingua sconosciuta e il freddo pungente": {
+    "en": "Red-tiled roofs, signs in an unfamiliar language, and the biting cold",
+    "fr": "Les toits en tuiles rouges, les panneaux dans une langue inconnue et le froid vif",
+    "es": "Los tejados de tejas rojas, los carteles en un idioma desconocido y el frío intenso",
+    "ar": "الأسقف القرميدية الحمراء واللافتات بلغة غريبة والبرد القارس",
+    "uk": "Дахи з червоної черепиці, вивіски незнайомою мовою та пронизливий холод",
+    "zh": "红瓦屋顶、陌生语言的路牌以及刺骨的寒冷"
+  },
+  "Esatto! Far ridere in una seconda lingua è il segnale più bello di piena integrazione!": {
+    "en": "Correct! Making people laugh in a second language is the loveliest sign of full integration!",
+    "fr": "Exact ! Faire rire dans une seconde langue est le plus beau signe d'intégration !",
+    "es": "¡Exacto! ¡Hacer reír en una segunda lengua es la mejor señal de plena integración!",
+    "ar": "صحيح! إضحاك الآخرين بلغة ثانية هو أجمل علامة على الاندماج الكامل!",
+    "uk": "Правильно! Розсмішити іншою мовою — найкращий знак повної інтеграції!",
+    "zh": "正确！能用第二语言逗大家大笑，是完全融入的最美标志！"
+  },
+  "Qui indica la barriera che finalmente cade!": {
+    "en": "Here it refers to the barrier finally coming down!",
+    "fr": "Ici il désigne la barrière qui tombe enfin !",
+    "es": "¡Aquí indica la barrera que por fin cae!",
+    "ar": "هنا يشير إلى الحاجز الذي يسقط أخيراً!",
+    "uk": "Тут ідеться про бар'єр, який нарешті зникає!",
+    "zh": "这里指的是隔阂终于消失了！"
+  },
+  "Bravissimo! Infrangersi descrive bene il vetro simbolico che sparisce!": {
+    "en": "Well done! \"To shatter\" captures the symbolic glass disappearing!",
+    "fr": "Bravo ! « Se briser » décrit bien la vitre symbolique qui disparaît !",
+    "es": "¡Muy bien! \"Romperse\" describe muy bien el cristal simbólico que desaparece!",
+    "ar": "أحسنت! «يتحطم» يصف جيداً الزجاج الرمزي الذي يختفي!",
+    "uk": "Молодець! «Розбитися» чудово передає зникнення символічного скла!",
+    "zh": "太棒了！“破碎”很好地描绘了那层象征隔阂的玻璃的消失！"
+  },
+  "Quando ottiene un voto alto in matematica senza parlare": {
+    "en": "When he gets a high grade in math without speaking",
+    "fr": "Quand il obtient une bonne note en maths sans parler",
+    "es": "Cuando saca una buena nota en matemáticas sin hablar",
+    "ar": "عندما يحصل على درجة عالية في الرياضيات دون أن يتكلم",
+    "uk": "Коли отримує високу оцінку з математики мовчки",
+    "zh": "当他一句话没说就在数学考试中拿到高分时"
+  },
+  "Rompersi in mille pezzi aprendo finalmente il passaggio": {
+    "en": "To shatter into pieces, finally opening the way",
+    "fr": "Se briser en mille morceaux en ouvrant enfin le passage",
+    "es": "Romperse en mil pedazos abriendo por fin el paso",
+    "ar": "التحطم إلى قطع صغيرة لفتح الطريق أخيراً",
+    "uk": "Розбитися на друзки, нарешті відкривши шлях",
+    "zh": "碎成千片，终于打开通道"
+  },
+  "2. In quale momento preciso il protagonista capisce che il \"vetro\" dell'isolamento si è finalmente infranto?": {
+    "en": "2. At what exact moment does the narrator realize the \"glass\" of isolation has finally shattered?",
+    "fr": "2. À quel moment précis le héros comprend-il que la « vitre » de l'isolement s'est enfin brisée ?",
+    "es": "2. ¿En qué momento exacto comprende el protagonista que el \"cristal\" del aislamiento se ha roto por fin?",
+    "ar": "2. في أي لحظة تحديداً يدرك البطل أن «زجاج» العزلة قد تحطم أخيراً؟",
+    "uk": "2. У який саме момент герой розуміє, що «скло» ізоляції нарешті розбилося?",
+    "zh": "2. 主人公在哪个确切时刻意识到隔绝的“玻璃”终于碎了？"
+  },
+  "Quando riesce a raccontare la sua prima barzelletta in italiano e tutti ridono di cuore": {
+    "en": "When he manages to tell his first joke in Italian and everyone laughs heartily",
+    "fr": "Quand il réussit à raconter sa première blague en italien et que tout le monde rit de bon cœur",
+    "es": "Cuando logra contar su primer chiste en italiano y todos ríen de corazón",
+    "ar": "عندما ينجح في رواية أول نكتة له بالإيطالية ويضحك الجميع من القلب",
+    "uk": "Коли йому вдається розповісти перший жарт італійською і всі щиро сміються",
+    "zh": "当他成功用意大利语讲出第一个笑话、大家都开怀大笑时"
+  },
+  "3. Nel testo, che cosa significa il verbo \"INFRANGERSI\"?": {
+    "en": "3. In the text, what does the verb \"INFRANGERSI\" mean?",
+    "fr": "3. Dans le texte, que signifie le verbe « INFRANGERSI » ?",
+    "es": "3. En el texto, ¿qué significa el verbo \"INFRANGERSI\"?",
+    "ar": "3. في النص، ما معنى الفعل «INFRANGERSI»؟",
+    "uk": "3. Що означає дієслово «INFRANGERSI» у тексті?",
+    "zh": "3. 在文中，动词“INFRANGERSI”是什么意思？"
+  },
+  "Rinforzarsi e diventare più duro": {
+    "en": "To grow stronger and harder",
+    "fr": "Se renforcer et devenir plus dur",
+    "es": "Reforzarse y volverse más duro",
+    "ar": "أن يقوى ويصبح أكثر صلابة",
+    "uk": "Зміцнитися і стати твердішим",
+    "zh": "变得更加坚固和坚硬"
+  },
+  "Esatto! Radici e rami lavorano insieme per far crescere l'albero!": {
+    "en": "Correct! Roots and branches work together to make the tree grow!",
+    "fr": "Exact ! Racines et branches travaillent ensemble pour faire grandir l'arbre !",
+    "es": "¡Exacto! ¡Raíces y ramas trabajan juntas para hacer crecer el árbol!",
+    "ar": "صحيح! الجذور والأغصان تعمل معاً لتنمو الشجرة!",
+    "uk": "Правильно! Коріння і гілки працюють разом, щоб дерево росло!",
+    "zh": "正确！树根与树枝共同协作，让大树茁壮成长！"
+  },
+  "Perfetto! Conoscere due culture diventa una ricchezza per tutta la società!": {
+    "en": "Perfect! Knowing two cultures becomes a treasure for all of society!",
+    "fr": "Parfait ! Connaître deux cultures devient une richesse pour toute la société !",
+    "es": "¡Perfecto! ¡Conocer dos culturas se convierte en una riqueza para toda la sociedad!",
+    "ar": "ممتاز! معرفة ثقافتين تصبح ثروة للمجتمع بأسره!",
+    "uk": "Чудово! Знання двох культур стає багатством для всього суспільства!",
+    "zh": "完美！了解两种文化会成为整个社会的宝贵财富！"
+  },
+  "Al contrario: un ponte unisce, non separa!": {
+    "en": "On the contrary: a bridge unites, it does not divide!",
+    "fr": "Au contraire : un pont unit, il ne sépare pas !",
+    "es": "¡Al contrario: un puente une, no separa!",
+    "ar": "على العكس: الجسر يجمع ولا يفرّق!",
+    "uk": "Навпаки: міст об'єднує, а не розділяє!",
+    "zh": "恰恰相反：桥梁是连接的，不是隔开的！"
+  },
+  "Una barca che brucia la propria mappa": {
+    "en": "A boat that burns its own map",
+    "fr": "Un bateau qui brûle sa propre carte",
+    "es": "Un barco que quema su propio mapa",
+    "ar": "قارب يحرق خريطته الخاصة",
+    "uk": "Човен, який спалює власну карту",
+    "zh": "一艘烧掉自己地图的小船"
+  },
+  "Perché serve a tenere separate le persone": {
+    "en": "Because it serves to keep people apart",
+    "fr": "Parce qu'il sert à tenir les gens séparés",
+    "es": "Porque sirve para mantener separadas a las personas",
+    "ar": "لأنه يُستخدم لإبقاء الناس منفصلين",
+    "uk": "Тому що він служить для розділення людей",
+    "zh": "因为它用来把人们隔开"
+  },
+  "2. Con quale immagine naturale il protagonista spiega che non deve scegliere tra origini e presente?": {
+    "en": "2. With what natural image does the narrator explain he need not choose between origins and present?",
+    "fr": "2. Par quelle image naturelle le héros explique-t-il qu'il n'a pas à choisir entre origines et présent ?",
+    "es": "2. ¿Con qué imagen natural explica el protagonista que no debe elegir entre orígenes y presente?",
+    "ar": "2. بأي صورة طبيعية يشرح البطل أنه لا يجب أن يختار بين جذوره وحاضره؟",
+    "uk": "2. Яким природним образом герой пояснює, що йому не треба обирати між корінням і сьогоденням?",
+    "zh": "2. 主人公用什么自然意象说明自己不必在根源与当下之间二选一？"
+  },
+  "Un albero che affonda le radici nella memoria e allunga i rami verso il cielo italiano": {
+    "en": "A tree sinking its roots into memory and stretching its branches toward the Italian sky",
+    "fr": "Un arbre qui plonge ses racines dans la mémoire et étend ses branches vers le ciel italien",
+    "es": "Un árbol que hunde sus raíces en la memoria y extiende sus ramas hacia el cielo italiano",
+    "ar": "شجرة تغرس جذورها في الذاكرة وتمد أغصانها نحو السماء الإيطالية",
+    "uk": "Дерево, що пускає коріння в пам'ять і тягне гілки до італійського неба",
+    "zh": "一棵把根扎进记忆、把枝丫伸向意大利天空的大树"
+  },
+  "3. Perché il protagonista paragona la propria storia a un \"ponte solido\"?": {
+    "en": "3. Why does the narrator compare his own story to a \"sturdy bridge\"?",
+    "fr": "3. Pourquoi le héros compare-t-il son histoire à un « pont solide » ?",
+    "es": "3. ¿Por qué compara el protagonista su historia con un \"puente sólido\"?",
+    "ar": "3. لماذا يشبّه البطل قصته بـ«جسر متين»؟",
+    "uk": "3. Чому герой порівнює свою історію з «міцним мостом»?",
+    "zh": "3. 为什么主人公把自己的故事比作一座“坚固的桥梁”？"
+  },
+  "Perché un ponte unisce due sponde diverse permettendo alle persone di incontrarsi in pace": {
+    "en": "Because a bridge connects two different shores, letting people meet in peace",
+    "fr": "Parce qu'un pont relie deux rives différentes et permet aux gens de se rencontrer en paix",
+    "es": "Porque un puente une dos orillas distintas permitiendo que las personas se encuentren en paz",
+    "ar": "لأن الجسر يصل ضفتين مختلفتين فيسمح للناس بالالتقاء بسلام",
+    "uk": "Тому що міст з'єднує два різні береги, дозволяючи людям зустрічатися в мирі",
+    "zh": "因为桥梁连接两岸，让不同的人能够和平相遇"
+  },
+  "Esatto! Si trasferì dalla Polonia a Parigi affrontando grandi sacrifici!": {
+    "en": "Correct! She moved from Poland to Paris making great sacrifices!",
+    "fr": "Exact ! Elle quitta la Pologne pour Paris au prix de grands sacrifices !",
+    "es": "¡Exacto! ¡Se trasladó de Polonia a París afrontando grandes sacrificios!",
+    "ar": "صحيح! انتقلت من بولندا إلى باريس متحمّلةً تضحيات كبيرة!",
+    "uk": "Правильно! Вона переїхала з Польщі до Парижа, долаючи великі труднощі!",
+    "zh": "正确！她从波兰搬到巴黎，经历了巨大的艰辛！"
+  },
+  "Rileggi il secondo paragrafo della biografia!": {
+    "en": "Reread the second paragraph of the biography!",
+    "fr": "Relis le deuxième paragraphe de la biographie !",
+    "es": "¡Vuelve a leer el segundo párrafo de la biografía!",
+    "ar": "أعد قراءة الفقرة الثانية من السيرة!",
+    "uk": "Перечитай другий абзац біографії!",
+    "zh": "重读人物传记的第二段！"
+  },
+  "Rileggi l'ultimo paragrafo: erano due elementi radioattivi!": {
+    "en": "Reread the last paragraph: they were two radioactive elements!",
+    "fr": "Relis le dernier paragraphe : c'étaient deux éléments radioactifs !",
+    "es": "¡Vuelve a leer el último párrafo: eran dos elementos radiactivos!",
+    "ar": "أعد قراءة الفقرة الأخيرة: كانا عنصرين مشعّين!",
+    "uk": "Перечитай останній абзац: це були два радіоактивні елементи!",
+    "zh": "重读最后一段：那是两种放射性元素！"
+  },
+  "Bravissimo! Queste scoperte le valsero ben due Premi Nobel!": {
+    "en": "Well done! These discoveries earned her two Nobel Prizes!",
+    "fr": "Bravo ! Ces découvertes lui valurent deux prix Nobel !",
+    "es": "¡Muy bien! ¡Estos descubrimientos le valieron dos Premios Nobel!",
+    "ar": "أحسنت! جلبت لها هذه الاكتشافات جائزتي نوبل!",
+    "uk": "Молодець! Ці відкриття принесли їй аж дві Нобелівські премії!",
+    "zh": "太棒了！这些发现为她赢得了整整两项诺贝尔奖！"
+  },
+  "A Roma, in Campidoglio": {
+    "en": "In Rome, on the Capitoline Hill",
+    "fr": "À Rome, au Capitole",
+    "es": "En Roma, en el Capitolio",
+    "ar": "في روما، في الكابيتول",
+    "uk": "У Римі, на Капітолії",
+    "zh": "在罗马的卡比托利欧山"
+  },
+  "Il polonio e il radio": {
+    "en": "Polonium and radium",
+    "fr": "Le polonium et le radium",
+    "es": "El polonio y el radio",
+    "ar": "البولونيوم والراديوم",
+    "uk": "Полоній і радій",
+    "zh": "钋和镭"
+  },
+  "2. In quale città e in quale celebre università studiò fisica e chimica Marie Curie?": {
+    "en": "2. In which city and famous university did Marie Curie study physics and chemistry?",
+    "fr": "2. Dans quelle ville et quelle célèbre université Marie Curie a-t-elle étudié la physique et la chimie ?",
+    "es": "2. ¿En qué ciudad y famosa universidad estudió física y química Marie Curie?",
+    "ar": "2. في أي مدينة وأي جامعة شهيرة درست ماري كوري الفيزياء والكيمياء؟",
+    "uk": "2. У якому місті й якому відомому університеті Марія Кюрі вивчала фізику й хімію?",
+    "zh": "2. 玛丽·居里在哪个城市的哪所著名大学学习物理和化学？"
+  },
+  "A Parigi, alla Sorbona": {
+    "en": "In Paris, at the Sorbonne",
+    "fr": "À Paris, à la Sorbonne",
+    "es": "En París, en la Sorbona",
+    "ar": "في باريس، بجامعة السوربون",
+    "uk": "У Парижі, в Сорбонні",
+    "zh": "在巴黎的索邦大学"
+  },
+  "3. Quali due elementi chimici scoprì insieme al marito Pierre, aprendo la strada a cure mediche importanti?": {
+    "en": "3. Which two chemical elements did she discover with her husband Pierre, paving the way for major medical treatments?",
+    "fr": "3. Quels deux éléments chimiques a-t-elle découverts avec son mari Pierre, ouvrant la voie à d'importants traitements ?",
+    "es": "3. ¿Qué dos elementos químicos descubrió con su marido Pierre, abriendo paso a tratamientos médicos importantes?",
+    "ar": "3. ما العنصران الكيميائيان اللذان اكتشفتهما مع زوجها بيير مما فتح الطريق لعلاجات طبية مهمة؟",
+    "uk": "3. Які два хімічні елементи вона відкрила разом із чоловіком П'єром, відкривши шлях до важливих методів лікування?",
+    "zh": "3. 她和丈夫皮埃尔共同发现了哪两种化学元素，为重要医学治疗开辟了道路？"
+  },
+  "L'oro e l'argento": {
+    "en": "Gold and silver",
+    "fr": "L'or et l'argent",
+    "es": "El oro y la plata",
+    "ar": "الذهب والفضة",
+    "uk": "Золото і срібло",
+    "zh": "金和银"
+  },
+  "Esatto! Erano le leggi razziste di segregazione contro cui lottò King!": {
+    "en": "Correct! Those were the racist segregation laws that King fought against!",
+    "fr": "Exact ! C'étaient les lois racistes de ségrégation contre lesquelles King a lutté !",
+    "es": "¡Exacto! ¡Eran las leyes racistas de segregación contra las que luchó King!",
+    "ar": "صحيح! تلك كانت قوانين الفصل العنصري التي ناضل كينغ ضدها!",
+    "uk": "Правильно! Це були расистські закони сегрегації, проти яких боровся Кінг!",
+    "zh": "正确！那就是金所抗争的种族隔离恶法！"
+  },
+  "Rileggi la prima frase della biografia!": {
+    "en": "Reread the first sentence of the biography!",
+    "fr": "Relis la première phrase de la biographie !",
+    "es": "¡Vuelve a leer la primera frase de la biografía!",
+    "ar": "أعد قراءة الجملة الأولى من السيرة!",
+    "uk": "Перечитай перше речення біографії!",
+    "zh": "重读传记的第一句话！"
+  },
+  "Rileggi la citazione \"Io ho un sogno\" nel terzo paragrafo!": {
+    "en": "Reread the \"I have a dream\" quote in the third paragraph!",
+    "fr": "Relis la citation « Je fais un rêve » au troisième paragraphe !",
+    "es": "¡Vuelve a leer la cita \"Tengo un sueño\" en el tercer párrafo!",
+    "ar": "أعد قراءة اقتباس «لديّ حلم» في الفقرة الثالثة!",
+    "uk": "Перечитай цитату «У мене є мрія» в третьому абзаці!",
+    "zh": "重读第三段里“我有一个梦想”的引语！"
+  },
+  "Perfetto! È una delle frasi più potenti della storia dei diritti civili!": {
+    "en": "Perfect! It is one of the most powerful lines in civil rights history!",
+    "fr": "Parfait ! C'est l'une des phrases les plus puissantes de l'histoire des droits civiques !",
+    "es": "¡Perfecto! ¡Es una de las frases más poderosas de la historia de los derechos civiles!",
+    "ar": "ممتاز! إنها من أقوى العبارات في تاريخ الحقوق المدنية!",
+    "uk": "Чудово! Це одна з найсильніших фраз в історії боротьби за громадянські права!",
+    "zh": "完美！这是民权运动史上最具力量的名言之一！"
+  },
+  "Non potevano ascoltare la musica alla radio": {
+    "en": "They could not listen to music on the radio",
+    "fr": "Ils ne pouvaient pas écouter de musique à la radio",
+    "es": "No podían escuchar música en la radio",
+    "ar": "لم يكن بإمكانهم الاستماع إلى الموسيقى عبر الراديو",
+    "uk": "Вони не могли слухати музику по радіо",
+    "zh": "他们不能听收音机里的音乐"
+  },
+  "Non per il colore della pelle, ma per il loro carattere": {
+    "en": "Not by the color of their skin, but by the content of their character",
+    "fr": "Non sur la couleur de leur peau, mais sur leur caractère",
+    "es": "No por el color de su piel, sino por su carácter",
+    "ar": "ليس بلون بشرتهم، بل بأخلاقهم وشخصيتهم",
+    "uk": "Не за кольором шкіри, а за їхнім характером",
+    "zh": "不是凭肤色，而是凭他们的品格"
+  },
+  "2. Quali ingiustizie quotidiane subivano le persone nere negli Stati Uniti del Novecento secondo il testo?": {
+    "en": "2. What daily injustices did Black people suffer in the 20th-century United States according to the text?",
+    "fr": "2. Quelles injustices quotidiennes subissaient les personnes noires aux États-Unis au XXe siècle selon le texte ?",
+    "es": "2. ¿Qué injusticias cotidianas sufrían las personas negras en EE. UU. en el siglo XX según el texto?",
+    "ar": "2. ما المظالم اليومية التي عانى منها السود في الولايات المتحدة في القرن العشرين بحسب النص؟",
+    "uk": "2. Яких щоденних несправедливостей зазнавали темношкірі люди в США у ХХ столітті за текстом?",
+    "zh": "2. 根据短文，20世纪美国的黑人遭受了哪些日常不公？"
+  },
+  "Non potevano sedersi vicino ai bianchi sugli autobus né bere alle stesse fontanelle": {
+    "en": "They could not sit next to white people on buses or drink from the same fountains",
+    "fr": "Ils ne pouvaient pas s'asseoir près des Blancs dans les bus ni boire aux mêmes fontaines",
+    "es": "No podían sentarse junto a los blancos en los autobuses ni beber en las mismas fuentes",
+    "ar": "لم يُسمح لهم بالجلوس قرب البيض في الحافلات ولا الشرب من الصنابير نفسها",
+    "uk": "Вони не могли сидіти поруч із білими в автобусах і пити з тих самих фонтанчиків",
+    "zh": "他们不能在公交车上坐在白人旁边，也不能使用同一个饮水泉"
+  },
+  "3. Nel celebre discorso del 1963, su che cosa spera Martin Luther King che vengano giudicati i suoi figli?": {
+    "en": "3. In his famous 1963 speech, what does Martin Luther King hope his children will be judged by?",
+    "fr": "3. Dans son célèbre discours de 1963, sur quoi Martin Luther King espère-t-il que ses enfants seront jugés ?",
+    "es": "3. En su célebre discurso de 1963, ¿por qué espera Martin Luther King que juzguen a sus hijos?",
+    "ar": "3. في خطابه الشهير عام 1963، على أي أساس يأمل مارتن لوثر كينغ أن يُحكم على أطفاله؟",
+    "uk": "3. У знаменитій промові 1963 року, за чим Мартін Лютер Кінг сподівається, що судитимуть його дітей?",
+    "zh": "3. 在1963年著名的演讲中，马丁·路德·金希望世人依据什么来评判他的孩子？"
+  },
+  "Sulla ricchezza della loro famiglia": {
+    "en": "On the wealth of their family",
+    "fr": "Sur la richesse de leur famille",
+    "es": "Por la riqueza de su familia",
+    "ar": "على ثروة عائلتهم",
+    "uk": "За багатством їхньої родини",
+    "zh": "依据他们家庭的财富"
+  },
+  "Esatto! Nonostante quella legge ingiusta, non smise mai di fare ricerca!": {
+    "en": "Correct! Despite that unjust law, she never stopped doing research!",
+    "fr": "Exact ! Malgré cette loi injuste, elle n'a jamais cessé de faire de la recherche !",
+    "es": "¡Exacto! ¡Pese a esa ley injusta, nunca dejó de investigar!",
+    "ar": "صحيح! رغم ذلك القانون الظالم، لم تتوقف يوماً عن البحث العلمي!",
+    "uk": "Правильно! Попри той несправедливий закон, вона ніколи не припиняла досліджень!",
+    "zh": "正确！尽管面对不公的法律，她从未停止过科研！"
+  },
+  "Rileggi il terzo paragrafo e il glossario del brano!": {
+    "en": "Reread the third paragraph and the passage's glossary!",
+    "fr": "Relis le troisième paragraphe et le glossaire du texte !",
+    "es": "¡Vuelve a leer el tercer párrafo y el glosario del texto!",
+    "ar": "أعد قراءة الفقرة الثالثة ومسرد المصطلحات في النص!",
+    "uk": "Перечитай третій абзац і словничок тексту!",
+    "zh": "重读第三段和文末的词汇表！"
+  },
+  "Bravissimo! Una scoperta fondamentale per le neuroscienze!": {
+    "en": "Well done! A foundational discovery for neuroscience!",
+    "fr": "Bravo ! Une découverte fondamentale pour les neurosciences !",
+    "es": "¡Muy bien! ¡Un descubrimiento fundamental para la neurociencia!",
+    "ar": "أحسنت! اكتشاف أساسي لعلوم الأعصاب!",
+    "uk": "Молодець! Фундаментальне відкриття для нейронауки!",
+    "zh": "太棒了！神经科学领域的一项奠基性发现！"
+  },
+  "Perché preferiva trasferirsi in campagna": {
+    "en": "Because she preferred moving to the countryside",
+    "fr": "Parce qu'elle préférait s'installer à la campagne",
+    "es": "Porque prefería mudarse al campo",
+    "ar": "لأنها فضّلت الانتقال إلى الريف",
+    "uk": "Тому що воліла переїхати в село",
+    "zh": "因为她更喜欢搬到乡下"
+  },
+  "Il fattore di crescita delle cellule nervose (neuroni)": {
+    "en": "Nerve growth factor (for nerve cells / neurons)",
+    "fr": "Le facteur de croissance des cellules nerveuses (neurones)",
+    "es": "El factor de crecimiento de las células nerviosas (neuronas)",
+    "ar": "عامل نمو الخلايا العصبية (العصبونات)",
+    "uk": "Фактор росту нервових клітин (нейронів)",
+    "zh": "神经细胞（神经元）生长因子"
+  },
+  "2. Perché Rita Levi-Montalcini fu costretta a lasciare l'università e a lavorare in segreto?": {
+    "en": "2. Why was Rita Levi-Montalcini forced to leave the university and work in secret?",
+    "fr": "2. Pourquoi Rita Levi-Montalcini fut-elle contrainte de quitter l'université et de travailler en secret ?",
+    "es": "2. ¿Por qué se vio obligada Rita Levi-Montalcini a dejar la universidad y trabajar en secreto?",
+    "ar": "2. لماذا أُجبرت ريتا ليفي مونتالتشيني على مغادرة الجامعة والعمل سراً؟",
+    "uk": "2. Чому Ріта Леві-Монтальчіні була змушена залишити університет і працювати таємно?",
+    "zh": "2. 丽塔·列维-蒙塔尔奇尼为什么被迫离开大学并秘密工作？"
+  },
+  "A causa delle persecuzioni delle leggi razziali fasciste, perché era ebrea": {
+    "en": "Because of the fascist racial laws' persecution, since she was Jewish",
+    "fr": "À cause des persécutions des lois raciales fascistes, parce qu'elle était juive",
+    "es": "A causa de las persecuciones de las leyes raciales fascistas, por ser judía",
+    "ar": "بسبب اضطهاد القوانين العنصرية الفاشية لكونها يهودية",
+    "uk": "Через переслідування фашистських расових законів, бо вона була єврейкою",
+    "zh": "因为她是犹太人，遭受了法西斯种族法的迫害"
+  },
+  "3. Che cos'è l'NGF, la scoperta per cui vinse il Premio Nobel per la Medicina?": {
+    "en": "3. What is NGF, the discovery for which she won the Nobel Prize in Medicine?",
+    "fr": "3. Qu'est-ce que le NGF, la découverte pour laquelle elle a reçu le prix Nobel de médecine ?",
+    "es": "3. ¿Qué es el NGF, el descubrimiento por el que ganó el Premio Nobel de Medicina?",
+    "ar": "3. ما هو عامل NGF الذي فازت بسببه بجائزة نوبل للطب؟",
+    "uk": "3. Що таке NGF — відкриття, за яке вона отримала Нобелівську премію з медицини?",
+    "zh": "3. 她凭此获得诺贝尔医学奖的NGF是什么？"
+  },
+  "Un nuovo tipo di telescopio spaziale": {
+    "en": "A new kind of space telescope",
+    "fr": "Un nouveau type de télescope spatial",
+    "es": "Un nuevo tipo de telescopio espacial",
+    "ar": "نوع جديد من التلسكوبات الفضائية",
+    "uk": "Новий тип космічного телескопа",
+    "zh": "一种新型太空望远镜"
+  },
+  "Esatto! La sua penna divenne una voce fortissima per tutte le bambine!": {
+    "en": "Correct! Her pen became a powerful voice for all girls!",
+    "fr": "Exact ! Sa plume est devenue une voix très forte pour toutes les petites filles !",
+    "es": "¡Exacto! ¡Su bolígrafo se convirtió en una voz potentísima para todas las niñas!",
+    "ar": "صحيح! أصبح قلمها صوتاً قوياً جداً لجميع الفتيات!",
+    "uk": "Правильно! Її ручка стала могутнім голосом для всіх дівчаток!",
+    "zh": "正确！她的笔成了为所有女孩发声的强大力量！"
+  },
+  "Perfetto! Un riconoscimento mondiale al suo coraggio pacifico!": {
+    "en": "Perfect! A worldwide recognition of her peaceful courage!",
+    "fr": "Parfait ! Une reconnaissance mondiale de son courage pacifique !",
+    "es": "¡Perfecto! ¡Un reconocimiento mundial a su valentía pacífica!",
+    "ar": "ممتاز! تكريم عالمي لشجاعتها السلمية!",
+    "uk": "Чудово! Всесвітнє визнання її мирної мужності!",
+    "zh": "完美！这是对她和平勇气的世界级认可！"
+  },
+  "Rileggi l'ultimo paragrafo del testo!": {
+    "en": "Reread the last paragraph of the text!",
+    "fr": "Relis le dernier paragraphe du texte !",
+    "es": "¡Vuelve a leer el último párrafo del texto!",
+    "ar": "أعد قراءة الفقرة الأخيرة من النص!",
+    "uk": "Перечитай останній абзац тексту!",
+    "zh": "重读短文的最后一段！"
+  },
+  "A trent'anni, fondando una casa editrice a Londra": {
+    "en": "At thirty, by founding a publishing house in London",
+    "fr": "À trente ans, en fondant une maison d'édition à Londres",
+    "es": "A los treinta años, fundando una editorial en Londres",
+    "ar": "في سن الثلاثين بتأسيس دار نشر في لندن",
+    "uk": "У тридцять років, заснувавши видавництво в Лондоні",
+    "zh": "三十岁时在伦敦创办了一家出版社"
+  },
+  "È diventata la prima astronauta del suo Paese": {
+    "en": "She became the first astronaut of her country",
+    "fr": "Elle est devenue la première astronaute de son pays",
+    "es": "Se convirtió en la primera astronauta de su país",
+    "ar": "أصبحت أول رائدة فضاء في بلدها",
+    "uk": "Вона стала першою астронавткою своєї країни",
+    "zh": "她成了她国家的第一位宇航员"
+  },
+  "2. A quanti anni e in che modo Malala iniziò a difendere pubblicamente il diritto allo studio?": {
+    "en": "2. At what age and how did Malala begin publicly defending the right to education?",
+    "fr": "2. À quel âge et de quelle manière Malala a-t-elle commencé à défendre publiquement le droit à l'éducation ?",
+    "es": "2. ¿A qué edad y de qué modo empezó Malala a defender públicamente el derecho a estudiar?",
+    "ar": "2. في أي عمر وبأي طريقة بدأت ملالا الدفاع علناً عن الحق في التعليم؟",
+    "uk": "2. У скільки років і як Малала почала публічно відстоювати право на освіту?",
+    "zh": "2. 马拉拉是在几岁、以什么方式开始公开捍卫受教育权的？"
+  },
+  "A soli undici anni, scrivendo un diario per far sapere al mondo la situazione": {
+    "en": "At just eleven years old, writing a diary to let the world know the situation",
+    "fr": "À seulement onze ans, en écrivant un journal pour faire connaître la situation au monde",
+    "es": "Con solo once años, escribiendo un diario para dar a conocer la situación al mundo",
+    "ar": "في سن الحادية عشرة فقط، بكتابة مذكرات لتُطلع العالم على الوضع",
+    "uk": "Усього в одинадцять років, ведучи щоденник, щоб розповісти світу про ситуацію",
+    "zh": "年仅十一岁时，通过写日记让全世界了解当地的情况"
+  },
+  "3. Quale primato storico ha raggiunto Malala nel 2014?": {
+    "en": "3. What historic milestone did Malala achieve in 2014?",
+    "fr": "3. Quel record historique Malala a-t-elle atteint en 2014 ?",
+    "es": "3. ¿Qué hito histórico alcanzó Malala en 2014?",
+    "ar": "3. ما الإنجاز التاريخي الذي حققته ملالا عام 2014؟",
+    "uk": "3. Якого історичного рекорду досягла Малала у 2014 році?",
+    "zh": "3. 马拉拉在2014年创造了什么历史纪录？"
+  },
+  "È diventata la più giovane vincitrice del Premio Nobel per la Pace": {
+    "en": "She became the youngest winner of the Nobel Peace Prize",
+    "fr": "Elle est devenue la plus jeune lauréate du prix Nobel de la paix",
+    "es": "Se convirtió en la ganadora más joven del Premio Nobel de la Paz",
+    "ar": "أصبحت أصغر فائزة بجائزة نوبل للسلام",
+    "uk": "Вона стала наймолодшою лауреаткою Нобелівської премії миру",
+    "zh": "她成为最年轻的诺贝尔和平奖得主"
+  },
+  "Esatto! È l'incipit indimenticabile del libro di Saint-Exupéry!": {
+    "en": "Correct! It is the unforgettable opening of Saint-Exupéry's book!",
+    "fr": "Exact ! C'est le début inoubliable du livre de Saint-Exupéry !",
+    "es": "¡Exacto! ¡Es el comienzo inolvidable del libro de Saint-Exupéry!",
+    "ar": "صحيح! إنها البداية الخالدة لكتاب سانت إكزوبيري!",
+    "uk": "Правильно! Це незабутній початок книги Сент-Екзюпері!",
+    "zh": "正确！那是圣埃克苏佩里名著令人难忘的开篇！"
+  },
+  "Nel Piccolo Principe \"addomesticare\" ha un significato profondo e affettuoso!": {
+    "en": "In The Little Prince, \"to tame\" has a deep and affectionate meaning!",
+    "fr": "Dans Le Petit Prince, « apprivoiser » a un sens profond et affectueux !",
+    "es": "¡En El Principito \"domesticar\" tiene un significado profundo y afectuoso!",
+    "ar": "في «الأمير الصغير» تحمل كلمة «التدجين» معنى عميقاً ومحبباً!",
+    "uk": "У «Маленькому принці» слово «приручити» має глибокий і теплий сенс!",
+    "zh": "在《小王子》里，“驯养”有着深刻而温暖的含义！"
+  },
+  "Bravissimo! \"Noi avremo bisogno l'uno dell'altro\"!": {
+    "en": "Well done! \"We will need each other\"!",
+    "fr": "Bravo ! « Nous aurons besoin l'un de l'autre » !",
+    "es": "¡Muy bien! \"¡Tendremos necesidad el uno del otro!\"",
+    "ar": "أحسنت! «سنحتاج كلٌّ منا إلى الآخر»!",
+    "uk": "Молодець! «Ми будемо потрібні одне одному»!",
+    "zh": "太棒了！“我们将彼此需要”！"
+  },
+  "Incontra un marinaio su un'isola del Pacifico": {
+    "en": "He meets a sailor on a Pacific island",
+    "fr": "Il rencontre un marin sur une île du Pacifique",
+    "es": "Conoce a un marinero en una isla del Pacífico",
+    "ar": "يلتقي ببحّار على جزيرة في المحيط الهادئ",
+    "uk": "Зустрічає моряка на острові в Тихому океані",
+    "zh": "他在太平洋的一座岛上遇到一位水手"
+  },
+  "Creare un legame di cura e affetto che rende l'altro unico al mondo": {
+    "en": "To create a bond of care and affection that makes the other unique in the world",
+    "fr": "Créer un lien d'affection et de soin qui rend l'autre unique au monde",
+    "es": "Crear un vínculo de cuidado y afecto que hace al otro único en el mundo",
+    "ar": "بناء رابط من الرعاية والمودة يجعل الآخر فريداً في العالم",
+    "uk": "Створити зв'язок турботи й любові, який робить іншого єдиним у світі",
+    "zh": "建立关爱与深情的纽带，让彼此成为世上独一无二的存在"
+  },
+  "2. Chi incontra il Piccolo Principe nel deserto, e da dove proviene il bambino biondo?": {
+    "en": "2. Who does the Little Prince meet in the desert, and where does the blond boy come from?",
+    "fr": "2. Qui le Petit Prince rencontre-t-il dans le désert, et d'où vient le garçon blond ?",
+    "es": "2. ¿A quién conoce el Principito en el desierto y de dónde viene el niño rubio?",
+    "ar": "2. من يلتقي الأمير الصغير في الصحراء، ومن أين أتى الفتى الأشقر؟",
+    "uk": "2. Кого Маленький принц зустрічає в пустелі й звідки прибув світловолосий хлопчик?",
+    "zh": "2. 小王子在沙漠里遇见了谁？这位金发男孩来自哪里？"
+  },
+  "Incontra un aviatore precipitato nel deserto; il Piccolo Principe viene da un piccolo asteroide": {
+    "en": "He meets a pilot crashed in the desert; the Little Prince comes from a tiny asteroid",
+    "fr": "Il rencontre un aviateur tombé dans le désert ; le Petit Prince vient d'un petit astéroïde",
+    "es": "Conoce a un aviador estrellado en el desierto; el Principito viene de un pequeño asteroide",
+    "ar": "يلتقي بطيّار تحطمت طائرته في الصحراء؛ والأمير الصغير قادم من كويكب صغير",
+    "uk": "Він зустрічає льотчика, що впав у пустелі; Маленький принц прилетів із маленького астероїда",
+    "zh": "他遇到一位坠落在沙漠里的飞行员；小王子来自一颗小行星"
+  },
+  "3. Che cosa significa \"ADDOMESTICARE\" secondo le parole della volpe nel testo?": {
+    "en": "3. What does \"TO TAME\" (ADDOMESTICARE) mean according to the fox's words in the text?",
+    "fr": "3. Que signifie « APPRIVOISER » (ADDOMESTICARE) selon les paroles du renard dans le texte ?",
+    "es": "3. ¿Qué significa \"DOMESTICAR\" (ADDOMESTICARE) según las palabras del zorro en el texto?",
+    "ar": "3. ما معنى «التدجين» (ADDOMESTICARE) وفق كلام الثعلب في النص؟",
+    "uk": "3. Що означає «ПРИРУЧИТИ» (ADDOMESTICARE) за словами лиса в тексті?",
+    "zh": "3. 根据文中狐狸的话，“驯养”（ADDOMESTICARE）是什么意思？"
+  },
+  "Chiudere un animale dentro una gabbia": {
+    "en": "To lock an animal inside a cage",
+    "fr": "Enfermer un animal dans une cage",
+    "es": "Encerrar a un animal en una jaula",
+    "ar": "حبس حيوان داخل قفص",
+    "uk": "Замкнути тварину в клітці",
+    "zh": "把动物关进笼子里"
+  },
+  "Esatto! Un grande classico della letteratura italiana conosciuto ovunque!": {
+    "en": "Correct! A great classic of Italian literature known everywhere!",
+    "fr": "Exact ! Un grand classique de la littérature italienne connu partout !",
+    "es": "¡Exacto! ¡Un gran clásico de la literatura italiana conocido en todo el mundo!",
+    "ar": "صحيح! عمل كلاسيكي عظيم من الأدب الإيطالي معروف في كل مكان!",
+    "uk": "Правильно! Велика класика італійської літератури, відома всюди!",
+    "zh": "正确！闻名世界的意大利文学经典！"
+  },
+  "Perfetto! Pinocchio cresce proprio quando impara responsabilità e altruismo!": {
+    "en": "Perfect! Pinocchio grows up precisely when he learns responsibility and altruism!",
+    "fr": "Parfait ! Pinocchio grandit précisément lorsqu'il apprend la responsabilité et l'altruisme !",
+    "es": "¡Perfecto! ¡Pinocho crece justo cuando aprende responsabilidad y altruismo!",
+    "ar": "ممتاز! ينضج بينوكيو حين يتعلم المسؤولية والإيثار!",
+    "uk": "Чудово! Піноккіо дорослішає саме тоді, коли вчиться відповідальності й доброти!",
+    "zh": "完美！匹诺曹正是在学会责任与无私时真正长大的！"
+  },
+  "L'autore è Jules Verne e il falegname è Passepartout": {
+    "en": "The author is Jules Verne and the carpenter is Passepartout",
+    "fr": "L'auteur est Jules Verne et le menuisier est Passepartout",
+    "es": "El autor es Julio Verne y el carpintero es Passepartout",
+    "ar": "المؤلف هو جول فيرن والنجار هو باسبارتو",
+    "uk": "Автор — Жуль Верн, а тесля — Паспарту",
+    "zh": "作者是儒勒·凡尔纳，木匠是路路通"
+  },
+  "Che non studiare mai porta fortuna per tutta la vita": {
+    "en": "That never studying brings lifelong luck",
+    "fr": "Que ne jamais étudier porte chance toute la vie",
+    "es": "Que no estudiar nunca da suerte para toda la vida",
+    "ar": "أن عدم الدراسة أبداً يجلب الحظ مدى الحياة",
+    "uk": "Що ніколи не вчитися приносить удачу на все життя",
+    "zh": "永远不学习会带来一辈子的好运"
+  },
+  "2. Chi è l'autore italiano della celebre fiaba di Pinocchio e chi scolpisce il burattino?": {
+    "en": "2. Who is the Italian author of the famous tale of Pinocchio and who carves the puppet?",
+    "fr": "2. Qui est l'auteur italien du célèbre conte de Pinocchio et qui sculpte le pantin ?",
+    "es": "2. ¿Quién es el autor italiano del famoso cuento de Pinocho y quién talla la marioneta?",
+    "ar": "2. من هو المؤلف الإيطالي لقصة بينوكيو الشهيرة ومن نحت الدمية؟",
+    "uk": "2. Хто італійський автор знаменитої казки про Піноккіо і хто вирізьбив ляльку?",
+    "zh": "2. 著名童话《木偶奇遇记》的意大利作者是谁？是谁雕刻了木偶？"
+  },
+  "L'autore è Carlo Collodi e il padre che lo scolpisce è Geppetto": {
+    "en": "The author is Carlo Collodi and the father who carves him is Geppetto",
+    "fr": "L'auteur est Carlo Collodi et le père qui le sculpte est Geppetto",
+    "es": "El autor es Carlo Collodi y el padre que lo talla es Geppetto",
+    "ar": "المؤلف هو كارلو كولودي والأب الذي نحته هو جيبيتو",
+    "uk": "Автор — Карло Коллоді, а батько, який його вирізьбив, — Джеппетто",
+    "zh": "作者是卡洛·科洛迪，雕刻他的父亲是杰佩托"
+  },
+  "3. Quale lezione scopre Pinocchio dopo aver seguito il Paese dei Balocchi?": {
+    "en": "3. What lesson does Pinocchio learn after going to Toyland?",
+    "fr": "3. Quelle leçon Pinocchio découvre-t-il après avoir suivi le Pays des Jouets ?",
+    "es": "3. ¿Qué lección descubre Pinocho tras seguir al País de los Juguetes?",
+    "ar": "3. ما الدرس الذي يتعلمه بينوكيو بعد ذهابه إلى أرض الألعاب؟",
+    "uk": "3. Який урок засвоює Піноккіо після Країни Розваг?",
+    "zh": "3. 匹诺曹去过玩具国之后明白了什么道理？"
+  },
+  "Che la pigrizia e il rifiuto dello studio trasformano in asini, mentre la cura salva": {
+    "en": "That laziness and refusing to study turn you into a donkey, while caring saves",
+    "fr": "Que la paresse et le refus d'étudier transforment en âne, tandis que le soin sauve",
+    "es": "Que la pereza y el rechazo al estudio convierten en burro, mientras el cuidado salva",
+    "ar": "أن الكسل ورفض الدراسة يحوّلان المرء إلى حمار، بينما الرعاية تُنقذ",
+    "uk": "Що лінощі й відмова від навчання перетворюють на віслюків, а турбота рятує",
+    "zh": "懒惰和拒绝学习会让人变成驴子，而关爱能带来拯救"
+  },
+  "Esatto! Fogg e Passepartout affrontano insieme tutto il giro del mondo!": {
+    "en": "Correct! Fogg and Passepartout tackle the entire trip around the world together!",
+    "fr": "Exact ! Fogg et Passepartout affrontent ensemble tout le tour du monde !",
+    "es": "¡Exacto! ¡Fogg y Passepartout afrontan juntos toda la vuelta al mundo!",
+    "ar": "صحيح! يخوض فوغ وباسبارتو معاً رحلة الدوران حول العالم بأكملها!",
+    "uk": "Правильно! Фогг і Паспарту разом долають усю навколосвітню подорож!",
+    "zh": "正确！福格和路路通一起完成了整个环球旅行！"
+  },
+  "Bravissimo! Un concentrato di avventura ottocentesca!": {
+    "en": "Well done! A pure dose of nineteenth-century adventure!",
+    "fr": "Bravo ! Un concentré d'aventure du XIXe siècle !",
+    "es": "¡Muy bien! ¡Un concentrado de aventura del siglo XIX!",
+    "ar": "أحسنت! خلاصة رائعة لمغامرات القرن التاسع عشر!",
+    "uk": "Молодець! Справжня пригода XIX століття!",
+    "zh": "太棒了！浓缩了十九世纪的精彩冒险！"
+  },
+  "Nell'Ottocento di Jules Verne si viaggiava su navi, treni a vapore e persino elefanti!": {
+    "en": "In Jules Verne's 19th century people traveled by ships, steam trains, and even elephants!",
+    "fr": "Au XIXe siècle de Jules Verne, on voyageait en navire, en train à vapeur et même à dos d'éléphant !",
+    "es": "¡En el siglo XIX de Julio Verne se viajaba en barcos, trenes de vapor e incluso elefantes!",
+    "ar": "في القرن التاسع عشر عند جول فيرن كان السفر بالسفن والقطارات البخارية وحتى الفيلة!",
+    "uk": "У XIX столітті Жуля Верна подорожували на кораблях, паровозах і навіть слонах!",
+    "zh": "在儒勒·凡尔纳的19世纪，人们乘轮船、蒸汽火车，甚至骑大象旅行！"
+  },
+  "Un aviatore del deserto": {
+    "en": "A desert pilot",
+    "fr": "Un aviateur du désert",
+    "es": "Un aviador del desierto",
+    "ar": "طيّار من الصحراء",
+    "uk": "Льотчик із пустелі",
+    "zh": "一位沙漠飞行员"
+  },
+  "Solo un volo diretto in jet da Londra a Tokyo": {
+    "en": "Only a direct jet flight from London to Tokyo",
+    "fr": "Seulement un vol direct en jet de Londres à Tokyo",
+    "es": "Solo un vuelo directo en avión de Londres a Tokio",
+    "ar": "مجرد رحلة مباشرة بطائرة نفاثة من لندن إلى طوكيو",
+    "uk": "Лише прямий переліт реактивним літаком із Лондона до Токіо",
+    "zh": "只有从伦敦直飞东京的喷气式航班"
+  },
+  "2. Chi accompagna il gentiluomo londinese Phileas Fogg nella sua scommessa di 80 giorni?": {
+    "en": "2. Who accompanies the London gentleman Phileas Fogg on his 80-day wager?",
+    "fr": "2. Qui accompagne le gentleman londonien Phileas Fogg dans son pari de 80 jours ?",
+    "es": "2. ¿Quién acompaña al caballero londinense Phileas Fogg en su apuesta de 80 días?",
+    "ar": "2. من يرافق السيد اللندني فيلياس فوغ في رهانه لثمانين يوماً؟",
+    "uk": "2. Хто супроводжує лондонського джентльмена Філеаса Фогга у його парі на 80 днів?",
+    "zh": "2. 是谁陪伴伦敦绅士菲利亚斯·福格完成80天环游世界的赌约？"
+  },
+  "Il suo fedele maggiordomo Passepartout": {
+    "en": "His loyal valet Passepartout",
+    "fr": "Son fidèle majordome Passepartout",
+    "es": "Su fiel mayordomo Passepartout",
+    "ar": "خادمه الوفي باسبارتو",
+    "uk": "Його вірний слуга Паспарту",
+    "zh": "他忠实的仆人路路通"
+  },
+  "3. Quali tappe e mezzi di trasporto spettacolari vengono citati nel racconto del viaggio?": {
+    "en": "3. Which spectacular stops and modes of transport are mentioned in the journey's story?",
+    "fr": "3. Quelles étapes et quels moyens de transport spectaculaires sont cités dans le récit du voyage ?",
+    "es": "3. ¿Qué etapas y medios de transporte espectaculares se citan en el relato del viaje?",
+    "ar": "3. ما المحطات ووسائل النقل الرائعة المذكورة في قصة الرحلة؟",
+    "uk": "3. Які вражаючі етапи та види транспорту згадані в розповіді про подорож?",
+    "zh": "3. 故事中提到了哪些精彩的行程站点和交通工具？"
+  },
+  "Canale di Suez, dorso d'elefante in India, mari della Cina e treni a vapore in America": {
+    "en": "Suez Canal, elephant-back in India, China seas, and steam trains in America",
+    "fr": "Canal de Suez, dos d'éléphant en Inde, mers de Chine et trains à vapeur en Amérique",
+    "es": "Canal de Suez, lomo de elefante en la India, mares de China y trenes de vapor en América",
+    "ar": "قناة السويس وظهر الفيل في الهند وبحار الصين والقطارات البخارية في أمريكا",
+    "uk": "Суецький канал, верхи на слоні в Індії, моря Китаю та паровози в Америці",
+    "zh": "苏伊士运河、在印度骑大象、中国海域以及美国的蒸汽火车"
+  },
+  "Esatto! È il romanzo fondativo della lingua italiana moderna!": {
+    "en": "Correct! It is the foundational novel of the modern Italian language!",
+    "fr": "Exact ! C'est le roman fondateur de la langue italienne moderne !",
+    "es": "¡Exacto! ¡Es la novela fundacional de la lengua italiana moderna!",
+    "ar": "صحيح! إنها الرواية التأسيسية للغة الإيطالية الحديثة!",
+    "uk": "Правильно! Це основоположний роман сучасної італійської мови!",
+    "zh": "正确！它是现代意大利语的奠基之作！"
+  },
+  "Perfetto! Il romanzo dimostra che la solidarietà e il bene sono più forti delle prepotenze!": {
+    "en": "Perfect! The novel shows that solidarity and goodness are stronger than bullying and injustice!",
+    "fr": "Parfait ! Le roman montre que la solidarité et le bien sont plus forts que l'oppression !",
+    "es": "¡Perfecto! ¡La novela demuestra que la solidaridad y el bien son más fuertes que los abusos!",
+    "ar": "ممتاز! تثبت الرواية أن التضامن والخير أقوى من الظلم والتسلط!",
+    "uk": "Чудово! Роман доводить, що солідарність і добро сильніші за свавілля!",
+    "zh": "完美！这部小说证明团结与善良比强权更强大！"
+  },
+  "Carlo Collodi, nella Sicilia del Novecento": {
+    "en": "Carlo Collodi, in twentieth-century Sicily",
+    "fr": "Carlo Collodi, dans la Sicile du XXe siècle",
+    "es": "Carlo Collodi, en la Sicilia del siglo XX",
+    "ar": "كارلو كولودي، في صقلية في القرن العشرين",
+    "uk": "Карло Коллоді, у Сицилії ХХ століття",
+    "zh": "卡洛·科洛迪，背景在二十世纪的西西里"
+  },
+  "La fuga solitaria senza l'aiuto di nessuno": {
+    "en": "A solitary escape without anyone's help",
+    "fr": "Une fuite solitaire sans l'aide de personne",
+    "es": "La huida solitaria sin ayuda de nadie",
+    "ar": "الهروب الفردي دون مساعدة أحد",
+    "uk": "Самотня втеча без чиєїсь допомоги",
+    "zh": "无人相助的独自逃亡"
+  },
+  "2. Chi è l'autore de \"I Promessi Sposi\" e in quale regione ed epoca è ambientato il romanzo?": {
+    "en": "2. Who is the author of \"The Betrothed\" (I Promessi Sposi) and in which region and era is it set?",
+    "fr": "2. Qui est l'auteur des « Fiancés » (I Promessi Sposi) et dans quelle région et époque le roman se déroule-t-il ?",
+    "es": "2. ¿Quién es el autor de \"Los novios\" (I Promessi Sposi) y en qué región y época se ambienta?",
+    "ar": "2. من مؤلف رواية «المخطوبون» (I Promessi Sposi) وفي أي إقليم وعصر تدور أحداثها؟",
+    "uk": "2. Хто автор роману «Заручені» (I Promessi Sposi) і в якому регіоні та епосі відбуваються події?",
+    "zh": "2. 《约婚夫妇》的作者是谁？小说以哪个地区和时代为背景？"
+  },
+  "Alessandro Manzoni, nella Lombardia del Seicento": {
+    "en": "Alessandro Manzoni, in seventeenth-century Lombardy",
+    "fr": "Alessandro Manzoni, dans la Lombardie du XVIIe siècle",
+    "es": "Alessandro Manzoni, en la Lombardía del siglo XVII",
+    "ar": "أليساندرو مانزوني، في لومبارديا في القرن السابع عشر",
+    "uk": "Алессандро Мандзоні, у Ломбардії XVII століття",
+    "zh": "亚历山德罗·曼佐尼，背景在十七世纪的伦巴第"
+  },
+  "3. Quali forze aiutano Renzo e Lucia a ritrovarsi nonostante guerre, peste e ingiustizie?": {
+    "en": "3. What forces help Renzo and Lucia reunite despite wars, plague, and injustice?",
+    "fr": "3. Quelles forces aident Renzo et Lucia à se retrouver malgré les guerres, la peste et les injustices ?",
+    "es": "3. ¿Qué fuerzas ayudan a Renzo y Lucia a reencontrarse pese a guerras, peste e injusticias?",
+    "ar": "3. ما القوى التي تساعد رينزو ولوتشيا على اللقاء مجدداً رغم الحروب والطاعون والظلم؟",
+    "uk": "3. Які сили допомагають Ренцо й Лючії знову знайти одне одного попри війни, чуму й несправедливість?",
+    "zh": "3. 是什么力量帮助伦佐和露琪亚在战乱、瘟疫和不公中重逢？"
+  },
+  "La solidarietà dei giusti e la fede nella Provvidenza": {
+    "en": "The solidarity of righteous people and faith in Providence",
+    "fr": "La solidarité des justes et la foi en la Providence",
+    "es": "La solidaridad de los justos y la fe en la Providencia",
+    "ar": "تضامن الصالحين والإيمان بالعناية الإلهية",
+    "uk": "Солідарність праведних людей і віра в Провидіння",
+    "zh": "正义之人的团结与对天命的信念"
+  },
+  "Le poste: per spedire lettere e pagare le bollette": {
+    "en": "The post office: to send letters and pay bills",
+    "fr": "La poste : pour envoyer des lettres et payer les factures",
+    "es": "Correos: para enviar cartas y pagar facturas",
+    "ar": "مكتب البريد: لإرسال الرسائل ودفع الفواتير",
+    "uk": "Пошта: щоб надсилати листи й оплачувати рахунки",
+    "zh": "邮局：用来寄信和付账单"
+  },
+  "La banca: per aprire un conto e prelevare soldi": {
+    "en": "The bank: to open an account and withdraw money",
+    "fr": "La banque : pour ouvrir un compte et retirer de l'argent",
+    "es": "El banco: para abrir una cuenta y sacar dinero",
+    "ar": "البنك: لفتح حساب وسحب النقود",
+    "uk": "Банк: щоб відкрити рахунок і зняти гроші",
+    "zh": "银行：用来开户和取钱"
+  },
+  "L'anagrafe in Comune: per i certificati e la carta d'identità": {
+    "en": "The registry office at City Hall: for certificates and ID cards",
+    "fr": "L'état civil à la mairie : pour les certificats et la carte d'identité",
+    "es": "El registro civil en el Ayuntamiento: para certificados y el DNI",
+    "ar": "مكتب السجل المدني في البلدية: للشهادات وبطاقة الهوية",
+    "uk": "Відділ реєстрації в мерії: для довідок і посвідчення особи",
+    "zh": "市政厅户籍处：用来办证明和身份证"
+  },
+  "La questura: per il permesso di soggiorno e il passaporto": {
+    "en": "Police headquarters (Questura): for residence permits and passports",
+    "fr": "La préfecture de police (Questura) : pour le titre de séjour et le passeport",
+    "es": "La comisaría central (Questura): para el permiso de residencia y el pasaporte",
+    "ar": "مديرية الشرطة (الكويستورا): لإقامة الأجانب وجواز السفر",
+    "uk": "Квестура (поліція): для посвідки на проживання та паспорта",
+    "zh": "警察局（Questura）：办理居留证和护照"
+  },
+  "I carabinieri e la polizia: per la sicurezza e le denunce": {
+    "en": "Carabinieri and police: for safety and filing reports",
+    "fr": "Les carabiniers et la police : pour la sécurité et les plaintes",
+    "es": "Los carabineros y la policía: para la seguridad y las denuncias",
+    "ar": "الدرك والشرطة: للأمن وتقديم البلاغات",
+    "uk": "Карабінери й поліція: для безпеки та заяв",
+    "zh": "宪兵和警察：负责安全与报案"
+  },
+  "La tabaccheria: per marche da bollo e biglietti dell'autobus": {
+    "en": "The tobacconist: for revenue stamps and bus tickets",
+    "fr": "Le bureau de tabac : pour les timbres fiscaux et les tickets de bus",
+    "es": "El estanco: para sellos fiscales y billetes de autobús",
+    "ar": "محل التبغ: لطوابع الدمغة وتذاكر الحافلة",
+    "uk": "Тютюновий кіоск: для гербових марок і квитків на автобус",
+    "zh": "烟草店：用来买印花税票和公交车票"
+  },
+  "L'edicola: per comprare giornali e riviste": {
+    "en": "The newsstand: to buy newspapers and magazines",
+    "fr": "Le kiosque à journaux : pour acheter journaux et magazines",
+    "es": "El quiosco: para comprar periódicos y revistas",
+    "ar": "كشك الصحف: لشراء الصحف والمجلات",
+    "uk": "Газетний кіоск: щоб купувати газети й журнали",
+    "zh": "报刊亭：用来买报纸和杂志"
+  },
+  "La biblioteca: per prendere libri in prestito gratis": {
+    "en": "The library: to borrow books for free",
+    "fr": "La bibliothèque : pour emprunter des livres gratuitement",
+    "es": "La biblioteca: para sacar libros prestados gratis",
+    "ar": "المكتبة العامة: لاستعارة الكتب مجاناً",
+    "uk": "Бібліотека: щоб безкоштовно брати книжки",
+    "zh": "图书馆：可以免费借阅图书"
+  },
+  "🏦 LA BANCA Conto, prelievi, bonifici": {
+    "en": "🏦 THE BANK · Account, withdrawals, transfers",
+    "fr": "🏦 LA BANQUE · Compte, retraits, virements",
+    "es": "🏦 EL BANCO · Cuenta, retiros, transferencias",
+    "ar": "🏦 البنك · حساب، سحب، تحويلات",
+    "uk": "🏦 БАНК · Рахунок, зняття, перекази",
+    "zh": "🏦 银行 · 账户、取款、转账"
+  },
+  "🏛️ L'ANAGRAFE Certificati e residenza": {
+    "en": "🏛️ REGISTRY OFFICE · Certificates & residence",
+    "fr": "🏛️ L'ÉTAT CIVIL · Certificats et résidence",
+    "es": "🏛️ EL REGISTRO CIVIL · Certificados y residencia",
+    "ar": "🏛️ السجل المدني · شهادات وإقامة",
+    "uk": "🏛️ РЕЄСТРАЦІЯ · Довідки та прописка",
+    "zh": "🏛️ 户籍处 · 证明与居住登记"
+  },
+  "🪪 LA QUESTURA Permesso e passaporto": {
+    "en": "🪪 QUESTURA · Permit & passport",
+    "fr": "🪪 LA QUESTURA · Titre de séjour et passeport",
+    "es": "🪪 LA QUESTURA · Permiso y pasaporte",
+    "ar": "🪪 الكويستورا · إقامة وجواز سفر",
+    "uk": "🪪 КВЕСТУРА · Посвідка та паспорт",
+    "zh": "🪪 警察局 · 居留与护照"
+  },
+  "🚔 I CARABINIERI Sicurezza e denunce": {
+    "en": "🚔 CARABINIERI · Safety & reports",
+    "fr": "🚔 LES CARABINIERS · Sécurité et plaintes",
+    "es": "🚔 LOS CARABINEROS · Seguridad y denuncias",
+    "ar": "🚔 الدرك (الكارابينييري) · أمن وبلاغات",
+    "uk": "🚔 КАРАБІНЕРИ · Безпека та заяви",
+    "zh": "🚔 宪兵 · 安全与报案"
+  },
+  "🏪 LA TABACCHERIA Marche da bollo e biglietti": {
+    "en": "🏪 TOBACCONIST · Revenue stamps & tickets",
+    "fr": "🏪 LE TABAC · Timbres fiscaux et billets",
+    "es": "🏪 EL ESTANCO · Sellos y billetes",
+    "ar": "🏪 محل التبغ · طوابع وتذاكر",
+    "uk": "🏪 КІОСК TABACCHI · Марки й квитки",
+    "zh": "🏪 烟草店 · 印花税票与车票"
+  },
+  "📰 L'EDICOLA Giornali e riviste": {
+    "en": "📰 NEWSSTAND · Newspapers & magazines",
+    "fr": "📰 LE KIOSQUE · Journaux et revues",
+    "es": "📰 EL QUIOSCO · Periódicos y revistas",
+    "ar": "📰 كشك الصحف · صحف ومجلات",
+    "uk": "📰 ГАЗЕТНИЙ КІОСК · Газети й журнали",
+    "zh": "📰 报刊亭 · 报纸和杂志"
+  },
+  "📚 LA BIBLIOTECA Libri gratis e studio": {
+    "en": "📚 LIBRARY · Free books & study",
+    "fr": "📚 LA BIBLIOTHÈQUE · Livres gratuits et étude",
+    "es": "📚 LA BIBLIOTECA · Libros gratis y estudio",
+    "ar": "📚 المكتبة · كتب مجانية ودراسة",
+    "uk": "📚 БІБЛІОТЕКА · Безкоштовні книги й навчання",
+    "zh": "📚 图书馆 · 免费图书与自习"
+  },
+  "LE POSTE": {
+    "en": "THE POST OFFICE",
+    "fr": "LA POSTE",
+    "es": "CORREOS",
+    "ar": "مكتب البريد",
+    "uk": "ПОШТА",
+    "zh": "邮局"
+  },
+  "Lettere, pacchi, bollette": {
+    "en": "Letters, parcels, bills",
+    "fr": "Lettres, colis, factures",
+    "es": "Cartas, paquetes, facturas",
+    "ar": "رسائل، طرود، فواتير",
+    "uk": "Листи, посилки, рахунки",
+    "zh": "信件、包裹、账单"
+  },
+  "LA BANCA": {
+    "en": "THE BANK",
+    "fr": "LA BANQUE",
+    "es": "EL BANCO",
+    "ar": "البنك",
+    "uk": "БАНК",
+    "zh": "银行"
+  },
+  "Conto, prelievi, bonifici": {
+    "en": "Account, withdrawals, bank transfers",
+    "fr": "Compte, retraits, virements",
+    "es": "Cuenta, retiros, transferencias",
+    "ar": "حساب، سحب، تحويلات بنكية",
+    "uk": "Рахунок, зняття, перекази",
+    "zh": "账户、取款、转账"
+  },
+  "L'ANAGRAFE": {
+    "en": "REGISTRY OFFICE",
+    "fr": "L'ÉTAT CIVIL",
+    "es": "EL REGISTRO CIVIL",
+    "ar": "السجل المدني",
+    "uk": "ВІДДІЛ РЕЄСТРАЦІЇ",
+    "zh": "户籍处"
+  },
+  "Certificati e residenza": {
+    "en": "Certificates and residence",
+    "fr": "Certificats et résidence",
+    "es": "Certificados y residencia",
+    "ar": "الشهادات والإقامة",
+    "uk": "Довідки та місце проживання",
+    "zh": "证明与居住登记"
+  },
+  "Permesso e passaporto": {
+    "en": "Permit and passport",
+    "fr": "Titre de séjour et passeport",
+    "es": "Permiso y pasaporte",
+    "ar": "الإقامة وجواز السفر",
+    "uk": "Посвідка та паспорт",
+    "zh": "居留与护照"
+  },
+  "I CARABINIERI": {
+    "en": "THE CARABINIERI",
+    "fr": "LES CARABINIERS",
+    "es": "LOS CARABINEROS",
+    "ar": "الدرك (الكارابينييري)",
+    "uk": "КАРАБІНЕРИ",
+    "zh": "宪兵"
+  },
+  "Sicurezza e denunce": {
+    "en": "Safety and reports",
+    "fr": "Sécurité et plaintes",
+    "es": "Seguridad y denuncias",
+    "ar": "الأمن والبلاغات",
+    "uk": "Безпека та заяви",
+    "zh": "安全与报案"
+  },
+  "Marche da bollo e biglietti": {
+    "en": "Revenue stamps and tickets",
+    "fr": "Timbres fiscaux et billets",
+    "es": "Sellos fiscales y billetes",
+    "ar": "طوابع الدمغة والتذاكر",
+    "uk": "Гербові марки й квитки",
+    "zh": "印花税票与车票"
+  },
+  "L'EDICOLA": {
+    "en": "THE NEWSSTAND",
+    "fr": "LE KIOSQUE",
+    "es": "EL QUIOSCO",
+    "ar": "كشك الصحف",
+    "uk": "ГАЗЕТНИЙ КІОСК",
+    "zh": "报刊亭"
+  },
+  "Giornali e riviste": {
+    "en": "Newspapers and magazines",
+    "fr": "Journaux et magazines",
+    "es": "Periódicos y revistas",
+    "ar": "صحف ومجلات",
+    "uk": "Газети й журнали",
+    "zh": "报纸和杂志"
+  },
+  "Libri gratis e studio": {
+    "en": "Free books and study",
+    "fr": "Livres gratuits et étude",
+    "es": "Libros gratis y estudio",
+    "ar": "كتب مجانية ودراسة",
+    "uk": "Безкоштовні книги й навчання",
+    "zh": "免费图书与自习"
+  },
+  "Il pedone cammina sul marciapiede": {
+    "en": "The pedestrian walks on the sidewalk",
+    "fr": "Le piéton marche sur le trottoir",
+    "es": "El peatón camina por la acera",
+    "ar": "المشاة يمشون على الرصيف",
+    "uk": "Пішохід іде по тротуару",
+    "zh": "行人在人行道上行走"
+  },
+  "Le strisce pedonali servono per attraversare la strada": {
+    "en": "Crosswalks are used to cross the street",
+    "fr": "Le passage piéton sert à traverser la rue",
+    "es": "El paso de peatones sirve para cruzar la calle",
+    "ar": "ممر المشاة يُستخدم لعبور الشارع",
+    "uk": "Пішохідний перехід слугує для переходу вулиці",
+    "zh": "斑马线用来过马路"
+  },
+  "Il marciapiede è riservato ai pedoni": {
+    "en": "The sidewalk is reserved for pedestrians",
+    "fr": "Le trottoir est réservé aux piétons",
+    "es": "La acera está reservada a los peatones",
+    "ar": "الرصيف مخصص للمشاة",
+    "uk": "Тротуар призначений для пішоходів",
+    "zh": "人行道专供行人通行"
+  },
+  "L'incrocio è il punto dove si incrociano due strade": {
+    "en": "The intersection is where two roads cross",
+    "fr": "Le carrefour est le point où deux routes se croisent",
+    "es": "El cruce es el punto donde se cruzan dos calles",
+    "ar": "التقاطع هو النقطة التي يلتقي فيها شارعان",
+    "uk": "Перехрестя — це місце, де перетинаються дві вулиці",
+    "zh": "十字路口是两条路相交的地方"
+  },
+  "Il semaforo regola il traffico con rosso, giallo e verde": {
+    "en": "The traffic light regulates traffic with red, yellow, and green",
+    "fr": "Le feu règle la circulation avec le rouge, l'orange et le vert",
+    "es": "El semáforo regula el tráfico con rojo, amarillo y verde",
+    "ar": "إشارة المرور تنظّم السير بالأحمر والأصفر والأخضر",
+    "uk": "Світлофор регулює рух червоним, жовтим і зеленим",
+    "zh": "红绿灯用红、黄、绿三色指挥交通"
+  },
+  "Il vigile urbano controlla il traffico in città": {
+    "en": "The traffic officer directs traffic in the city",
+    "fr": "L'agent de police municipale régule la circulation en ville",
+    "es": "El policía municipal controla el tráfico en la ciudad",
+    "ar": "شرطي المرور يراقب حركة السير في المدينة",
+    "uk": "Муніципальний поліцейський контролює рух у місті",
+    "zh": "交警在城市里指挥交通"
+  },
+  "La piazza è il cuore della città": {
+    "en": "The square is the heart of the city",
+    "fr": "La place est le cœur de la ville",
+    "es": "La plaza es el corazón de la ciudad",
+    "ar": "الساحة هي قلب المدينة",
+    "uk": "Площа — це серце міста",
+    "zh": "广场是城市的中心"
+  },
+  "All'angolo della strada c'è una farmacia": {
+    "en": "At the street corner there is a pharmacy",
+    "fr": "Au coin de la rue il y a une pharmacie",
+    "es": "En la esquina de la calle hay una farmacia",
+    "ar": "في زاوية الشارع توجد صيدلية",
+    "uk": "На розі вулиці є аптека",
+    "zh": "街角有一家药店"
+  },
+  "🦓 LE STRISCE PEDONALI Per attraversare": {
+    "en": "🦓 CROSSWALK · For crossing",
+    "fr": "🦓 PASSAGE PIÉTON · Pour traverser",
+    "es": "🦓 PASO DE CEBRA · Para cruzar",
+    "ar": "🦓 ممر المشاة · للعبور",
+    "uk": "🦓 ПІШОХІДНИЙ ПЕРЕХІД · Щоб переходити",
+    "zh": "🦓 斑马线 · 过马路用"
+  },
+  "🛣️ IL MARCIAPIEDE Spazio sicuro ai lati": {
+    "en": "🛣️ SIDEWALK · Safe space on the sides",
+    "fr": "🛣️ TROTTOIR · Espace sûr sur les côtés",
+    "es": "🛣️ ACERA · Espacio seguro a los lados",
+    "ar": "🛣️ الرصيف · مساحة آمنة على الجانبين",
+    "uk": "🛣️ ТРОТУАР · Безпечний простір збоку",
+    "zh": "🛣️ 人行道 · 路边安全通道"
+  },
+  "➕ L'INCROCIO Dove si incontrano vie": {
+    "en": "➕ INTERSECTION · Where streets meet",
+    "fr": "➕ CARREFOUR · Où les rues se croisent",
+    "es": "➕ CRUCE · Donde se encuentran calles",
+    "ar": "➕ التقاطع · حيث تلتقي الشوارع",
+    "uk": "➕ ПЕРЕХРЕСТЯ · Де перетинаються вулиці",
+    "zh": "➕ 十字路口 · 道路交汇处"
+  },
+  "🚦 IL SEMAFORO Rosso, giallo, verde": {
+    "en": "🚦 TRAFFIC LIGHT · Red, yellow, green",
+    "fr": "🚦 FEU TRICOLORE · Rouge, orange, vert",
+    "es": "🚦 SEMÁFORO · Rojo, amarillo, verde",
+    "ar": "🚦 إشارة المرور · أحمر، أصفر، أخضر",
+    "uk": "🚦 СВІТЛОФОР · Червоний, жовтий, зелений",
+    "zh": "🚦 红绿灯 · 红、黄、绿"
+  },
+  "👮 IL VIGILE Polizia locale": {
+    "en": "👮 TRAFFIC OFFICER · Local police",
+    "fr": "👮 AGENT MUNICIPAL · Police locale",
+    "es": "👮 POLICÍA LOCAL · Agente de tráfico",
+    "ar": "👮 شرطي المرور · الشرطة المحلية",
+    "uk": "👮 ПОЛІЦЕЙСЬКИЙ · Місцева поліція",
+    "zh": "👮 交警 · 地方警察"
+  },
+  "⛲ LA PIAZZA Spazio aperto centrale": {
+    "en": "⛲ SQUARE · Central open space",
+    "fr": "⛲ LA PLACE · Espace ouvert central",
+    "es": "⛲ LA PLAZA · Espacio abierto central",
+    "ar": "⛲ الساحة · فضاء مفتوح مركزي",
+    "uk": "⛲ ПЛОЩА · Центральний відкритий простір",
+    "zh": "⛲ 广场 · 市中心开阔空间"
+  },
+  "📐 L'ANGOLO Dove gira la strada": {
+    "en": "📐 CORNER · Where the street turns",
+    "fr": "📐 LE COIN · Où la rue tourne",
+    "es": "📐 LA ESQUINA · Donde gira la calle",
+    "ar": "📐 الزاوية · حيث ينعطف الشارع",
+    "uk": "📐 РІГ · Де повертає вулиця",
+    "zh": "📐 街角 · 街道拐弯处"
+  },
+  "IL PEDONE": {
+    "en": "THE PEDESTRIAN",
+    "fr": "LE PIÉTON",
+    "es": "EL PEATÓN",
+    "ar": "المشاة / المارّ",
+    "uk": "ПІШОХІД",
+    "zh": "行人"
+  },
+  "Chi cammina a piedi": {
+    "en": "Someone walking on foot",
+    "fr": "Celui qui marche à pied",
+    "es": "Quien camina a pie",
+    "ar": "من يمشي على قدميه",
+    "uk": "Той, хто йде пішки",
+    "zh": "步行的人"
+  },
+  "Per attraversare": {
+    "en": "For crossing",
+    "fr": "Pour traverser",
+    "es": "Para cruzar",
+    "ar": "للعبور",
+    "uk": "Щоб переходити",
+    "zh": "用于过马路"
+  },
+  "IL MARCIAPIEDE": {
+    "en": "THE SIDEWALK",
+    "fr": "LE TROTTOIR",
+    "es": "LA ACERA",
+    "ar": "الرصيف",
+    "uk": "ТРОТУАР",
+    "zh": "人行道"
+  },
+  "Spazio sicuro ai lati": {
+    "en": "Safe space on the sides",
+    "fr": "Espace sûr sur les côtés",
+    "es": "Espacio seguro a los lados",
+    "ar": "مساحة آمنة على الجانبين",
+    "uk": "Безпечний простір уздовж дороги",
+    "zh": "路边的安全空间"
+  },
+  "Dove si incontrano vie": {
+    "en": "Where streets meet",
+    "fr": "Où les rues se rencontrent",
+    "es": "Donde se encuentran las calles",
+    "ar": "حيث تلتقي الشوارع",
+    "uk": "Де перетинаються вулиці",
+    "zh": "街道交汇的地方"
+  },
+  "IL SEMAFORO": {
+    "en": "THE TRAFFIC LIGHT",
+    "fr": "LE FEU TRICOLORE",
+    "es": "EL SEMÁFORO",
+    "ar": "إشارة المرور",
+    "uk": "СВІТЛОФОР",
+    "zh": "红绿灯"
+  },
+  "Rosso, giallo, verde": {
+    "en": "Red, yellow, green",
+    "fr": "Rouge, orange, vert",
+    "es": "Rojo, amarillo, verde",
+    "ar": "أحمر، أصفر، أخضر",
+    "uk": "Червоний, жовтий, зелений",
+    "zh": "红、黄、绿"
+  },
+  "IL VIGILE": {
+    "en": "THE TRAFFIC OFFICER",
+    "fr": "L'AGENT DE POLICE",
+    "es": "EL AGENTE DE TRÁFICO",
+    "ar": "شرطي المرور",
+    "uk": "МУНІЦИПАЛЬНИЙ ПОЛІЦЕЙСЬКИЙ",
+    "zh": "交警"
+  },
+  "Polizia locale": {
+    "en": "Local police",
+    "fr": "Police municipale",
+    "es": "Policía local",
+    "ar": "الشرطة المحلية",
+    "uk": "Місцева поліція",
+    "zh": "地方警察"
+  },
+  "LA PIAZZA": {
+    "en": "THE SQUARE",
+    "fr": "LA PLACE",
+    "es": "LA PLAZA",
+    "ar": "الساحة",
+    "uk": "ПЛОЩА",
+    "zh": "广场"
+  },
+  "Spazio aperto centrale": {
+    "en": "Central open space",
+    "fr": "Espace ouvert central",
+    "es": "Espacio abierto central",
+    "ar": "مساحة مفتوحة مركزية",
+    "uk": "Центральний відкритий простір",
+    "zh": "中心开阔地带"
+  },
+  "L'ANGOLO": {
+    "en": "THE CORNER",
+    "fr": "LE COIN",
+    "es": "LA ESQUINA",
+    "ar": "الزاوية",
+    "uk": "РІГ ВУЛИЦІ",
+    "zh": "街角"
+  },
+  "Dove gira la strada": {
+    "en": "Where the street turns",
+    "fr": "Où la rue tourne",
+    "es": "Donde gira la calle",
+    "ar": "حيث ينعطف الشارع",
+    "uk": "Де повертає вулиця",
+    "zh": "街道转弯的地方"
+  },
+  "Il biglietto di andata e ritorno": {
+    "en": "The round-trip ticket",
+    "fr": "Le billet aller-retour",
+    "es": "El billete de ida y vuelta",
+    "ar": "تذكرة ذهاب وإياب",
+    "uk": "Квиток туди й назад",
+    "zh": "往返票"
+  },
+  "L'abbonamento mensile per autobus e metro": {
+    "en": "The monthly pass for bus and subway",
+    "fr": "L'abonnement mensuel pour bus et métro",
+    "es": "El abono mensual para autobús y metro",
+    "ar": "الاشتراك الشهري للحافلة والمترو",
+    "uk": "Місячний проїзний на автобус і метро",
+    "zh": "公交和地铁月票"
+  },
+  "Convalidare il biglietto alla macchinetta": {
+    "en": "To validate the ticket at the machine",
+    "fr": "Composter le billet à la borne",
+    "es": "Validar el billete en la máquina",
+    "ar": "تختيم التذكرة في الآلة",
+    "uk": "Прокомпостувати квиток в автоматі",
+    "zh": "在打卡机上检票"
+  },
+  "Il treno parte dal binario quattro": {
+    "en": "The train departs from platform four",
+    "fr": "Le train part du quai quatre",
+    "es": "El tren sale del andén cuatro",
+    "ar": "ينطلق القطار من الرصيف الرابع",
+    "uk": "Поїзд відправляється з четвертої платформи",
+    "zh": "火车从四号站台发车"
+  },
+  "Il treno ha dieci minuti di ritardo": {
+    "en": "The train is ten minutes late",
+    "fr": "Le train a dix minutes de retard",
+    "es": "El tren lleva diez minutos de retraso",
+    "ar": "القطار متأخر عشر دقائق",
+    "uk": "Поїзд запізнюється на десять хвилин",
+    "zh": "火车晚点十分钟"
+  },
+  "Devo cambiare treno: ho una coincidenza a Bologna": {
+    "en": "I have to change trains: I have a connection in Bologna",
+    "fr": "Je dois changer de train : j'ai une correspondance à Bologne",
+    "es": "Tengo que cambiar de tren: tengo un transbordo en Bolonia",
+    "ar": "يجب أن أبدّل القطار: لديّ قطار مواصلة في بولونيا",
+    "uk": "Мені треба пересісти: у мене пересадка в Болоньї",
+    "zh": "我得换车：我在博洛尼亚有换乘列车"
+  },
+  "Scendo al capolinea dell'autobus": {
+    "en": "I get off at the last stop of the bus",
+    "fr": "Je descends au terminus du bus",
+    "es": "Bajo en la última parada del autobús",
+    "ar": "أنزل في المحطة الأخيرة للحافلة",
+    "uk": "Я виходжу на кінцевій зупинці автобуса",
+    "zh": "我在公交终点站下车"
+  },
+  "Il controllore controlla i biglietti sul treno": {
+    "en": "The ticket inspector checks tickets on the train",
+    "fr": "Le contrôleur vérifie les billets dans le train",
+    "es": "El revisor comprueba los billetes en el tren",
+    "ar": "المفتش يفحص التذاكر في القطار",
+    "uk": "Контролер перевіряє квитки в поїзді",
+    "zh": "查票员在火车上查票"
+  },
+  "🪪 L'ABBONAMENTO Mensile o annuale": {
+    "en": "🪪 PASS · Monthly or yearly",
+    "fr": "🪪 ABONNEMENT · Mensuel ou annuel",
+    "es": "🪪 ABONO · Mensual o anual",
+    "ar": "🪪 الاشتراك · شهري أو سنوي",
+    "uk": "🪪 ПРОЇЗНИЙ · Місячний або річний",
+    "zh": "🪪 通票 · 月票或年票"
+  },
+  "✅ CONVALIDARE Timbrare prima di salire": {
+    "en": "✅ VALIDATE · Stamp before boarding",
+    "fr": "✅ COMPOSTER · Valider avant de monter",
+    "es": "✅ VALIDAR · Picar antes de subir",
+    "ar": "✅ التختيم · الختم قبل الصعود",
+    "uk": "✅ КОМПОСТУВАТИ · Пробити перед посадкою",
+    "zh": "✅ 检票 · 上车前打卡"
+  },
+  "🚆 IL BINARIO Dove parte il treno": {
+    "en": "🚆 PLATFORM · Where the train leaves",
+    "fr": "🚆 LE QUAI · D'où part le train",
+    "es": "🚆 EL ANDÉN · Donde sale el tren",
+    "ar": "🚆 الرصيف · من حيث ينطلق القطار",
+    "uk": "🚆 ПЛАТФОРМА · Звідки відправляється поїзд",
+    "zh": "🚆 站台 · 火车发车处"
+  },
+  "⏱️ IL RITARDO Quando arriva più tardi": {
+    "en": "⏱️ DELAY · When it arrives later",
+    "fr": "⏱️ LE RETARD · Quand il arrive plus tard",
+    "es": "⏱️ EL RETRASO · Cuando llega más tarde",
+    "ar": "⏱️ التأخير · عندما يصل متأخراً",
+    "uk": "⏱️ ЗАПІЗНЕННЯ · Коли прибуває пізніше",
+    "zh": "⏱️ 晚点 · 到达更晚时"
+  },
+  "🔄 LA COINCIDENZA Cambio di treno o bus": {
+    "en": "🔄 CONNECTION · Train or bus transfer",
+    "fr": "🔄 CORRESPONDANCE · Changement de train ou bus",
+    "es": "🔄 TRANSBORDO · Cambio de tren o bus",
+    "ar": "🔄 المواصلة · تبديل القطار أو الحافلة",
+    "uk": "🔄 ПЕРЕСАДКА · Зміна поїзда чи автобуса",
+    "zh": "🔄 换乘 · 换火车或公交"
+  },
+  "🏁 IL CAPOLINEA Ultima fermata della linea": {
+    "en": "🏁 TERMINUS · Last stop of the line",
+    "fr": "🏁 TERMINUS · Dernier arrêt de la ligne",
+    "es": "🏁 CABECERA · Última parada de la línea",
+    "ar": "🏁 المحطة الأخيرة · نهاية الخط",
+    "uk": "🏁 КІНЦЕВА · Остання зупинка маршруту",
+    "zh": "🏁 终点站 · 线路最后一站"
+  },
+  "🧑‍✈️ IL CONTROLLORE Verifica i biglietti": {
+    "en": "🧑‍✈️ TICKET INSPECTOR · Checks tickets",
+    "fr": "🧑‍✈️ CONTRÔLEUR · Vérifie les billets",
+    "es": "🧑‍✈️ REVISOR · Comprueba los billetes",
+    "ar": "🧑‍✈️ المفتش · يتحقق من التذاكر",
+    "uk": "🧑‍✈️ КОНТРОЛЕР · Перевіряє квитки",
+    "zh": "🧑‍✈️ 查票员 · 检查车票"
+  },
+  "IL BIGLIETTO": {
+    "en": "THE TICKET",
+    "fr": "LE BILLET",
+    "es": "EL BILLETE",
+    "ar": "التذكرة",
+    "uk": "КВИТОК",
+    "zh": "车票"
+  },
+  "Andata o andata e ritorno": {
+    "en": "One-way or round-trip",
+    "fr": "Aller simple ou aller-retour",
+    "es": "Ida o ida y vuelta",
+    "ar": "ذهاب فقط أو ذهاب وإياب",
+    "uk": "В один бік або туди й назад",
+    "zh": "单程或往返"
+  },
+  "L'ABBONAMENTO": {
+    "en": "THE PASS / SUBSCRIPTION",
+    "fr": "L'ABONNEMENT",
+    "es": "EL ABONO",
+    "ar": "الاشتراك",
+    "uk": "ПРОЇЗНИЙ",
+    "zh": "月票/年票"
+  },
+  "Mensile o annuale": {
+    "en": "Monthly or yearly",
+    "fr": "Mensuel ou annuel",
+    "es": "Mensual o anual",
+    "ar": "شهري أو سنوي",
+    "uk": "Місячний або річний",
+    "zh": "按月或按年"
+  },
+  "CONVALIDARE": {
+    "en": "TO VALIDATE",
+    "fr": "COMPOSTER / VALIDER",
+    "es": "VALIDAR",
+    "ar": "تختيم التذكرة",
+    "uk": "ПРОКОМПОСТУВАТИ",
+    "zh": "检票打卡"
+  },
+  "Timbrare prima di salire": {
+    "en": "Stamp before boarding",
+    "fr": "Composter avant de monter",
+    "es": "Picar antes de subir",
+    "ar": "الختم قبل الصعود",
+    "uk": "Прокомпостувати перед посадкою",
+    "zh": "上车前打卡"
+  },
+  "IL BINARIO": {
+    "en": "THE PLATFORM",
+    "fr": "LE QUAI",
+    "es": "EL ANDÉN",
+    "ar": "رصيف القطار",
+    "uk": "ПЛАТФОРМА",
+    "zh": "站台"
+  },
+  "Dove parte il treno": {
+    "en": "Where the train departs",
+    "fr": "D'où part le train",
+    "es": "De donde sale el tren",
+    "ar": "من حيث ينطلق القطار",
+    "uk": "Звідки відправляється поїзд",
+    "zh": "火车出发的地方"
+  },
+  "IL RITARDO": {
+    "en": "THE DELAY",
+    "fr": "LE RETARD",
+    "es": "EL RETRASO",
+    "ar": "التأخير",
+    "uk": "ЗАПІЗНЕННЯ",
+    "zh": "晚点"
+  },
+  "Quando arriva più tardi": {
+    "en": "When it arrives later",
+    "fr": "Quand il arrive plus tard",
+    "es": "Cuando llega más tarde",
+    "ar": "عندما يصل متأخراً",
+    "uk": "Коли прибуває пізніше",
+    "zh": "比预定晚到时"
+  },
+  "LA COINCIDENZA": {
+    "en": "THE CONNECTION",
+    "fr": "LA CORRESPONDANCE",
+    "es": "EL TRANSBORDO",
+    "ar": "قطار/حافلة المواصلة",
+    "uk": "ПЕРЕСАДКА",
+    "zh": "换乘"
+  },
+  "Cambio di treno o bus": {
+    "en": "Changing train or bus",
+    "fr": "Changement de train ou de bus",
+    "es": "Cambio de tren o autobús",
+    "ar": "تبديل القطار أو الحافلة",
+    "uk": "Зміна поїзда або автобуса",
+    "zh": "换乘火车或公交"
+  },
+  "IL CAPOLINEA": {
+    "en": "THE TERMINUS",
+    "fr": "LE TERMINUS",
+    "es": "LA ÚLTIMA PARADA",
+    "ar": "المحطة الأخيرة",
+    "uk": "КІНЦЕВА ЗУПИНКА",
+    "zh": "终点站"
+  },
+  "Ultima fermata della linea": {
+    "en": "Last stop of the line",
+    "fr": "Dernier arrêt de la ligne",
+    "es": "Última parada de la línea",
+    "ar": "آخر محطة في الخط",
+    "uk": "Остання зупинка маршруту",
+    "zh": "线路的最后一站"
+  },
+  "IL CONTROLLORE": {
+    "en": "THE TICKET INSPECTOR",
+    "fr": "LE CONTRÔLEUR",
+    "es": "EL REVISOR",
+    "ar": "مفتش التذاكر",
+    "uk": "КОНТРОЛЕР",
+    "zh": "查票员"
+  },
+  "Verifica i biglietti": {
+    "en": "Checks tickets",
+    "fr": "Vérifie les billets",
+    "es": "Comprueba los billetes",
+    "ar": "يتحقق من التذاكر",
+    "uk": "Перевіряє квитки",
+    "zh": "检查车票"
+  },
+  "L'insegnante lavora a scuola": {
+    "en": "The teacher works at school",
+    "fr": "L'enseignant travaille à l'école",
+    "es": "El docente trabaja en la escuela",
+    "ar": "يعمل المعلم في المدرسة",
+    "uk": "Учитель працює в школі",
+    "zh": "老师在学校工作"
+  },
+  "L'idraulico ripara tubi e acqua": {
+    "en": "The plumber repairs pipes and water",
+    "fr": "Le plombier répare les tuyaux et l'eau",
+    "es": "El fontanero repara tuberías y agua",
+    "ar": "السباك يصلح الأنابيب والمياه",
+    "uk": "Сантехнік ремонтує труби й водопровід",
+    "zh": "水管工修理水管和水路"
+  },
+  "Il cuoco prepara i pasti al ristorante": {
+    "en": "The chef prepares meals at the restaurant",
+    "fr": "Le cuisinier prépare les repas au restaurant",
+    "es": "El cocinero prepara las comidas en el restaurante",
+    "ar": "يُعدّ الطباخ الوجبات في المطعم",
+    "uk": "Кухар готує страви в ресторані",
+    "zh": "厨师在餐厅准备饭菜"
+  },
+  "Il commesso vende nei negozi": {
+    "en": "The shop assistant sells in stores",
+    "fr": "Le vendeur travaille dans les magasins",
+    "es": "El dependiente vende en las tiendas",
+    "ar": "يعمل البائع في المتاجر",
+    "uk": "Продавець працює в магазинах",
+    "zh": "店员在商店里销售商品"
+  },
+  "L'infermiere assiste i malati in ospedale": {
+    "en": "The nurse cares for patients in the hospital",
+    "fr": "L'infirmier soigne les malades à l'hôpital",
+    "es": "El enfermero atiende a los enfermos en el hospital",
+    "ar": "يساعد الممرض المرضى في المستشفى",
+    "uk": "Медбрат доглядає хворих у лікарні",
+    "zh": "护士在医院照料病人"
+  },
+  "Il netturbino tiene pulita la città": {
+    "en": "The sanitation worker keeps the city clean",
+    "fr": "L'éboueur garde la ville propre",
+    "es": "El barrendero mantiene limpia la ciudad",
+    "ar": "يحافظ عامل النظافة على نظافة المدينة",
+    "uk": "Двірник підтримує чистоту в місті",
+    "zh": "环卫工人保持城市整洁"
+  },
+  "Lo stipendio è la paga mensile": {
+    "en": "The salary is the monthly pay",
+    "fr": "Le salaire est la paie mensuelle",
+    "es": "El sueldo es la paga mensual",
+    "ar": "الراتب هو الأجر الشهري",
+    "uk": "Зарплата — це щомісячна оплата",
+    "zh": "工资是每月的报酬"
+  },
+  "La pensione spetta dopo gli anni di lavoro": {
+    "en": "A pension is received after years of work",
+    "fr": "La retraite est versée après les années de travail",
+    "es": "La pensión corresponde tras los años de trabajo",
+    "ar": "يُستحق المعاش التقاعدي بعد سنوات العمل",
+    "uk": "Пенсія належить після років праці",
+    "zh": "退休金是在多年工作后领取的"
+  },
+  "🔧 L'IDRAULICO Ripara tubi e rubinetti": {
+    "en": "🔧 PLUMBER · Fixes pipes & faucets",
+    "fr": "🔧 PLOMBIER · Répare tuyaux et robinets",
+    "es": "🔧 FONTANERO · Repara tuberías y grifos",
+    "ar": "🔧 السباك · يصلح الأنابيب والصنابير",
+    "uk": "🔧 САНТЕХНІК · Ремонтує труби й крани",
+    "zh": "🔧 水管工 · 修理水管和水龙头"
+  },
+  "👨‍🍳 IL CUOCO Prepara i piatti in cucina": {
+    "en": "👨‍🍳 CHEF · Cooks dishes in the kitchen",
+    "fr": "👨‍🍳 CUISINIER · Prépare les plats en cuisine",
+    "es": "👨‍🍳 COCINERO · Prepara platos en la cocina",
+    "ar": "👨‍🍳 الطباخ · يُعدّ الأطباق في المطبخ",
+    "uk": "👨‍🍳 КУХАР · Готує страви на кухні",
+    "zh": "👨‍🍳 厨师 · 在厨房做菜"
+  },
+  "🛍️ IL COMMESSO Aiuta i clienti in negozio": {
+    "en": "🛍️ SHOP ASSISTANT · Helps customers in stores",
+    "fr": "🛍️ VENDEUR · Aide les clients en magasin",
+    "es": "🛍️ DEPENDIENTE · Ayuda a los clientes",
+    "ar": "🛍️ البائع · يساعد الزبائن في المتجر",
+    "uk": "🛍️ ПРОДАВЕЦЬ · Допомагає покупцям",
+    "zh": "🛍️ 店员 · 在店里帮助顾客"
+  },
+  "🩺 L'INFERMIERE Assiste i pazienti": {
+    "en": "🩺 NURSE · Cares for patients",
+    "fr": "🩺 INFIRMIER · Soigne les patients",
+    "es": "🩺 ENFERMERO · Atiende a los pacientes",
+    "ar": "🩺 الممرض · يساعد المرضى",
+    "uk": "🩺 МЕДБРАТ · Доглядає пацієнтів",
+    "zh": "🩺 护士 · 照料病人"
+  },
+  "🧹 IL NETTURBINO Pulisce strade e rifiuti": {
+    "en": "🧹 SANITATION WORKER · Cleans streets & waste",
+    "fr": "🧹 ÉBOUEUR · Nettoie rues et déchets",
+    "es": "🧹 BARRENDERO · Limpia calles y residuos",
+    "ar": "🧹 عامل النظافة · ينظف الشوارع والنفايات",
+    "uk": "🧹 ДВІРНИК · Прибирає вулиці й сміття",
+    "zh": "🧹 环卫工人 · 清扫街道与垃圾"
+  },
+  "💶 LO STIPENDIO Paga mensile del lavoro": {
+    "en": "💶 SALARY · Monthly work pay",
+    "fr": "💶 SALAIRE · Paie mensuelle du travail",
+    "es": "💶 SUELDO · Paga mensual del trabajo",
+    "ar": "💶 الراتب · الأجر الشهري للعمل",
+    "uk": "💶 ЗАРПЛАТА · Щомісячна оплата праці",
+    "zh": "💶 工资 · 每月工作报酬"
+  },
+  "🧓 LA PENSIONE Dopo gli anni di lavoro": {
+    "en": "🧓 PENSION · After years of working",
+    "fr": "🧓 RETRAITE · Après les années de travail",
+    "es": "🧓 PENSIÓN · Tras los años de trabajo",
+    "ar": "🧓 المعاش التقاعدي · بعد سنوات العمل",
+    "uk": "🧓 ПЕНСІЯ · Після років роботи",
+    "zh": "🧓 退休金 · 多年工作之后"
+  },
+  "L'INSEGNANTE": {
+    "en": "THE TEACHER",
+    "fr": "L'ENSEIGNANT",
+    "es": "EL DOCENTE",
+    "ar": "المعلم",
+    "uk": "УЧИТЕЛЬ",
+    "zh": "老师"
+  },
+  "Educa e spiega a scuola": {
+    "en": "Teaches and explains at school",
+    "fr": "Éduque et explique à l'école",
+    "es": "Educa y explica en la escuela",
+    "ar": "يربّي ويشرح في المدرسة",
+    "uk": "Навчає й пояснює в школі",
+    "zh": "在学校教书育人"
+  },
+  "L'IDRAULICO": {
+    "en": "THE PLUMBER",
+    "fr": "LE PLOMBIER",
+    "es": "EL FONTANERO",
+    "ar": "السباك",
+    "uk": "САНТЕХНІК",
+    "zh": "水管工"
+  },
+  "Ripara tubi e rubinetti": {
+    "en": "Repairs pipes and faucets",
+    "fr": "Répare tuyaux et robinets",
+    "es": "Repara tuberías y grifos",
+    "ar": "يصلح الأنابيب والصنابير",
+    "uk": "Ремонтує труби й крани",
+    "zh": "修理水管和水龙头"
+  },
+  "IL CUOCO": {
+    "en": "THE CHEF / COOK",
+    "fr": "LE CUISINIER",
+    "es": "EL COCINERO",
+    "ar": "الطباخ",
+    "uk": "КУХАР",
+    "zh": "厨师"
+  },
+  "Prepara i piatti in cucina": {
+    "en": "Prepares dishes in the kitchen",
+    "fr": "Prépare les plats en cuisine",
+    "es": "Prepara los platos en la cocina",
+    "ar": "يُعدّ الأطباق في المطبخ",
+    "uk": "Готує страви на кухні",
+    "zh": "在厨房准备菜肴"
+  },
+  "IL COMMESSO": {
+    "en": "THE SHOP ASSISTANT",
+    "fr": "LE VENDEUR",
+    "es": "EL DEPENDIENTE",
+    "ar": "البائع",
+    "uk": "ПРОДАВЕЦЬ",
+    "zh": "店员"
+  },
+  "Aiuta i clienti in negozio": {
+    "en": "Helps customers in the shop",
+    "fr": "Aide les clients en magasin",
+    "es": "Ayuda a los clientes en la tienda",
+    "ar": "يساعد الزبائن في المتجر",
+    "uk": "Допомагає клієнтам у магазині",
+    "zh": "在商店帮助顾客"
+  },
+  "L'INFERMIERE": {
+    "en": "THE NURSE",
+    "fr": "L'INFIRMIER",
+    "es": "EL ENFERMERO",
+    "ar": "الممرض",
+    "uk": "МЕДБРАТ",
+    "zh": "护士"
+  },
+  "Assiste i pazienti": {
+    "en": "Assists patients",
+    "fr": "Assiste les patients",
+    "es": "Atiende a los pacientes",
+    "ar": "يساعد المرضى",
+    "uk": "Доглядає пацієнтів",
+    "zh": "照料病人"
+  },
+  "IL NETTURBINO": {
+    "en": "THE SANITATION WORKER",
+    "fr": "L'ÉBOUEUR",
+    "es": "EL BARRENDERO",
+    "ar": "عامل النظافة",
+    "uk": "ДВІРНИК",
+    "zh": "环卫工人"
+  },
+  "Pulisce strade e rifiuti": {
+    "en": "Cleans streets and collects waste",
+    "fr": "Nettoie les rues et les déchets",
+    "es": "Limpia calles y residuos",
+    "ar": "ينظف الشوارع ويجمع النفايات",
+    "uk": "Прибирає вулиці й сміття",
+    "zh": "清扫街道和垃圾"
+  },
+  "LO STIPENDIO": {
+    "en": "THE SALARY",
+    "fr": "LE SALAIRE",
+    "es": "EL SUELDO",
+    "ar": "الراتب",
+    "uk": "ЗАРПЛАТА",
+    "zh": "工资"
+  },
+  "Paga mensile del lavoro": {
+    "en": "Monthly pay for work",
+    "fr": "Paie mensuelle du travail",
+    "es": "Paga mensual del trabajo",
+    "ar": "الأجر الشهري للعمل",
+    "uk": "Щомісячна оплата праці",
+    "zh": "每月的工作报酬"
+  },
+  "LA PENSIONE": {
+    "en": "THE PENSION",
+    "fr": "LA RETRAITE",
+    "es": "LA PENSIÓN",
+    "ar": "المعاش التقاعدي",
+    "uk": "ПЕНСІЯ",
+    "zh": "退休金"
+  },
+  "Dopo gli anni di lavoro": {
+    "en": "After the working years",
+    "fr": "Après les années de travail",
+    "es": "Después de los años de trabajo",
+    "ar": "بعد سنوات العمل",
+    "uk": "Після років роботи",
+    "zh": "工作多年之后"
+  },
+  "La partita di calcio si guarda allo stadio o in TV": {
+    "en": "A soccer match is watched at the stadium or on TV",
+    "fr": "Le match de foot se regarde au stade ou à la télé",
+    "es": "El partido de fútbol se ve en el estadio o en la tele",
+    "ar": "تُشاهد مباراة كرة القدم في الملعب أو على التلفاز",
+    "uk": "Футбольний матч дивляться на стадіоні або по телевізору",
+    "zh": "足球比赛可以在体育场或电视上看"
+  },
+  "Vado in palestra due volte a settimana": {
+    "en": "I go to the gym twice a week",
+    "fr": "Je vais à la salle de sport deux fois par semaine",
+    "es": "Voy al gimnasio dos veces a la semana",
+    "ar": "أذهب إلى النادي الرياضي مرتين في الأسبوع",
+    "uk": "Я ходжу до спортзалу двічі на тиждень",
+    "zh": "我每周去两次健身房"
+  },
+  "Nuoto in piscina con gli amici": {
+    "en": "I swim in the pool with friends",
+    "fr": "Je nage à la piscine avec des amis",
+    "es": "Nado en la piscina con amigos",
+    "ar": "أسبح في المسبح مع الأصدقاء",
+    "uk": "Я плаваю в басейні з друзями",
+    "zh": "我和朋友们在游泳池游泳"
+  },
+  "Gioco a pallavolo in squadra": {
+    "en": "I play volleyball on a team",
+    "fr": "Je joue au volley en équipe",
+    "es": "Juego al voleibol en equipo",
+    "ar": "ألعب الكرة الطائرة ضمن فريق",
+    "uk": "Я граю у волейбол у команді",
+    "zh": "我在球队里打排球"
+  },
+  "Ascolto musica dal vivo a un concerto": {
+    "en": "I listen to live music at a concert",
+    "fr": "J'écoute de la musique en direct à un concert",
+    "es": "Escucho música en directo en un concierto",
+    "ar": "أستمع إلى الموسيقى الحية في حفل موسيقي",
+    "uk": "Я слухаю живу музику на концерті",
+    "zh": "我在音乐会上听现场音乐"
+  },
+  "Vado al cinema a vedere un film": {
+    "en": "I go to the cinema to watch a movie",
+    "fr": "Je vais au cinéma voir un film",
+    "es": "Voy al cine a ver una película",
+    "ar": "أذهب إلى السينما لمشاهدة فيلم",
+    "uk": "Я йду в кіно подивитися фільм",
+    "zh": "我去电影院看电影"
+  },
+  "Visito un museo d'arte": {
+    "en": "I visit an art museum",
+    "fr": "Je visite un musée d'art",
+    "es": "Visito un museo de arte",
+    "ar": "أزور متحفاً للفن",
+    "uk": "Я відвідую художній музей",
+    "zh": "我参观一座艺术博物馆"
+  },
+  "Chiedo il biglietto ridotto per studenti": {
+    "en": "I ask for the discounted student ticket",
+    "fr": "Je demande le billet tarif réduit pour étudiants",
+    "es": "Pido la entrada reducida para estudiantes",
+    "ar": "أطلب تذكرة مخفّضة للطلاب",
+    "uk": "Я прошу пільговий квиток для учнів",
+    "zh": "我要一张学生优惠票"
+  },
+  "🏋️ LA PALESTRA Allenamento e fitness": {
+    "en": "🏋️ GYM · Training & fitness",
+    "fr": "🏋️ SALLE DE SPORT · Entraînement et fitness",
+    "es": "🏋️ GIMNASIO · Entrenamiento y fitness",
+    "ar": "🏋️ النادي الرياضي · تدريب ولياقة",
+    "uk": "🏋️ СПОРТЗАЛ · Тренування та фітнес",
+    "zh": "🏋️ 健身房 · 训练与健身"
+  },
+  "🏊 LA PISCINA Nuoto in acqua": {
+    "en": "🏊 SWIMMING POOL · Swimming in water",
+    "fr": "🏊 PISCINE · Natation dans l'eau",
+    "es": "🏊 PISCINA · Natación en el agua",
+    "ar": "🏊 المسبح · السباحة في الماء",
+    "uk": "🏊 БАСЕЙН · Плавання у воді",
+    "zh": "🏊 游泳池 · 水中游泳"
+  },
+  "🏐 LA PALLAVOLO Sport di squadra con rete": {
+    "en": "🏐 VOLLEYBALL · Team sport with a net",
+    "fr": "🏐 VOLLEY-BALL · Sport d'équipe avec filet",
+    "es": "🏐 VOLEIBOL · Deporte de equipo con red",
+    "ar": "🏐 الكرة الطائرة · رياضة جماعية بشبكة",
+    "uk": "🏐 ВОЛЕЙБОЛ · Командний спорт із сіткою",
+    "zh": "🏐 排球 · 带球网的团队运动"
+  },
+  "🎸 IL CONCERTO Musica dal vivo sul palco": {
+    "en": "🎸 CONCERT · Live music on stage",
+    "fr": "🎸 CONCERT · Musique live sur scène",
+    "es": "🎸 CONCIERTO · Música en vivo en escenario",
+    "ar": "🎸 الحفل الموسيقي · موسيقى حية على المسرح",
+    "uk": "🎸 КОНЦЕРТ · Жива музика на сцені",
+    "zh": "🎸 音乐会 · 舞台现场音乐"
+  },
+  "🎬 IL CINEMA Film sul grande schermo": {
+    "en": "🎬 CINEMA · Movies on the big screen",
+    "fr": "🎬 CINÉMA · Films sur grand écran",
+    "es": "🎬 CINE · Películas en pantalla grande",
+    "ar": "🎬 السينما · أفلام على الشاشة الكبيرة",
+    "uk": "🎬 КІНОТЕАТР · Фільми на великому екрані",
+    "zh": "🎬 电影院 · 大银幕电影"
+  },
+  "🖼️ IL MUSEO Arte, quadri e storia": {
+    "en": "🖼️ MUSEUM · Art, paintings & history",
+    "fr": "🖼️ MUSÉE · Art, tableaux et histoire",
+    "es": "🖼️ MUSEO · Arte, cuadros e historia",
+    "ar": "🖼️ المتحف · فن ولوحات وتاريخ",
+    "uk": "🖼️ МУЗЕЙ · Мистецтво, картини та історія",
+    "zh": "🖼️ 博物馆 · 艺术、画作与历史"
+  },
+  "🎟️ BIGLIETTO RIDOTTO Sconto per studenti/giovani": {
+    "en": "🎟️ REDUCED TICKET · Discount for students/youth",
+    "fr": "🎟️ TARIF RÉDUIT · Réduction étudiants/jeunes",
+    "es": "🎟️ ENTRADA REDUCIDA · Descuento estudiantes/jóvenes",
+    "ar": "🎟️ تذكرة مخفّضة · خصم للطلاب والشباب",
+    "uk": "🎟️ ПІЛЬГОВИЙ КВИТОК · Знижка для учнів/молоді",
+    "zh": "🎟️ 优惠票 · 学生/青少年折扣"
+  },
+  "LO STADIO": {
+    "en": "THE STADIUM",
+    "fr": "LE STADE",
+    "es": "EL ESTADIO",
+    "ar": "الملعب",
+    "uk": "СТАДІОН",
+    "zh": "体育场"
+  },
+  "Partite di calcio dal vivo": {
+    "en": "Live soccer matches",
+    "fr": "Matchs de football en direct",
+    "es": "Partidos de fútbol en vivo",
+    "ar": "مباريات كرة قدم مباشرة",
+    "uk": "Футбольні матчі наживо",
+    "zh": "现场足球比赛"
+  },
+  "LA PALESTRA": {
+    "en": "THE GYM",
+    "fr": "LA SALLE DE SPORT",
+    "es": "EL GIMNASIO",
+    "ar": "النادي الرياضي",
+    "uk": "СПОРТЗАЛ",
+    "zh": "健身房"
+  },
+  "Allenamento e fitness": {
+    "en": "Training and fitness",
+    "fr": "Entraînement et fitness",
+    "es": "Entrenamiento y fitness",
+    "ar": "التدريب واللياقة البدنية",
+    "uk": "Тренування та фітнес",
+    "zh": "训练与健身"
+  },
+  "LA PISCINA": {
+    "en": "THE SWIMMING POOL",
+    "fr": "LA PISCINE",
+    "es": "LA PISCINA",
+    "ar": "المسبح",
+    "uk": "БАСЕЙН",
+    "zh": "游泳池"
+  },
+  "Nuoto in acqua": {
+    "en": "Swimming in water",
+    "fr": "Natation dans l'eau",
+    "es": "Natación en el agua",
+    "ar": "السباحة في الماء",
+    "uk": "Плавання у воді",
+    "zh": "水中游泳"
+  },
+  "LA PALLAVOLO": {
+    "en": "VOLLEYBALL",
+    "fr": "LE VOLLEY-BALL",
+    "es": "EL VOLEIBOL",
+    "ar": "الكرة الطائرة",
+    "uk": "ВОЛЕЙБОЛ",
+    "zh": "排球"
+  },
+  "Sport di squadra con rete": {
+    "en": "Team sport with a net",
+    "fr": "Sport d'équipe avec filet",
+    "es": "Deporte de equipo con red",
+    "ar": "رياضة جماعية بشبكة",
+    "uk": "Командний спорт із сіткою",
+    "zh": "带球网的团队运动"
+  },
+  "IL CONCERTO": {
+    "en": "THE CONCERT",
+    "fr": "LE CONCERT",
+    "es": "EL CONCIERTO",
+    "ar": "الحفل الموسيقي",
+    "uk": "КОНЦЕРТ",
+    "zh": "音乐会"
+  },
+  "Musica dal vivo sul palco": {
+    "en": "Live music on stage",
+    "fr": "Musique live sur scène",
+    "es": "Música en directo en el escenario",
+    "ar": "موسيقى حية على المسرح",
+    "uk": "Жива музика на сцені",
+    "zh": "舞台现场音乐"
+  },
+  "IL CINEMA": {
+    "en": "THE CINEMA",
+    "fr": "LE CINÉMA",
+    "es": "EL CINE",
+    "ar": "السينما",
+    "uk": "КІНОТЕАТР",
+    "zh": "电影院"
+  },
+  "Film sul grande schermo": {
+    "en": "Movies on the big screen",
+    "fr": "Films sur grand écran",
+    "es": "Películas en pantalla grande",
+    "ar": "أفلام على الشاشة الكبيرة",
+    "uk": "Фільми на великому екрані",
+    "zh": "大银幕电影"
+  },
+  "IL MUSEO": {
+    "en": "THE MUSEUM",
+    "fr": "LE MUSÉE",
+    "es": "EL MUSEO",
+    "ar": "المتحف",
+    "uk": "МУЗЕЙ",
+    "zh": "博物馆"
+  },
+  "Arte, quadri e storia": {
+    "en": "Art, paintings, and history",
+    "fr": "Art, tableaux et histoire",
+    "es": "Arte, cuadros e historia",
+    "ar": "الفن واللوحات والتاريخ",
+    "uk": "Мистецтво, картини та історія",
+    "zh": "艺术、画作与历史"
+  },
+  "BIGLIETTO RIDOTTO": {
+    "en": "REDUCED TICKET",
+    "fr": "BILLET TARIF RÉDUIT",
+    "es": "ENTRADA REDUCIDA",
+    "ar": "تذكرة مخفّضة",
+    "uk": "ПІЛЬГОВИЙ КВИТОК",
+    "zh": "优惠票"
+  },
+  "Sconto per studenti/giovani": {
+    "en": "Discount for students/youth",
+    "fr": "Réduction pour étudiants/jeunes",
+    "es": "Descuento para estudiantes/jóvenes",
+    "ar": "خصم للطلاب والشباب",
+    "uk": "Знижка для учнів і молоді",
+    "zh": "学生/青少年折扣"
   }
 };

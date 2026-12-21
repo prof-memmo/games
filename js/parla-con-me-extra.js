@@ -117,8 +117,9 @@
                 if (cfg.infoBoxes && cfg.infoBoxes.length) {
                     out += renderInfoBoxes(cfg.infoBoxes, accent);
                 }
-                if (cfg.audioChips && cfg.audioChips.length) {
-                    out += renderAudioChips(cfg.audioChips, accent);
+                var chips = cfg.audioChips || cfg.wordCards;
+                if (chips && chips.length) {
+                    out += renderAudioChips(chips, accent);
                 }
                 if (cfg.questions && cfg.questions.length) {
                     out += renderQuizList(cfg.questions, accent);
@@ -6380,6 +6381,922 @@
             }
         ]
     });
+
+    // =========================================================================
+    // BLOCCO 7 · ANTOLOGIE 1 (A1), 2 (A2), 3 (B1) — +96 DOMANDE MIRATE (48 SCHEDE)
+    // Arricchimento 100% additivo via PARLA_EXTRA_APPEND_TO_SHEET (da 1 a 3 domande)
+    // =========================================================================
+
+    function registerAntologiaAppend(pageId, accent, questions) {
+        window.PARLA_EXTRA_APPEND_TO_SHEET[pageId] = function (body) {
+            if (!body || !questions || !questions.length) return;
+            body.style.justifyContent = 'flex-start';
+            var wrap = document.createElement('div');
+            wrap.className = 'parla-extra-antologia-wrap';
+            wrap.style.cssText = 'max-width:760px;margin:10px auto 18px auto;width:100%;flex-shrink:0;';
+            var html = '<div style="display:flex;align-items:center;gap:8px;margin:4px 0 8px 0;">' +
+                '<span style="font-size:0.78rem;font-weight:800;letter-spacing:0.4px;text-transform:uppercase;color:' + accent + ';background:#f8fafc;border:1.5px solid ' + accent + ';border-radius:999px;padding:3px 12px;">✨ Altre 2 Domande sul Brano</span>' +
+                '</div>';
+            html += '<div class="exercise-container" style="gap:10px;width:100%;">';
+            for (var i = 0; i < questions.length; i++) {
+                var q = questions[i];
+                var qNum = i + 2;
+                html += '<div class="exercise-question-box" style="padding:10px 12px;">' +
+                    '<div class="exercise-prompt-pill" style="font-size:0.88rem;padding:6px 12px;margin-bottom:8px;">' +
+                    '<span>' + hEsc(qNum + '. ' + q.prompt) + '</span>' +
+                    (q.emoji ? '<span style="font-size:1.35rem;margin-left:8px;">' + q.emoji + '</span>' : '') +
+                    '</div>' +
+                    '<div class="exercise-grid" style="gap:8px;">';
+                for (var j = 0; j < q.options.length; j++) {
+                    var opt = q.options[j];
+                    var okFlag = opt.ok ? 'true' : 'false';
+                    var okMsg = opt.ok ? ("'" + jsEsc(opt.msg || 'Bravissimo! Risposta esatta!') + "'") : 'null';
+                    var koMsg = opt.ok ? 'null' : ("'" + jsEsc(opt.msg || 'Rileggi il brano e riprova!') + "'");
+                    html += '<div class="exercise-card" role="button" tabindex="0" onclick="checkExerciseAnswer(this, ' + okFlag + ', ' + okMsg + ', ' + koMsg + ')" style="padding:9px 12px;min-height:44px;">' +
+                        '<span style="font-size:0.88rem;font-weight:800;color:' + accent + ';">' + hEsc(opt.label) + '</span>' +
+                        '</div>';
+                }
+                html += '</div><div class="exercise-feedback-banner"></div></div>';
+            }
+            html += '</div>';
+            wrap.innerHTML = html;
+            body.appendChild(wrap);
+            body.scrollTop = 0;
+        };
+    }
+
+    // --- ANTOLOGIA 1 · LIVELLO A1 (16 schede: 108..138, accento #047857) ---
+    var ANT1_ACC = '#047857';
+    registerAntologiaAppend(108, ANT1_ACC, [
+        {
+            prompt: 'Dove si trova il grappolo d\'uva che vede la volpe?',
+            emoji: '🍇',
+            options: [
+                { label: 'Sopra un pergolato nel cortile della scuola', ok: true, msg: 'Esatto! Il grappolo è in alto sopra un pergolato nel cortile!' },
+                { label: 'Dentro una cesta sul pavimento', ok: false, msg: 'Rileggi il primo paragrafo: l\'uva era molto in alto!' }
+            ]
+        },
+        {
+            prompt: 'Nel testo, che cosa significa la parola "ACERBA"?',
+            emoji: '🌿',
+            options: [
+                { label: 'Troppo calda da mangiare', ok: false, msg: '"Acerba" si usa per la frutta che non è ancora matura.' },
+                { label: 'Non ancora matura', ok: true, msg: 'Bravissimo! Acerba è il contrario di matura!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(110, ANT1_ACC, [
+        {
+            prompt: 'Che cosa fa la lepre durante la gara, sicura di vincere?',
+            emoji: '💤',
+            options: [
+                { label: 'Chiede aiuto agli altri animali', ok: false, msg: 'Rileggi il secondo paragrafo: la lepre era troppo sicura di sé!' },
+                { label: 'Si ferma a dormire all\'ombra', ok: true, msg: 'Esatto! La lepre si addormenta e intanto la tartaruga la supera!' }
+            ]
+        },
+        {
+            prompt: 'Quale punto del bosco devono raggiungere per vincere la corsa?',
+            emoji: '🌳',
+            options: [
+                { label: 'Il grande albero', ok: true, msg: 'Perfetto! Il traguardo della gara è il grande albero!' },
+                { label: 'Il fiume azzurro', ok: false, msg: 'Rileggi la sfida proposta dalla tartaruga!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(112, ANT1_ACC, [
+        {
+            prompt: 'Come fanno Amir e Sara a scoprire il foglio arrotolato?',
+            emoji: '⚽',
+            options: [
+                { label: 'La loro palla rotola dietro una panchina di pietra', ok: true, msg: 'Esatto! Mentre Amir si abbassa per prendere la palla, trova il foglio!' },
+                { label: 'Lo ricevono dal preside in classe', ok: false, msg: 'Rileggi il primo paragrafo: erano in cortile durante la ricreazione!' }
+            ]
+        },
+        {
+            prompt: 'Che cosa indica la grande X rossa disegnata sulla mappa?',
+            emoji: '❌',
+            options: [
+                { label: 'L\'uscita della palestra', ok: false, msg: 'Guarda l\'ultimo paragrafo: la X rossa è vicino a un grande albero!' },
+                { label: 'Un punto segreto vicino alla grande quercia', ok: true, msg: 'Bravissimo! Le frecce blu portano proprio alla X rossa vicino alla quercia!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(114, ANT1_ACC, [
+        {
+            prompt: 'Di che colore è la scatola di metallo che Amir scopre sotto la pietra piatta?',
+            emoji: '📦',
+            options: [
+                { label: 'Verde, chiusa con un gancio', ok: true, msg: 'Esatto! È una scatola di metallo verde vicino alle radici della quercia!' },
+                { label: 'Gialla di plastica', ok: false, msg: 'Rileggi il secondo paragrafo del racconto!' }
+            ]
+        },
+        {
+            prompt: 'Quale oggetto brillante trovano nella scatola oltre alle fotografie e al messaggio?',
+            emoji: '🪙',
+            options: [
+                { label: 'Una chiave d\'argento', ok: false, msg: 'Rileggi l\'ultimo paragrafo della storia!' },
+                { label: 'Una moneta brillante', ok: true, msg: 'Perfetto! Dentro ci sono vecchie foto, una moneta brillante e il messaggio!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(116, ANT1_ACC, [
+        {
+            prompt: 'Quando sparisce l\'astuccio rosso di Luca?',
+            emoji: '🔔',
+            options: [
+                { label: 'Durante la ricreazione, mentre la classe è in corridoio', ok: true, msg: 'Esatto! I banchi erano vuoti perché tutti mangiavano la merenda in corridoio!' },
+                { label: 'Di notte, dopo la chiusura della scuola', ok: false, msg: 'Rileggi il primo paragrafo: era suonata la campanella della ricreazione!' }
+            ]
+        },
+        {
+            prompt: 'Nel testo, che cosa significa il verbo "INDAGARE"?',
+            emoji: '🕵️',
+            options: [
+                { label: 'Disegnare sulla lavagna', ok: false, msg: 'Sara e Amir fanno i detective per scoprire chi ha preso l\'astuccio!' },
+                { label: 'Cercare indizi per risolvere un mistero', ok: true, msg: 'Bravissimo! Indagare significa proprio cercare indizi!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(118, ANT1_ACC, [
+        {
+            prompt: 'Quale indizio nota Sara sul davanzale bianco della finestra aperta?',
+            emoji: '🐾',
+            options: [
+                { label: 'Un biglietto firmato', ok: false, msg: 'Rileggi il primo paragrafo: l\'indizio porta verso un piccolo animale!' },
+                { label: 'Piccole impronte di zampe', ok: true, msg: 'Esatto! Le piccole impronte di zampe sul davanzale rivelano l\'ingresso del gattino!' }
+            ]
+        },
+        {
+            prompt: 'Dove si nascondeva Pallina e come usava l\'astuccio di Luca?',
+            emoji: '🐈',
+            options: [
+                { label: 'Dietro il calorifero, usandolo come soffice cuscino', ok: true, msg: 'Perfetto! Pallina dormiva beata abbracciata all\'astuccio!' },
+                { label: 'Sopra l\'armadio, giocando con i pennarelli', ok: false, msg: 'Rileggi il secondo e il terzo paragrafo!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(120, ANT1_ACC, [
+        {
+            prompt: 'Chi ha costruito il piccolo robot blu Roby?',
+            emoji: '🤖',
+            options: [
+                { label: 'Gli studenti più grandi della scuola', ok: true, msg: 'Esatto! Roby è stato costruito dagli studenti più grandi nel laboratorio di tecnologia!' },
+                { label: 'Un astronauta venuto dalla Luna', ok: false, msg: 'Rileggi la prima frase del racconto!' }
+            ]
+        },
+        {
+            prompt: 'Di che colore diventano gli occhi di Roby quando impara le parole gentili?',
+            emoji: '💡',
+            options: [
+                { label: 'Rossi e spenti', ok: false, msg: 'Rileggi l\'ultimo paragrafo: Roby è felicissimo!' },
+                { label: 'Verdi e felici', ok: true, msg: 'Bravissimo! Gli occhi di Roby diventano verdi per mostrare gioia!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(122, ANT1_ACC, [
+        {
+            prompt: 'Perché all\'improvviso diventa tutto buio nella scuola?',
+            emoji: '⛈️',
+            options: [
+                { label: 'Perché scoppia un forte temporale e va via la corrente', ok: true, msg: 'Esatto! Il temporale fa saltare la corrente elettrica!' },
+                { label: 'Perché qualcuno spegne gli interruttori per scherzo', ok: false, msg: 'Rileggi la prima frase del brano!' }
+            ]
+        },
+        {
+            prompt: 'Che cosa regala la preside a Roby per ringraziarlo del suo aiuto?',
+            emoji: '🏅',
+            options: [
+                { label: 'Una nuova batteria blu', ok: false, msg: 'Rileggi l\'ultima frase: è un premio speciale per il coraggio!' },
+                { label: 'Una medaglia d\'onore', ok: true, msg: 'Perfetto! La preside premia il coraggio di Roby con una medaglia d\'onore!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(124, ANT1_ACC, [
+        {
+            prompt: 'Come si presenta Leo quando entra per la prima volta nella nuova classe?',
+            emoji: '🎒',
+            options: [
+                { label: 'Indossa una maglietta rossa e tiene stretta la cartella', ok: true, msg: 'Esatto! È un po\' emozionato e stringe la cartella con due mani!' },
+                { label: 'Entra correndo con un pallone', ok: false, msg: 'Rileggi il primo paragrafo del racconto!' }
+            ]
+        },
+        {
+            prompt: 'Come si sente Leo dopo l\'invito affettuoso di Sara?',
+            emoji: '😊',
+            options: [
+                { label: 'Arrabbiato e stanco', ok: false, msg: 'Al contrario, il gesto di Sara lo fa stare subito meglio!' },
+                { label: 'Sollevato, e ricambia con un sorriso', ok: true, msg: 'Bravissimo! L\'accoglienza di Sara fa sparire subito la paura!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(126, ANT1_ACC, [
+        {
+            prompt: 'Perché Leo diventa triste al suono della campanella della ricreazione?',
+            emoji: '🥪',
+            options: [
+                { label: 'Perché ha dimenticato il suo panino a casa', ok: true, msg: 'Esatto! Cerca nella tasca dello zaino ma la merenda non c\'è!' },
+                { label: 'Perché ha perso il quaderno di italiano', ok: false, msg: 'Rileggi il secondo paragrafo!' }
+            ]
+        },
+        {
+            prompt: 'Che tipo di merenda condivide Amina con Leo?',
+            emoji: '🍎',
+            options: [
+                { label: 'Una fetta di pizza', ok: false, msg: 'Rileggi l\'ultimo paragrafo del racconto!' },
+                { label: 'Una fetta di torta alle mele spezzata a metà', ok: true, msg: 'Perfetto! "Metà per me e metà per te": un bellissimo gesto di condivisione!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(128, ANT1_ACC, [
+        {
+            prompt: 'Durante quale ora di lezione la classe esce in cortile con il maestro Carlo?',
+            emoji: '🏐',
+            options: [
+                { label: 'Durante l\'ora di motoria', ok: true, msg: 'Esatto! Il maestro Carlo porta un pallone morbido per l\'ora di motoria!' },
+                { label: 'Durante l\'ora di matematica', ok: false, msg: 'Rileggi la prima frase della storia!' }
+            ]
+        },
+        {
+            prompt: 'Quale complimento dice Marco a Leo mentre gli lancia la palla?',
+            emoji: '🐇',
+            options: [
+                { label: 'Che disegna come un pittore', ok: false, msg: 'Rileggi l\'ultimo paragrafo: Marco nomina un animale molto veloce!' },
+                { label: 'Che corre veloce come una lepre', ok: true, msg: 'Bravissimo! Marco grida: "Bravo Leo, corri veloce come una lepre!"' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(130, ANT1_ACC, [
+        {
+            prompt: 'Che cosa scrivono i bambini accanto alle impronte delle loro mani colorate?',
+            emoji: '💬',
+            options: [
+                { label: 'Parole d\'oro come "Grazie", "Ti aiuto" e "Sorridi!"', ok: true, msg: 'Esatto! Creano un murale pieno di parole gentili e incoraggianti!' },
+                { label: 'I numeri delle tabelline', ok: false, msg: 'Rileggi l\'ultimo paragrafo del brano!' }
+            ]
+        },
+        {
+            prompt: 'Dove finisce il grande cartellone alla fine del lavoro di gruppo?',
+            emoji: '🖼️',
+            options: [
+                { label: 'Chiuso dentro un cassetto', ok: false, msg: 'La maestra vuole che tutti possano ammirarlo ogni giorno!' },
+                { label: 'Appeso alla parete dell\'aula dalla maestra', ok: true, msg: 'Perfetto! Diventa un meraviglioso murale sulla parete!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(132, ANT1_ACC, [
+        {
+            prompt: 'Chi ha regalato la penna blu luccicante al protagonista?',
+            emoji: '🖊️',
+            options: [
+                { label: 'Il papà', ok: true, msg: 'Esatto! Il papà gli ha regalato una penna blu che luccica al sole!' },
+                { label: 'La maestra di arte', ok: false, msg: 'Rileggi il primo paragrafo della pagina di diario!' }
+            ]
+        },
+        {
+            prompt: 'Quale piccolo successo ottiene il protagonista a scuola quel giorno?',
+            emoji: '👏',
+            options: [
+                { label: 'Vince una gara di nuoto', ok: false, msg: 'Rileggi il secondo paragrafo: è un traguardo di scrittura!' },
+                { label: 'Scrive il suo nome in corsivo sulla lavagna tra gli applausi', ok: true, msg: 'Bravissimo! Tutti i compagni gli applaudono e si sente grande!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(134, ANT1_ACC, [
+        {
+            prompt: 'Chi prepara la cioccolata calda profumata con i biscotti alla cannella?',
+            emoji: '☕',
+            options: [
+                { label: 'La nonna', ok: true, msg: 'Esatto! La nonna scalda il pomeriggio di pioggia con cioccolata e biscotti!' },
+                { label: 'Il fratellino più piccolo', ok: false, msg: 'Rileggi il secondo paragrafo!' }
+            ]
+        },
+        {
+            prompt: 'Che cosa significa l\'espressione "PIOVE A DIROTTO" usata nel diario?',
+            emoji: '🌧️',
+            options: [
+                { label: 'Cade appena una goccia di pioggia', ok: false, msg: 'Al contrario, le gocce battono forte sui vetri!' },
+                { label: 'Piove in modo molto forte e continuo', ok: true, msg: 'Perfetto! "A dirotto" descrive una pioggia intensa e fitta!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(136, ANT1_ACC, [
+        {
+            prompt: 'Perché il protagonista mette un dito sulle labbra dicendo "piano!" a Toby?',
+            emoji: '🤫',
+            options: [
+                { label: 'Perché Toby voleva abbaiare e avrebbe spaventato lo scoiattolo', ok: true, msg: 'Esatto! Il silenzio permette di osservare gli animali del bosco con rispetto!' },
+                { label: 'Perché stavano entrando in biblioteca', ok: false, msg: 'Rileggi il terzo paragrafo: erano su un sentiero nel bosco!' }
+            ]
+        },
+        {
+            prompt: 'Che cosa stava mangiando lo scoiattolo sopra il ramo?',
+            emoji: '🌰',
+            options: [
+                { label: 'Una mela rossa', ok: false, msg: 'Rileggi l\'ultima frase: è il seme della quercia!' },
+                { label: 'Una ghianda', ok: true, msg: 'Bravissimo! Lo scoiattolo sgranocchiava una ghianda guardandoli curioso!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(138, ANT1_ACC, [
+        {
+            prompt: 'Che cosa ha disegnato Leo nel regalo portato all\'uscita da scuola?',
+            emoji: '🌈',
+            options: [
+                { label: 'Loro due per mano sotto un arcobaleno con una dedica', ok: true, msg: 'Esatto! Con la scritta "Grazie di essere mio amico!"' },
+                { label: 'Un castello nel bosco con uno scoiattolo', ok: false, msg: 'Rileggi il secondo paragrafo della pagina di diario!' }
+            ]
+        },
+        {
+            prompt: 'Dove decide di conservare quel disegno prezioso il protagonista?',
+            emoji: '📖',
+            options: [
+                { label: 'Lo lascia sul banco di scuola', ok: false, msg: 'Vuole tenerlo sempre con sé tra i ricordi più cari!' },
+                { label: 'Lo incolla direttamente sul suo diario', ok: true, msg: 'Perfetto! Così il ricordo di quell\'amicizia resterà per sempre nel diario!' }
+            ]
+        }
+    ]);
+
+    // --- ANTOLOGIA 2 · LIVELLO A2 (16 schede: 204..234, accento #b91c1c) ---
+    var ANT2_ACC = '#b91c1c';
+    registerAntologiaAppend(204, ANT2_ACC, [
+        {
+            prompt: 'In quale aula entrano Marco e Chiara quando si accorgono che il quadro è sparito?',
+            emoji: '🎨',
+            options: [
+                { label: 'Nell\'aula di arte', ok: true, msg: 'Esatto! Il quadro per il concorso scolastico era appeso nell\'aula di arte!' },
+                { label: 'In palestra', ok: false, msg: 'Rileggi la prima frase dell\'episodio!' }
+            ]
+        },
+        {
+            prompt: 'Perché il comportamento del professor Rossi sembra misterioso al bidello Luigi?',
+            emoji: '💼',
+            options: [
+                { label: 'Perché camminava molto lentamente cantando', ok: false, msg: 'Rileggi l\'ultima battuta di Luigi!' },
+                { label: 'Perché è uscito in fretta dall\'aula con una grande cartella blu sotto il braccio', ok: true, msg: 'Bravissimo! È proprio quel dettaglio ad aprire l\'indagine!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(206, ANT2_ACC, [
+        {
+            prompt: 'Dove si trova il vecchio laboratorio di falegnameria in cui arrivano i due amici?',
+            emoji: '🚪',
+            options: [
+                { label: 'Nel seminterrato della scuola', ok: true, msg: 'Esatto! I vecchi laboratori si trovano al piano seminterrato!' },
+                { label: 'Sulla terrazza all\'ultimo piano', ok: false, msg: 'Rileggi il primo paragrafo!' }
+            ]
+        },
+        {
+            prompt: 'Che cosa attira l\'attenzione di Chiara sul pavimento di piastrelle grigie?',
+            emoji: '✨',
+            options: [
+                { label: 'Una macchia di vernice blu', ok: false, msg: 'Rileggi il secondo paragrafo: vede qualcosa che brilla!' },
+                { label: 'Un riflesso dorato e luccicante', ok: true, msg: 'Perfetto! Quel riflesso dorato era proprio la chiave d\'ottone!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(208, ANT2_ACC, [
+        {
+            prompt: 'Che cosa indossa il professor Rossi quando Marco e Chiara aprono la porta?',
+            emoji: '🔨',
+            options: [
+                { label: 'Un grembiule da lavoro sotto una grande lampada', ok: true, msg: 'Esatto! Stava lavorando al legno nel laboratorio di falegnameria!' },
+                { label: 'Un cappotto invernale con la sciarpa', ok: false, msg: 'Rileggi il secondo paragrafo!' }
+            ]
+        },
+        {
+            prompt: 'Nel testo, che cosa significa il verbo "VALORIZZARE"?',
+            emoji: '🌟',
+            options: [
+                { label: 'Nascondere un oggetto per sempre', ok: false, msg: 'Il professore voleva fare una bella sorpresa agli studenti!' },
+                { label: 'Rendere qualcosa più bello, curato e importante', ok: true, msg: 'Bravissimo! La cornice d\'oro serviva proprio a valorizzare il quadro!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(210, ANT2_ACC, [
+        {
+            prompt: 'In quale ambiente della scuola si svolge la grande mostra con studenti, genitori e insegnanti?',
+            emoji: '🏛️',
+            options: [
+                { label: 'Nell\'aula magna', ok: true, msg: 'Esatto! Il quadro con la cornice d\'oro splende sulla parete d\'onore dell\'aula magna!' },
+                { label: 'Nel seminterrato', ok: false, msg: 'Rileggi la prima frase dell\'episodio!' }
+            ]
+        },
+        {
+            prompt: 'Quali qualità di Marco e Chiara elogia la preside davanti a tutta la scuola?',
+            emoji: '🏆',
+            options: [
+                { label: 'Solo la velocità nella corsa', ok: false, msg: 'Rileggi le parole della preside sul palco!' },
+                { label: 'Spirito di osservazione, intelligenza e grande lealtà', ok: true, msg: 'Perfetto! Ecco perché ricevono medaglia e titolo di Detective!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(212, ANT2_ACC, [
+        {
+            prompt: 'Durante quale attività pomeridiana Marco e Chiara fanno la loro scoperta?',
+            emoji: '🌿',
+            options: [
+                { label: 'Durante il laboratorio di botanica nell\'orto della scuola', ok: true, msg: 'Esatto! Stavano rastrellando foglie secche vicino al vecchio muro di pietra!' },
+                { label: 'Durante una partita di calcio in cortile', ok: false, msg: 'Rileggi la prima frase dell\'episodio!' }
+            ]
+        },
+        {
+            prompt: 'Come si accorge Marco che c\'è qualcosa di insolito sotto le foglie e l\'edera?',
+            emoji: '🔔',
+            options: [
+                { label: 'Vede una luce rossa lampeggiare', ok: false, msg: 'Rileggi il secondo paragrafo: è un suono preciso!' },
+                { label: 'Il rastrello sbatte contro un ostacolo duro producendo un suono metallico', ok: true, msg: 'Bravissimo! Quel suono metallico apparteneva alla vecchia botola di ferro!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(214, ANT2_ACC, [
+        {
+            prompt: 'Che cosa usano Marco e Chiara per illuminare la scala di pietra e il corridoio sotterraneo?',
+            emoji: '🔦',
+            options: [
+                { label: 'La torcia luminosa dello smartphone', ok: true, msg: 'Esatto! Accendono la torcia dello smartphone per scendere con prudenza!' },
+                { label: 'Una candela trovata nell\'orto', ok: false, msg: 'Rileggi la prima frase del brano!' }
+            ]
+        },
+        {
+            prompt: 'Com\'è l\'atmosfera nella galleria sotterranea che attraversa le fondamenta dell\'edificio?',
+            emoji: '🏛️',
+            options: [
+                { label: 'Calda e piena di fumo', ok: false, msg: 'Rileggi il secondo paragrafo: è un luogo sotterraneo antico!' },
+                { label: 'L\'aria è fresca e profuma di muschio antico', ok: true, msg: 'Perfetto! Un dettaglio descrittivo che rende viva l\'avventura!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(216, ANT2_ACC, [
+        {
+            prompt: 'Da dove arriva la luce nella piccola stanza circolare alla fine del corridoio?',
+            emoji: '🌤️',
+            options: [
+                { label: 'Da una grata in ferro posta in alto', ok: true, msg: 'Esatto! La stanza è rischiarata dall\'alto da una grata in ferro!' },
+                { label: 'Da una grande finestra sul giardino', ok: false, msg: 'Rileggi la prima frase dell\'episodio!' }
+            ]
+        },
+        {
+            prompt: 'A quale anno risale il diario storico del maestro Giovanni avvolto nel panno di lino?',
+            emoji: '📅',
+            options: [
+                { label: 'Al 2010', ok: false, msg: 'Rileggi l\'ultima frase: è un documento di oltre un secolo fa!' },
+                { label: 'Al 1920', ok: true, msg: 'Bravissimo! Il diario storico del maestro Giovanni è del 1920!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(218, ANT2_ACC, [
+        {
+            prompt: 'Chi viene chiamato dalla dirigente scolastica per proteggere le pagine ingiallite del diario?',
+            emoji: '🖌️',
+            options: [
+                { label: 'Un maestro restauratore', ok: true, msg: 'Esatto! Il restauratore sa come proteggere e sfogliare documenti antichi senza rovinarli!' },
+                { label: 'Un fotografo sportivo', ok: false, msg: 'Rileggi la prima frase dell\'episodio!' }
+            ]
+        },
+        {
+            prompt: 'Che cosa contiene il diario del maestro Giovanni oltre ai racconti commoventi?',
+            emoji: '✒️',
+            options: [
+                { label: 'Solo ricevute della mensa', ok: false, msg: 'Rileggi il secondo paragrafo del racconto!' },
+                { label: 'Lettere e disegni a china della scuola di cento anni fa', ok: true, msg: 'Perfetto! È una testimonianza preziosa della storia della scuola!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(220, ANT2_ACC, [
+        {
+            prompt: 'Perché la classe era salita sulla terrazza dell\'osservatorio durante la lezione di scienze?',
+            emoji: '☁️',
+            options: [
+                { label: 'Per osservare le formazioni nuvolose', ok: true, msg: 'Esatto! Erano lì per una lezione di scienze sulle nuvole!' },
+                { label: 'Per fare una festa di fine anno', ok: false, msg: 'Rileggi la prima frase dell\'episodio!' }
+            ]
+        },
+        {
+            prompt: 'Quale forma particolare ha il piccolo drone argentato scoperto dietro le antenne?',
+            emoji: '⭐',
+            options: [
+                { label: 'A forma di cubo nero', ok: false, msg: 'Rileggi l\'ultima frase del racconto!' },
+                { label: 'A forma di stella, con circuiti sottili e ali trasparenti', ok: true, msg: 'Bravissimo! Un piccolo ospite davvero speciale!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(222, ANT2_ACC, [
+        {
+            prompt: 'Come comunica il piccolo drone dal momento che non usa parole umane?',
+            emoji: '🎵',
+            options: [
+                { label: 'Vibra ed emette una sequenza melodica di note musicali', ok: true, msg: 'Esatto! Usa un vero linguaggio musicale di suoni cristallini!' },
+                { label: 'Scrive frasi in italiano su un foglio', ok: false, msg: 'Rileggi il primo paragrafo dell\'episodio!' }
+            ]
+        },
+        {
+            prompt: 'Quale celebre costellazione brilla al centro della mappa stellare sul tablet?',
+            emoji: '🌌',
+            options: [
+                { label: 'La costellazione di Orione', ok: true, msg: 'Perfetto! Al centro della mappa luminosa appare proprio Orione!' },
+                { label: 'Il pianeta Saturno', ok: false, msg: 'Rileggi l\'ultima frase del brano!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(224, ANT2_ACC, [
+        {
+            prompt: 'Perché la luce azzurra del drone comincia ad affievolirsi?',
+            emoji: '🔋',
+            options: [
+                { label: 'Perché la micro-batteria è quasi scarica e l\'antenna si è piegata nella tempesta', ok: true, msg: 'Esatto! Aveva subito danni durante la tempesta ed era rimasto senza energia!' },
+                { label: 'Perché il drone voleva dormire', ok: false, msg: 'Rileggi la prima frase dell\'episodio!' }
+            ]
+        },
+        {
+            prompt: 'Quale materiale usano Marco e Chiara nel laboratorio di tecnologia per riparare l\'antenna?',
+            emoji: '🟠',
+            options: [
+                { label: 'Un pezzo di carta colorata', ok: false, msg: 'Serve un metallo che conduca bene la corrente elettrica!' },
+                { label: 'Un sottile filo di rame', ok: true, msg: 'Bravissimo! Il rame è un ottimo conduttore elettrico!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(226, ANT2_ACC, [
+        {
+            prompt: 'In quale momento della giornata e grazie a quale energia il drone torna a volare?',
+            emoji: '🌅',
+            options: [
+                { label: 'Al tramonto, dopo essersi ricaricato con il calore del sole', ok: true, msg: 'Esatto! Le micro-celle del pannello solare lo hanno ricaricato del tutto!' },
+                { label: 'All\'alba, collegato a una presa elettrica', ok: false, msg: 'Rileggi la prima frase dell\'episodio!' }
+            ]
+        },
+        {
+            prompt: 'Quale simbolo luminoso accompagna la scritta di saluto del robot nel cielo?',
+            emoji: '💙',
+            options: [
+                { label: 'Un grande cuore azzurro luminoso', ok: true, msg: 'Perfetto! Un gesto di gratitudine e amicizia prima di tornare tra le stelle!' },
+                { label: 'Una freccia rossa', ok: false, msg: 'Rileggi l\'ultima frase del brano!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(228, ANT2_ACC, [
+        {
+            prompt: 'Come si sente Samir nei primi minuti dentro la nuova classe?',
+            emoji: '🎒',
+            options: [
+                { label: 'Timido e un po\' sperduto, con lo sguardo verso il pavimento', ok: true, msg: 'Esatto! Arrivare in una scuola nuova e grande mette sempre un po\' di timidezza!' },
+                { label: 'Già esperto di tutte le aule della scuola', ok: false, msg: 'Rileggi il secondo paragrafo: era arrivato in città solo il giorno prima!' }
+            ]
+        },
+        {
+            prompt: 'Che cosa fanno subito Marco e Chiara per farlo sentire accolto?',
+            emoji: '🤝',
+            options: [
+                { label: 'Gli fanno cenno di sedersi vicino a loro e gli offrono di fargli vedere la scuola', ok: true, msg: 'Bravissimo! Un piccolo gesto di accoglienza cambia subito la giornata!' },
+                { label: 'Aspettano la fine della settimana per parlargli', ok: false, msg: 'Rileggi l\'ultimo paragrafo del brano!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(230, ANT2_ACC, [
+        {
+            prompt: 'Quale consegna speciale assegna il professore durante la lezione di arte?',
+            emoji: '🖍️',
+            options: [
+                { label: 'Disegnare a colori un luogo importante che portano nel cuore', ok: true, msg: 'Esatto! Per questo Samir sceglie un luogo pieno di ricordi speciali!' },
+                { label: 'Copiare una carta geografica in bianco e nero', ok: false, msg: 'Rileggi la prima frase dell\'episodio!' }
+            ]
+        },
+        {
+            prompt: 'Quali dettagli colpiscono i compagni che si radunano intorno al banco di Samir?',
+            emoji: '🏰',
+            options: [
+                { label: 'Solo uno schizzo veloce a matita', ok: false, msg: 'Samir ha usato i pastelli con grande bravura!' },
+                { label: 'Le alte torri del castello sul mare blu e i riflessi d\'oro sull\'acqua', ok: true, msg: 'Perfetto! Il talento artistico di Samir conquista tutta la classe!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(232, ANT2_ACC, [
+        {
+            prompt: 'Tra quali classi si gioca la finalissima del torneo di pallavolo in palestra?',
+            emoji: '🏐',
+            options: [
+                { label: 'Tra le classi seconde', ok: true, msg: 'Esatto! Venerdì pomeriggio la palestra è piena di striscioni per le seconde!' },
+                { label: 'Tra i professori e i genitori', ok: false, msg: 'Rileggi la prima frase del brano!' }
+            ]
+        },
+        {
+            prompt: 'Come reagisce Samir quando all\'inizio la squadra sbaglia qualche ricezione?',
+            emoji: '🏆',
+            options: [
+                { label: 'Si arrabbia ed esce dal campo', ok: false, msg: 'Al contrario, Samir dà grande forza a tutta la squadra!' },
+                { label: 'Incita tutti con coraggio e distribuisce passaggi precisi ai compagni', ok: true, msg: 'Bravissimo! Il suo incoraggiamento guida la squadra alla vittoria!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(234, ANT2_ACC, [
+        {
+            prompt: 'Quale grande scritta appare al centro del murale inaugurato l\'ultimo giorno di scuola?',
+            emoji: '🎨',
+            options: [
+                { label: '"Tutti diversi, ma tutti uniti!"', ok: true, msg: 'Esatto! Accanto al castello di Samir e ai ritratti di tutta la classe!' },
+                { label: '"Vietato giocare nel cortile!"', ok: false, msg: 'Rileggi il secondo paragrafo del racconto!' }
+            ]
+        },
+        {
+            prompt: 'Nel testo, che cosa significa la parola "INCLUSIONE"?',
+            emoji: '❤️',
+            options: [
+                { label: 'Chiudere le porte a chi viene da fuori', ok: false, msg: 'Inclusione è l\'esatto contrario dell\'esclusione!' },
+                { label: 'Accogliere e valorizzare ogni persona nella comunità', ok: true, msg: 'Perfetto! È il cuore di tutta la storia di Samir!' }
+            ]
+        }
+    ]);
+
+    // --- ANTOLOGIA 3 · LIVELLO B1 (16 schede: 332..362, accento #0e7490) ---
+    var ANT3_ACC = '#0e7490';
+    registerAntologiaAppend(332, ANT3_ACC, [
+        {
+            prompt: 'Quale immagine poetica usa il protagonista per descrivere il suo rapporto con la nuova lingua?',
+            emoji: '🌱',
+            options: [
+                { label: 'Dice che prima sembrava difficile e ora la sente "fiorire sulle sue labbra"', ok: true, msg: 'Esatto! La metafora del "fiorire" esprime la gioia di padroneggiare la lingua!' },
+                { label: 'Dice che è pesante come un macigno di ferro', ok: false, msg: 'Rileggi il secondo paragrafo: è un\'immagine positiva di crescita!' }
+            ]
+        },
+        {
+            prompt: 'Che cosa significa il verbo "AFFIEVOLIRSI" riferito ai rumori del traffico la sera?',
+            emoji: '🪟',
+            options: [
+                { label: 'Diventare sempre più assordanti', ok: false, msg: 'La sera i rumori della città si calmano gradualmente!' },
+                { label: 'Diminuire lentamente d\'intensità fino a diventare più deboli', ok: true, msg: 'Bravissimo! Affievolirsi indica un suono o una luce che cala piano!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(334, ANT3_ACC, [
+        {
+            prompt: 'Perché il protagonista descrive quella giornata di novembre come "grigia e faticosa"?',
+            emoji: '🌧️',
+            options: [
+                { label: 'Per una verifica andata così così e un po\' di nostalgia per chi è lontano', ok: true, msg: 'Esatto! Un momento di stanchezza emotiva che il germoglio riesce a illuminare!' },
+                { label: 'Perché aveva litigato con tutti gli amici', ok: false, msg: 'Rileggi la prima frase della pagina di diario!' }
+            ]
+        },
+        {
+            prompt: 'Nel testo, quale significato ha il sostantivo "TENACIA"?',
+            emoji: '💪',
+            options: [
+                { label: 'La paura di provare cose nuove', ok: false, msg: 'Il piccolo germoglio che rompe l\'asfalto rappresenta grande determinazione!' },
+                { label: 'La forza costante di resistere e non arrendersi davanti agli ostacoli', ok: true, msg: 'Perfetto! Tenacia è proprio la costanza nel superare le difficoltà!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(336, ANT3_ACC, [
+        {
+            prompt: 'Quali due passioni del presente spera di aver mantenuto vive da adulto?',
+            emoji: '🎨',
+            options: [
+                { label: 'La passione per il disegno e per le storie', ok: true, msg: 'Esatto! Chiede al sé futuro se ama ancora disegnare e raccontare storie!' },
+                { label: 'La passione per le automobili da corsa e gli scacchi', ok: false, msg: 'Rileggi il secondo paragrafo della lettera!' }
+            ]
+        },
+        {
+            prompt: 'Quale promessa finale chiede il protagonista al proprio futuro sé?',
+            emoji: '🛡️',
+            options: [
+                { label: 'Di dimenticare i compagni di scuola', ok: false, msg: 'Rileggi l\'ultimo paragrafo: vuole restare coerente con i suoi valori!' },
+                { label: 'Di non perdere curiosità e solidarietà e di restare sempre fedele al proprio cuore', ok: true, msg: 'Bravissimo! Un vero patto di fedeltà ai propri ideali!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(338, ANT3_ACC, [
+        {
+            prompt: 'Quale celebre diario storico viene citato nel brano come "faro di memoria per l\'umanità"?',
+            emoji: '🕯️',
+            options: [
+                { label: 'Il diario di Anna Frank', ok: true, msg: 'Esatto! Il diario di Anna Frank è una testimonianza universale di memoria!' },
+                { label: 'Il diario di Cristoforo Colombo', ok: false, msg: 'Rileggi il secondo paragrafo del brano!' }
+            ]
+        },
+        {
+            prompt: 'Che cosa nota il protagonista sfogliando le prime pagine che aveva scritto mesi prima?',
+            emoji: '📖',
+            options: [
+                { label: 'Che non è cambiato assolutamente nulla', ok: false, msg: 'Al contrario, rileggersi permette di vedere il proprio percorso!' },
+                { label: 'Si accorge di quanto è cresciuto e cambiato nel tempo', ok: true, msg: 'Perfetto! Il diario funge da specchio della propria crescita!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(340, ANT3_ACC, [
+        {
+            prompt: 'Quali ricordi sensoriali della casa natale riaffiorano nel racconto autobiografico?',
+            emoji: '🏡',
+            options: [
+                { label: 'Il cortile assolato, il profumo del pane appena sfornato e la voce del nonno', ok: true, msg: 'Esatto! Vista, olfatto e udito rendono vivissima la memoria dell\'infanzia!' },
+                { label: 'Il rumore della metropolitana e i grattacieli di vetro', ok: false, msg: 'Rileggi il secondo paragrafo del brano!' }
+            ]
+        },
+        {
+            prompt: 'Nel contesto del brano, che cosa simboleggiano le "RADICI"?',
+            emoji: '🌳',
+            options: [
+                { label: 'Solo le piante del giardino di casa', ok: false, msg: 'Qui "radici" è usato in senso figurato per parlare dell\'identità!' },
+                { label: 'Le origini familiari, i canti, le tradizioni e gli affetti che ci fanno crescere', ok: true, msg: 'Bravissimo! Le radici sono il legame vivo con la nostra storia!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(342, ANT3_ACC, [
+        {
+            prompt: 'Con quale mezzo di trasporto compie il grande viaggio verso l\'Italia il protagonista?',
+            emoji: '✈️',
+            options: [
+                { label: 'In aereo, guardando dal finestrino la terra allontanarsi sotto le nuvole', ok: true, msg: 'Esatto! Il dettaglio delle nuvole sotto il finestrino fa capire subito che è in volo!' },
+                { label: 'In bicicletta lungo la costa', ok: false, msg: 'Rileggi il secondo paragrafo del testo!' }
+            ]
+        },
+        {
+            prompt: 'Quali tre elementi colpiscono il protagonista appena arrivato in Italia?',
+            emoji: '❄️',
+            options: [
+                { label: 'I tetti di tegole rosse, i cartelli in una lingua sconosciuta e il freddo pungente', ok: true, msg: 'Perfetto! Hai colto tutti i contrasti visivi e sensoriali dell\'arrivo!' },
+                { label: 'Le spiagge tropicali e il caldo estivo', ok: false, msg: 'Rileggi l\'ultimo paragrafo del racconto!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(344, ANT3_ACC, [
+        {
+            prompt: 'In quale momento preciso il protagonista capisce che il "vetro" dell\'isolamento si è finalmente infranto?',
+            emoji: '😂',
+            options: [
+                { label: 'Quando riesce a raccontare la sua prima barzelletta in italiano e tutti ridono di cuore', ok: true, msg: 'Esatto! Far ridere in una seconda lingua è il segnale più bello di piena integrazione!' },
+                { label: 'Quando ottiene un voto alto in matematica senza parlare', ok: false, msg: 'Rileggi l\'ultimo paragrafo del racconto!' }
+            ]
+        },
+        {
+            prompt: 'Nel testo, che cosa significa il verbo "INFRANGERSI"?',
+            emoji: '💥',
+            options: [
+                { label: 'Rinforzarsi e diventare più duro', ok: false, msg: 'Qui indica la barriera che finalmente cade!' },
+                { label: 'Rompersi in mille pezzi aprendo finalmente il passaggio', ok: true, msg: 'Bravissimo! Infrangersi descrive bene il vetro simbolico che sparisce!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(346, ANT3_ACC, [
+        {
+            prompt: 'Con quale immagine naturale il protagonista spiega che non deve scegliere tra origini e presente?',
+            emoji: '🌳',
+            options: [
+                { label: 'Un albero che affonda le radici nella memoria e allunga i rami verso il cielo italiano', ok: true, msg: 'Esatto! Radici e rami lavorano insieme per far crescere l\'albero!' },
+                { label: 'Una barca che brucia la propria mappa', ok: false, msg: 'Rileggi il secondo paragrafo del brano!' }
+            ]
+        },
+        {
+            prompt: 'Perché il protagonista paragona la propria storia a un "ponte solido"?',
+            emoji: '🌉',
+            options: [
+                { label: 'Perché un ponte unisce due sponde diverse permettendo alle persone di incontrarsi in pace', ok: true, msg: 'Perfetto! Conoscere due culture diventa una ricchezza per tutta la società!' },
+                { label: 'Perché serve a tenere separate le persone', ok: false, msg: 'Al contrario: un ponte unisce, non separa!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(348, ANT3_ACC, [
+        {
+            prompt: 'In quale città e in quale celebre università studiò fisica e chimica Marie Curie?',
+            emoji: '🎓',
+            options: [
+                { label: 'A Parigi, alla Sorbona', ok: true, msg: 'Esatto! Si trasferì dalla Polonia a Parigi affrontando grandi sacrifici!' },
+                { label: 'A Roma, in Campidoglio', ok: false, msg: 'Rileggi il secondo paragrafo della biografia!' }
+            ]
+        },
+        {
+            prompt: 'Quali due elementi chimici scoprì insieme al marito Pierre, aprendo la strada a cure mediche importanti?',
+            emoji: '🔬',
+            options: [
+                { label: 'L\'oro e l\'argento', ok: false, msg: 'Rileggi l\'ultimo paragrafo: erano due elementi radioattivi!' },
+                { label: 'Il polonio e il radio', ok: true, msg: 'Bravissimo! Queste scoperte le valsero ben due Premi Nobel!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(350, ANT3_ACC, [
+        {
+            prompt: 'Quali ingiustizie quotidiane subivano le persone nere negli Stati Uniti del Novecento secondo il testo?',
+            emoji: '🚫',
+            options: [
+                { label: 'Non potevano sedersi vicino ai bianchi sugli autobus né bere alle stesse fontanelle', ok: true, msg: 'Esatto! Erano le leggi razziste di segregazione contro cui lottò King!' },
+                { label: 'Non potevano ascoltare la musica alla radio', ok: false, msg: 'Rileggi la prima frase della biografia!' }
+            ]
+        },
+        {
+            prompt: 'Nel celebre discorso del 1963, su che cosa spera Martin Luther King che vengano giudicati i suoi figli?',
+            emoji: '🕊️',
+            options: [
+                { label: 'Sulla ricchezza della loro famiglia', ok: false, msg: 'Rileggi la citazione "Io ho un sogno" nel terzo paragrafo!' },
+                { label: 'Non per il colore della pelle, ma per il loro carattere', ok: true, msg: 'Perfetto! È una delle frasi più potenti della storia dei diritti civili!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(352, ANT3_ACC, [
+        {
+            prompt: 'Perché Rita Levi-Montalcini fu costretta a lasciare l\'università e a lavorare in segreto?',
+            emoji: '⚖️',
+            options: [
+                { label: 'A causa delle persecuzioni delle leggi razziali fasciste, perché era ebrea', ok: true, msg: 'Esatto! Nonostante quella legge ingiusta, non smise mai di fare ricerca!' },
+                { label: 'Perché preferiva trasferirsi in campagna', ok: false, msg: 'Rileggi la prima frase della biografia!' }
+            ]
+        },
+        {
+            prompt: 'Che cos\'è l\'NGF, la scoperta per cui vinse il Premio Nobel per la Medicina?',
+            emoji: '🧠',
+            options: [
+                { label: 'Un nuovo tipo di telescopio spaziale', ok: false, msg: 'Rileggi il terzo paragrafo e il glossario del brano!' },
+                { label: 'Il fattore di crescita delle cellule nervose (neuroni)', ok: true, msg: 'Bravissimo! Una scoperta fondamentale per le neuroscienze!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(354, ANT3_ACC, [
+        {
+            prompt: 'A quanti anni e in che modo Malala iniziò a difendere pubblicamente il diritto allo studio?',
+            emoji: '✍️',
+            options: [
+                { label: 'A soli undici anni, scrivendo un diario per far sapere al mondo la situazione', ok: true, msg: 'Esatto! La sua penna divenne una voce fortissima per tutte le bambine!' },
+                { label: 'A trent\'anni, fondando una casa editrice a Londra', ok: false, msg: 'Rileggi il secondo paragrafo della biografia!' }
+            ]
+        },
+        {
+            prompt: 'Quale primato storico ha raggiunto Malala nel 2014?',
+            emoji: '🕊️',
+            options: [
+                { label: 'È diventata la più giovane vincitrice del Premio Nobel per la Pace', ok: true, msg: 'Perfetto! Un riconoscimento mondiale al suo coraggio pacifico!' },
+                { label: 'È diventata la prima astronauta del suo Paese', ok: false, msg: 'Rileggi l\'ultimo paragrafo del testo!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(356, ANT3_ACC, [
+        {
+            prompt: 'Chi incontra il Piccolo Principe nel deserto, e da dove proviene il bambino biondo?',
+            emoji: '🪐',
+            options: [
+                { label: 'Incontra un aviatore precipitato nel deserto; il Piccolo Principe viene da un piccolo asteroide', ok: true, msg: 'Esatto! È l\'incipit indimenticabile del libro di Saint-Exupéry!' },
+                { label: 'Incontra un marinaio su un\'isola del Pacifico', ok: false, msg: 'Rileggi la prima frase del brano!' }
+            ]
+        },
+        {
+            prompt: 'Che cosa significa "ADDOMESTICARE" secondo le parole della volpe nel testo?',
+            emoji: '🦊',
+            options: [
+                { label: 'Chiudere un animale dentro una gabbia', ok: false, msg: 'Nel Piccolo Principe "addomesticare" ha un significato profondo e affettuoso!' },
+                { label: 'Creare un legame di cura e affetto che rende l\'altro unico al mondo', ok: true, msg: 'Bravissimo! "Noi avremo bisogno l\'uno dell\'altro"!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(358, ANT3_ACC, [
+        {
+            prompt: 'Chi è l\'autore italiano della celebre fiaba di Pinocchio e chi scolpisce il burattino?',
+            emoji: '🪵',
+            options: [
+                { label: 'L\'autore è Carlo Collodi e il padre che lo scolpisce è Geppetto', ok: true, msg: 'Esatto! Un grande classico della letteratura italiana conosciuto ovunque!' },
+                { label: 'L\'autore è Jules Verne e il falegname è Passepartout', ok: false, msg: 'Rileggi la prima frase del brano!' }
+            ]
+        },
+        {
+            prompt: 'Quale lezione scopre Pinocchio dopo aver seguito il Paese dei Balocchi?',
+            emoji: '🐋',
+            options: [
+                { label: 'Che la pigrizia e il rifiuto dello studio trasformano in asini, mentre la cura salva', ok: true, msg: 'Perfetto! Pinocchio cresce proprio quando impara responsabilità e altruismo!' },
+                { label: 'Che non studiare mai porta fortuna per tutta la vita', ok: false, msg: 'Rileggi il secondo paragrafo del racconto!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(360, ANT3_ACC, [
+        {
+            prompt: 'Chi accompagna il gentiluomo londinese Phileas Fogg nella sua scommessa di 80 giorni?',
+            emoji: '🚂',
+            options: [
+                { label: 'Il suo fedele maggiordomo Passepartout', ok: true, msg: 'Esatto! Fogg e Passepartout affrontano insieme tutto il giro del mondo!' },
+                { label: 'Un aviatore del deserto', ok: false, msg: 'Rileggi il secondo paragrafo del brano!' }
+            ]
+        },
+        {
+            prompt: 'Quali tappe e mezzi di trasporto spettacolari vengono citati nel racconto del viaggio?',
+            emoji: '🐘',
+            options: [
+                { label: 'Canale di Suez, dorso d\'elefante in India, mari della Cina e treni a vapore in America', ok: true, msg: 'Bravissimo! Un concentrato di avventura ottocentesca!' },
+                { label: 'Solo un volo diretto in jet da Londra a Tokyo', ok: false, msg: 'Nell\'Ottocento di Jules Verne si viaggiava su navi, treni a vapore e persino elefanti!' }
+            ]
+        }
+    ]);
+    registerAntologiaAppend(362, ANT3_ACC, [
+        {
+            prompt: 'Chi è l\'autore de "I Promessi Sposi" e in quale regione ed epoca è ambientato il romanzo?',
+            emoji: '🏔️',
+            options: [
+                { label: 'Alessandro Manzoni, nella Lombardia del Seicento', ok: true, msg: 'Esatto! È il romanzo fondativo della lingua italiana moderna!' },
+                { label: 'Carlo Collodi, nella Sicilia del Novecento', ok: false, msg: 'Rileggi la prima frase del brano!' }
+            ]
+        },
+        {
+            prompt: 'Quali forze aiutano Renzo e Lucia a ritrovarsi nonostante guerre, peste e ingiustizie?',
+            emoji: '🕊️',
+            options: [
+                { label: 'La solidarietà dei giusti e la fede nella Provvidenza', ok: true, msg: 'Perfetto! Il romanzo dimostra che la solidarietà e il bene sono più forti delle prepotenze!' },
+                { label: 'La fuga solitaria senza l\'aiuto di nessuno', ok: false, msg: 'Rileggi l\'ultima frase del brano!' }
+            ]
+        }
+    ]);
 
     // Registro degli innesti nel percorso di Quaderno 2 (A2)
     window.PARLA_EXTRA_INSERTS.q2 = [

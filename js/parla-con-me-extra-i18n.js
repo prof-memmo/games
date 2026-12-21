@@ -16902,5 +16902,4477 @@ window.PARLA_EXTRA_I18N = {
     "ar": "يصف دواءً (\"Le prescrivo uno sciroppo\" — أصف لك شرابًا)",
     "uk": "ПРИЗНАЧАТИ / ВИПИСУВАТИ («Le prescrivo uno sciroppo» — Я виписую вам сироп)",
     "zh": "开处方（“Le prescrivo uno sciroppo”——我给您开一瓶糖浆）"
+  },
+  "95 Schede · 16 Tappe": {
+    "en": "95 Cards · 16 Stages",
+    "fr": "95 Fiches · 16 Étapes",
+    "es": "95 Fichas · 16 Etapas",
+    "ar": "95 بطاقة · 16 مرحلة",
+    "uk": "95 карток · 16 етапів",
+    "zh": "95 张卡片 · 16 个阶段"
+  },
+  "UFFICI PUBBLICI E SERVIZI IN CITTÀ": {
+    "en": "PUBLIC OFFICES AND CITY SERVICES",
+    "fr": "BUREAUX PUBLICS ET SERVICES EN VILLE",
+    "es": "OFICINAS PÚBLICAS Y SERVICIOS EN LA CIUDAD",
+    "ar": "المكاتب الحكومية والخدمات في المدينة",
+    "uk": "ДЕРЖАВНІ УСТАНОВИ ТА МІСЬКІ СЛУЖБИ",
+    "zh": "城市公共机构与服务"
+  },
+  "Esatto! L'anagrafe del Comune registra i residenti e rilascia la carta d'identità!": {
+    "en": "Exactly! The municipal registry office registers residents and issues identity cards!",
+    "fr": "Exact ! Le bureau de l'état civil de la mairie enregistre les résidents et délivre la carte d'identité !",
+    "es": "¡Exacto! ¡El registro civil del Ayuntamiento inscribe a los residentes y expide el documento de identidad!",
+    "ar": "بالضبط! مكتب السجل المدني في البلدية يسجّل المقيمين ويُصدر بطاقة الهوية!",
+    "uk": "Саме так! Відділ реєстрації громадян у мерії реєструє мешканців і видає посвідчення особи!",
+    "zh": "完全正确！市政府的户籍登记处负责登记居民信息并签发身份证！"
+  },
+  "In edicola si comprano giornali e riviste!": {
+    "en": "At the newsstand you buy newspapers and magazines!",
+    "fr": "Au kiosque à journaux, on achète des journaux et des magazines !",
+    "es": "¡En el quiosco se compran periódicos y revistas!",
+    "ar": "في كشك الصحف نشتري الجرائد والمجلات!",
+    "uk": "У газетному кіоску купують газети та журнали!",
+    "zh": "在报刊亭可以买到报纸和杂志！"
+  },
+  "Bravissimo! Alle poste si spediscono lettere e pacchi e si pagano le bollette!": {
+    "en": "Well done! At the post office you send letters and parcels and pay bills!",
+    "fr": "Bravo ! À la poste, on envoie des lettres et des colis et on paie les factures !",
+    "es": "¡Muy bien! ¡En correos se envían cartas y paquetes y se pagan las facturas!",
+    "ar": "أحسنت جدًا! في مكتب البريد نرسل الرسائل والطرود وندفع الفواتير!",
+    "uk": "Молодець! На пошті відправляють листи й посилки та оплачують рахунки!",
+    "zh": "太棒了！在邮局可以寄信、寄包裹以及缴纳账单！"
+  },
+  "In biblioteca si leggono e si prendono in prestito i libri.": {
+    "en": "At the library you read and borrow books.",
+    "fr": "À la bibliothèque, on lit et on emprunte des livres.",
+    "es": "En la biblioteca se leen y se toman prestados libros.",
+    "ar": "في المكتبة نقرأ الكتب ونستعيرها.",
+    "uk": "У бібліотеці читають і беруть книги напрокат.",
+    "zh": "在图书馆可以阅读和借阅书籍。"
+  },
+  "Perfetto! L'ufficio immigrazione della Questura gestisce il permesso di soggiorno!": {
+    "en": "Perfect! The Immigration Office at the Police Headquarters handles residence permits!",
+    "fr": "Parfait ! Le bureau de l'immigration de la préfecture de police (Questura) gère le titre de séjour !",
+    "es": "¡Perfecto! ¡La oficina de inmigración de la jefatura de policía (Questura) gestiona el permiso de residencia!",
+    "ar": "ممتاز! مكتب الهجرة في مديرية الشرطة (Questura) يتولّى شؤون تصريح الإقامة!",
+    "uk": "Чудово! Імміграційний відділ поліцейського управління (Questura) оформлює посвідку на проживання!",
+    "zh": "非常棒！警察总局（Questura）的移民办公室负责办理居留许可！"
+  },
+  "In tabaccheria si comprano marche da bollo o biglietti dell'autobus.": {
+    "en": "At the tobacconist's you buy revenue stamps or bus tickets.",
+    "fr": "Au bureau de tabac, on achète des timbres fiscaux ou des billets de bus.",
+    "es": "En el estanco se compran timbres fiscales o billetes de autobús.",
+    "ar": "في محل التبغ (tabaccheria) نشتري الطوابع الضريبية أو تذاكر الحافلة.",
+    "uk": "У тютюновій крамниці (tabaccheria) купують гербові марки або квитки на автобус.",
+    "zh": "在烟草店（tabaccheria）可以买到印花税票或公交车票。"
+  },
+  "Ottimo! Per denunciare uno smarrimento o un furto si va dai Carabinieri o in Polizia!": {
+    "en": "Great! To report a lost item or a theft you go to the Carabinieri or the Police!",
+    "fr": "Excellent ! Pour déclarer une perte ou un vol, on va chez les Carabinieri ou à la Police !",
+    "es": "¡Genial! ¡Para denunciar una pérdida o un robo se va a los Carabinieri o a la Policía!",
+    "ar": "رائع! للإبلاغ عن فقدان أو سرقة نذهب إلى الكارابينييري أو الشرطة!",
+    "uk": "Відмінно! Щоб заявити про втрату або крадіжку, звертаються до карабінерів або поліції!",
+    "zh": "很好！如果要报失或报窃，需要去宪兵队（Carabinieri）或警察局！"
+  },
+  "La panetteria vende pane e focacce!": {
+    "en": "The bakery sells bread and focaccia!",
+    "fr": "La boulangerie vend du pain et des focaccias !",
+    "es": "¡La panadería vende pan y focaccias!",
+    "ar": "المخبز يبيع الخبز والفوكاتشا!",
+    "uk": "Пекарня продає хліб і фокачу!",
+    "zh": "面包店出售面包和佛卡夏！"
+  },
+  "Esatto! In Italia la tabaccheria (con l'insegna T) vende marche da bollo e biglietti!": {
+    "en": "Exactly! In Italy the tobacconist's (with the T sign) sells revenue stamps and tickets!",
+    "fr": "Exact ! En Italie, le bureau de tabac (avec l'enseigne T) vend des timbres fiscaux et des billets !",
+    "es": "¡Exacto! ¡En Italia el estanco (con el letrero T) vende timbres fiscales y billetes!",
+    "ar": "بالضبط! في إيطاليا، محل التبغ (ذو اللافتة T) يبيع الطوابع الضريبية والتذاكر!",
+    "uk": "Саме так! В Італії тютюнова крамниця (із вивіскою T) продає гербові марки та квитки!",
+    "zh": "完全正确！在意大利，带有 T 字招牌的烟草店出售印花税票和车票！"
+  },
+  "Ascolta i principali uffici e servizi della città italiana e scopri cosa si fa in ciascuno:": {
+    "en": "Listen to the main offices and services of an Italian city and discover what you do in each one:",
+    "fr": "Écoute les principaux bureaux et services de la ville italienne et découvre ce qu'on fait dans chacun :",
+    "es": "Escucha las principales oficinas y servicios de la ciudad italiana y descubre qué se hace en cada uno:",
+    "ar": "استمع إلى أهم المكاتب والخدمات في المدينة الإيطالية واكتشف ما يُفعل في كل منها:",
+    "uk": "Послухай про основні установи та служби італійського міста й дізнайся, що роблять у кожній з них:",
+    "zh": "听一听意大利城市的主要公共机构和服务场所，了解每个地方可以办理什么业务："
+  },
+  "IN EDICOLA": {
+    "en": "AT THE NEWSSTAND",
+    "fr": "AU KIOSQUE À JOURNAUX",
+    "es": "EN EL QUIOSCO",
+    "ar": "في كشك الصحف",
+    "uk": "У ГАЗЕТНОМУ КІОСКУ",
+    "zh": "在报刊亭"
+  },
+  "IN FARMACIA": {
+    "en": "AT THE PHARMACY",
+    "fr": "À LA PHARMACIE",
+    "es": "EN LA FARMACIA",
+    "ar": "في الصيدلية",
+    "uk": "В АПТЕЦІ",
+    "zh": "在药店"
+  },
+  "LA TABACCHERIA": {
+    "en": "THE TOBACCONIST'S",
+    "fr": "LE BUREAU DE TABAC",
+    "es": "EL ESTANCO",
+    "ar": "محل التبغ",
+    "uk": "ТЮТЮНОВА КРАМНИЦЯ",
+    "zh": "烟草店"
+  },
+  "IN PANETTERIA": {
+    "en": "AT THE BAKERY",
+    "fr": "À LA BOULANGERIE",
+    "es": "EN LA PANADERÍA",
+    "ar": "في المخبز",
+    "uk": "У ПЕКАРНІ",
+    "zh": "在面包店"
+  },
+  "1. In quale ufficio del Comune vai per chiedere un certificato di residenza o la carta d'identità?": {
+    "en": "1. Which municipal office do you go to to request a residence certificate or an identity card?",
+    "fr": "1. À quel bureau de la mairie vas-tu pour demander un certificat de résidence ou la carte d'identité ?",
+    "es": "1. ¿A qué oficina del Ayuntamiento vas para pedir un certificado de residencia o el documento de identidad?",
+    "ar": "1. إلى أي مكتب في البلدية تذهب لطلب شهادة سكن أو بطاقة هوية؟",
+    "uk": "1. До якого відділу мерії потрібно звернутися, щоб отримати довідку про місце проживання або посвідчення особи?",
+    "zh": "1. 申请居住证明或身份证需要去市政府的哪个办公室？"
+  },
+  "ALL'ANAGRAFE": {
+    "en": "AT THE REGISTRY OFFICE",
+    "fr": "À L'ÉTAT CIVIL",
+    "es": "AL REGISTRO CIVIL",
+    "ar": "في مكتب السجل المدني",
+    "uk": "ДО ВІДДІЛУ РЕЄСТРАЦІЇ ГРОМАДЯН",
+    "zh": "户籍登记处"
+  },
+  "2. Dove vai per spedire un pacco o pagare un bollettino postale?": {
+    "en": "2. Where do you go to send a parcel or pay a postal payment slip?",
+    "fr": "2. Où vas-tu pour envoyer un colis ou payer un bulletin postal ?",
+    "es": "2. ¿Adónde vas para enviar un paquete o pagar un giro postal?",
+    "ar": "2. إلى أين تذهب لإرسال طرد أو دفع قسيمة بريدية؟",
+    "uk": "2. Куди ти йдеш, щоб відправити посилку або оплатити поштову квитанцію?",
+    "zh": "2. 寄包裹或支付邮政缴费单需要去哪里？"
+  },
+  "ALLE POSTE": {
+    "en": "AT THE POST OFFICE",
+    "fr": "À LA POSTE",
+    "es": "A CORREOS",
+    "ar": "في مكتب البريد",
+    "uk": "НА ПОШТУ",
+    "zh": "在邮局"
+  },
+  "3. Quale ufficio si occupa del rilascio e del rinnovo del permesso di soggiorno?": {
+    "en": "3. Which office handles issuing and renewing residence permits?",
+    "fr": "3. Quel bureau s'occupe de la délivrance et du renouvellement du titre de séjour ?",
+    "es": "3. ¿Qué oficina se encarga de expedir y renovar el permiso de residencia?",
+    "ar": "3. أي مكتب يتولّى إصدار وتجديد تصريح الإقامة؟",
+    "uk": "3. Яка установа займається видачею та продовженням посвідки на проживання?",
+    "zh": "3. 哪个机构负责签发和续签居留许可？"
+  },
+  "LA QUESTURA": {
+    "en": "THE POLICE HEADQUARTERS (QUESTURA)",
+    "fr": "LA PRÉFECTURE DE POLICE (QUESTURA)",
+    "es": "LA JEFATURA DE POLICÍA (QUESTURA)",
+    "ar": "مديرية الشرطة (Questura)",
+    "uk": "ПОЛІЦЕЙСЬКЕ УПРАВЛІННЯ (QUESTURA)",
+    "zh": "警察总局（Questura）"
+  },
+  "4. Hai perso il portafoglio con i documenti: a chi ti rivolgi per fare una denuncia di smarrimento?": {
+    "en": "4. You lost your wallet with your documents: who do you turn to to file a loss report?",
+    "fr": "4. Tu as perdu ton portefeuille avec tes papiers : à qui t'adresses-tu pour faire une déclaration de perte ?",
+    "es": "4. Has perdido la cartera con tus documentos: ¿a quién acudes para presentar una denuncia por pérdida?",
+    "ar": "4. أضعت محفظتك وبها وثائقك: إلى من تتوجّه لتقديم بلاغ فقدان؟",
+    "uk": "4. Ти загубив гаманець із документами: до кого звернутися, щоб подати заяву про втрату?",
+    "zh": "4. 你弄丢了装有证件的钱包：你应该找谁报失？"
+  },
+  "AI CARABINIERI O ALLA POLIZIA": {
+    "en": "TO THE CARABINIERI OR THE POLICE",
+    "fr": "AUX CARABINIERI OU À LA POLICE",
+    "es": "A LOS CARABINIERI O A LA POLICÍA",
+    "ar": "إلى الكارابينييري أو الشرطة",
+    "uk": "ДО КАРАБІНЕРІВ АБО ПОЛІЦІЇ",
+    "zh": "宪兵队或警察局"
+  },
+  "5. Dove puoi comprare una marca da bollo o un biglietto dell'autobus urbano?": {
+    "en": "5. Where can you buy a revenue stamp or a city bus ticket?",
+    "fr": "5. Où peux-tu acheter un timbre fiscal ou un ticket de bus urbain ?",
+    "es": "5. ¿Dónde puedes comprar un timbre fiscal o un billete de autobús urbano?",
+    "ar": "5. أين يمكنك شراء طابع ضريبي أو تذكرة حافلة داخل المدينة؟",
+    "uk": "5. Де можна купити гербову марку або квиток на міський автобус?",
+    "zh": "5. 在哪里可以买到印花税票或市区公交车票？"
+  },
+  "IN TABACCHERIA": {
+    "en": "AT THE TOBACCONIST'S",
+    "fr": "AU BUREAU DE TABAC",
+    "es": "EN EL ESTANCO",
+    "ar": "في محل التبغ",
+    "uk": "У ТЮТЮНОВІЙ КРАМНИЦІ",
+    "zh": "在烟草店"
+  },
+  "DOCUMENTI E MODULI ANAGRAFICI": {
+    "en": "DOCUMENTS AND REGISTRY FORMS",
+    "fr": "DOCUMENTS ET FORMULAIRES D'ÉTAT CIVIL",
+    "es": "DOCUMENTOS Y FORMULARIOS DE REGISTRO",
+    "ar": "الوثائق واستمارات السجل المدني",
+    "uk": "ДОКУМЕНТИ ТА РЕЄСТРАЦІЙНІ БЛАНКИ",
+    "zh": "证件与户籍登记表"
+  },
+  "Cognome: Benali. Nome: Karim. Luogo di nascita: Rabat. Data di nascita: quattordici maggio duemiladodici.": {
+    "en": "Surname: Benali. First name: Karim. Place of birth: Rabat. Date of birth: May 14, 2012.",
+    "fr": "Nom de famille : Benali. Prénom : Karim. Lieu de naissance : Rabat. Date de naissance : quatorze mai deux mille douze.",
+    "es": "Apellido: Benali. Nombre: Karim. Lugar de nacimiento: Rabat. Fecha de nacimiento: catorce de mayo de dos mil doce.",
+    "ar": "اللقب: بنعلي. الاسم: كريم. مكان الميلاد: الرباط. تاريخ الميلاد: الرابع عشر من مايو ألفين واثني عشر.",
+    "uk": "Прізвище: Беналі. Ім'я: Карім. Місце народження: Рабат. Дата народження: чотирнадцяте травня дві тисячі дванадцятого року.",
+    "zh": "姓氏：贝纳利（Benali）。名字：卡里姆（Karim）。出生地：拉巴特（Rabat）。出生日期：二零一二年五月十四日。"
+  },
+  "Indirizzo: Via Garibaldi ventotto. CAP: zero zero uno cinque tre. Città: Roma.": {
+    "en": "Address: Via Garibaldi 28. Postal code: zero zero one five three. City: Rome.",
+    "fr": "Adresse : Via Garibaldi vingt-huit. Code postal : zéro zéro un cinq trois. Ville : Rome.",
+    "es": "Dirección: Via Garibaldi veintiocho. Código postal: cero cero uno cinco tres. Ciudad: Roma.",
+    "ar": "العنوان: شارع غاريبالدي (Via Garibaldi) ثمانية وعشرون. الرمز البريدي: صفر صفر واحد خمسة ثلاثة. المدينة: روما.",
+    "uk": "Адреса: Віа Гарібальді (Via Garibaldi) двадцять вісім. Поштовий індекс: нуль нуль один п'ять три. Місто: Рим.",
+    "zh": "地址：Via Garibaldi 二十八号。邮政编码：零零一五三。城市：罗马。"
+  },
+  "Carta d'identità, codice fiscale, tessera sanitaria, permesso di soggiorno.": {
+    "en": "Identity card, tax code, health card, residence permit.",
+    "fr": "Carte d'identité, code fiscal, carte de santé, titre de séjour.",
+    "es": "Documento de identidad, código fiscal, tarjeta sanitaria, permiso de residencia.",
+    "ar": "بطاقة الهوية، الرقم الضريبي، البطاقة الصحية، تصريح الإقامة.",
+    "uk": "Посвідчення особи, податковий код, медична картка, посвідка на проживання.",
+    "zh": "身份证、税号、医疗卡、居留许可。"
+  },
+  "In fondo al modulo servono sempre luogo, data e firma.": {
+    "en": "At the bottom of the form you always need place, date, and signature.",
+    "fr": "En bas du formulaire, il faut toujours indiquer le lieu, la date et la signature.",
+    "es": "Al final del formulario siempre se necesitan lugar, fecha y firma.",
+    "ar": "في أسفل الاستمارة يلزم دائمًا المكان والتاريخ والتوقيع.",
+    "uk": "Унизу бланка завжди потрібні місце, дата та підпис.",
+    "zh": "在表格底部通常需要填写地点、日期并签名。"
+  },
+  "Esatto! Il cognome è il nome di famiglia, diverso dal nome proprio!": {
+    "en": "Exactly! The surname is the family name, different from the first name!",
+    "fr": "Exact ! Le nom de famille est différent du prénom !",
+    "es": "¡Exacto! ¡El apellido es el nombre de familia, distinto del nombre de pila!",
+    "ar": "بالضبط! اللقب هو اسم العائلة، وهو مختلف عن الاسم الشخصي!",
+    "uk": "Саме так! Прізвище — це родинне ім'я, на відміну від власного імені!",
+    "zh": "完全正确！姓氏是家族姓，与名字不同！"
+  },
+  "Il nome della città va nella casella \"Città\" o \"Comune\"!": {
+    "en": "The name of the city goes in the \"City\" or \"Municipality\" box!",
+    "fr": "Le nom de la ville va dans la case « Città » (Ville) ou « Comune » (Commune) !",
+    "es": "¡El nombre de la ciudad va en la casilla \"Città\" (Ciudad) o \"Comune\" (Municipio)!",
+    "ar": "اسم المدينة يُكتب في خانة \"Città\" (المدينة) أو \"Comune\" (البلدية)!",
+    "uk": "Назва міста пишеться в полі «Città» (Місто) або «Comune» (Муніципалітет)!",
+    "zh": "城市名称应填写在“Città”（城市）或“Comune”（市镇）一栏中！"
+  },
+  "Bravissimo! Il CAP ha sempre 5 cifre e identifica la zona postale!": {
+    "en": "Well done! The CAP always has 5 digits and identifies the postal zone!",
+    "fr": "Bravo ! Le CAP (code postal) comporte toujours 5 chiffres et identifie la zone postale !",
+    "es": "¡Muy bien! ¡El CAP (código postal) siempre tiene 5 dígitos e identifica la zona postal!",
+    "ar": "أحسنت جدًا! الرمز البريدي (CAP) يتكوّن دائمًا من 5 أرقام ويحدّد المنطقة البريدية!",
+    "uk": "Молодець! Поштовий індекс (CAP) завжди складається з 5 цифр і визначає поштову зону!",
+    "zh": "太棒了！意大利邮政编码（CAP）始终由5位数字组成，用于标识邮政区域！"
+  },
+  "Il cellulare ha di solito 10 cifre, il CAP ne ha 5!": {
+    "en": "A mobile number usually has 10 digits, while the postal code (CAP) has 5!",
+    "fr": "Un numéro de portable a généralement 10 chiffres, le code postal (CAP) en a 5 !",
+    "es": "¡Un número de móvil suele tener 10 dígitos, el código postal (CAP) tiene 5!",
+    "ar": "رقم الهاتف المحمول يتكوّن عادةً من 10 أرقام، بينما الرمز البريدي (CAP) يتكوّن من 5 أرقام!",
+    "uk": "Номер мобільного зазвичай має 10 цифр, а поштовий індекс (CAP) — 5!",
+    "zh": "手机号码通常有10位数字，而邮政编码（CAP）有5位数字！"
+  },
+  "Perfetto! Il Codice Fiscale identifica ogni cittadino e residente in Italia!": {
+    "en": "Perfect! The Tax Code (Codice Fiscale) identifies every citizen and resident in Italy!",
+    "fr": "Parfait ! Le code fiscal (Codice Fiscale) identifie chaque citoyen et résident en Italie !",
+    "es": "¡Perfecto! ¡El Código Fiscal (Codice Fiscale) identifica a cada ciudadano y residente en Italia!",
+    "ar": "ممتاز! الرقم الضريبي (Codice Fiscale) يعرّف كل مواطن ومقيم في إيطاليا!",
+    "uk": "Чудово! Податковий код (Codice Fiscale) ідентифікує кожного громадянина та резидента в Італії!",
+    "zh": "非常棒！税号（Codice Fiscale）用于识别意大利的每一位公民和居民！"
+  },
+  "Lo scontrino è la ricevuta di un acquisto in negozio.": {
+    "en": "The receipt (scontrino) is the proof of a purchase in a shop.",
+    "fr": "Le ticket de caisse est le reçu d'un achat en magasin.",
+    "es": "El tique es el recibo de una compra en una tienda.",
+    "ar": "الإيصال هو فاتورة الشراء من المتجر.",
+    "uk": "Чек — це квитанція про покупку в магазині.",
+    "zh": "小票是在商店购物的收据。"
+  },
+  "Esatto! \"Luogo di nascita\" significa dove sei nato; \"Residenza\" è dove vivi ora!": {
+    "en": "Exactly! \"Place of birth\" means where you were born; \"Residence\" is where you live now!",
+    "fr": "Exact ! « Luogo di nascita » (Lieu de naissance) signifie où tu es né ; « Residenza » (Résidence) est où tu vis maintenant !",
+    "es": "¡Exacto! \"Luogo di nascita\" (Lugar de nacimiento) significa dónde naciste; \"Residenza\" (Residencia) es donde vives ahora.",
+    "ar": "بالضبط! \"Luogo di nascita\" (مكان الميلاد) يعني أين وُلدت؛ أما \"Residenza\" (الإقامة) فهو المكان الذي تعيش فيه الآن!",
+    "uk": "Саме так! «Luogo di nascita» (Місце народження) означає, де ти народився; «Residenza» (Місце проживання) — де ти живеш зараз!",
+    "zh": "完全正确！“Luogo di nascita”（出生地）指你出生的地方；“Residenza”（居住地）指你现在居住的地方！"
+  },
+  "Quello è l'indirizzo della scuola, non il luogo di nascita.": {
+    "en": "That is the school's address, not the place of birth.",
+    "fr": "C'est l'adresse de l'école, pas le lieu de naissance.",
+    "es": "Esa es la dirección del colegio, no el lugar de nacimiento.",
+    "ar": "هذا عنوان المدرسة، وليس مكان الميلاد.",
+    "uk": "Це адреса школи, а не місце народження.",
+    "zh": "那是学校的地址，而不是出生地。"
+  },
+  "Ottimo! Senza la firma il modulo non è valido!": {
+    "en": "Great! Without a signature the form is not valid!",
+    "fr": "Excellent ! Sans la signature, le formulaire n'est pas valide !",
+    "es": "¡Genial! ¡Sin la firma el formulario no es válido!",
+    "ar": "رائع! من دون التوقيع لا تكون الاستمارة صالحة!",
+    "uk": "Відмінно! Без підпису бланк недійсний!",
+    "zh": "很好！没有签名表格是无效的！"
+  },
+  "In fondo al modulo si scrivono data e firma.": {
+    "en": "At the bottom of the form you write the date and signature.",
+    "fr": "En bas du formulaire, on écrit la date et la signature.",
+    "es": "Al final del formulario se escriben la fecha y la firma.",
+    "ar": "في أسفل الاستمارة نكتب التاريخ والتوقيع.",
+    "uk": "Унизу бланка пишуть дату та підпис.",
+    "zh": "在表格底部填写日期并签名。"
+  },
+  "Impara le voci fondamentali per compilare un modulo in un ufficio pubblico o a scuola:": {
+    "en": "Learn the essential fields for filling out a form at a public office or at school:",
+    "fr": "Apprends les rubriques essentielles pour remplir un formulaire dans un bureau public ou à l'école :",
+    "es": "Aprende los campos fundamentales para rellenar un formulario en una oficina pública o en el colegio:",
+    "ar": "تعلّم الخانات الأساسية لتعبئة استمارة في مكتب حكومي أو في المدرسة:",
+    "uk": "Вивчи основні поля для заповнення бланка в державній установі або школі:",
+    "zh": "学习在公共机构或学校填写表格时的基本项目："
+  },
+  "RESIDENZA / INDIRIZZO: Via Garibaldi 28 · CAP: 00153 · CITTÀ: Roma · CITTADINANZA: Marocchina": {
+    "en": "RESIDENCE / ADDRESS: Via Garibaldi 28 · POSTAL CODE: 00153 · CITY: Rome · NATIONALITY: Moroccan",
+    "fr": "RÉSIDENCE / ADRESSE : Via Garibaldi 28 · CODE POSTAL : 00153 · VILLE : Rome · NATIONALITÉ : Marocaine",
+    "es": "RESIDENCIA / DIRECCIÓN: Via Garibaldi 28 · CÓDIGO POSTAL: 00153 · CIUDAD: Roma · NACIONALIDAD: Marroquí",
+    "ar": "الإقامة / العنوان: Via Garibaldi 28 · الرمز البريدي: 00153 · المدينة: روما · الجنسية: مغربية",
+    "uk": "МІСЦЕ ПРОЖИВАННЯ / АДРЕСА: Via Garibaldi 28 · ІНДЕКС: 00153 · МІСТО: Рим · ГРОМАДЯНСТВО: марокканське",
+    "zh": "居住地 / 地址：Via Garibaldi 28 · 邮编：00153 · 城市：罗马 · 国籍：摩洛哥"
+  },
+  "DOCUMENTI PRINCIPALI: Carta d'identità · Codice Fiscale · Tessera Sanitaria · Permesso di soggiorno": {
+    "en": "MAIN DOCUMENTS: Identity card · Tax Code · Health Card · Residence permit",
+    "fr": "DOCUMENTS PRINCIPAUX : Carte d'identité · Code fiscal · Carte de santé · Titre de séjour",
+    "es": "DOCUMENTOS PRINCIPALES: Documento de identidad · Código Fiscal · Tarjeta Sanitaria · Permiso de residencia",
+    "ar": "الوثائق الرئيسية: بطاقة الهوية · الرقم الضريبي · البطاقة الصحية · تصريح الإقامة",
+    "uk": "ОСНОВНІ ДОКУМЕНТИ: Посвідчення особи · Податковий код · Медична картка · Посвідка на проживання",
+    "zh": "主要证件：身份证 · 税号 · 医疗卡 · 居留许可"
+  },
+  "In fondo al modulo servono sempre: LUOGO, DATA e FIRMA (scritta a mano).": {
+    "en": "At the bottom of the form you always need: PLACE, DATE, and SIGNATURE (handwritten).",
+    "fr": "En bas du formulaire, il faut toujours : LIEU, DATE et SIGNATURE (manuscrite).",
+    "es": "Al final del formulario siempre se necesitan: LUGAR, FECHA y FIRMA (escrita a mano).",
+    "ar": "في أسفل الاستمارة يلزم دائمًا: المكان، والتاريخ، والتوقيع (بخط اليد).",
+    "uk": "Унизу бланка завжди потрібні: МІСЦЕ, ДАТА та ПІДПИС (від руки).",
+    "zh": "在表格底部通常需要：地点、日期和签名（手写）。"
+  },
+  "Il nome della tua città": {
+    "en": "The name of your city",
+    "fr": "Le nom de ta ville",
+    "es": "El nombre de tu ciudad",
+    "ar": "اسم مدينتك",
+    "uk": "Назва твого міста",
+    "zh": "你所在城市的名称"
+  },
+  "Il numero di telefono cellulare": {
+    "en": "Your mobile phone number",
+    "fr": "Le numéro de téléphone portable",
+    "es": "El número de teléfono móvil",
+    "ar": "رقم الهاتف المحمول",
+    "uk": "Номер мобільного телефону",
+    "zh": "手机号码"
+  },
+  "L'indirizzo della tua scuola attuale": {
+    "en": "The address of your current school",
+    "fr": "L'adresse de ton école actuelle",
+    "es": "La dirección de tu colegio actual",
+    "ar": "عنوان مدرستك الحالية",
+    "uk": "Адреса твоєї нинішньої школи",
+    "zh": "你目前学校的地址"
+  },
+  "IL PREZZO": {
+    "en": "THE PRICE",
+    "fr": "LE PRIX",
+    "es": "EL PRECIO",
+    "ar": "السعر",
+    "uk": "ЦІНА",
+    "zh": "价格"
+  },
+  "📝 Esempio di Modulo Compilato": {
+    "en": "📝 Example of a Completed Form",
+    "fr": "📝 Exemple de formulaire rempli",
+    "es": "📝 Ejemplo de formulario rellenado",
+    "ar": "📝 مثال على استمارة معبّأة",
+    "uk": "📝 Приклад заповненого бланка",
+    "zh": "📝 已填表格示例"
+  },
+  "COGNOME: Benali · NOME: Karim · LUOGO DI NASCITA: Rabat · DATA DI NASCITA: 14/05/2012": {
+    "en": "SURNAME: Benali · FIRST NAME: Karim · PLACE OF BIRTH: Rabat · DATE OF BIRTH: 14/05/2012",
+    "fr": "NOM DE FAMILLE : Benali · PRÉNOM : Karim · LIEU DE NAISSANCE : Rabat · DATE DE NAISSANCE : 14/05/2012",
+    "es": "APELLIDO: Benali · NOMBRE: Karim · LUGAR DE NACIMIENTO: Rabat · FECHA DE NACIMIENTO: 14/05/2012",
+    "ar": "اللقب: بنعلي · الاسم: كريم · مكان الميلاد: الرباط · تاريخ الميلاد: 14/05/2012",
+    "uk": "ПРІЗВИЩЕ: Беналі · ІМ'Я: Карім · МІСЦЕ НАРОДЖЕННЯ: Рабат · ДАТА НАРОДЖЕННЯ: 14/05/2012",
+    "zh": "姓氏：Benali · 名字：Karim · 出生地：拉巴特（Rabat） · 出生日期：14/05/2012"
+  },
+  "1. Su un modulo trovi la casella \"COGNOME\". Che cosa devi scrivere?": {
+    "en": "1. On a form you see the box \"COGNOME\". What should you write?",
+    "fr": "1. Sur un formulaire, tu trouves la case « COGNOME ». Que dois-tu écrire ?",
+    "es": "1. En un formulario encuentras la casilla \"COGNOME\". ¿Qué debes escribir?",
+    "ar": "1. تجد في استمارة خانة \"COGNOME\". ماذا يجب أن تكتب؟",
+    "uk": "1. На бланку є поле «COGNOME». Що потрібно вписати?",
+    "zh": "1. 在表格上看到“COGNOME”一栏，你应该填写什么？"
+  },
+  "Il nome della tua famiglia (es. Rossi, Benali)": {
+    "en": "Your family name (e.g., Rossi, Benali)",
+    "fr": "Ton nom de famille (ex. Rossi, Benali)",
+    "es": "El nombre de tu familia (ej. Rossi, Benali)",
+    "ar": "اسم عائلتك (مثلًا: Rossi، Benali)",
+    "uk": "Твоє прізвище (напр. Россі, Беналі)",
+    "zh": "你的姓氏（例如 Rossi、Benali）"
+  },
+  "2. Che cosa indica la sigla \"CAP\" su un indirizzo italiano (es. 00153 o 20121)?": {
+    "en": "2. What does the acronym \"CAP\" indicate in an Italian address (e.g., 00153 or 20121)?",
+    "fr": "2. Que signifie le sigle « CAP » sur une adresse italienne (ex. 00153 ou 20121) ?",
+    "es": "2. ¿Qué indica la sigla \"CAP\" en una dirección italiana (ej. 00153 o 20121)?",
+    "ar": "2. إلى ماذا يشير الاختصار \"CAP\" في العنوان الإيطالي (مثل 00153 أو 20121)؟",
+    "uk": "2. Що означає абревіатура «CAP» в італійській адресі (напр. 00153 або 20121)?",
+    "zh": "2. 意大利地址中的缩写“CAP”（例如 00153 或 20121）表示什么？"
+  },
+  "Il Codice di Avviamento Postale (5 cifre)": {
+    "en": "The Postal Code (5 digits)",
+    "fr": "Le code postal (5 chiffres)",
+    "es": "El código postal (5 dígitos)",
+    "ar": "الرمز البريدي (5 أرقام)",
+    "uk": "Поштовий індекс (5 цифр)",
+    "zh": "邮政编码（5位数字）"
+  },
+  "3. Quale documento italiano contiene un codice di 16 caratteri (lettere e numeri) usato per lavoro, banca e sanità?": {
+    "en": "3. Which Italian document contains a 16-character code (letters and numbers) used for work, banking, and healthcare?",
+    "fr": "3. Quel document italien contient un code de 16 caractères (lettres et chiffres) utilisé pour le travail, la banque et la santé ?",
+    "es": "3. ¿Qué documento italiano contiene un código de 16 caracteres (letras y números) usado para el trabajo, el banco y la sanidad?",
+    "ar": "3. أي وثيقة إيطالية تحتوي على رمز من 16 خانة (حروف وأرقام) يُستخدم للعمل والبنك والرعاية الصحية؟",
+    "uk": "3. Який італійський документ містить код із 16 символів (літер і цифр), що використовується для роботи, банку та медицини?",
+    "zh": "3. 哪份意大利证件包含由16位字母和数字组成、用于工作、银行和医疗的代码？"
+  },
+  "IL CODICE FISCALE": {
+    "en": "THE TAX CODE (CODICE FISCALE)",
+    "fr": "LE CODE FISCAL (CODICE FISCALE)",
+    "es": "EL CÓDIGO FISCAL (CODICE FISCALE)",
+    "ar": "الرقم الضريبي (Codice Fiscale)",
+    "uk": "ПОДАТКОВИЙ КОД (CODICE FISCALE)",
+    "zh": "税号（Codice Fiscale）"
+  },
+  "4. Alla voce \"LUOGO DI NASCITA\" di un modulo devi indicare:": {
+    "en": "4. Under \"LUOGO DI NASCITA\" on a form you must indicate:",
+    "fr": "4. À la rubrique « LUOGO DI NASCITA » d'un formulaire, tu dois indiquer :",
+    "es": "4. En el apartado \"LUOGO DI NASCITA\" de un formulario debes indicar:",
+    "ar": "4. في خانة \"LUOGO DI NASCITA\" في الاستمارة يجب أن تحدّد:",
+    "uk": "4. У полі «LUOGO DI NASCITA» на бланку потрібно вказати:",
+    "zh": "4. 在表格的“LUOGO DI NASCITA”一栏中，你应该填写："
+  },
+  "La città o lo Stato in cui sei nato": {
+    "en": "The city or country where you were born",
+    "fr": "La ville ou le pays où tu es né",
+    "es": "La ciudad o el país donde naciste",
+    "ar": "المدينة أو الدولة التي وُلدت فيها",
+    "uk": "Місто або країну, де ти народився",
+    "zh": "你出生的城市或国家"
+  },
+  "5. Prima di consegnare un modulo allo sportello, che cosa devi mettere nello spazio in basso a destra?": {
+    "en": "5. Before handing in a form at the counter, what must you put in the space at the bottom right?",
+    "fr": "5. Avant de remettre un formulaire au guichet, que dois-tu mettre dans l'espace en bas à droite ?",
+    "es": "5. Antes de entregar un formulario en la ventanilla, ¿qué debes poner en el espacio inferior derecho?",
+    "ar": "5. قبل تسليم الاستمارة عند الشباك، ماذا يجب أن تضع في المساحة أسفل اليمين؟",
+    "uk": "5. Перш ніж подати бланк у віконце, що потрібно поставити у правому нижньому кутку?",
+    "zh": "5. 在窗口提交表格之前，你必须在右下角的空白处写上什么？"
+  },
+  "LA FIRMA": {
+    "en": "THE SIGNATURE",
+    "fr": "LA SIGNATURE",
+    "es": "LA FIRMA",
+    "ar": "التوقيع",
+    "uk": "ПІДПИС",
+    "zh": "签名"
+  },
+  "GRAMMATICA: L'IMPERATIVO (ISTRUZIONI E DIVIETI)": {
+    "en": "GRAMMAR: THE IMPERATIVE (INSTRUCTIONS AND PROHIBITIONS)",
+    "fr": "GRAMMAIRE : L'IMPÉRATIF (INSTRUCTIONS ET INTERDICTIONS)",
+    "es": "GRAMÁTICA: EL IMPERATIVO (INSTRUCCIONES Y PROHIBICIONES)",
+    "ar": "القواعد: صيغة الأمر (التعليمات والممنوعات)",
+    "uk": "ГРАМАТИКА: НАКАЗОВИЙ СПОСІБ (ІНСТРУКЦІЇ ТА ЗАБОРОНИ)",
+    "zh": "语法：祈使式（指示与禁令）"
+  },
+  "Gira, firmi. Firmi qui, per favore.": {
+    "en": "Turn, sign. Please sign here.",
+    "fr": "Tourne, signez. Signez ici, s'il vous plaît.",
+    "es": "Gira, firme. Firme aquí, por favor.",
+    "ar": "انعطف، وقّع. وقّع هنا من فضلك.",
+    "uk": "Поверни, підпишіть. Підпишіть тут, будь ласка.",
+    "zh": "转弯，请签名。请在这里签名。"
+  },
+  "Prendi, apra. Prenda il numero per la fila.": {
+    "en": "Take, open. Please take a number for the queue.",
+    "fr": "Prends, ouvrez. Prenez un numéro pour la file d'attente.",
+    "es": "Toma, abra. Tome un número para la fila.",
+    "ar": "خُذ، افتح. تفضّل بأخذ رقم للدور.",
+    "uk": "Візьми, відкрийте. Візьміть номерок у чергу.",
+    "zh": "拿，请打开。请取排队号。"
+  },
+  "Non correre! Non fumare! Non parcheggiare!": {
+    "en": "Don't run! Don't smoke! Don't park!",
+    "fr": "Ne cours pas ! Ne fume pas ! Ne te gare pas !",
+    "es": "¡No corras! ¡No fumes! ¡No aparques!",
+    "ar": "لا تركض! لا تدخّن! لا تركن السيارة!",
+    "uk": "Не біжи! Не кури! Не паркуйся!",
+    "zh": "不要跑！不要抽烟！不要停车！"
+  },
+  "È vietato fumare negli uffici e nei bar al chiuso.": {
+    "en": "Smoking is forbidden in offices and indoor bars.",
+    "fr": "Il est interdit de fumer dans les bureaux et les bars fermés.",
+    "es": "Está prohibido fumar en las oficinas y en los bares cerrados.",
+    "ar": "يُمنع التدخين في المكاتب والمقاهي المغلقة.",
+    "uk": "Куріння заборонено в офісах і закритих барах.",
+    "zh": "办公室和室内酒吧禁止吸烟。"
+  },
+  "È permesso chiedere informazioni allo sportello.": {
+    "en": "It is allowed to ask for information at the counter.",
+    "fr": "Il est permis de demander des informations au guichet.",
+    "es": "Está permitido pedir información en la ventanilla.",
+    "ar": "يُسمح بطلب المعلومات عند الشباك.",
+    "uk": "Дозволяється запитувати інформацію у віконці.",
+    "zh": "允许在窗口咨询信息。"
+  },
+  "Esatto! L'imperativo negativo con \"tu\" usa sempre NON + INFINITO!": {
+    "en": "Exactly! The negative imperative with \"tu\" always uses NON + INFINITIVE!",
+    "fr": "Exact ! L'impératif négatif avec « tu » utilise toujours NON + INFINITIF !",
+    "es": "¡Exacto! ¡El imperativo negativo con \"tu\" siempre usa NON + INFINITIVO!",
+    "ar": "بالضبط! صيغة النهي مع \"tu\" تستخدم دائمًا NON + المصدر (INFINITO)!",
+    "uk": "Саме так! Заперечний наказовий спосіб із «tu» завжди утворюється за формулою NON + ІНФІНІТИВ!",
+    "zh": "完全正确！第二人称单数“tu”的否定祈使式总是用 NON + 动词不定式！"
+  },
+  "Attenzione: con \"tu\" al negativo si usa l'infinito (NON + FUMARE)!": {
+    "en": "Watch out: with \"tu\" in the negative you use the infinitive (NON + FUMARE)!",
+    "fr": "Attention : avec « tu » à la forme négative, on utilise l'infinitif (NON + FUMARE) !",
+    "es": "¡Atención: con \"tu\" en negativo se usa el infinitivo (NON + FUMARE)!",
+    "ar": "انتبه: مع \"tu\" في النهي نستخدم المصدر (NON + FUMARE)!",
+    "uk": "Увага: із «tu» у запереченні вживається інфінітив (NON + FUMARE)!",
+    "zh": "注意：与“tu”连用的否定祈使式要用不定式（NON + FUMARE）！"
+  },
+  "Perfetto! Con \"Lei\" i verbi in -ARE terminano in -I: compili, firmi!": {
+    "en": "Perfect! With \"Lei\" verbs ending in -ARE end in -I: compili, firmi!",
+    "fr": "Parfait ! Avec « Lei », les verbes en -ARE se terminent en -I : compili, firmi !",
+    "es": "¡Perfecto! ¡Con \"Lei\" los verbos en -ARE terminan en -I: compili, firmi!",
+    "ar": "ممتاز! مع صيغة الاحترام \"Lei\" تنتهي الأفعال التي تنتهي بـ -ARE بالحرف -I: مثل compili وfirmi!",
+    "uk": "Чудово! Із ввічливим «Lei» дієслова на -ARE мають закінчення -I: compili, firmi!",
+    "zh": "非常棒！与尊称“Lei”连用时，以 -ARE 结尾的动词词尾变为 -I：compili，firmi！"
+  },
+  "\"Compila\" è informale (tu), non formale (Lei)!": {
+    "en": "\"Compila\" is informal (tu), not formal (Lei)!",
+    "fr": "« Compila » est informel (tu), pas formel (Lei) !",
+    "es": "¡\"Compila\" es informal (tu), no formal (Lei)!",
+    "ar": "\"Compila\" صيغة غير رسمية (tu)، وليست رسمية (Lei)!",
+    "uk": "«Compila» — це неформальна форма (tu), а не ввічлива (Lei)!",
+    "zh": "“Compila”是非正式形式（tu），不是正式尊称形式（Lei）！"
+  },
+  "Bravissimo! Con \"tu\" diciamo: Vai dritto e gira a sinistra!": {
+    "en": "Well done! With \"tu\" we say: Vai dritto e gira a sinistra! (Go straight and turn left!)",
+    "fr": "Bravo ! Avec « tu », on dit : Vai dritto e gira a sinistra ! (Va tout droit et tourne à gauche !)",
+    "es": "¡Muy bien! Con \"tu\" decimos: Vai dritto e gira a sinistra! (¡Ve recto y gira a la izquierda!)",
+    "ar": "أحسنت جدًا! مع \"tu\" نقول: Vai dritto e gira a sinistra! (سِر مستقيمًا ثم انعطف يسارًا!)",
+    "uk": "Молодець! Із «tu» ми кажемо: Vai dritto e gira a sinistra! (Йди прямо і поверни ліворуч!)",
+    "zh": "太棒了！用“tu”时我们说：Vai dritto e gira a sinistra!（直走然后向左转！）"
+  },
+  "\"Vada\" e \"giri\" si usano con il \"Lei\" formale!": {
+    "en": "\"Vada\" and \"giri\" are used with the formal \"Lei\"!",
+    "fr": "« Vada » et « giri » s'utilisent avec le « Lei » formel !",
+    "es": "¡\"Vada\" y \"giri\" se usan con el \"Lei\" formal!",
+    "ar": "\"Vada\" و\"giri\" تُستخدمان مع صيغة الاحترام الرسمية \"Lei\"!",
+    "uk": "«Vada» і «giri» вживаються з ввічливим «Lei»!",
+    "zh": "“Vada”和“giri”与正式尊称“Lei”连用！"
+  },
+  "Esatto! Nei locali pubblici al chiuso in Italia è vietato fumare!": {
+    "en": "Exactly! In indoor public places in Italy smoking is forbidden!",
+    "fr": "Exact ! Dans les lieux publics fermés en Italie, il est interdit de fumer !",
+    "es": "¡Exacto! ¡En los locales públicos cerrados en Italia está prohibido fumar!",
+    "ar": "بالضبط! في الأماكن العامة المغلقة في إيطاليا يُمنع التدخين!",
+    "uk": "Саме так! У закритих громадських приміщеннях в Італії курити заборонено!",
+    "zh": "完全正确！在意大利的室内公共场所禁止吸烟！"
+  },
+  "No, nei luoghi pubblici chiusi fumare è vietato!": {
+    "en": "No, in indoor public places smoking is forbidden!",
+    "fr": "Non, dans les lieux publics fermés, fumer est interdit !",
+    "es": "¡No, en los lugares públicos cerrados fumar está prohibido!",
+    "ar": "لا، في الأماكن العامة المغلقة التدخين ممنوع!",
+    "uk": "Ні, у закритих громадських місцях курити заборонено!",
+    "zh": "不，在室内公共场所是禁止吸烟的！"
+  },
+  "Ottimo! PRENDERE → PRENDA, ASPETTARE → ASPETTI con il Lei!": {
+    "en": "Great! PRENDERE → PRENDA, ASPETTARE → ASPETTI with formal \"Lei\"!",
+    "fr": "Excellent ! PRENDERE → PRENDA, ASPETTARE → ASPETTI avec « Lei » !",
+    "es": "¡Genial! PRENDERE → PRENDA, ASPETTARE → ASPETTI con \"Lei\"!",
+    "ar": "رائع! PRENDERE → PRENDA، وASPETTARE → ASPETTI مع صيغة الاحترام \"Lei\"!",
+    "uk": "Відмінно! PRENDERE → PRENDA, ASPETTARE → ASPETTI із ввічливим «Lei»!",
+    "zh": "很好！与尊称“Lei”连用时：PRENDERE → PRENDA，ASPETTARE → ASPETTI！"
+  },
+  "Queste sono le forme informali del \"tu\", sul cartello pubblico si usa il \"Lei\"!": {
+    "en": "Those are the informal \"tu\" forms; on a public sign we use the formal \"Lei\"!",
+    "fr": "Ce sont les formes informelles du « tu », sur un panneau public on utilise le « Lei » !",
+    "es": "¡Estas son las formas informales de \"tu\", en un cartel público se usa \"Lei\"!",
+    "ar": "هذه هي الصيغ غير الرسمية لـ \"tu\"، أما على اللوحات العامة فنستخدم صيغة الاحترام \"Lei\"!",
+    "uk": "Це неформальні форми на «tu», а на публічних табличках вживається ввічливе «Lei»!",
+    "zh": "这些是非正式的“tu”形式，公共告示牌上应使用尊称“Lei”！"
+  },
+  "Usiamo l'imperativo per dare istruzioni, indicazioni stradali o regole negli uffici pubblici:": {
+    "en": "We use the imperative to give instructions, street directions, or rules in public offices:",
+    "fr": "On utilise l'impératif pour donner des instructions, des indications routières ou des règles dans les bureaux publics :",
+    "es": "Usamos el imperativo para dar instrucciones, indicaciones de calles o normas en las oficinas públicas:",
+    "ar": "نستخدم صيغة الأمر لإعطاء التعليمات أو وصف الاتجاهات أو القواعد في المكاتب الحكومية:",
+    "uk": "Ми вживаємо наказовий спосіб, щоб давати інструкції, вказувати дорогу або правила в державних установах:",
+    "zh": "我们使用祈使式来给出指示、指路或说明公共机构的规定："
+  },
+  "Verbi in -ERE / -IRE: tu PREND-I / APR-I! · Lei PREND-A / APR-A! (es. \"Prenda il numero\")": {
+    "en": "Verbs in -ERE / -IRE: tu PREND-I / APR-I! · Lei PREND-A / APR-A! (e.g. \"Prenda il numero\" = \"Take a number\")",
+    "fr": "Verbes en -ERE / -IRE : tu PREND-I / APR-I ! · Lei PREND-A / APR-A ! (ex. « Prenda il numero » = « Prenez un numéro »)",
+    "es": "Verbos en -ERE / -IRE: tu PREND-I / APR-I! · Lei PREND-A / APR-A! (ej. \"Prenda il numero\" = \"Tome un número\")",
+    "ar": "الأفعال المنتهية بـ -ERE / -IRE: مع tu تصبح PREND-I / APR-I! · ومع Lei تصبح PREND-A / APR-A! (مثال: \"Prenda il numero\" = «خذ رقمًا»)",
+    "uk": "Дієслова на -ERE / -IRE: tu PREND-I / APR-I! · Lei PREND-A / APR-A! (напр. «Prenda il numero» = «Візьміть номерок»)",
+    "zh": "以 -ERE / -IRE 结尾的动词：tu PREND-I / APR-I! · Lei PREND-A / APR-A!（例如 “Prenda il numero” = “请取号”）"
+  },
+  "Imperativo NEGATIVO (TU) = NON + INFINITO: \"Non correre!\" · \"Non fumare!\" · \"Non parcheggiare!\"": {
+    "en": "NEGATIVE Imperative (TU) = NON + INFINITIVE: \"Non correre!\" (Don't run!) · \"Non fumare!\" (Don't smoke!) · \"Non parcheggiare!\" (Don't park!)",
+    "fr": "Impératif NÉGATIF (TU) = NON + INFINITIF : « Non correre! » (Ne cours pas !) · « Non fumare! » (Ne fume pas !) · « Non parcheggiare! » (Ne te gare pas !)",
+    "es": "Imperativo NEGATIVO (TU) = NON + INFINITIVO: \"Non correre!\" (¡No corras!) · \"Non fumare!\" (¡No fumes!) · \"Non parcheggiare!\" (¡No aparques!)",
+    "ar": "صيغة النهي (TU) = NON + المصدر: \"Non correre!\" (لا تركض!) · \"Non fumare!\" (لا تدخّن!) · \"Non parcheggiare!\" (لا تركن!)",
+    "uk": "ЗАПЕРЕЧНИЙ наказовий спосіб (TU) = NON + ІНФІНІТИВ: «Non correre!» (Не біжи!) · «Non fumare!» (Не кури!) · «Non parcheggiare!» (Не паркуйся!)",
+    "zh": "否定祈使式（TU）= NON + 不定式：“Non correre!”（不要跑！）· “Non fumare!”（不要抽烟！）· “Non parcheggiare!”（不要停车！）"
+  },
+  "È PERMESSO (= si può fare): \"È permesso chiedere informazioni allo sportello.\"": {
+    "en": "IT IS ALLOWED (= you may do it): \"It is allowed to ask for information at the counter.\"",
+    "fr": "IL EST PERMIS (= on peut le faire) : « Il est permis de demander des informations au guichet. »",
+    "es": "ESTÁ PERMITIDO (= se puede hacer): \"Está permitido pedir información en la ventanilla.\"",
+    "ar": "مسموح (= يمكن فعله): «يُسمح بطلب المعلومات عند الشباك.»",
+    "uk": "ДОЗВОЛЕНО (= можна робити): «Дозволяється запитувати інформацію у віконці.»",
+    "zh": "允许（= 可以做）：“允许在窗口咨询信息。”"
+  },
+  "NON FUMA!": {
+    "en": "DOES NOT SMOKE!",
+    "fr": "NE FUME PAS !",
+    "es": "¡NO FUMA!",
+    "ar": "لا يدخّن!",
+    "uk": "НЕ КУРИТЬ!",
+    "zh": "不抽烟！"
+  },
+  "Compila questo modulo subito!": {
+    "en": "Fill out this form right away!",
+    "fr": "Remplis ce formulaire tout de suite !",
+    "es": "¡Rellena este formulario enseguida!",
+    "ar": "عبّئ هذه الاستمارة فورًا!",
+    "uk": "Заповни цей бланк негайно!",
+    "zh": "马上填好这张表格！"
+  },
+  "VADA · GIRI": {
+    "en": "GO · TURN",
+    "fr": "ALLEZ · TOURNEZ",
+    "es": "VAYA · GIRE",
+    "ar": "اذهبوا · انعطفوا",
+    "uk": "ЙДІТЬ · ПОВЕРНІТЬ",
+    "zh": "您走 · 您转"
+  },
+  "PERMESSO sempre": {
+    "en": "Always ALLOWED",
+    "fr": "Toujours PERMIS",
+    "es": "Siempre PERMITIDO",
+    "ar": "مسموح دائمًا",
+    "uk": "Завжди ДОЗВОЛЕНО",
+    "zh": "总是允许"
+  },
+  "PRENDI · ASPETTA": {
+    "en": "TAKE · WAIT",
+    "fr": "PRENDS · ATTENDS",
+    "es": "TOMA · ESPERA",
+    "ar": "خُذْ · انْتَظِرْ",
+    "uk": "ВІЗЬМИ · ПОЧЕКАЙ",
+    "zh": "取 · 等"
+  },
+  "👉 Imperativo informale (TU) e formale (LEI)": {
+    "en": "👉 Informal (TU) and formal (LEI) imperative",
+    "fr": "👉 Impératif informel (TU) et formel (LEI)",
+    "es": "👉 Imperativo informal (TU) y formal (LEI)",
+    "ar": "👉 صيغة الأمر غير الرسمية (TU) والرسمية (LEI)",
+    "uk": "👉 Неформальний (TU) та ввічливий (LEI) наказовий спосіб",
+    "zh": "👉 非正式（TU）与正式（LEI）祈使式"
+  },
+  "Verbi in -ARE: tu GIR-A / FIRMA! · Lei GIR-I / FIRMI! (es. \"Firmi qui, per favore\")": {
+    "en": "Verbs in -ARE: tu GIR-A / FIRMA! · Lei GIR-I / FIRMI! (e.g. \"Firmi qui, per favore\" = \"Sign here, please\")",
+    "fr": "Verbes en -ARE : tu GIR-A / FIRMA ! · Lei GIR-I / FIRMI ! (ex. « Firmi qui, per favore » = « Signez ici, s'il vous plaît »)",
+    "es": "Verbos en -ARE: tu GIR-A / FIRMA! · Lei GIR-I / FIRMI! (ej. \"Firmi qui, per favore\" = \"Firme aquí, por favor\")",
+    "ar": "الأفعال المنتهية بـ -ARE: مع tu تصبح GIR-A / FIRMA! · ومع Lei تصبح GIR-I / FIRMI! (مثال: \"Firmi qui, per favore\" = «وقّع هنا من فضلك»)",
+    "uk": "Дієслова на -ARE: tu GIR-A / FIRMA! · Lei GIR-I / FIRMI! (напр. «Firmi qui, per favore» = «Підпишіть тут, будь ласка»)",
+    "zh": "以 -ARE 结尾的动词：tu GIR-A / FIRMA! · Lei GIR-I / FIRMI!（例如 “Firmi qui, per favore” = “请在这里签名”）"
+  },
+  "🚦 Permesso o Vietato?": {
+    "en": "🚦 Allowed or Forbidden?",
+    "fr": "🚦 Permis ou Interdit ?",
+    "es": "🚦 ¿Permitido o Prohibido?",
+    "ar": "🚦 مسموح أم ممنوع؟",
+    "uk": "🚦 Дозволено чи заборонено?",
+    "zh": "🚦 允许还是禁止？"
+  },
+  "È VIETATO (= proibito): \"È vietato fumare negli uffici e nei bar al chiuso.\"": {
+    "en": "IT IS FORBIDDEN (= prohibited): \"Smoking is forbidden in offices and indoor bars.\"",
+    "fr": "IL EST INTERDIT (= défendu) : « Il est interdit de fumer dans les bureaux et les bars fermés. »",
+    "es": "ESTÁ PROHIBIDO (= vedado): \"Está prohibido fumar en las oficinas y en los bares cerrados.\"",
+    "ar": "ممنوع (= محظور): «يُمنع التدخين في المكاتب والمقاهي المغلقة.»",
+    "uk": "ЗАБОРОНЕНО (= не дозволяється): «Куріння заборонено в офісах і закритих барах.»",
+    "zh": "禁止（= 不允许）：“办公室和室内酒吧禁止吸烟。”"
+  },
+  "1. Come trasformi in divieto (tu) il verbo FUMARE?": {
+    "en": "1. How do you turn the verb FUMARE (to smoke) into a prohibition (tu)?",
+    "fr": "1. Comment transformes-tu le verbe FUMARE (fumer) en interdiction (tu) ?",
+    "es": "1. ¿Cómo transformas en prohibición (tu) el verbo FUMARE (fumar)?",
+    "ar": "1. كيف تحوّل الفعل FUMARE (يدخّن) إلى صيغة نهي مع (tu)؟",
+    "uk": "1. Як перетворити дієслово FUMARE (курити) на заборону (tu)?",
+    "zh": "1. 如何将动词 FUMARE（抽烟）变成第二人称单数（tu）的禁止句？"
+  },
+  "NON FUMARE!": {
+    "en": "DON'T SMOKE!",
+    "fr": "NE FUME PAS !",
+    "es": "¡NO FUMES!",
+    "ar": "لا تدخّن!",
+    "uk": "НЕ КУРИ!",
+    "zh": "不要抽烟！"
+  },
+  "2. L'impiegato allo sportello parla dando del \"Lei\". Quale istruzione è corretta?": {
+    "en": "2. The clerk at the counter speaks using the formal \"Lei\". Which instruction is correct?",
+    "fr": "2. L'employé au guichet vouvoie (« Lei »). Quelle instruction est correcte ?",
+    "es": "2. El empleado de la ventanilla habla de usted (\"Lei\"). ¿Qué instrucción es correcta?",
+    "ar": "2. الموظف عند الشباك يتحدث بصيغة الاحترام \"Lei\". أي تعليمة هي الصحيحة؟",
+    "uk": "2. Працівник у віконці звертається на «Ви» («Lei»). Яка інструкція є правильною?",
+    "zh": "2. 窗口工作人员使用尊称“Lei”说话。哪句指示是正确的？"
+  },
+  "Compili questo modulo e firmi in basso, per favore.": {
+    "en": "Please fill out this form and sign at the bottom.",
+    "fr": "Veuillez remplir ce formulaire et signer en bas, s'il vous plaît.",
+    "es": "Rellene este formulario y firme abajo, por favor.",
+    "ar": "يرجى تعبئة هذه الاستمارة والتوقيع في الأسفل، من فضلك.",
+    "uk": "Будь ласка, заповніть цей бланк і підпишіть унизу.",
+    "zh": "请填写这张表格并在底部签名。"
+  },
+  "3. Dai un'indicazione stradale a un tuo amico (tu): \"___ dritto e poi ___ a sinistra!\"": {
+    "en": "3. Give street directions to a friend (tu): \"___ straight and then ___ left!\"",
+    "fr": "3. Donne une indication routière à un ami (tu) : « ___ tout droit et puis ___ à gauche ! »",
+    "es": "3. Da una indicación de calle a un amigo (tu): \"¡___ recto y luego ___ a la izquierda!\"",
+    "ar": "3. أعطِ وصفًا للطريق لصديقك (tu): «___ مستقيمًا ثم ___ يسارًا!»",
+    "uk": "3. Підкажи дорогу другові (tu): «___ прямо, а потім ___ ліворуч!»",
+    "zh": "3. 给你的朋友指路（tu）：“___直走，然后___左转！”"
+  },
+  "VAI · GIRA": {
+    "en": "GO · TURN",
+    "fr": "VA · TOURNE",
+    "es": "VE · GIRA",
+    "ar": "اذْهَبْ · انْعَطِفْ",
+    "uk": "ЙДИ · ПОВЕРНИ",
+    "zh": "走 · 转"
+  },
+  "4. In Italia fumare dentro un bar o un ufficio pubblico è:": {
+    "en": "4. In Italy smoking inside a bar or a public office is:",
+    "fr": "4. En Italie, fumer à l'intérieur d'un bar ou d'un bureau public est :",
+    "es": "4. En Italia, fumar dentro de un bar o una oficina pública está:",
+    "ar": "4. في إيطاليا، التدخين داخل مقهى أو مكتب حكومي يكون:",
+    "uk": "4. В Італії куріння всередині бару або державної установи є:",
+    "zh": "4. 在意大利，在酒吧或公共机构室内吸烟是："
+  },
+  "VIETATO dalla legge": {
+    "en": "FORBIDDEN by law",
+    "fr": "INTERDIT par la loi",
+    "es": "PROHIBIDO por la ley",
+    "ar": "ممنوع بموجب القانون",
+    "uk": "ЗАБОРОНЕНО законом",
+    "zh": "法律禁止的"
+  },
+  "5. Completa il cartello all'ingresso dell'ufficio postale (Lei): \"___ il biglietto e ___ il Suo turno.\"": {
+    "en": "5. Complete the sign at the entrance of the post office (Lei): \"___ the ticket and ___ your turn.\"",
+    "fr": "5. Complète le panneau à l'entrée du bureau de poste (Lei) : « ___ le ticket et ___ votre tour. »",
+    "es": "5. Completa el cartel a la entrada de la oficina de correos (Lei): \"___ el tique y ___ su turno.\"",
+    "ar": "5. أكمل اللافتة عند مدخل مكتب البريد (Lei): «___ التذكرة و___ دورك.»",
+    "uk": "5. Доповни табличку при вході до поштового відділення (Lei): «___ квиток і ___ своєї черги.»",
+    "zh": "5. 补全邮局入口处的告示牌（Lei）：“___号并___轮到您。”"
+  },
+  "PRENDA · ASPETTI": {
+    "en": "TAKE · WAIT",
+    "fr": "PRENEZ · ATTENDEZ",
+    "es": "TOME · ESPERE",
+    "ar": "خُذُوا · انْتَظِرُوا",
+    "uk": "ВІЗЬМІТЬ · ПОЧЕКАЙТЕ",
+    "zh": "请取 · 请等"
+  },
+  "IN STRADA: PAROLE DEL TRAFFICO E DELLA CITTÀ": {
+    "en": "ON THE STREET: TRAFFIC AND CITY WORDS",
+    "fr": "DANS LA RUE : MOTS DE LA CIRCULATION ET DE LA VILLE",
+    "es": "EN LA CALLE: PALABRAS DEL TRÁFICO Y DE LA CIUDAD",
+    "ar": "في الشارع: كلمات المرور والمدينة",
+    "uk": "НА ВУЛИЦІ: СЛОВА ПРО РУХ І МІСТО",
+    "zh": "在街头：交通与城市词汇"
+  },
+  "Esatto! I pedoni camminano sul marciapiede, mentre le auto circolano sulla carreggiata!": {
+    "en": "Exactly! Pedestrians walk on the sidewalk, while cars drive on the roadway!",
+    "fr": "Exact ! Les piétons marchent sur le trottoir, tandis que les voitures circulent sur la chaussée !",
+    "es": "¡Exacto! ¡Los peatones caminan por la acera, mientras que los coches circulan por la calzada!",
+    "ar": "بالضبط! المشاة يسيرون على الرصيف، بينما تسير السيارات على نهر الطريق!",
+    "uk": "Саме так! Пішоходи ходять тротуаром, а автомобілі рухаються проїжджою частиною!",
+    "zh": "完全正确！行人走在人行道上，而汽车行驶在车行道上！"
+  },
+  "La carreggiata è la parte riservata ai veicoli: camminarci è pericoloso!": {
+    "en": "The roadway is the part reserved for vehicles: walking on it is dangerous!",
+    "fr": "La chaussée est la partie réservée aux véhicules : y marcher est dangereux !",
+    "es": "La calzada es la parte reservada a los vehículos: ¡caminar por ella es peligroso!",
+    "ar": "نهر الطريق هو الجزء المخصّص للمركبات: السير فيه خطير!",
+    "uk": "Проїжджа частина призначена для транспорту: ходити нею небезпечно!",
+    "zh": "车行道是专供车辆通行的部分：在上面行走很危险！"
+  },
+  "Bravissimo! Si attraversa sempre sulle strisce pedonali!": {
+    "en": "Well done! You always cross at the pedestrian crossing!",
+    "fr": "Bravo ! On traverse toujours sur le passage piéton !",
+    "es": "¡Muy bien! ¡Siempre se cruza por el paso de peatones!",
+    "ar": "أحسنت جدًا! نعبر دائمًا من ممر المشاة!",
+    "uk": "Молодець! Переходити дорогу завжди потрібно по пішохідному переходу!",
+    "zh": "太棒了！过马路时一定要走人行横道！"
+  },
+  "Nel parcheggio si lasciano ferme le automobili.": {
+    "en": "In the parking lot you leave cars parked.",
+    "fr": "Dans le parking, on laisse les voitures stationnées.",
+    "es": "En el aparcamiento se dejan estacionados los coches.",
+    "ar": "في موقف السيارات تُترك السيارات متوقفة.",
+    "uk": "На парковці залишають стояти автомобілі.",
+    "zh": "停车场是用来停放汽车的地方。"
+  },
+  "Perfetto! All'incrocio bisogna fare molta attenzione al semaforo o allo stop!": {
+    "en": "Perfect! At an intersection you must pay close attention to the traffic light or stop sign!",
+    "fr": "Parfait ! Au carrefour, il faut faire très attention au feu rouge ou au stop !",
+    "es": "¡Perfecto! ¡En el cruce hay que prestar mucha atención al semáforo o a la señal de stop!",
+    "ar": "ممتاز! عند التقاطع يجب الانتباه جيدًا لإشارة المرور أو علامة التوقّف (STOP)!",
+    "uk": "Чудово! На перехресті потрібно бути дуже уважним до світлофора або знака «СТОП»!",
+    "zh": "非常棒！在十字路口必须特别注意红绿灯或停车标志！"
+  },
+  "La fermata è il punto in cui si aspetta l'autobus.": {
+    "en": "The stop is the place where you wait for the bus.",
+    "fr": "L'arrêt est l'endroit où l'on attend le bus.",
+    "es": "La parada es el punto donde se espera el autobús.",
+    "ar": "المحطة (الموقف) هي المكان الذي ننتظر فيه الحافلة.",
+    "uk": "Зупинка — це місце, де чекають на автобус.",
+    "zh": "公交站是等公交车的地方。"
+  },
+  "Esatto! In Italia trovi vie, viali alberati, corsi principali e piazze!": {
+    "en": "Exactly! In Italy you find streets (vie), tree-lined avenues (viali), main boulevards (corsi), and squares (piazze)!",
+    "fr": "Exact ! En Italie, on trouve des rues (vie), des avenues arborées (viali), des boulevards principaux (corsi) et des places (piazze) !",
+    "es": "¡Exacto! ¡En Italia encuentras calles (vie), avenidas arboladas (viali), bulevares principales (corsi) y plazas (piazze)!",
+    "ar": "بالضبط! في إيطاليا تجد الشوارع (vie)، والجادة المشجّرة (viali)، والشوارع الرئيسية الواسعة (corsi)، والساحات (piazze)!",
+    "uk": "Саме так! В Італії є вулиці (vie), озеленені алеї (viali), головні проспекти (corsi) та площі (piazze)!",
+    "zh": "完全正确！在意大利你可以看到街道（vie）、林荫大道（viali）、主干道（corsi）和广场（piazze）！"
+  },
+  "In città \"Corso\" indica un'ampia strada principale (es. Corso Italia)!": {
+    "en": "In a city \"Corso\" indicates a wide main street (e.g., Corso Italia)!",
+    "fr": "En ville, « Corso » désigne une large artère principale (ex. Corso Italia) !",
+    "es": "¡En la ciudad \"Corso\" indica una amplia calle principal (ej. Corso Italia)!",
+    "ar": "في المدينة تعني كلمة \"Corso\" شارعًا رئيسيًا واسعًا (مثل Corso Italia)!",
+    "uk": "У місті «Corso» означає широку головну вулицю (напр. Corso Italia)!",
+    "zh": "在城市里，“Corso”指宽阔的主干道（例如 Corso Italia）！"
+  },
+  "Ottimo! Puoi anche chiedere indicazioni stradali a un vigile urbano!": {
+    "en": "Great! You can also ask a municipal traffic officer for street directions!",
+    "fr": "Excellent ! Tu peux aussi demander ton chemin à un agent de la police municipale !",
+    "es": "¡Genial! ¡También puedes pedir indicaciones de calles a un agente de policía municipal!",
+    "ar": "رائع! يمكنك أيضًا أن تسأل شرطي المرور البلدي عن الاتجاهات!",
+    "uk": "Відмінно! Ти також можеш запитати дорогу в муніципального поліцейського!",
+    "zh": "很好！你也可以向市政交警问路！"
+  },
+  "Chi guida il treno è il macchinista!": {
+    "en": "The person who drives the train is the train driver!",
+    "fr": "Celui qui conduit le train est le conducteur de train !",
+    "es": "¡Quien conduce el tren es el maquinista!",
+    "ar": "من يقود القطار هو سائق القطار!",
+    "uk": "Той, хто керує поїздом, — це машиніст!",
+    "zh": "开火车的人是火车司机！"
+  },
+  "Ascolta le parole fondamentali per muoverti in sicurezza nelle strade italiane:": {
+    "en": "Listen to the essential words to move around safely on Italian streets:",
+    "fr": "Écoute les mots essentiels pour te déplacer en toute sécurité dans les rues italiennes :",
+    "es": "Escucha las palabras fundamentales para moverte con seguridad por las calles italianas:",
+    "ar": "استمع إلى الكلمات الأساسية للتنقّل بأمان في الشوارع الإيطالية:",
+    "uk": "Послухай основні слова, щоб безпечно пересуватися італійськими вулицями:",
+    "zh": "听一听在意大利街头安全出行必备的核心词汇："
+  },
+  "IN MEZZO ALLA CARREGGIATA": {
+    "en": "IN THE MIDDLE OF THE ROADWAY",
+    "fr": "AU MILIEU DE LA CHAUSSÉE",
+    "es": "EN MEDIO DE LA CALZADA",
+    "ar": "في منتصف نهر الطريق",
+    "uk": "ПОСЕРЕД ПРОЇЖДЖОЇ ЧАСТИНИ",
+    "zh": "在车行道中间"
+  },
+  "IL PARCHEGGIO": {
+    "en": "THE PARKING LOT",
+    "fr": "LE PARKING",
+    "es": "EL APARCAMIENTO",
+    "ar": "موقف السيارات",
+    "uk": "ПАРКОВКА",
+    "zh": "停车场"
+  },
+  "LA FERMATA": {
+    "en": "THE BUS STOP",
+    "fr": "L'ARRÊT",
+    "es": "LA PARADA",
+    "ar": "محطة التوقّف",
+    "uk": "ЗУПИНКА",
+    "zh": "车站"
+  },
+  "Il corso è un fiume dove passano solo le barche": {
+    "en": "A \"corso\" is a river where only boats pass",
+    "fr": "Le « corso » est une rivière où seuls passent les bateaux",
+    "es": "El \"corso\" es un río por donde solo pasan los barcos",
+    "ar": "الـ \"corso\" هو نهر لا تمرّ فيه إلا القوارب",
+    "uk": "«Corso» — це річка, якою ходять лише човни",
+    "zh": "“corso”是一条只有船只通行的河流"
+  },
+  "L'autista del treno regionale": {
+    "en": "The driver of the regional train",
+    "fr": "Le conducteur du train régional",
+    "es": "El conductor del tren regional",
+    "ar": "سائق القطار الإقليمي",
+    "uk": "Машиніст регіонального поїзда",
+    "zh": "区域列车的司机"
+  },
+  "1. Dove deve camminare il pedone per essere al sicuro dalle automobili?": {
+    "en": "1. Where should a pedestrian walk to be safe from cars?",
+    "fr": "1. Où doit marcher le piéton pour être à l'abri des voitures ?",
+    "es": "1. ¿Por dónde debe caminar el peatón para estar a salvo de los coches?",
+    "ar": "1. أين يجب أن يمشي المشاة ليكونوا بأمان من السيارات؟",
+    "uk": "1. Де має йти пішохід, щоб бути в безпеці від автомобілів?",
+    "zh": "1. 行人应该走在哪里才能远离汽车、保证安全？"
+  },
+  "SUL MARCIAPIEDE": {
+    "en": "ON THE SIDEWALK",
+    "fr": "SUR LE TROTTOIR",
+    "es": "POR LA ACERA",
+    "ar": "على الرصيف",
+    "uk": "ТРОТУАРОМ",
+    "zh": "在人行道上"
+  },
+  "2. Quale parte della strada è dipinta con righe bianche per far attraversare i pedoni?": {
+    "en": "2. Which part of the road is painted with white stripes for pedestrians to cross?",
+    "fr": "2. Quelle partie de la route est peinte de bandes blanches pour faire traverser les piétons ?",
+    "es": "2. ¿Qué parte de la calle está pintada con rayas blancas para que crucen los peatones?",
+    "ar": "2. أي جزء من الطريق مطليّ بخطوط بيضاء لعبور المشاة؟",
+    "uk": "2. Яка частина дороги позначена білими смугами для переходу пішоходів?",
+    "zh": "2. 马路上画有白色条纹供行人过街的部分是什么？"
+  },
+  "LE STRISCE PEDONALI": {
+    "en": "THE PEDESTRIAN CROSSING",
+    "fr": "LE PASSAGE PIÉTON",
+    "es": "EL PASO DE PEATONES",
+    "ar": "ممر المشاة",
+    "uk": "ПІШОХІДНИЙ ПЕРЕХІД",
+    "zh": "人行横道"
+  },
+  "3. Come si chiama il punto in cui due o più strade si incontrano?": {
+    "en": "3. What is the name of the point where two or more roads meet?",
+    "fr": "3. Comment s'appelle l'endroit où deux routes ou plus se croisent ?",
+    "es": "3. ¿Cómo se llama el punto donde se cruzan dos o más calles?",
+    "ar": "3. ماذا يُسمّى المكان الذي يلتقي فيه طريقان أو أكثر؟",
+    "uk": "3. Як називається місце, де перетинаються дві або більше вулиць?",
+    "zh": "3. 两条或多条道路交汇的地方叫什么？"
+  },
+  "L'INCROCIO": {
+    "en": "THE INTERSECTION",
+    "fr": "LE CARREFOUR",
+    "es": "EL CRUCE",
+    "ar": "التقاطع",
+    "uk": "ПЕРЕХРЕСТЯ",
+    "zh": "十字路口"
+  },
+  "4. Qual è la differenza tra \"una via\" e \"un corso\" in una città italiana?": {
+    "en": "4. What is the difference between \"una via\" and \"un corso\" in an Italian city?",
+    "fr": "4. Quelle est la différence entre « una via » et « un corso » dans une ville italienne ?",
+    "es": "4. ¿Cuál es la diferencia entre \"una via\" y \"un corso\" en una ciudad italiana?",
+    "ar": "4. ما الفرق بين \"una via\" و\"un corso\" في مدينة إيطالية؟",
+    "uk": "4. Яка різниця між «una via» та «un corso» в італійському місті?",
+    "zh": "4. 在意大利城市里，“una via”和“un corso”有什么区别？"
+  },
+  "Il corso è di solito una strada grande e importante, spesso con molti negozi": {
+    "en": "A \"corso\" is usually a large and important street, often with many shops",
+    "fr": "Le « corso » est généralement une grande rue importante, souvent avec de nombreux magasins",
+    "es": "El \"corso\" suele ser una calle grande e importante, a menudo con muchas tiendas",
+    "ar": "الـ \"corso\" يكون عادةً شارعًا كبيرًا ومهمًا، وغالبًا ما يضم الكثير من المتاجر",
+    "uk": "«Corso» — це зазвичай велика й важлива вулиця, часто з багатьма магазинами",
+    "zh": "“corso”通常是一条宽大而重要的街道，往往有许多商店"
+  },
+  "5. Chi è il \"vigile urbano\" (agente di Polizia Locale)?": {
+    "en": "5. Who is the \"vigile urbano\" (Local Police officer)?",
+    "fr": "5. Qui est le « vigile urbano » (agent de police municipale) ?",
+    "es": "5. ¿Quién es el \"vigile urbano\" (agente de la Policía Local)?",
+    "ar": "5. من هو \"vigile urbano\" (عنصر الشرطة المحلية)؟",
+    "uk": "5. Хто такий «vigile urbano» (працівник місцевої поліції)?",
+    "zh": "5. 谁是“vigile urbano”（地方警察/市政交警）？"
+  },
+  "L'agente che regola il traffico e aiuta i cittadini in città": {
+    "en": "The officer who directs traffic and helps citizens in the city",
+    "fr": "L'agent qui règle la circulation et aide les citoyens en ville",
+    "es": "El agente que regula el tráfico y ayuda a los ciudadanos en la ciudad",
+    "ar": "الشرطي الذي ينظّم حركة المرور ويساعد المواطنين في المدينة",
+    "uk": "Поліцейський, який регулює рух і допомагає містянам",
+    "zh": "在城市里指挥交通并帮助市民的警员"
+  },
+  "SEGNALI STRADALI E REGOLE DI SICUREZZA": {
+    "en": "ROAD SIGNS AND SAFETY RULES",
+    "fr": "PANNEAUX ROUTIERS ET RÈGLES DE SÉCURITÉ",
+    "es": "SEÑALES DE TRÁFICO Y NORMAS DE SEGURIDAD",
+    "ar": "إشارات المرور وقواعد السلامة",
+    "uk": "ДОРОЖНІ ЗНАКИ ТА ПРАВИЛА БЕЗПЕКИ",
+    "zh": "交通标志与安全规则"
+  },
+  "Triangolo rosso: pericolo. Per esempio attraversamento pedoni o scuola.": {
+    "en": "Red triangle: danger. For example, pedestrian crossing or school.",
+    "fr": "Triangle rouge : danger. Par exemple, passage piéton ou école.",
+    "es": "Triángulo rojo: peligro. Por ejemplo, paso de peatones o colegio.",
+    "ar": "مثلث أحمر: خطر. مثلًا ممر مشاة أو مدرسة.",
+    "uk": "Червоний трикутник: небезпека. Наприклад, пішохідний перехід або школа.",
+    "zh": "红色三角形：危险警告。例如人行横道或学校。"
+  },
+  "Cerchio rosso: divieto. Per esempio divieto di sosta o limite cinquanta.": {
+    "en": "Red circle: prohibition. For example, no parking or speed limit 50.",
+    "fr": "Cercle rouge : interdiction. Par exemple, stationnement interdit ou limite à cinquante.",
+    "es": "Círculo rojo: prohibición. Por ejemplo, prohibido aparcar o límite cincuenta.",
+    "ar": "دائرة حمراء: منع. مثلًا ممنوع الوقوف أو الحد الأقصى للسرعة خمسون.",
+    "uk": "Червоне коло: заборона. Наприклад, зупинку заборонено або обмеження п'ятдесят.",
+    "zh": "红色圆形：禁止标志。例如禁止停车或限速50。"
+  },
+  "Cerchio blu: obbligo. Per esempio pista ciclabile o direzione obbligatoria.": {
+    "en": "Blue circle: mandatory. For example, bike lane or mandatory direction.",
+    "fr": "Cercle bleu : obligation. Par exemple, piste cyclable ou direction obligatoire.",
+    "es": "Círculo azul: obligación. Por ejemplo, carril bici o dirección obligatoria.",
+    "ar": "دائرة زرقاء: إلزام. مثلًا مسار للدراجات أو اتجاه إلزامي.",
+    "uk": "Синє коло: припис. Наприклад, велосипедна доріжка або обов'язковий напрямок.",
+    "zh": "蓝色圆形：强制标志。例如自行车道或必须行驶方向。"
+  },
+  "Rettangolo o quadrato: indicazione. Per esempio parcheggio o ospedale.": {
+    "en": "Rectangle or square: information. For example, parking or hospital.",
+    "fr": "Rectangle ou carré : indication. Par exemple, parking ou hôpital.",
+    "es": "Rectángulo o cuadrado: indicación. Por ejemplo, aparcamiento u hospital.",
+    "ar": "مستطيل أو مربع: إرشاد. مثلًا موقف سيارات أو مستشفى.",
+    "uk": "Прямокутник або квадрат: інформаційний знак. Наприклад, парковка або лікарня.",
+    "zh": "长方形或正方形：指示标志。例如停车场或医院。"
+  },
+  "In auto è obbligatoria la cintura di sicurezza. In moto è obbligatorio il casco.": {
+    "en": "In a car the seatbelt is mandatory. On a motorcycle a helmet is mandatory.",
+    "fr": "En voiture, la ceinture de sécurité est obligatoire. À moto, le casque est obligatoire.",
+    "es": "En coche es obligatorio el cinturón de seguridad. En moto es obligatorio el casco.",
+    "ar": "في السيارة حزام الأمان إلزامي. وعلى الدراجة النارية الخوذة إلزامية.",
+    "uk": "В автомобілі обов'язковий ремінь безпеки. На мотоциклі обов'язковий шолом.",
+    "zh": "开车必须系安全带。骑摩托车必须戴头盔。"
+  },
+  "Per guidare un'automobile serve la patente B.": {
+    "en": "To drive a car you need a Category B driver's license.",
+    "fr": "Pour conduire une voiture, il faut le permis B.",
+    "es": "Para conducir un coche hace falta el permiso de conducir B.",
+    "ar": "لقيادة السيارة تحتاج إلى رخصة القيادة من الفئة B.",
+    "uk": "Щоб керувати автомобілем, потрібне посвідчення водія категорії B.",
+    "zh": "驾驶汽车需要 B 类驾照。"
+  },
+  "Esatto! Il triangolo rosso avvisa sempre di un pericolo vicino!": {
+    "en": "Exactly! A red triangle always warns of a nearby danger!",
+    "fr": "Exact ! Le triangle rouge avertit toujours d'un danger proche !",
+    "es": "¡Exacto! ¡El triángulo rojo siempre avisa de un peligro cercano!",
+    "ar": "بالضبط! المثلث الأحمر يحذّر دائمًا من خطر قريب!",
+    "uk": "Саме так! Червоний трикутник завжди попереджає про небезпеку поблизу!",
+    "zh": "完全正确！红色三角形总是提示附近有危险！"
+  },
+  "Il parcheggio è indicato da un quadrato blu con la lettera P!": {
+    "en": "Parking is indicated by a blue square with the letter P!",
+    "fr": "Le parking est indiqué par un carré bleu avec la lettre P !",
+    "es": "¡El aparcamiento se indica con un cuadrado azul con la letra P!",
+    "ar": "يُشار إلى موقف السيارات بمربع أزرق عليه الحرف P!",
+    "uk": "Парковка позначається синім квадратом із літерою P!",
+    "zh": "停车场由带有字母 P 的蓝色正方形表示！"
+  },
+  "Bravissimo! Allo STOP bisogna fermarsi sempre e controllare prima di ripartire!": {
+    "en": "Well done! At a STOP sign you must always stop and check before moving on!",
+    "fr": "Bravo ! Au STOP, il faut toujours s'arrêter et vérifier avant de repartir !",
+    "es": "¡Muy bien! ¡En el STOP hay que detenerse siempre y comprobar antes de volver a avanzar!",
+    "ar": "أحسنت جدًا! عند علامة STOP يجب التوقّف دائمًا والتأكّد قبل المتابعة!",
+    "uk": "Молодець! На знаку STOP потрібно завжди зупинитися й перевірити дорогу, перш ніж рушати далі!",
+    "zh": "太棒了！遇到 STOP 标志必须完全停车，确认安全后再起步！"
+  },
+  "Mai accelerare allo STOP: è obbligatorio fermarsi!": {
+    "en": "Never speed up at a STOP sign: stopping is mandatory!",
+    "fr": "N'accélère jamais au STOP : il est obligatoire de s'arrêter !",
+    "es": "¡Nunca aceleres en el STOP: es obligatorio detenerse!",
+    "ar": "لا تسرع أبدًا عند علامة STOP: التوقّف إلزامي!",
+    "uk": "Ніколи не прискорюйся перед знаком STOP: зупинка обов'язкова!",
+    "zh": "遇到 STOP 标志千万不要加速：必须停车！"
+  },
+  "Perfetto! Il cerchio blu indica sempre un obbligo o un percorso riservato!": {
+    "en": "Perfect! The blue circle always indicates a mandatory rule or a reserved lane!",
+    "fr": "Parfait ! Le cercle bleu indique toujours une obligation ou une voie réservée !",
+    "es": "¡Perfecto! ¡El círculo azul siempre indica una obligación o un carril reservado!",
+    "ar": "ممتاز! الدائرة الزرقاء تشير دائمًا إلى إلزام أو مسار مخصّص!",
+    "uk": "Чудово! Синє коло завжди позначає обов'язок або спеціально відведену смугу!",
+    "zh": "非常棒！蓝色圆形总是表示强制规定或专用车道！"
+  },
+  "Il divieto è un cerchio bianco con il bordo rosso!": {
+    "en": "A prohibition sign is a white circle with a red border!",
+    "fr": "L'interdiction est un cercle blanc à bordure rouge !",
+    "es": "¡La prohibición es un círculo blanco con el borde rojo!",
+    "ar": "علامة المنع هي دائرة بيضاء ذات إطار أحمر!",
+    "uk": "Заборонний знак — це біле коло з червоною облямівкою!",
+    "zh": "禁止标志是红边白底的圆形！"
+  },
+  "Esatto! Il casco protegge la testa ed è sempre obbligatorio su moto e scooter!": {
+    "en": "Exactly! A helmet protects your head and is always mandatory on motorcycles and scooters!",
+    "fr": "Exact ! Le casque protège la tête et est toujours obligatoire à moto et en scooter !",
+    "es": "¡Exacto! ¡El casco protege la cabeza y es siempre obligatorio en moto y escúter!",
+    "ar": "بالضبط! الخوذة تحمي الرأس وهي إلزامية دائمًا على الدراجات النارية والسكوتر!",
+    "uk": "Саме так! Шолом захищає голову й завжди обов'язковий на мотоциклі та скутері!",
+    "zh": "完全正确！头盔保护头部，骑摩托车和踏板车时必须佩戴！"
+  },
+  "Gli occhiali da sole sono facoltativi, il casco invece è obbligatorio!": {
+    "en": "Sunglasses are optional, whereas a helmet is mandatory!",
+    "fr": "Les lunettes de soleil sont facultatives, alors que le casque est obligatoire !",
+    "es": "¡Las gafas de sol son opcionales, en cambio el casco es obligatorio!",
+    "ar": "النظارات الشمسية اختيارية، أما الخوذة فإلزامية!",
+    "uk": "Сонцезахисні окуляри необов'язкові, а от шолом — обов'язковий!",
+    "zh": "太阳镜是可选的，而头盔是必须佩戴的！"
+  },
+  "Ottimo! È il limite di velocità classico nei centri abitati in Italia!": {
+    "en": "Great! It is the standard speed limit in built-up areas in Italy!",
+    "fr": "Excellent ! C'est la limitation de vitesse classique en agglomération en Italie !",
+    "es": "¡Genial! ¡Es el límite de velocidad habitual en zonas urbanas en Italia!",
+    "ar": "رائع! هذا هو الحد الأقصى المعتاد للسرعة داخل المناطق السكنية في إيطاليا!",
+    "uk": "Відмінно! Це стандартне обмеження швидкості в населених пунктах Італії!",
+    "zh": "很好！这是意大利市镇居民区的常规限速！"
+  },
+  "Il cerchio rosso con un numero indica il limite massimo di velocità!": {
+    "en": "A red circle with a number indicates the maximum speed limit!",
+    "fr": "Le cercle rouge avec un nombre indique la vitesse maximale autorisée !",
+    "es": "¡El círculo rojo con un número indica el límite máximo de velocidad!",
+    "ar": "الدائرة الحمراء التي تحتوي على رقم تشير إلى الحد الأقصى للسرعة!",
+    "uk": "Червоне коло з цифрою позначає максимальне обмеження швидкості!",
+    "zh": "带有数字的红色圆形标志表示最高限速！"
+  },
+  "Impara a riconoscere le forme dei segnali stradali e le regole base del codice della strada:": {
+    "en": "Learn to recognize the shapes of road signs and the basic rules of the highway code:",
+    "fr": "Apprends à reconnaître les formes des panneaux routiers et les règles de base du code de la route :",
+    "es": "Aprende a reconocer las formas de las señales de tráfico y las normas básicas del código de circulación:",
+    "ar": "تعلّم التعرّف على أشكال إشارات المرور والقواعد الأساسية لقانون السير:",
+    "uk": "Навчися розпізнавати форми дорожніх знаків та основні правила дорожнього руху:",
+    "zh": "学习识别交通标志的形状以及交通法规的基本规则："
+  },
+  "🚫 CERCHIO con bordo rosso = DIVIETO (es. divieto di sosta, senso vietato, limite 50 km/h).": {
+    "en": "🚫 CIRCLE with red border = PROHIBITION (e.g., no parking, no entry, 50 km/h limit).",
+    "fr": "🚫 CERCLE à bord rouge = INTERDICTION (ex. stationnement interdit, sens interdit, limite 50 km/h).",
+    "es": "🚫 CÍRCULO con borde rojo = PROHIBICIÓN (ej. prohibido aparcar, dirección prohibida, límite 50 km/h).",
+    "ar": "🚫 دائرة بإطار أحمر = منع (مثلًا ممنوع الوقوف، ممنوع الدخول، الحد الأقصى 50 كم/س).",
+    "uk": "🚫 КОЛО з червоною облямівкою = ЗАБОРОНА (напр. зупинку заборонено, в'їзд заборонено, обмеження 50 км/год).",
+    "zh": "🚫 红边圆形 = 禁止（例如禁止停车、禁止驶入、限速 50 公里/小时）。"
+  },
+  "🔵 CERCHIO BLU = OBBLIGO (es. pista ciclabile, direzione obbligatoria a destra).": {
+    "en": "🔵 BLUE CIRCLE = MANDATORY (e.g., bike lane, mandatory right turn).",
+    "fr": "🔵 CERCLE BLEU = OBLIGATION (ex. piste cyclable, direction obligatoire à droite).",
+    "es": "🔵 CÍRCULO AZUL = OBLIGACIÓN (ej. carril bici, dirección obligatoria a la derecha).",
+    "ar": "🔵 دائرة زرقاء = إلزام (مثلًا مسار دراجات، اتجاه إلزامي نحو اليمين).",
+    "uk": "🔵 СИНЄ КОЛО = ПРИПИС (напр. велосипедна доріжка, обов'язковий рух праворуч).",
+    "zh": "🔵 蓝色圆形 = 强制（例如自行车道、必须向右行驶）。"
+  },
+  "🟦 RETTANGOLO / QUADRATO = INDICAZIONE (es. parcheggio P, ospedale H, senso unico).": {
+    "en": "🟦 RECTANGLE / SQUARE = INFORMATION (e.g., parking P, hospital H, one-way street).",
+    "fr": "🟦 RECTANGLE / CARRÉ = INDICATION (ex. parking P, hôpital H, sens unique).",
+    "es": "🟦 RECTÁNGULO / CUADRADO = INDICACIÓN (ej. aparcamiento P, hospital H, sentido único).",
+    "ar": "🟦 مستطيل / مربع = إرشاد (مثلًا موقف سيارات P، مستشفى H، اتجاه واحد).",
+    "uk": "🟦 ПРЯМОКУТНИК / КВАДРАТ = ІНФОРМАЦІЯ (напр. парковка P, лікарня H, односторонній рух).",
+    "zh": "🟦 长方形 / 正方形 = 指示（例如停车场 P、医院 H、单行道）。"
+  },
+  "Per guidare un'automobile in Italia serve la PATENTE B (dai 18 anni).": {
+    "en": "To drive a car in Italy you need a CATEGORY B LICENSE (from age 18).",
+    "fr": "Pour conduire une voiture en Italie, il faut le PERMIS B (à partir de 18 ans).",
+    "es": "Para conducir un coche en Italia se necesita el PERMISO B (a partir de los 18 años).",
+    "ar": "لقيادة السيارة في إيطاليا تحتاج إلى رخصة القيادة B (بدءًا من عمر 18 عامًا).",
+    "uk": "Для керування автомобілем в Італії потрібне ПОСВІДЧЕННЯ ВОДІЯ КАТЕГОРІЇ B (з 18 років).",
+    "zh": "在意大利驾驶汽车需要 B 类驾照（年满18岁可考取）。"
+  },
+  "UN SEGNALE DI PARCHEGGIO": {
+    "en": "A PARKING SIGN",
+    "fr": "UN PANNEAU DE PARKING",
+    "es": "UNA SEÑAL DE APARCAMIENTO",
+    "ar": "إشارة موقف سيارات",
+    "uk": "ЗНАК ПАРКОВКИ",
+    "zh": "停车场标志"
+  },
+  "Accelerare per passare più in fretta": {
+    "en": "Speed up to pass through faster",
+    "fr": "Accélérer pour passer plus vite",
+    "es": "Acelerar para pasar más rápido",
+    "ar": "زيادة السرعة للمرور بشكل أسرع",
+    "uk": "Прискоритися, щоб проїхати швидше",
+    "zh": "加速以便更快通过"
+  },
+  "DIVIETO di usare la bicicletta": {
+    "en": "PROHIBITION against riding bicycles",
+    "fr": "INTERDICTION d'utiliser le vélo",
+    "es": "PROHIBICIÓN de usar la bicicleta",
+    "ar": "ممنوع استخدام الدراجة الهوائية",
+    "uk": "ЗАБОРОНА користуватися велосипедом",
+    "zh": "禁止骑自行车"
+  },
+  "GLI OCCHIALI DA SOLE": {
+    "en": "SUNGLASSES",
+    "fr": "LES LUNETTES DE SOLEIL",
+    "es": "LAS GAFAS DE SOL",
+    "ar": "النظارات الشمسية",
+    "uk": "СОНЦЕЗАХИСНІ ОКУЛЯРИ",
+    "zh": "太阳镜"
+  },
+  "Mancano 50 chilometri alla prossima città": {
+    "en": "50 kilometers left to the next city",
+    "fr": "Il reste 50 kilomètres jusqu'à la prochaine ville",
+    "es": "Faltan 50 kilómetros para la próxima ciudad",
+    "ar": "تبقّى 50 كيلومترًا حتى المدينة التالية",
+    "uk": "До наступного міста залишилося 50 кілометрів",
+    "zh": "距离下一个城市还有50公里"
+  },
+  "🛑 Le 4 Forme dei Cartelli Stradali": {
+    "en": "🛑 The 4 Shapes of Road Signs",
+    "fr": "🛑 Les 4 formes des panneaux routiers",
+    "es": "🛑 Las 4 formas de las señales de tráfico",
+    "ar": "🛑 الأشكال الأربعة لإشارات المرور",
+    "uk": "🛑 4 форми дорожніх знаків",
+    "zh": "🛑 交通标志的 4 种形状"
+  },
+  "⚠️ TRIANGOLO con bordo rosso = PERICOLO (es. attraversamento pedoni, curva, scuola).": {
+    "en": "⚠️ TRIANGLE with red border = DANGER (e.g., pedestrian crossing, curve, school).",
+    "fr": "⚠️ TRIANGLE à bord rouge = DANGER (ex. passage piéton, virage, école).",
+    "es": "⚠️ TRIÁNGULO con borde rojo = PELIGRO (ej. paso de peatones, curva, colegio).",
+    "ar": "⚠️ مثلث بإطار أحمر = خطر (مثلًا ممر مشاة، منعطف، مدرسة).",
+    "uk": "⚠️ ТРИКУТНИК із червоною облямівкою = НЕБЕЗПЕКА (напр. пішохідний перехід, поворот, школа).",
+    "zh": "⚠️ 红边三角形 = 危险（例如人行横道、弯道、学校）。"
+  },
+  "🚗 Sicurezza e Patente": {
+    "en": "🚗 Safety and Driver's License",
+    "fr": "🚗 Sécurité et permis de conduire",
+    "es": "🚗 Seguridad y permiso de conducir",
+    "ar": "🚗 السلامة ورخصة القيادة",
+    "uk": "🚗 Безпека та посвідчення водія",
+    "zh": "🚗 安全与驾照"
+  },
+  "In auto è obbligatoria la CINTURA di sicurezza · In moto o scooter è obbligatorio il CASCO.": {
+    "en": "In a car a SEATBELT is mandatory · On a motorcycle or scooter a HELMET is mandatory.",
+    "fr": "En voiture, la CEINTURE de sécurité est obligatoire · À moto ou en scooter, le CASQUE est obligatoire.",
+    "es": "En coche es obligatorio el CINTURÓN de seguridad · En moto o escúter es obligatorio el CASCO.",
+    "ar": "في السيارة حزام الأمان إلزامي · وعلى الدراجة النارية أو السكوتر الخوذة إلزامية.",
+    "uk": "В автомобілі обов'язковий РЕМІНЬ безпеки · На мотоциклі чи скутері обов'язковий ШОЛОМ.",
+    "zh": "乘车必须系安全带 · 骑摩托车或踏板车必须戴头盔。"
+  },
+  "1. Vedi un cartello a forma di TRIANGOLO con il bordo rosso: che tipo di segnale è?": {
+    "en": "1. You see a TRIANGLE-shaped sign with a red border: what kind of sign is it?",
+    "fr": "1. Tu vois un panneau en forme de TRIANGLE à bord rouge : de quel type de panneau s'agit-il ?",
+    "es": "1. Ves una señal con forma de TRIÁNGULO y borde rojo: ¿qué tipo de señal es?",
+    "ar": "1. ترى إشارة على شكل مثلث بإطار أحمر: ما نوع هذه الإشارة؟",
+    "uk": "1. Ти бачиш знак у формі ТРИКУТНИКА з червоною облямівкою: що це за знак?",
+    "zh": "1. 你看到一个红边三角形的标志：这是什么类型的标志？"
+  },
+  "UN SEGNALE DI PERICOLO": {
+    "en": "A DANGER SIGN",
+    "fr": "UN PANNEAU DE DANGER",
+    "es": "UNA SEÑAL DE PELIGRO",
+    "ar": "إشارة خطر",
+    "uk": "ЗНАК НЕБЕЗПЕКИ",
+    "zh": "危险警告标志"
+  },
+  "2. Che cosa devi fare davanti al segnale ottagonale rosso con la scritta \"STOP\"?": {
+    "en": "2. What must you do in front of the red octagonal sign with the word \"STOP\"?",
+    "fr": "2. Que dois-tu faire devant le panneau octogonal rouge portant l'inscription « STOP » ?",
+    "es": "2. ¿Qué debes hacer ante la señal octogonal roja con la palabra \"STOP\"?",
+    "ar": "2. ماذا يجب أن تفعل أمام الإشارة الحمراء ثمانية الأضلاع المكتوب عليها \"STOP\"؟",
+    "uk": "2. Що потрібно зробити перед червоним восьмикутним знаком із написом «STOP»?",
+    "zh": "2. 面对写有“STOP”的红色八边形标志，你必须怎么做？"
+  },
+  "Fermarti completamente e dare la precedenza agli altri veicoli": {
+    "en": "Come to a complete stop and yield to other vehicles",
+    "fr": "T'arrêter complètement et céder le passage aux autres véhicules",
+    "es": "Detenerte por completo y ceder el paso a los demás vehículos",
+    "ar": "التوقّف تمامًا وإعطاء الأولوية للمركبات الأخرى",
+    "uk": "Повністю зупинитися і дати дорогу іншим транспортним засобам",
+    "zh": "完全停下并让行其他车辆"
+  },
+  "3. Un cartello ROTONDO BLU con il disegno di una bicicletta indica:": {
+    "en": "3. A ROUND BLUE sign with a drawing of a bicycle indicates:",
+    "fr": "3. Un panneau ROND BLEU avec le dessin d'un vélo indique :",
+    "es": "3. Una señal REDONDA AZUL con el dibujo de una bicicleta indica:",
+    "ar": "3. إشارة دائرية زرقاء عليها رسم دراجة هوائية تعني:",
+    "uk": "3. КРУГЛИЙ СИНІЙ знак із зображенням велосипеда позначає:",
+    "zh": "3. 画有自行车图案的蓝色圆形标志表示："
+  },
+  "OBBLIGO: pista ciclabile riservata alle biciclette": {
+    "en": "MANDATORY: bike lane reserved for bicycles",
+    "fr": "OBLIGATION : piste cyclable réservée aux vélos",
+    "es": "OBLIGACIÓN: carril bici reservado a las bicicletas",
+    "ar": "إلزام: مسار دراجات مخصّص للدراجات الهوائية",
+    "uk": "ПРИПИС: велосипедна доріжка, призначена для велосипедів",
+    "zh": "强制：专供自行车通行的自行车道"
+  },
+  "4. Quale protezione è obbligatoria per legge quando viaggi in motorino o in moto?": {
+    "en": "4. Which protection is mandatory by law when riding a moped or motorcycle?",
+    "fr": "4. Quelle protection est obligatoire par la loi quand tu roules en cyclomoteur ou à moto ?",
+    "es": "4. ¿Qué protección es obligatoria por ley cuando viajas en ciclomotor o en moto?",
+    "ar": "4. ما هي وسيلة الحماية الإلزامية قانونًا عند ركوب الدراجة النارية الخفيفة أو العادية؟",
+    "uk": "4. Який захист є обов'язковим за законом під час їзди на мопеді чи мотоциклі?",
+    "zh": "4. 骑轻便摩托车或摩托车时，法律强制要求佩戴哪种护具？"
+  },
+  "IL CASCO ALLACCIATO": {
+    "en": "A FASTENED HELMET",
+    "fr": "LE CASQUE ATTACHÉ",
+    "es": "EL CASCO ABROCHADO",
+    "ar": "الخوذة المربوطة جيدًا",
+    "uk": "ЗАСТЕБНУТИЙ ШОЛОМ",
+    "zh": "系好带子的头盔"
+  },
+  "5. Vedi un segnale rotondo con bordo rosso e il numero \"50\" al centro. Cosa significa?": {
+    "en": "5. You see a round sign with a red border and the number \"50\" in the center. What does it mean?",
+    "fr": "5. Tu vois un panneau rond à bord rouge avec le nombre « 50 » au centre. Qu'est-ce que cela signifie ?",
+    "es": "5. Ves una señal redonda con borde rojo y el número \"50\" en el centro. ¿Qué significa?",
+    "ar": "5. ترى إشارة دائرية بإطار أحمر وفي وسطها الرقم \"50\". ماذا تعني؟",
+    "uk": "5. Ти бачиш круглий знак із червоною облямівкою та числом «50» у центрі. Що він означає?",
+    "zh": "5. 你看到一个红边圆形、中间写着数字“50”的标志。它是什么意思？"
+  },
+  "Limite massimo di velocità: non superare i 50 km all'ora": {
+    "en": "Maximum speed limit: do not exceed 50 km per hour",
+    "fr": "Vitesse maximale autorisée : ne pas dépasser 50 km/h",
+    "es": "Límite máximo de velocidad: no superar los 50 km por hora",
+    "ar": "الحد الأقصى للسرعة: عدم تجاوز 50 كم في الساعة",
+    "uk": "Максимальне обмеження швидкості: не перевищувати 50 км на годину",
+    "zh": "最高限速：不得超过每小时50公里"
+  },
+  "LEGGERE UNA CARTINA E CHIEDERE L'INDIRIZZO": {
+    "en": "READING A MAP AND ASKING FOR DIRECTIONS",
+    "fr": "LIRE UN PLAN ET DEMANDER SON CHEMIN",
+    "es": "LEER UN MAPA Y PREGUNTAR LA DIRECCIÓN",
+    "ar": "قراءة الخريطة والسؤال عن العنوان",
+    "uk": "ЧИТАННЯ КАРТИ ТА ЗАПИТАННЯ ПРО АДРЕСУ",
+    "zh": "看地图与问路"
+  },
+  "Scusi, per andare in Comune da qui?": {
+    "en": "Excuse me, how do I get to the Town Hall from here?",
+    "fr": "Excusez-moi, pour aller à la mairie d'ici ?",
+    "es": "Disculpe, ¿para ir al Ayuntamiento desde aquí?",
+    "ar": "عفوًا، كيف أذهب إلى مبنى البلدية من هنا؟",
+    "uk": "Перепрошую, як звідси пройти до мерії?",
+    "zh": "请问，从这里去市政府怎么走？"
+  },
+  "Esca dalla stazione e vada sempre dritto lungo Viale Roma per duecento metri.": {
+    "en": "Leave the station and go straight ahead along Viale Roma for two hundred meters.",
+    "fr": "Sortez de la gare et allez tout droit le long de Viale Roma pendant deux cents mètres.",
+    "es": "Salga de la estación y siga todo recto por Viale Roma durante doscientos metros.",
+    "ar": "اخرج من المحطة وسِر مستقيمًا على طول شارع Viale Roma لمسافة مئتي متر.",
+    "uk": "Вийдіть із вокзалу та йдіть прямо вздовж Viale Roma двісті метрів.",
+    "zh": "走出车站，沿着 Viale Roma 一直往前走两百米。"
+  },
+  "Al primo semaforo giri a destra in Via Mazzini. Passi davanti alla chiesa e alla farmacia.": {
+    "en": "At the first traffic light turn right onto Via Mazzini. Go past the church and the pharmacy.",
+    "fr": "Au premier feu, tournez à droite dans Via Mazzini. Passez devant l'église et la pharmacie.",
+    "es": "En el primer semáforo gire a la derecha hacia Via Mazzini. Pase por delante de la iglesia y la farmacia.",
+    "ar": "عند أول إشارة مرور انعطف يمينًا إلى شارع Via Mazzini. مرّ من أمام الكنيسة والصيدلية.",
+    "uk": "На першому світлофорі поверніть праворуч на Via Mazzini. Пройдіть повз церкву та аптеку.",
+    "zh": "在第一个红绿灯右转进入 Via Mazzini。经过教堂和药店。"
+  },
+  "In fondo alla via c'è Piazza Libertà: il Comune è proprio all'angolo, di fronte alla banca.": {
+    "en": "At the end of the street is Piazza Libertà: the Town Hall is right on the corner, across from the bank.",
+    "fr": "Au bout de la rue, il y a Piazza Libertà : la mairie est juste au coin, en face de la banque.",
+    "es": "Al final de la calle está Piazza Libertà: el Ayuntamiento está justo en la esquina, enfrente del banco.",
+    "ar": "في نهاية الشارع توجد ساحة Piazza Libertà: مبنى البلدية موجود عند الزاوية تمامًا، مقابل البنك.",
+    "uk": "У кінці вулиці знаходиться Piazza Libertà: мерія розташована просто на розі, навпроти банку.",
+    "zh": "街道尽头是 Piazza Libertà 广场：市政府就在拐角处，银行对面。"
+  },
+  "Esatto! Si parte uscendo dalla stazione su Viale Roma!": {
+    "en": "Exactly! You start by leaving the station onto Viale Roma!",
+    "fr": "Exact ! On commence en sortant de la gare sur Viale Roma !",
+    "es": "¡Exacto! ¡Se empieza saliendo de la estación hacia Viale Roma!",
+    "ar": "بالضبط! نبدأ بالخروج من المحطة إلى شارع Viale Roma!",
+    "uk": "Саме так! Починаємо, виходячи з вокзалу на Viale Roma!",
+    "zh": "完全正确！从车站出来进入 Viale Roma 开始！"
+  },
+  "Rileggi la prima indicazione del cittadino!": {
+    "en": "Reread the local resident's first direction!",
+    "fr": "Relis la première indication du passant !",
+    "es": "¡Vuelve a leer la primera indicación del ciudadano!",
+    "ar": "أعد قراءة الإرشاد الأول الذي قاله المواطن!",
+    "uk": "Перечитай першу підказку містянина!",
+    "zh": "再读一遍市民给出的第一条指示！"
+  },
+  "Bravissimo! Al primo semaforo si gira a destra in Via Mazzini!": {
+    "en": "Well done! At the first traffic light you turn right onto Via Mazzini!",
+    "fr": "Bravo ! Au premier feu, on tourne à droite dans Via Mazzini !",
+    "es": "¡Muy bien! ¡En el primer semáforo se gira a la derecha hacia Via Mazzini!",
+    "ar": "أحسنت جدًا! عند أول إشارة مرور ننعطف يمينًا إلى Via Mazzini!",
+    "uk": "Молодець! На першому світлофорі повертаємо праворуч на Via Mazzini!",
+    "zh": "太棒了！在第一个红绿灯处右转进入 Via Mazzini！"
+  },
+  "Rileggi attentamente la seconda indicazione!": {
+    "en": "Reread the second direction carefully!",
+    "fr": "Relis attentivement la deuxième indication !",
+    "es": "¡Vuelve a leer atentamente la segunda indicación!",
+    "ar": "أعد قراءة الإرشاد الثاني بعناية!",
+    "uk": "Уважно перечитай другу підказку!",
+    "zh": "请仔细重读第二条指示！"
+  },
+  "Perfetto! Hai seguito con precisione tutta la mappa mentale!": {
+    "en": "Perfect! You followed the entire mental map accurately!",
+    "fr": "Parfait ! Tu as suivi avec précision toute la carte mentale !",
+    "es": "¡Perfecto! ¡Has seguido con precisión todo el mapa mental!",
+    "ar": "ممتاز! لقد اتبعت الخريطة الذهنية بالكامل بدقة!",
+    "uk": "Чудово! Ти точно простежив усю уявну карту!",
+    "zh": "非常棒！你准确地跟上了整条路线！"
+  },
+  "Rileggi l'ultima riga del dialogo!": {
+    "en": "Reread the last line of the dialogue!",
+    "fr": "Relis la dernière ligne du dialogue !",
+    "es": "¡Vuelve a leer la última línea del diálogo!",
+    "ar": "أعد قراءة السطر الأخير من الحوار!",
+    "uk": "Перечитай останній рядок діалогу!",
+    "zh": "再读一遍对话的最后一行！"
+  },
+  "Ottimo! \"Scusi, mi sa dire...\" è la formula italiana più chiara e gentile!": {
+    "en": "Great! \"Scusi, mi sa dire...\" (\"Excuse me, could you tell me...\") is the clearest and most polite Italian expression!",
+    "fr": "Excellent ! « Scusi, mi sa dire... » (« Excusez-moi, pouvez-vous me dire... ») est la formule italienne la plus claire et la plus polie !",
+    "es": "¡Genial! \"Scusi, mi sa dire...\" (\"Disculpe, ¿me puede decir...?\") es la fórmula italiana más clara y amable.",
+    "ar": "رائع! عبارة \"Scusi, mi sa dire...\" («عفوًا، هل يمكنك أن تخبرني...») هي الصيغة الإيطالية الأوضح والأكثر لطفًا!",
+    "uk": "Відмінно! «Scusi, mi sa dire...» («Перепрошую, чи не підкажете...») — найчіткіша та найввічливіша італійська формула!",
+    "zh": "很好！“Scusi, mi sa dire...”（“请问，您能告诉我……”）是最清晰且最有礼貌的意大利语表达！"
+  },
+  "Con gli sconosciuti usiamo \"Scusi\" e il registro cortese!": {
+    "en": "With strangers we use \"Scusi\" (\"Excuse me\") and the polite register!",
+    "fr": "Avec des inconnus, on utilise « Scusi » (« Excusez-moi ») et le registre poli !",
+    "es": "¡Con los desconocidos usamos \"Scusi\" (\"Disculpe\") y el registro cortés!",
+    "ar": "مع الغرباء نستخدم \"Scusi\" («عفوًا») والأسلوب المهذّب!",
+    "uk": "Із незнайомцями ми вживаємо «Scusi» («Перепрошую») і ввічливий стиль!",
+    "zh": "与陌生人交流时，我们使用“Scusi”（“请问/打扰一下”）和礼貌用语！"
+  },
+  "Leggi e ascolta il percorso sulla cartina del centro e rispondi alle domande di orientamento:": {
+    "en": "Read and listen to the route on the city center map and answer the orientation questions:",
+    "fr": "Lis et écoute l'itinéraire sur le plan du centre-ville et réponds aux questions d'orientation :",
+    "es": "Lee y escucha el recorrido en el mapa del centro y responde a las preguntas de orientación:",
+    "ar": "اقرأ واستمع إلى المسار على خريطة وسط المدينة وأجب عن أسئلة تحديد الاتجاهات:",
+    "uk": "Прочитай і послухай маршрут на карті центру міста та дай відповіді на запитання щодо орієнтування:",
+    "zh": "阅读并听取市中心地图上的路线，然后回答方向问题："
+  },
+  "Cittadino: \"È molto semplice! Esca dalla stazione e vada sempre dritto lungo Viale Roma per 200 metri.\"": {
+    "en": "Local resident: \"It's very simple! Leave the station and go straight ahead along Viale Roma for 200 meters.\"",
+    "fr": "Passant : « C'est très simple ! Sortez de la gare et allez tout droit le long de Viale Roma pendant 200 mètres. »",
+    "es": "Ciudadano: \"¡Es muy sencillo! Salga de la estación y siga todo recto por Viale Roma durante 200 metros.\"",
+    "ar": "المواطن: «الأمر بسيط جدًا! اخرج من المحطة وسِر مستقيمًا على طول شارع Viale Roma لمسافة 200 متر.»",
+    "uk": "Містянин: «Це дуже просто! Вийдіть із вокзалу та йдіть прямо вздовж Viale Roma 200 метрів.»",
+    "zh": "市民：“非常简单！走出车站，沿着 Viale Roma 一直往前走200米。”"
+  },
+  "Cittadino: \"Al primo semaforo giri a destra in Via Mazzini. Passi davanti alla chiesa e alla farmacia.\"": {
+    "en": "Local resident: \"At the first traffic light turn right onto Via Mazzini. Go past the church and the pharmacy.\"",
+    "fr": "Passant : « Au premier feu, tournez à droite dans Via Mazzini. Passez devant l'église et la pharmacie. »",
+    "es": "Ciudadano: \"En el primer semáforo gire a la derecha hacia Via Mazzini. Pase por delante de la iglesia y la farmacia.\"",
+    "ar": "المواطن: «عند أول إشارة مرور انعطف يمينًا إلى شارع Via Mazzini. مرّ من أمام الكنيسة والصيدلية.»",
+    "uk": "Містянин: «На першому світлофорі поверніть праворуч на Via Mazzini. Пройдіть повз церкву та аптеку.»",
+    "zh": "市民：“在第一个红绿灯右转进入 Via Mazzini。经过教堂和药店。”"
+  },
+  "Cittadino: \"In fondo alla via c'è Piazza Libertà: il Comune è proprio all'angolo, di fronte alla banca!\"": {
+    "en": "Local resident: \"At the end of the street is Piazza Libertà: the Town Hall is right on the corner, across from the bank!\"",
+    "fr": "Passant : « Au bout de la rue, il y a Piazza Libertà : la mairie est juste au coin, en face de la banque ! »",
+    "es": "Ciudadano: \"¡Al final de la calle está Piazza Libertà: el Ayuntamiento está justo en la esquina, enfrente del banco!\"",
+    "ar": "المواطن: «في نهاية الشارع توجد ساحة Piazza Libertà: مبنى البلدية عند الزاوية تمامًا، مقابل البنك!»",
+    "uk": "Містянин: «У кінці вулиці знаходиться Piazza Libertà: мерія розташована просто на розі, навпроти банку!»",
+    "zh": "市民：“街道尽头是 Piazza Libertà 广场：市政府就在拐角处，银行对面！”"
+  },
+  "Dall'ospedale": {
+    "en": "From the hospital",
+    "fr": "Depuis l'hôpital",
+    "es": "Desde el hospital",
+    "ar": "من المستشفى",
+    "uk": "Від лікарні",
+    "zh": "从医院出发"
+  },
+  "Tornare indietro alla stazione": {
+    "en": "Go back to the station",
+    "fr": "Retourner à la gare",
+    "es": "Volver atrás a la estación",
+    "ar": "العودة إلى المحطة",
+    "uk": "Повернутися назад на вокзал",
+    "zh": "返回车站"
+  },
+  "Fuori città, vicino all'autostrada": {
+    "en": "Outside the city, near the highway",
+    "fr": "En dehors de la ville, près de l'autoroute",
+    "es": "Fuera de la ciudad, cerca de la autopista",
+    "ar": "خارج المدينة، بالقرب من الطريق السريع",
+    "uk": "За містом, біля автостради",
+    "zh": "在城外，靠近高速公路"
+  },
+  "Ehi tu, dimmi la fermata!": {
+    "en": "Hey you, tell me the stop!",
+    "fr": "Hé toi, dis-moi l'arrêt !",
+    "es": "¡Oye tú, dime la parada!",
+    "ar": "يا أنت، أخبرني بمكان المحطة!",
+    "uk": "Гей ти, скажи мені зупинку!",
+    "zh": "喂你，告诉我车站在哪儿！"
+  },
+  "🗺️ Percorso: Dalla Stazione al Comune": {
+    "en": "🗺️ Route: From the Station to Town Hall",
+    "fr": "🗺️ Itinéraire : De la gare à la mairie",
+    "es": "🗺️ Ruta: De la estación al ayuntamiento",
+    "ar": "🗺️ المسار: من المحطة إلى البلدية",
+    "uk": "🗺️ Маршрут: Від вокзалу до мерії",
+    "zh": "🗺️ 路线：从车站到市政厅"
+  },
+  "Passante: \"Scusi, per andare in Comune (all'anagrafe) da qui?\"": {
+    "en": "Passerby: \"Excuse me, how do I get to Town Hall (the registry office) from here?\"",
+    "fr": "Passant : « Excusez-moi, pour aller à la mairie (à l'état civil) d'ici ? »",
+    "es": "Transeúnte: \"Disculpe, ¿para ir al ayuntamiento (al registro civil) desde aquí?\"",
+    "ar": "عابر سبيل: \"عفواً، كيف أذهب إلى البلدية (مكتب السجل المدني) من هنا؟\"",
+    "uk": "Перехожий: «Вибачте, як пройти до мерії (відділу реєстрації) звідси?»",
+    "zh": "路人：“打扰一下，从这里怎么去市政厅（户籍登记处）？”"
+  },
+  "1. Da dove parte il percorso descritto nelle indicazioni?": {
+    "en": "1. Where does the route described in the directions start?",
+    "fr": "1. D'où part l'itinéraire décrit dans les indications ?",
+    "es": "1. ¿Desde dónde parte el recorrido descrito en las indicaciones?",
+    "ar": "1. من أين يبدأ المسار الموصوف في الإرشادات؟",
+    "uk": "1. Звідки починається маршрут, описаний у вказівках?",
+    "zh": "1. 指引中描述的路线从哪里出发？"
+  },
+  "Dalla stazione": {
+    "en": "From the station",
+    "fr": "De la gare",
+    "es": "Desde la estación",
+    "ar": "من المحطة",
+    "uk": "Від вокзалу",
+    "zh": "从车站出发"
+  },
+  "2. Che cosa bisogna fare al primo semaforo?": {
+    "en": "2. What do you need to do at the first traffic light?",
+    "fr": "2. Que faut-il faire au premier feu rouge ?",
+    "es": "2. ¿Qué hay que hacer en el primer semáforo?",
+    "ar": "2. ماذا يجب أن تفعل عند أول إشارة مرور؟",
+    "uk": "2. Що потрібно зробити на першому світлофорі?",
+    "zh": "2. 在第一个红绿灯处需要做什么？"
+  },
+  "Girare a destra in Via Mazzini": {
+    "en": "Turn right onto Via Mazzini",
+    "fr": "Tourner à droite dans la Via Mazzini",
+    "es": "Girar a la derecha en Via Mazzini",
+    "ar": "الانعطاف يميناً إلى شارع فيا ماتسيني (Via Mazzini)",
+    "uk": "Повернути праворуч на вулицю Via Mazzini",
+    "zh": "右转进入马志尼街（Via Mazzini）"
+  },
+  "3. Dove si trova esattamente il Comune rispetto alla banca?": {
+    "en": "3. Where exactly is Town Hall located relative to the bank?",
+    "fr": "3. Où se trouve exactement la mairie par rapport à la banque ?",
+    "es": "3. ¿Dónde se encuentra exactamente el ayuntamiento con respecto al banco?",
+    "ar": "3. أين تقع البلدية بالضبط بالنسبة للبنك؟",
+    "uk": "3. Де саме розташована мерія відносно банку?",
+    "zh": "3. 市政厅相对于银行的具体位置在哪里？"
+  },
+  "All'angolo di Piazza Libertà, di fronte alla banca": {
+    "en": "On the corner of Piazza Libertà, across from the bank",
+    "fr": "Au coin de la Piazza Libertà, en face de la banque",
+    "es": "En la esquina de Piazza Libertà, enfrente del banco",
+    "ar": "على زاوية ساحة ليبرتا (Piazza Libertà)، مقابل البنك",
+    "uk": "На розі площі Piazza Libertà, навпроти банку",
+    "zh": "在自由广场（Piazza Libertà）拐角处，银行对面"
+  },
+  "4. Quale frase è più educata per chiedere la strada a uno sconosciuto?": {
+    "en": "4. Which phrase is more polite for asking a stranger for directions?",
+    "fr": "4. Quelle phrase est la plus polie pour demander son chemin à un inconnu ?",
+    "es": "4. ¿Qué frase es más educada para pedir indicaciones a un desconocido?",
+    "ar": "4. أي عبارة أكثر تهذيباً لسؤال شخص غريب عن الطريق؟",
+    "uk": "4. Яка фраза є ввічливішою, щоб запитати дорогу в незнайомця?",
+    "zh": "4. 向陌生人问路时，哪句话更有礼貌？"
+  },
+  "Scusi, mi sa dire dov'è la fermata dell'autobus, per favore?": {
+    "en": "Excuse me, could you tell me where the bus stop is, please?",
+    "fr": "Excusez-moi, pourriez-vous me dire où est l'arrêt de bus, s'il vous plaît ?",
+    "es": "Disculpe, ¿me puede decir dónde está la parada de autobús, por favor?",
+    "ar": "عفواً، هل يمكنك إخباري أين تقع محطة الحافلات، من فضلك؟",
+    "uk": "Вибачте, чи не підкажете, де автобусна зупинка, будь ласка?",
+    "zh": "打扰一下，请问您能告诉我公交车站在哪里吗？"
+  },
+  "IN STAZIONE E SULL'AUTOBUS": {
+    "en": "AT THE STATION AND ON THE BUS",
+    "fr": "À LA GARE ET DANS LE BUS",
+    "es": "EN LA ESTACIÓN Y EN EL AUTOBÚS",
+    "ar": "في المحطة وفي الحافلة",
+    "uk": "НА ВОКЗАЛІ ТА В АВТОБУСІ",
+    "zh": "在车站和公交车上"
+  },
+  "Esatto! Un biglietto cartaceo non convalidato non è valido e fa rischiare la multa!": {
+    "en": "Exact! An unvalidated paper ticket is not valid and risks a fine!",
+    "fr": "Exact ! Un billet papier non composté n'est pas valable et expose à une amende !",
+    "es": "¡Exacto! Un billete de papel sin validar no es válido y te arriesgas a una multa.",
+    "ar": "صحيح! التذكرة الورقية غير المختومة غير صالحة وتعرّضك لخطر الغرامة!",
+    "uk": "Точно! Непрокомпостований паперовий квиток недійсний і загрожує штрафом!",
+    "zh": "没错！未打孔验票的纸质车票无效，还会面临罚款风险！"
+  },
+  "Bisogna sempre convalidarlo prima della partenza!": {
+    "en": "You must always validate it before departure!",
+    "fr": "Il faut toujours le composter avant le départ !",
+    "es": "¡Siempre hay que validarlo antes de la salida!",
+    "ar": "يجب دائماً ختمها قبل المغادرة!",
+    "uk": "Його завжди потрібно компостувати перед відправленням!",
+    "zh": "出发前一定要先打孔验票！"
+  },
+  "Bravissimo! L'abbonamento costa molto meno rispetto a comprare un biglietto ogni giorno!": {
+    "en": "Great job! A pass costs much less than buying a ticket every day!",
+    "fr": "Bravo ! L'abonnement coûte beaucoup moins cher que d'acheter un billet chaque jour !",
+    "es": "¡Muy bien! El abono cuesta mucho menos que comprar un billete cada día.",
+    "ar": "أحسنت! الاشتراك أرخص بكثير من شراء تذكرة كل يوم!",
+    "uk": "Чудово! Проїзний коштує набагато дешевше, ніж купувати квиток щодня!",
+    "zh": "太棒了！买月票/年票比每天买单程票便宜得多！"
+  },
+  "Per gli autobus urbani si fa l'abbonamento mensile o annuale!": {
+    "en": "For city buses, you get a monthly or annual pass!",
+    "fr": "Pour les bus urbains, on prend un abonnement mensuel ou annuel !",
+    "es": "Para los autobuses urbanos se saca el abono mensual o anual.",
+    "ar": "للحافلات داخل المدينة، يُشترى اشتراك شهري أو سنوي!",
+    "uk": "Для міських автобусів оформлюють місячний або річний проїзний!",
+    "zh": "乘坐城市公交车可以办理月票或年票！"
+  },
+  "Perfetto! Sai leggere perfettamente i tabelloni delle stazioni italiane!": {
+    "en": "Perfect! You can read Italian station departure boards perfectly!",
+    "fr": "Parfait ! Tu sais lire parfaitement les panneaux d'affichage des gares italiennes !",
+    "es": "¡Perfecto! Sabes leer perfectamente los paneles de las estaciones italianas.",
+    "ar": "ممتاز! أنت تجيد قراءة لوحات المحطات الإيطالية بإتقان!",
+    "uk": "Ідеально! Ти чудово читаєш табло італійських вокзалів!",
+    "zh": "完美！你已经完全会看意大利车站的电子显示屏了！"
+  },
+  "\"Ritardo\" significa che arriva o parte più tardi dell'orario previsto!": {
+    "en": "\"Ritardo\" (delay) means it arrives or departs later than the scheduled time!",
+    "fr": "« Ritardo » (retard) signifie qu'il arrive ou part plus tard que l'heure prévue !",
+    "es": "\"Ritardo\" (retraso) significa que llega o sale más tarde de la hora prevista.",
+    "ar": "\"Ritardo\" (تأخير) تعني أنه يصل أو يغادر بعد الموعد المحدد!",
+    "uk": "«Ritardo» (запізнення) означає, що транспорт прибуває або відправляється пізніше за розклад!",
+    "zh": "“Ritardo”（晚点）表示到达或出发时间比预定时间晚！"
+  },
+  "Esatto! Al capolinea il mezzo finisce la corsa e poi riparte nel senso opposto!": {
+    "en": "Exact! At the terminus, the vehicle finishes its run and then heads back in the opposite direction!",
+    "fr": "Exact ! Au terminus, le véhicule termine son trajet puis repart dans le sens opposé !",
+    "es": "¡Exacto! En la terminal el vehículo termina el recorrido y luego vuelve a salir en sentido opuesto.",
+    "ar": "صحيح! في المحطة النهائية تنهي الوسيلة رحلتها ثم تنطلق مجدداً في الاتجاه المعاكس!",
+    "uk": "Точно! На кінцевій зупинці транспорт завершує рейс, а потім вирушає у зворотному напрямку!",
+    "zh": "没错！在终点站，车辆结束行程后再往反方向发车！"
+  },
+  "Il capolinea è la fermata iniziale o finale di una linea.": {
+    "en": "The terminus (capolinea) is the first or last stop of a line.",
+    "fr": "Le terminus (capolinea) est le premier ou le dernier arrêt d'une ligne.",
+    "es": "La terminal (capolinea) es la primera o la última parada de una línea.",
+    "ar": "المحطة الطرفية (capolinea) هي أول أو آخر محطة في الخط.",
+    "uk": "Кінцева зупинка (capolinea) — це початкова або кінцева зупинка маршруту.",
+    "zh": "起终点站（capolinea）是一条线路的始发站或终点站。"
+  },
+  "Ottimo! La coincidenza è il secondo treno o autobus collegato al primo!": {
+    "en": "Great! A connection (coincidenza) is the second train or bus connecting to the first!",
+    "fr": "Excellent ! La correspondance (coincidenza) est le deuxième train ou bus relié au premier !",
+    "es": "¡Excelente! El transbordo o conexión (coincidenza) es el segundo tren o autobús enlazado con el primero.",
+    "ar": "رائع! الرحلة المكمّلة (coincidenza) هي القطار أو الحافلة الثانية المرتبطة بالأولى!",
+    "uk": "Чудово! Пересадка (coincidenza) — це другий потяг або автобус, узгоджений із першим!",
+    "zh": "太好了！换乘车次（coincidenza）是指与第一班衔接的第二班火车或公交车！"
+  },
+  "La patente serve per guidare un veicolo privato.": {
+    "en": "A driver's license (patente) is used to drive a private vehicle.",
+    "fr": "Le permis de conduire (patente) sert à conduire un véhicule privé.",
+    "es": "El carné de conducir (patente) sirve para conducir un vehículo privado.",
+    "ar": "رخصة القيادة (patente) تُستخدم لقيادة مركبة خاصة.",
+    "uk": "Водійське посвідчення (patente) потрібне для керування приватним транспортним засобом.",
+    "zh": "驾照（patente）是用来驾驶私家车的。"
+  },
+  "Ascolta il lessico pratico per viaggiare con i mezzi pubblici in Italia senza imprevisti:": {
+    "en": "Listen to practical vocabulary for traveling by public transport in Italy without surprises:",
+    "fr": "Écoute le vocabulaire pratique pour voyager en transports en commun en Italie sans imprévus :",
+    "es": "Escucha el vocabulario práctico para viajar en transporte público por Italia sin imprevistos:",
+    "ar": "استمع إلى المفردات العملية للسفر بوسائل النقل العام في إيطاليا دون مفاجآت:",
+    "uk": "Послухай практичну лексику для подорожей громадським транспортом в Італії без несподіванок:",
+    "zh": "听一听在意大利乘坐公共交通顺利出行的实用词汇："
+  },
+  "Piegarlo in quattro senza timbrarlo": {
+    "en": "Fold it in four without stamping it",
+    "fr": "Le plier en quatre sans le composter",
+    "es": "Doblarlo en cuatro sin validarlo",
+    "ar": "طيّها إلى أربعة أجزاء دون ختمها",
+    "uk": "Скласти його вчетверо, не компостуючи",
+    "zh": "把它折成四折而不打孔验票"
+  },
+  "Un biglietto aereo": {
+    "en": "A plane ticket",
+    "fr": "Un billet d'avion",
+    "es": "Un billete de avión",
+    "ar": "تذكرة طيران",
+    "uk": "Авіаквиток",
+    "zh": "一张机票"
+  },
+  "Il treno è partito 15 minuti in anticipo": {
+    "en": "The train departed 15 minutes early",
+    "fr": "Le train est parti avec 15 minutes d'avance",
+    "es": "El tren salió 15 minutos antes",
+    "ar": "غادر القطار قبل الموعد بـ 15 دقيقة",
+    "uk": "Потяг відправився на 15 хвилин раніше",
+    "zh": "火车提前15分钟发车了"
+  },
+  "Il negozio dove si comprano le valigie": {
+    "en": "The shop where you buy suitcases",
+    "fr": "Le magasin où l'on achète des valises",
+    "es": "La tienda donde se compran las maletas",
+    "ar": "المتجر الذي تُشترى منه حقائب السفر",
+    "uk": "Магазин, де купують валізи",
+    "zh": "买行李箱的商店"
+  },
+  "UNA PATENTE": {
+    "en": "A DRIVER'S LICENSE",
+    "fr": "UN PERMIS DE CONDUIRE",
+    "es": "UN CARNÉ DE CONDUCIR",
+    "ar": "رخصة قيادة",
+    "uk": "ВОДІЙСЬКЕ ПОСВІДЧЕННЯ",
+    "zh": "一张驾照"
+  },
+  "1. Prima di salire su un treno regionale con un biglietto cartaceo, che cosa devi fare obbligatoriamente?": {
+    "en": "1. Before boarding a regional train with a paper ticket, what must you do?",
+    "fr": "1. Avant de monter dans un train régional avec un billet papier, que dois-tu faire obligatoirement ?",
+    "es": "1. Antes de subir a un tren regional con un billete de papel, ¿qué debes hacer obligatoriamente?",
+    "ar": "1. قبل الصعود إلى قطار إقليمي بتذكرة ورقية، ما الذي يجب عليك فعله إلزامياً؟",
+    "uk": "1. Перш ніж сісти в регіональний потяг із паперовим квитком, що ти обов'язково маєш зробити?",
+    "zh": "1. 持纸质车票乘坐区域火车前，你必须做什么？"
+  },
+  "CONVALIDARLO (timbrarlo) alla macchinetta in stazione": {
+    "en": "VALIDATE IT (stamp it) at the machine in the station",
+    "fr": "LE COMPOSTER (le valider) à la borne en gare",
+    "es": "VALIDARLO (picarlo) en la máquina de la estación",
+    "ar": "ختمها (تثبيتها) في الجهاز الموجود في المحطة",
+    "uk": "ПРОКОМПОСТУВАТИ ЙОГО в автоматі на вокзалі",
+    "zh": "在车站的机器上打孔验票（CONVALIDARLO）"
+  },
+  "2. Prendi l'autobus tutti i giorni per andare a scuola o al lavoro: che cosa ti conviene comprare?": {
+    "en": "2. You take the bus every day to go to school or work: what is best for you to buy?",
+    "fr": "2. Tu prends le bus tous les jours pour aller à l'école ou au travail : que te convient-il d'acheter ?",
+    "es": "2. Tomas el autobús todos los días para ir a la escuela o al trabajo: ¿qué te conviene comprar?",
+    "ar": "2. تستقل الحافلة كل يوم للذهاب إلى المدرسة أو العمل: ماذا يناسبك أن تشتري؟",
+    "uk": "2. Ти щодня їздиш автобусом до школи або на роботу: що тобі вигідніше купити?",
+    "zh": "2. 你每天坐公交车去上学或上班：买什么最划算？"
+  },
+  "UN ABBONAMENTO MENSILE O ANNUALE": {
+    "en": "A MONTHLY OR ANNUAL PASS",
+    "fr": "UN ABONNEMENT MENSUEL OU ANNUEL",
+    "es": "UN ABONO MENSUAL O ANUAL",
+    "ar": "اشتراك شهري أو سنوي",
+    "uk": "МІСЯЧНИЙ АБО РІЧНИЙ ПРОЇЗНИЙ",
+    "zh": "月票或年票"
+  },
+  "3. Sul tabellone luminoso della stazione leggi: \"BINARIO 7 · RITARDO 15 MIN\". Che cosa significa?": {
+    "en": "3. On the station electronic board you read: \"BINARIO 7 · RITARDO 15 MIN\". What does it mean?",
+    "fr": "3. Sur le panneau lumineux de la gare, tu lis : « BINARIO 7 · RITARDO 15 MIN ». Qu'est-ce que cela signifie ?",
+    "es": "3. En el panel luminoso de la estación lees: \"BINARIO 7 · RITARDO 15 MIN\". ¿Qué significa?",
+    "ar": "3. على اللوحة المضيئة في المحطة تقرأ: \"BINARIO 7 · RITARDO 15 MIN\". ماذا يعني ذلك؟",
+    "uk": "3. На електронному табло вокзалу ти бачиш: «BINARIO 7 · RITARDO 15 MIN». Що це означає?",
+    "zh": "3. 你在车站电子显示屏上看到：“BINARIO 7 · RITARDO 15 MIN”。这是什么意思？"
+  },
+  "Il treno parte dal binario 7 con 15 minuti di ritardo": {
+    "en": "The train departs from platform 7 with a 15-minute delay",
+    "fr": "Le train part du quai 7 avec 15 minutes de retard",
+    "es": "El tren sale del andén 7 con 15 minutos de retraso",
+    "ar": "ينطلق القطار من الرصيف 7 بتأخير 15 دقيقة",
+    "uk": "Потяг відправляється з 7-ї колії із запізненням на 15 хвилин",
+    "zh": "火车从7号站台晚点15分钟发车"
+  },
+  "4. Che cos'è il \"capolinea\" di un autobus o della metropolitana?": {
+    "en": "4. What is the \"capolinea\" of a bus or metro line?",
+    "fr": "4. Qu'est-ce que le « capolinea » d'un bus ou du métro ?",
+    "es": "4. ¿Qué es el \"capolinea\" de un autobús o del metro?",
+    "ar": "4. ما هو \"capolinea\" للحافلة أو المترو؟",
+    "uk": "4. Що таке «capolinea» автобуса або метро?",
+    "zh": "4. 公交车或地铁的“capolinea”是什么？"
+  },
+  "La prima o l'ultima fermata del percorso della linea": {
+    "en": "The first or last stop of the line's route",
+    "fr": "Le premier ou le dernier arrêt du trajet de la ligne",
+    "es": "La primera o la última parada del recorrido de la línea",
+    "ar": "أول أو آخر محطة في مسار الخط",
+    "uk": "Перша або остання зупинка маршруту лінії",
+    "zh": "该线路行程的始发站或终点站"
+  },
+  "5. Se il tuo viaggio non è diretto e devi cambiare treno in un'altra stazione, devi prendere:": {
+    "en": "5. If your journey is not direct and you have to change trains at another station, you have to catch:",
+    "fr": "5. Si ton trajet n'est pas direct et que tu dois changer de train dans une autre gare, tu dois prendre :",
+    "es": "5. Si tu viaje no es directo y tienes que cambiar de tren en otra estación, tienes que tomar:",
+    "ar": "5. إذا لم تكن رحلتك مباشرة وعليك تغيير القطار في محطة أخرى، فعليك أن تأخذ:",
+    "uk": "5. Якщо твоя подорож не пряма і потрібно пересісти на інший потяг на іншій станції, ти маєш сісти на:",
+    "zh": "5. 如果你的行程不是直达的，需要在另一站换火车，你需要搭乘："
+  },
+  "UNA COINCIDENZA": {
+    "en": "A CONNECTION",
+    "fr": "UNE CORRESPONDANCE",
+    "es": "UN TRANSBORDO / CONEXIÓN",
+    "ar": "قطاراً مكمّلاً (رحلة ربط)",
+    "uk": "ПЕРЕСАДКОВИЙ РЕЙС (ПЕРЕСАДКУ)",
+    "zh": "一班换乘车次"
+  },
+  "IN VIAGGIO: ANDARE, VENIRE, TORNARE E VACANZE": {
+    "en": "TRAVELING: TO GO, TO COME, TO RETURN AND VACATIONS",
+    "fr": "EN VOYAGE : ALLER, VENIR, REVENIR ET VACANCES",
+    "es": "DE VIAJE: IR, VENIR, VOLVER Y VACACIONES",
+    "ar": "في السفر: الذهاب والمجيء والعودة والعطلات",
+    "uk": "У ПОДОРОЖІ: ЇХАТИ, ПРИХОДИТИ, ПОВЕРТАТИСЯ ТА ВІДПУСТКА",
+    "zh": "旅途中：去（ANDARE）、来（VENIRE）、返回（TORNARE）与假期"
+  },
+  "Mattia va in vacanza in montagna.": {
+    "en": "Mattia goes on vacation in the mountains.",
+    "fr": "Mattia part en vacances à la montagne.",
+    "es": "Mattia va de vacaciones a la montaña.",
+    "ar": "يذهب ماتيا في عطلة إلى الجبال.",
+    "uk": "Маттіа їде у відпустку в гори.",
+    "zh": "马蒂亚去山里度假。"
+  },
+  "Domani viene Leonardo a casa mia!": {
+    "en": "Tomorrow Leonardo is coming to my house!",
+    "fr": "Demain, Leonardo vient chez moi !",
+    "es": "¡Mañana viene Leonardo a mi casa!",
+    "ar": "غداً يأتي ليوناردو إلى منزلي!",
+    "uk": "Завтра Леонардо прийде до мене додому!",
+    "zh": "明天莱昂纳多要来我家！"
+  },
+  "Lucrezia torna a casa domani sera.": {
+    "en": "Lucrezia is returning home tomorrow evening.",
+    "fr": "Lucrezia rentre chez elle demain soir.",
+    "es": "Lucrezia vuelve a casa mañana por la noche.",
+    "ar": "تعود لوكريتسيا إلى المنزل مساء الغد.",
+    "uk": "Лукреція повертається додому завтра ввечері.",
+    "zh": "卢克雷齐娅明天晚上回家。"
+  },
+  "Al mare, in montagna, in una città d'arte, al lago, in campagna.": {
+    "en": "At the seaside, in the mountains, in an art city, at the lake, in the countryside.",
+    "fr": "À la mer, à la montagne, dans une ville d'art, au lac, à la campagne.",
+    "es": "En la playa, en la montaña, en una ciudad de arte, en el lago, en el campo.",
+    "ar": "على البحر، في الجبال، في مدينة فنية، عند البحيرة، في الريف.",
+    "uk": "На морі, у горах, у місті мистецтв, на озері, за містом (у селі).",
+    "zh": "在海边、在山里、在艺术名城、在湖边、在乡下。"
+  },
+  "L'omaggio è gratuito. Il souvenir è un ricordo del viaggio.": {
+    "en": "A complimentary gift (omaggio) is free. A souvenir is a keepsake from a trip.",
+    "fr": "Un cadeau offert (omaggio) est gratuit. Un souvenir est un objet rappelant le voyage.",
+    "es": "El obsequio (omaggio) es gratuito. El souvenir es un recuerdo del viaje.",
+    "ar": "الهدية الترويجية (omaggio) مجانية. والتذكار (souvenir) هو ذكرى من السفر.",
+    "uk": "Подарунок-комплімент (omaggio) безкоштовний. Сувенір — це пам'ятка про подорож.",
+    "zh": "赠品（omaggio）是免费的。纪念品（souvenir）是旅行的留念。"
+  },
+  "Esatto! Usiamo VENIRE quando qualcuno si muove verso il luogo in cui siamo!": {
+    "en": "Exact! We use VENIRE (to come) when someone moves toward the place where we are!",
+    "fr": "Exact ! On utilise VENIRE (venir) quand quelqu'un se déplace vers l'endroit où nous sommes !",
+    "es": "¡Exacto! Usamos VENIRE (venir) cuando alguien se mueve hacia el lugar donde estamos.",
+    "ar": "صحيح! نستخدم VENIRE (يأتي) عندما يتحرك شخص ما نحو المكان الذي نحن فيه!",
+    "uk": "Точно! Ми вживаємо VENIRE (приходити), коли хтось рухається до місця, де ми перебуваємо!",
+    "zh": "没错！当某人朝我们所在的地方移动时，我们用 VENIRE（来）！"
+  },
+  "Se sei già a casa tua, verso di te si usa VENIRE!": {
+    "en": "If you are already at your home, toward you we use VENIRE (to come)!",
+    "fr": "Si tu es déjà chez toi, vers toi on utilise VENIRE (venir) !",
+    "es": "Si ya estás en tu casa, hacia ti se usa VENIRE (venir).",
+    "ar": "إذا كنت في منزلك بالفعل، نستخدم VENIRE (يأتي) للحركة نحوك!",
+    "uk": "Якщо ти вже вдома, для руху до тебе вживається VENIRE (приходити)!",
+    "zh": "如果你已经在自己家里，朝你这边走要用 VENIRE（来）！"
+  },
+  "Bravissimo! TORNARE significa rientrare al punto di partenza!": {
+    "en": "Great job! TORNARE (to return) means going back to the starting point!",
+    "fr": "Bravo ! TORNARE (revenir/rentrer) signifie retourner au point de départ !",
+    "es": "¡Muy bien! TORNARE (volver) significa regresar al punto de partida.",
+    "ar": "أحسنت! TORNARE (يعود) تعني الرجوع إلى نقطة البداية!",
+    "uk": "Чудово! TORNARE (повертатися) означає повернутися до початкової точки!",
+    "zh": "太棒了！TORNARE（返回）表示回到出发的地方！"
+  },
+  "Per rientrare da un viaggio si usa TORNARE!": {
+    "en": "To come back from a trip, you use TORNARE (to return)!",
+    "fr": "Pour rentrer d'un voyage, on utilise TORNARE (rentrer/revenir) !",
+    "es": "Para regresar de un viaje se usa TORNARE (volver).",
+    "ar": "للرجوع من رحلة نستخدم TORNARE (يعود)!",
+    "uk": "Щоб повернутися з подорожі, вживають TORNARE (повертатися)!",
+    "zh": "从旅行归来要用 TORNARE（返回）！"
+  },
+  "Perfetto! \"In omaggio\" significa sempre gratis!": {
+    "en": "Perfect! \"In omaggio\" (complimentary) always means free!",
+    "fr": "Parfait ! « In omaggio » (offert) signifie toujours gratuit !",
+    "es": "¡Perfecto! \"In omaggio\" (de obsequio) significa siempre gratis.",
+    "ar": "ممتاز! \"In omaggio\" (كهدية) تعني دائماً مجاناً!",
+    "uk": "Ідеально! «In omaggio» (у подарунок) завжди означає безкоштовно!",
+    "zh": "完美！“In omaggio”（作为赠品）总是意味着免费！"
+  },
+  "Al contrario: l'omaggio è completamente gratuito!": {
+    "en": "On the contrary: a complimentary gift (omaggio) is completely free!",
+    "fr": "Au contraire : le cadeau offert (omaggio) est entièrement gratuit !",
+    "es": "Al contrario: el obsequio (omaggio) es completamente gratuito.",
+    "ar": "على العكس: الهدية (omaggio) مجانية تماماً!",
+    "uk": "Навпаки: подарунок (omaggio) абсолютно безкоштовний!",
+    "zh": "恰恰相反：赠品（omaggio）是完全免费的！"
+  },
+  "Esatto! In italiano si dice sempre AL mare e IN montagna!": {
+    "en": "Exact! In Italian you always say AL mare (to/at the sea) and IN montagna (to/in the mountains)!",
+    "fr": "Exact ! En italien, on dit toujours AL mare (à la mer) et IN montagna (à la montagne) !",
+    "es": "¡Exacto! En italiano siempre se dice AL mare (al mar) e IN montagna (a la montaña).",
+    "ar": "صحيح! في الإيطالية نقول دائماً AL mare (إلى البحر) و IN montagna (إلى الجبال)!",
+    "uk": "Точно! Італійською завжди кажуть AL mare (на море) та IN montagna (у гори)!",
+    "zh": "没错！在意大利语中总是说 AL mare（去海边）和 IN montagna（去山里）！"
+  },
+  "Ricorda la coppia fissa: AL mare / IN montagna!": {
+    "en": "Remember the fixed pair: AL mare (at the sea) / IN montagna (in the mountains)!",
+    "fr": "Retiens la paire fixe : AL mare (à la mer) / IN montagna (à la montagne) !",
+    "es": "Recuerda la pareja fija: AL mare (al mar) / IN montagna (en la montaña).",
+    "ar": "تذكر الثنائي الثابت: AL mare (إلى البحر) / IN montagna (في الجبال)!",
+    "uk": "Запам'ятай сталу пару: AL mare (на море) / IN montagna (у гори)!",
+    "zh": "记住这组固定搭配：AL mare（去海边）/ IN montagna（去山里）！"
+  },
+  "Ottimo! Una calamita, una cartolina o un portachiavi sono classici souvenir!": {
+    "en": "Great! A magnet, a postcard, or a keychain are classic souvenirs!",
+    "fr": "Excellent ! Un aimant, une carte postale ou un porte-clés sont des souvenirs classiques !",
+    "es": "¡Excelente! Un imán, una postal o un llavero son recuerdos clásicos.",
+    "ar": "رائع! المغناطيس أو البطاقة البريدية أو سلسلة المفاتيح كلها تذكارات كلاسيكية!",
+    "uk": "Чудово! Магніт, листівка чи брелок — це класичні сувеніри!",
+    "zh": "太好了！冰箱贴、明信片或钥匙扣都是经典的纪念品！"
+  },
+  "Il souvenir è un oggetto ricordo che si porta a casa da un viaggio.": {
+    "en": "A souvenir is a keepsake object that you bring home from a trip.",
+    "fr": "Le souvenir est un objet-souvenir que l'on rapporte chez soi d'un voyage.",
+    "es": "El souvenir es un objeto de recuerdo que se lleva a casa de un viaje.",
+    "ar": "التذكار (souvenir) هو غرض تذكاري تحمله معك إلى المنزل من رحلة.",
+    "uk": "Сувенір — це пам'ятна річ, яку привозять додому з подорожі.",
+    "zh": "纪念品（souvenir）是从旅行带回家的留念物品。"
+  },
+  "Impara a distinguere ANDARE, VENIRE e TORNARE e le parole utili per una vacanza:": {
+    "en": "Learn to distinguish ANDARE (to go), VENIRE (to come), and TORNARE (to return), plus useful vacation words:",
+    "fr": "Apprends à distinguer ANDARE (aller), VENIRE (venir) et TORNARE (revenir) ainsi que les mots utiles pour les vacances :",
+    "es": "Aprende a distinguir ANDARE (ir), VENIRE (venir) y TORNARE (volver) y las palabras útiles para unas vacaciones:",
+    "ar": "تعلّم التمييز بين ANDARE (يذهب) وVENIRE (يأتي) وTORNARE (يعود) والكلمات المفيدة للعطلة:",
+    "uk": "Навчися розрізняти ANDARE (йти/їхати), VENIRE (приходити) і TORNARE (повертатися) та корисні слова для відпустки:",
+    "zh": "学会区分 ANDARE（去）、VENIRE（来）和 TORNARE（返回），以及实用的假期词汇："
+  },
+  "VENIRE = muoversi verso chi parla o chi ascolta: \"Domani viene Leonardo a casa mia!\"": {
+    "en": "VENIRE (to come) = moving toward the speaker or listener: \"Domani viene Leonardo a casa mia!\" (Tomorrow Leonardo is coming to my house!)",
+    "fr": "VENIRE (venir) = se déplacer vers celui qui parle ou écoute : « Domani viene Leonardo a casa mia! » (Demain, Leonardo vient chez moi !)",
+    "es": "VENIRE (venir) = moverse hacia quien habla o escucha: \"Domani viene Leonardo a casa mia!\" (¡Mañana viene Leonardo a mi casa!)",
+    "ar": "VENIRE (يأتي) = التحرك نحو المتحدث أو المستمع: \"Domani viene Leonardo a casa mia!\" (غداً يأتي ليوناردو إلى منزلي!)",
+    "uk": "VENIRE (приходити) = рухатися до того, хто говорить або слухає: «Domani viene Leonardo a casa mia!» (Завтра Леонардо прийде до мене додому!)",
+    "zh": "VENIRE（来）= 朝说话者或听话者移动：“Domani viene Leonardo a casa mia!”（明天莱昂纳多要来我家！）"
+  },
+  "TORNARE = rientrare nel posto di partenza: \"Lucrezia torna a casa domani sera.\"": {
+    "en": "TORNARE (to return) = going back to the starting place: \"Lucrezia torna a casa domani sera.\" (Lucrezia returns home tomorrow evening.)",
+    "fr": "TORNARE (revenir/rentrer) = retourner au lieu de départ : « Lucrezia torna a casa domani sera. » (Lucrezia rentre chez elle demain soir.)",
+    "es": "TORNARE (volver) = regresar al lugar de partida: \"Lucrezia torna a casa domani sera.\" (Lucrezia vuelve a casa mañana por la noche.)",
+    "ar": "TORNARE (يعود) = الرجوع إلى مكان الانطلاق: \"Lucrezia torna a casa domani sera.\" (تعود لوكريتسيا إلى المنزل مساء الغد.)",
+    "uk": "TORNARE (повертатися) = повертатися до місця відправлення: «Lucrezia torna a casa domani sera.» (Лукреція повертається додому завтра ввечері.)",
+    "zh": "TORNARE（返回）= 回到出发地：“Lucrezia torna a casa domani sera.”（卢克雷齐娅明天晚上回家。）"
+  },
+  "OMAGGIO = regalo gratuito (non si paga!) · SOUVENIR = ricordo comprato in viaggio.": {
+    "en": "OMAGGIO = free gift (you don't pay!) · SOUVENIR = keepsake bought on a trip.",
+    "fr": "OMAGGIO = cadeau gratuit (on ne paie pas !) · SOUVENIR = objet-souvenir acheté en voyage.",
+    "es": "OMAGGIO = regalo gratuito (¡no se paga!) · SOUVENIR = recuerdo comprado de viaje.",
+    "ar": "OMAGGIO = هدية مجانية (لا تدفع ثمنها!) · SOUVENIR = تذكار يُشترى في السفر.",
+    "uk": "OMAGGIO = безкоштовний подарунок (не оплачується!) · SOUVENIR = пам'ятка, куплена в подорожі.",
+    "zh": "OMAGGIO = 免费赠品（不用花钱！）· SOUVENIR = 旅行时买的纪念品。"
+  },
+  "VAI a casa mia oggi pomeriggio?": {
+    "en": "Are you GOING (VAI) to my house this afternoon?",
+    "fr": "Tu VAS (VAI) chez moi cet après-midi ?",
+    "es": "¿VAS (VAI) a mi casa esta tarde?",
+    "ar": "هل تذهب (VAI) إلى منزلي بعد ظهر اليوم؟",
+    "uk": "Ти ЙДЕШ (VAI) до мене додому сьогодні вдень?",
+    "zh": "你今天下午去（VAI）我家吗？"
+  },
+  "NASCE a casa": {
+    "en": "IS BORN (NASCE) at home",
+    "fr": "NAÎT (NASCE) à la maison",
+    "es": "NACE (NASCE) en casa",
+    "ar": "يولد (NASCE) في المنزل",
+    "uk": "НАРОДЖУЄТЬСЯ (NASCE) вдома",
+    "zh": "在家里出生（NASCE）"
+  },
+  "Costa il doppio del prezzo normale": {
+    "en": "It costs double the normal price",
+    "fr": "Ça coûte le double du prix normal",
+    "es": "Cuesta el doble del precio normal",
+    "ar": "يكلف ضعف السعر العادي",
+    "uk": "Коштує вдвічі дорожче за звичайну ціну",
+    "zh": "价格是平时的两倍"
+  },
+  "IN mare · AL montagna": {
+    "en": "IN the sea · AL (at the) mountain",
+    "fr": "IN (dans) la mer · AL (à la) montagne",
+    "es": "IN (en) el mar · AL (a la) montaña",
+    "ar": "IN (في) البحر · AL (إلى) الجبل",
+    "uk": "IN (у) море · AL (на) гору",
+    "zh": "IN（在…里）海 · AL（到）山"
+  },
+  "Il biglietto del tram urbano": {
+    "en": "The city tram ticket",
+    "fr": "Le billet de tramway urbain",
+    "es": "El billete del tranvía urbano",
+    "ar": "تذكرة الترام داخل المدينة",
+    "uk": "Квиток на міський трамвай",
+    "zh": "城市有轨电车票"
+  },
+  "🧭 ANDARE · VENIRE · TORNARE": {
+    "en": "🧭 ANDARE (to go) · VENIRE (to come) · TORNARE (to return)",
+    "fr": "🧭 ANDARE (aller) · VENIRE (venir) · TORNARE (revenir)",
+    "es": "🧭 ANDARE (ir) · VENIRE (venir) · TORNARE (volver)",
+    "ar": "🧭 ANDARE (يذهب) · VENIRE (يأتي) · TORNARE (يعود)",
+    "uk": "🧭 ANDARE (йти/їхати) · VENIRE (приходити) · TORNARE (повертатися)",
+    "zh": "🧭 ANDARE（去）· VENIRE（来）· TORNARE（返回）"
+  },
+  "ANDARE = muoversi verso un altro luogo: \"Mattia va in vacanza in montagna.\"": {
+    "en": "ANDARE (to go) = moving toward another place: \"Mattia va in vacanza in montagna.\" (Mattia goes on vacation in the mountains.)",
+    "fr": "ANDARE (aller) = se déplacer vers un autre lieu : « Mattia va in vacanza in montagna. » (Mattia part en vacances à la montagne.)",
+    "es": "ANDARE (ir) = moverse hacia otro lugar: \"Mattia va in vacanza in montagna.\" (Mattia va de vacaciones a la montaña.)",
+    "ar": "ANDARE (يذهب) = التحرك نحو مكان آخر: \"Mattia va in vacanza in montagna.\" (يذهب ماتيا في عطلة إلى الجبال.)",
+    "uk": "ANDARE (йти/їхати) = рухатися до іншого місця: «Mattia va in vacanza in montagna.» (Маттіа їде у відпустку в гори.)",
+    "zh": "ANDARE（去）= 朝另一个地方移动：“Mattia va in vacanza in montagna.”（马蒂亚去山里度假。）"
+  },
+  "🏖️ Parole delle Vacanze": {
+    "en": "🏖️ Vacation Words",
+    "fr": "🏖️ Mots des vacances",
+    "es": "🏖️ Palabras de las vacaciones",
+    "ar": "🏖️ كلمات العطلات",
+    "uk": "🏖️ Слова для відпустки",
+    "zh": "🏖️ 假期词汇"
+  },
+  "Mete: al mare · in montagna · in una città d'arte · al lago · in campagna.": {
+    "en": "Destinations: at the seaside · in the mountains · in an art city · at the lake · in the countryside.",
+    "fr": "Destinations : à la mer · à la montagne · dans une ville d'art · au lac · à la campagne.",
+    "es": "Destinos: en la playa · en la montaña · en una ciudad de arte · en el lago · en el campo.",
+    "ar": "الوجهات: على البحر · في الجبال · في مدينة فنية · عند البحيرة · في الريف.",
+    "uk": "Напрямки: на морі · у горах · у місті мистецтв · на озері · за містом (у селі).",
+    "zh": "目的地：在海边 · 在山里 · 在艺术名城 · 在湖边 · 在乡下。"
+  },
+  "1. Sei a casa tua e inviti un amico. Quale verbo usi?": {
+    "en": "1. You are at your home and invite a friend. Which verb do you use?",
+    "fr": "1. Tu es chez toi et tu invites un ami. Quel verbe utilises-tu ?",
+    "es": "1. Estás en tu casa e invitas a un amigo. ¿Qué verbo usas?",
+    "ar": "1. أنت في منزلك وتدعو صديقاً. أي فعل تستخدم؟",
+    "uk": "1. Ти вдома і запрошуєш друга. Яке дієслово ти вживеш?",
+    "zh": "1. 你在自己家里邀请朋友。你会用哪个动词？"
+  },
+  "VIENI a casa mia oggi pomeriggio?": {
+    "en": "Are you COMING (VIENI) to my house this afternoon?",
+    "fr": "Tu VIENS (VIENI) chez moi cet après-midi ?",
+    "es": "¿VIENES (VIENI) a mi casa esta tarde?",
+    "ar": "هل تأتي (VIENI) إلى منزلي بعد ظهر اليوم؟",
+    "uk": "Ти ПРИЙДЕШ (VIENI) до мене додому сьогодні вдень?",
+    "zh": "你今天下午来（VIENI）我家吗？"
+  },
+  "2. Dopo una settimana di vacanza al mare, domenica sera la famiglia rientra nella propria città. Quale verbo è preciso?": {
+    "en": "2. After a week's vacation at the beach, on Sunday evening the family returns to their own city. Which verb is precise?",
+    "fr": "2. Après une semaine de vacances à la mer, dimanche soir la famille rentre dans sa ville. Quel verbe est précis ?",
+    "es": "2. Después de una semana de vacaciones en la playa, el domingo por la noche la familia regresa a su ciudad. ¿Qué verbo es preciso?",
+    "ar": "2. بعد أسبوع من العطلة على البحر، تعود العائلة مساء الأحد إلى مدينتها. أي فعل هو الأدق؟",
+    "uk": "2. Після тижня відпустки на морі в неділю ввечері родина повертається до свого міста. Яке дієслово є точним?",
+    "zh": "2. 在海边度过一周假期后，周日晚上这家人回到自己的城市。哪个动词最准确？"
+  },
+  "TORNA a casa": {
+    "en": "RETURNS (TORNA) home",
+    "fr": "RENTRE (TORNA) à la maison",
+    "es": "VUELVE (TORNA) a casa",
+    "ar": "يعود (TORNA) إلى المنزل",
+    "uk": "ПОВЕРТАЄТЬСЯ (TORNA) додому",
+    "zh": "回到（TORNA）家"
+  },
+  "3. In albergo o in un negozio trovi un piccolo \"omaggio\" per i clienti. Che significa?": {
+    "en": "3. In a hotel or shop you find a small \"omaggio\" for customers. What does it mean?",
+    "fr": "3. À l'hôtel ou dans un magasin, tu trouves un petit « omaggio » pour les clients. Qu'est-ce que cela signifie ?",
+    "es": "3. En un hotel o en una tienda encuentras un pequeño \"omaggio\" para los clientes. ¿Qué significa?",
+    "ar": "3. في فندق أو متجر تجد \"omaggio\" صغيراً للعملاء. ماذا يعني ذلك؟",
+    "uk": "3. У готелі або в магазині ти бачиш невеликий «omaggio» для клієнтів. Що це означає?",
+    "zh": "3. 在酒店或商店里，你看到给顾客的小小“omaggio”。这是什么意思？"
+  },
+  "È gratuito: è un regalo e non devi pagarlo": {
+    "en": "It's free: it's a gift and you don't have to pay for it",
+    "fr": "C'est gratuit : c'est un cadeau et tu n'as pas à le payer",
+    "es": "Es gratuito: es un regalo y no tienes que pagarlo",
+    "ar": "إنه مجاني: إنها هدية ولا يتعين عليك دفع ثمنها",
+    "uk": "Це безкоштовно: це подарунок, і за нього не потрібно платити",
+    "zh": "它是免费的：这是一份礼物，不需要付钱"
+  },
+  "4. Completa correttamente le preposizioni delle vacanze: \"Quest'estate andiamo ___ mare o ___ montagna?\"": {
+    "en": "4. Complete the vacation prepositions correctly: \"Quest'estate andiamo ___ mare o ___ montagna?\" (This summer are we going ___ the sea or ___ the mountains?)",
+    "fr": "4. Complète correctement les prépositions des vacances : « Quest'estate andiamo ___ mare o ___ montagna? » (Cet été, on va ___ la mer ou ___ la montagne ?)",
+    "es": "4. Completa correctamente las preposiciones de las vacaciones: \"Quest'estate andiamo ___ mare o ___ montagna?\" (¿Este verano vamos ___ la playa o ___ la montaña?)",
+    "ar": "4. أكمل حروف جر العطلات بشكل صحيح: \"Quest'estate andiamo ___ mare o ___ montagna?\" (هذا الصيف هل نذهب ___ البحر أم ___ الجبال؟)",
+    "uk": "4. Правильно доповни прийменники для відпустки: «Quest'estate andiamo ___ mare o ___ montagna?» (Цього літа ми їдемо ___ море чи ___ гори?)",
+    "zh": "4. 正确填入假期介词：“Quest'estate andiamo ___ mare o ___ montagna?”（今年夏天我们去___海边还是___山里？）"
+  },
+  "AL mare · IN montagna": {
+    "en": "AL (at/to the) sea · IN (in/to the) mountains",
+    "fr": "AL (à la) mer · IN (à la) montagne",
+    "es": "AL (al) mar · IN (en/a la) montaña",
+    "ar": "AL (إلى) البحر · IN (في/إلى) الجبال",
+    "uk": "AL (на) море · IN (у) гори",
+    "zh": "AL（去）海边 · IN（去）山里"
+  },
+  "5. Che cos'è un \"souvenir\" che compri quando visiti una città d'arte come Venezia o Roma?": {
+    "en": "5. What is a \"souvenir\" that you buy when visiting an art city like Venice or Rome?",
+    "fr": "5. Qu'est-ce qu'un « souvenir » que tu achètes lorsque tu visites une ville d'art comme Venise ou Rome ?",
+    "es": "5. ¿Qué es un \"souvenir\" que compras cuando visitas una ciudad de arte como Venecia o Roma?",
+    "ar": "5. ما هو \"souvenir\" الذي تشتريه عند زيارة مدينة فنية مثل البندقية أو روما؟",
+    "uk": "5. Що таке «souvenir», який ти купуєш, відвідуючи місто мистецтв, як-от Венеція чи Рим?",
+    "zh": "5. 当你游览威尼斯或罗马等艺术名城时买的“souvenir”是什么？"
+  },
+  "Un piccolo oggetto ricordo del viaggio": {
+    "en": "A small keepsake object from the trip",
+    "fr": "Un petit objet-souvenir du voyage",
+    "es": "Un pequeño objeto de recuerdo del viaje",
+    "ar": "غرض تذكاري صغير من الرحلة",
+    "uk": "Невелика пам'ятна річ про подорож",
+    "zh": "一件小小的旅行留念品"
+  },
+  "ASCOLTO E DIALOGO: ALLA BIGLIETTERIA": {
+    "en": "LISTENING AND DIALOGUE: AT THE TICKET OFFICE",
+    "fr": "ÉCOUTE ET DIALOGUE : AU GUICHET",
+    "es": "ESCUCHA Y DIÁLOGO: EN LA TAQUILLA",
+    "ar": "الاستماع والحوار: في شباك التذاكر",
+    "uk": "АУДІЮВАННЯ ТА ДІАЛОГ: У КВИТКОВІЙ КАСІ",
+    "zh": "听力与对话：在售票处"
+  },
+  "Buongiorno! A che ora parte il prossimo treno regionale per Firenze?": {
+    "en": "Good morning! What time does the next regional train to Florence leave?",
+    "fr": "Bonjour ! À quelle heure part le prochain train régional pour Florence ?",
+    "es": "¡Buenos días! ¿A qué hora sale el próximo tren regional para Florencia?",
+    "ar": "صباح الخير! في أي ساعة يغادر القطار الإقليمي القادم إلى فلورنسا؟",
+    "uk": "Добрий день! О котрій годині відправляється наступний регіональний потяг до Флоренції?",
+    "zh": "您好！下一班去佛罗伦萨的区域火车几点发车？"
+  },
+  "Il prossimo parte alle dieci e venticinque dal binario tre ed è diretto, senza cambi.": {
+    "en": "The next one leaves at ten twenty-five from platform three and it's direct, with no changes.",
+    "fr": "Le prochain part à dix heures vingt-cinq du quai trois et il est direct, sans correspondance.",
+    "es": "El próximo sale a las diez y veinticinco del andén tres y es directo, sin transbordos.",
+    "ar": "القادم يغادر في الساعة العاشرة وخمس وعشرين دقيقة من الرصيف الثالث وهو مباشر، دون تبديل.",
+    "uk": "Наступний відправляється о десятій двадцять п'ять із третьої колії, і він прямий, без пересадок.",
+    "zh": "下一班十点二十五分从三号站台发车，直达，不用换乘。"
+  },
+  "Perfetto! Vorrei un biglietto di andata e ritorno in seconda classe, per favore. Quanto costa?": {
+    "en": "Perfect! I'd like a round-trip ticket in second class, please. How much does it cost?",
+    "fr": "Parfait ! Je voudrais un billet aller-retour en seconde classe, s'il vous plaît. Combien ça coûte ?",
+    "es": "¡Perfecto! Quisiera un billete de ida y vuelta en segunda clase, por favor. ¿Cuánto cuesta?",
+    "ar": "ممتاز! أريد تذكرة ذهاب وإياب في الدرجة الثانية، من فضلك. كم تكلفتها؟",
+    "uk": "Чудово! Мені потрібен квиток туди й назад у другому класі, будь ласка. Скільки він коштує?",
+    "zh": "太好了！请给我一张二等座往返票。多少钱？"
+  },
+  "Sono diciotto euro in totale. Ecco il biglietto: ricordi di convalidarlo prima di salire sul treno!": {
+    "en": "That's eighteen euros in total. Here is the ticket: remember to validate it before boarding the train!",
+    "fr": "Ça fait dix-huit euros au total. Voici le billet : n'oubliez pas de le composter avant de monter dans le train !",
+    "es": "Son dieciocho euros en total. Aquí tiene el billete: ¡recuerde validarlo antes de subir al tren!",
+    "ar": "المجموع ثمانية عشر يورو. تفضل التذكرة: تذكّر أن تختمها قبل الصعود إلى القطار!",
+    "uk": "Загалом вісімнадцять євро. Ось квиток: не забудьте прокомпостувати його перед посадкою в потяг!",
+    "zh": "总共十八欧元。这是您的车票：记得上车前打孔验票！"
+  },
+  "Esatto! Hai colto sia l'orario sia il numero del binario!": {
+    "en": "Exact! You caught both the time and the platform number!",
+    "fr": "Exact ! Tu as saisi à la fois l'horaire et le numéro du quai !",
+    "es": "¡Exacto! Captaste tanto el horario como el número de andén.",
+    "ar": "صحيح! لقد التقطت كلاً من الوقت ورقم الرصيف!",
+    "uk": "Точно! Ти вловив і час, і номер колії!",
+    "zh": "没错！你把时间和站台号都听出来了！"
+  },
+  "Rileggi la seconda battuta dell'addetto!": {
+    "en": "Re-read the clerk's second line!",
+    "fr": "Relis la deuxième réplique de l'employé !",
+    "es": "¡Vuelve a leer la segunda intervención del empleado!",
+    "ar": "أعد قراءة الجملة الثانية لموظف الشباك!",
+    "uk": "Перечитай другу репліку працівника каси!",
+    "zh": "再读一遍售票员的第二句话！"
+  },
+  "Bravissimo! Un treno diretto arriva a destinazione senza coincidenze!": {
+    "en": "Great job! A direct train reaches its destination with no connections!",
+    "fr": "Bravo ! Un train direct arrive à destination sans correspondances !",
+    "es": "¡Muy bien! Un tren directo llega a su destino sin transbordos.",
+    "ar": "أحسنت! القطار المباشر يصل إلى الوجهة دون تبديل!",
+    "uk": "Чудово! Прямий потяг прибуває до пункту призначення без пересадок!",
+    "zh": "太棒了！直达火车无需换乘即可到达目的地！"
+  },
+  "L'addetto dice chiaramente che è diretto!": {
+    "en": "The clerk clearly says it is direct!",
+    "fr": "L'employé dit clairement qu'il est direct !",
+    "es": "¡El empleado dice claramente que es directo!",
+    "ar": "يقول الموظف بوضوح إنه مباشر!",
+    "uk": "Працівник чітко каже, що потяг прямий!",
+    "zh": "售票员明确说了是直达的！"
+  },
+  "Perfetto! 18 euro in totale per andata e ritorno!": {
+    "en": "Perfect! 18 euros in total for a round trip!",
+    "fr": "Parfait ! 18 euros au total pour l'aller-retour !",
+    "es": "¡Perfecto! ¡18 euros en total por ida y vuelta!",
+    "ar": "ممتاز! 18 يورو إجمالاً للذهاب والإياب!",
+    "uk": "Ідеально! 18 євро загалом за поїздку туди й назад!",
+    "zh": "完美！往返票总共18欧元！"
+  },
+  "Rileggi le ultime due battute del dialogo!": {
+    "en": "Re-read the last two lines of the dialogue!",
+    "fr": "Relis les deux dernières répliques du dialogue !",
+    "es": "¡Vuelve a leer las dos últimas intervenciones del diálogo!",
+    "ar": "أعد قراءة آخر جملتين في الحوار!",
+    "uk": "Перечитай останні дві репліки діалогу!",
+    "zh": "再读一遍对话的最后两句话！"
+  },
+  "Ottimo! Convalidare il biglietto regionale è fondamentale!": {
+    "en": "Great! Validating a regional ticket is essential!",
+    "fr": "Excellent ! Composter le billet régional est indispensable !",
+    "es": "¡Excelente! Validar el billete regional es fundamental.",
+    "ar": "رائع! ختم التذكرة الإقليمية أمر أساسي!",
+    "uk": "Чудово! Прокомпостувати регіональний квиток — вкрай важливо!",
+    "zh": "太好了！给区域火车票打孔验票至关重要！"
+  },
+  "Rileggi l'ultima frase dell'addetto!": {
+    "en": "Re-read the clerk's last sentence!",
+    "fr": "Relis la dernière phrase de l'employé !",
+    "es": "¡Vuelve a leer la última frase del empleado!",
+    "ar": "أعد قراءة الجملة الأخيرة للموظف!",
+    "uk": "Перечитай останнє речення працівника каси!",
+    "zh": "再读一遍售票员的最后一句话！"
+  },
+  "Ascolta il dialogo tra un viaggiatore e l'addetto della biglietteria ferroviaria, poi rispondi:": {
+    "en": "Listen to the dialogue between a traveler and the railway ticket clerk, then answer:",
+    "fr": "Écoute le dialogue entre un voyageur et l'employé du guichet ferroviaire, puis réponds :",
+    "es": "Escucha el diálogo entre un viajero y el empleado de la taquilla ferroviaria, luego responde:",
+    "ar": "استمع إلى الحوار بين مسافر وموظف شباك تذاكر القطار، ثم أجب:",
+    "uk": "Послухай діалог між мандрівником і працівником залізничної каси, а потім дай відповідь:",
+    "zh": "听一段旅客与火车站售票员之间的对话，然后回答问题："
+  },
+  "Addetto: \"Il prossimo parte alle 10:25 dal binario 3 ed è diretto, senza cambi.\"": {
+    "en": "Clerk: \"The next one leaves at 10:25 from platform 3 and is direct, with no changes.\"",
+    "fr": "Employé : « Le prochain part à 10 h 25 du quai 3 et il est direct, sans correspondance. »",
+    "es": "Empleado: \"El próximo sale a las 10:25 del andén 3 y es directo, sin transbordos.\"",
+    "ar": "الموظف: \"القطار القادم يغادر الساعة 10:25 من الرصيف 3 وهو مباشر، دون تبديل.\"",
+    "uk": "Працівник каси: «Наступний відправляється о 10:25 з 3-ї колії, він прямий, без пересадок.»",
+    "zh": "售票员：“下一班10:25从3号站台发车，直达，不用换乘。”"
+  },
+  "Viaggiatore: \"Perfetto! Vorrei un biglietto di andata e ritorno in seconda classe, per favore. Quanto costa?\"": {
+    "en": "Traveler: \"Perfect! I'd like a round-trip ticket in second class, please. How much does it cost?\"",
+    "fr": "Voyageur : « Parfait ! Je voudrais un billet aller-retour en seconde classe, s'il vous plaît. Combien ça coûte ? »",
+    "es": "Viajero: \"¡Perfecto! Quisiera un billete de ida y vuelta en segunda clase, por favor. ¿Cuánto cuesta?\"",
+    "ar": "المسافر: \"ممتاز! أريد تذكرة ذهاب وإياب في الدرجة الثانية، من فضلك. كم تكلفتها؟\"",
+    "uk": "Мандрівник: «Чудово! Я хотів би квиток туди й назад у другому класі, будь ласка. Скільки він коштує?»",
+    "zh": "旅客：“太好了！请给我一张二等座往返票。多少钱？”"
+  },
+  "Addetto: \"Sono 18 euro in totale. Ecco il biglietto: ricordi di convalidarlo prima di salire sul treno!\"": {
+    "en": "Clerk: \"That's 18 euros in total. Here is the ticket: remember to validate it before boarding the train!\"",
+    "fr": "Employé : « Cela fait 18 euros au total. Voici le billet : n'oubliez pas de le composter avant de monter dans le train ! »",
+    "es": "Empleado: \"Son 18 euros en total. Aquí tiene el billete: ¡recuerde validarlo antes de subir al tren!\"",
+    "ar": "الموظف: \"المجموع 18 يورو. تفضل التذكرة: تذكّر ختمها قبل الصعود إلى القطار!\"",
+    "uk": "Працівник каси: «Разом 18 євро. Ось квиток: не забудьте прокомпостувати його перед посадкою в потяг!»",
+    "zh": "售票员：“总共18欧元。这是您的车票：记得上车前打孔验票！”"
+  },
+  "Alle 18:00 dal binario 10": {
+    "en": "At 18:00 from platform 10",
+    "fr": "À 18 h 00 du quai 10",
+    "es": "A las 18:00 desde el andén 10",
+    "ar": "الساعة 18:00 من الرصيف 10",
+    "uk": "О 18:00 з 10-ї колії",
+    "zh": "18:00 从10号站台出发"
+  },
+  "Sì, deve fare due cambi": {
+    "en": "Yes, they have to make two changes",
+    "fr": "Oui, il doit faire deux correspondances",
+    "es": "Sí, tiene que hacer dos transbordos",
+    "ar": "نعم، عليه القيام بتبديلين",
+    "uk": "Так, потрібно зробити дві пересадки",
+    "zh": "是的，需要换乘两次"
+  },
+  "Solo andata in prima classe, 30 euro": {
+    "en": "One-way in first class, 30 euros",
+    "fr": "Aller simple en première classe, 30 euros",
+    "es": "Solo ida en primera clase, 30 euros",
+    "ar": "ذهاب فقط في الدرجة الأولى، 30 يورو",
+    "uk": "В один бік у першому класі, 30 євро",
+    "zh": "一等座单程票，30欧元"
+  },
+  "Di comprare un ombrello": {
+    "en": "To buy an umbrella",
+    "fr": "D'acheter un parapluie",
+    "es": "De comprar un paraguas",
+    "ar": "شراء مظلة",
+    "uk": "Купити парасольку",
+    "zh": "买一把雨伞"
+  },
+  "🚆 Dialogo in Stazione": {
+    "en": "🚆 Dialogue at the Station",
+    "fr": "🚆 Dialogue à la gare",
+    "es": "🚆 Diálogo en la estación",
+    "ar": "🚆 حوار في المحطة",
+    "uk": "🚆 Діалог на вокзалі",
+    "zh": "🚆 车站对话"
+  },
+  "Viaggiatore: \"Buongiorno! A che ora parte il prossimo treno regionale per Firenze?\"": {
+    "en": "Traveler: \"Good morning! What time does the next regional train to Florence leave?\"",
+    "fr": "Voyageur : « Bonjour ! À quelle heure part le prochain train régional pour Florence ? »",
+    "es": "Viajero: \"¡Buenos días! ¿A qué hora sale el próximo tren regional para Florencia?\"",
+    "ar": "المسافر: \"صباح الخير! في أي ساعة يغادر القطار الإقليمي القادم إلى فلورنسا؟\"",
+    "uk": "Мандрівник: «Добрий день! О котрій годині відправляється наступний регіональний потяг до Флоренції?»",
+    "zh": "旅客：“您好！下一班去佛罗伦萨的区域火车几点发车？”"
+  },
+  "1. A che ora e da quale binario parte il treno per Firenze?": {
+    "en": "1. At what time and from which platform does the train to Florence depart?",
+    "fr": "1. À quelle heure et de quel quai part le train pour Florence ?",
+    "es": "1. ¿A qué hora y de qué andén sale el tren para Florencia?",
+    "ar": "1. في أي ساعة ومن أي رصيف يغادر القطار المتجه إلى فلورنسا؟",
+    "uk": "1. О котрій годині та з якої колії відправляється потяг до Флоренції?",
+    "zh": "1. 去佛罗伦萨的火车几点从哪个站台发车？"
+  },
+  "Alle 10:25 dal binario 3": {
+    "en": "At 10:25 from platform 3",
+    "fr": "À 10 h 25 du quai 3",
+    "es": "A las 10:25 desde el andén 3",
+    "ar": "الساعة 10:25 من الرصيف 3",
+    "uk": "О 10:25 з 3-ї колії",
+    "zh": "10:25 从3号站台出发"
+  },
+  "2. Il viaggiatore deve cambiare treno durante il tragitto?": {
+    "en": "2. Does the traveler have to change trains during the journey?",
+    "fr": "2. Le voyageur doit-il changer de train pendant le trajet ?",
+    "es": "2. ¿Tiene el viajero que cambiar de tren durante el trayecto?",
+    "ar": "2. هل يجب على المسافر تغيير القطار أثناء الرحلة؟",
+    "uk": "2. Чи має мандрівник робити пересадку під час поїздки?",
+    "zh": "2. 旅客在途中需要换乘火车吗？"
+  },
+  "No, il treno è diretto (senza cambi)": {
+    "en": "No, the train is direct (no changes)",
+    "fr": "Non, le train est direct (sans correspondance)",
+    "es": "No, el tren es directo (sin transbordos)",
+    "ar": "لا، القطار مباشر (دون تبديل)",
+    "uk": "Ні, потяг прямий (без пересадок)",
+    "zh": "不用，火车是直达的（无需换乘）"
+  },
+  "3. Che tipo di biglietto compra il viaggiatore e quanto paga?": {
+    "en": "3. What kind of ticket does the traveler buy and how much do they pay?",
+    "fr": "3. Quel type de billet le voyageur achète-t-il et combien paie-t-il ?",
+    "es": "3. ¿Qué tipo de billete compra el viajero y cuánto paga?",
+    "ar": "3. ما نوع التذكرة التي يشتريها المسافر وكم يدفع؟",
+    "uk": "3. Який тип квитка купує мандрівник і скільки платить?",
+    "zh": "3. 旅客买了什么类型的车票，付了多少钱？"
+  },
+  "Andata e ritorno in seconda classe, 18 euro": {
+    "en": "Round-trip in second class, 18 euros",
+    "fr": "Aller-retour en seconde classe, 18 euros",
+    "es": "Ida y vuelta en segunda clase, 18 euros",
+    "ar": "ذهاب وإياب في الدرجة الثانية، 18 يورو",
+    "uk": "Туди й назад у другому класі, 18 євро",
+    "zh": "二等座往返票，18欧元"
+  },
+  "4. Che cosa ricorda l'addetto al viaggiatore alla fine del dialogo?": {
+    "en": "4. What does the clerk remind the traveler to do at the end of the dialogue?",
+    "fr": "4. Que rappelle l'employé au voyageur à la fin du dialogue ?",
+    "es": "4. ¿Qué le recuerda el empleado al viajero al final del diálogo?",
+    "ar": "4. بماذا يذكّر الموظف المسافر في نهاية الحوار؟",
+    "uk": "4. Про що працівник каси нагадує мандрівникові наприкінці діалогу?",
+    "zh": "4. 对话结束时售票员提醒旅客做什么？"
+  },
+  "Di convalidare il biglietto prima di salire": {
+    "en": "To validate the ticket before boarding",
+    "fr": "De composter le billet avant de monter",
+    "es": "De validar el billete antes de subir",
+    "ar": "بختم التذكرة قبل الصعود",
+    "uk": "Прокомпостувати квиток перед посадкою",
+    "zh": "上车前打孔验票"
+  },
+  "PREPOSIZIONI SEMPLICI: DI, A, DA, IN, CON, SU, PER, TRA/FRA": {
+    "en": "SIMPLE PREPOSITIONS: DI, A, DA, IN, CON, SU, PER, TRA/FRA",
+    "fr": "PRÉPOSITIONS SIMPLES : DI, A, DA, IN, CON, SU, PER, TRA/FRA",
+    "es": "PREPOSICIONES SIMPLES: DI, A, DA, IN, CON, SU, PER, TRA/FRA",
+    "ar": "حروف الجر البسيطة: DI, A, DA, IN, CON, SU, PER, TRA/FRA",
+    "uk": "ПРОСТІ ПРИЙМЕННИКИ: DI, A, DA, IN, CON, SU, PER, TRA/FRA",
+    "zh": "简单介词：DI, A, DA, IN, CON, SU, PER, TRA/FRA"
+  },
+  "Il libro di Sara. Sono di Napoli. Un tavolo di legno.": {
+    "en": "Sara's book. I'm from Naples. A wooden table.",
+    "fr": "Le livre de Sara. Je suis de Naples. Une table en bois.",
+    "es": "El libro de Sara. Soy de Nápoles. Una mesa de madera.",
+    "ar": "كتاب سارة. أنا من نابولي. طاولة من الخشب.",
+    "uk": "Книга Сари. Я з Неаполя. Дерев'яний стіл.",
+    "zh": "萨拉的书。我来自那不勒斯。一张木桌。"
+  },
+  "Vivo a Torino. Vado a scuola. Torno a casa.": {
+    "en": "I live in Turin. I go to school. I go back home.",
+    "fr": "J'habite à Turin. Je vais à l'école. Je rentre à la maison.",
+    "es": "Vivo en Turín. Voy a la escuela. Vuelvo a casa.",
+    "ar": "أعيش في تورينو. أذهب إلى المدرسة. أعود إلى المنزل.",
+    "uk": "Я живу в Турині. Я йду до школи. Я повертаюся додому.",
+    "zh": "我住在都灵。我去上学。我回家。"
+  },
+  "Vengo da Milano. Studio italiano da un anno.": {
+    "en": "I come from Milan. I have been studying Italian for a year.",
+    "fr": "Je viens de Milan. J'étudie l'italien depuis un an.",
+    "es": "Vengo de Milán. Estudio italiano desde hace un año.",
+    "ar": "أنا قادم من ميلانو. أدرس الإيطالية منذ عام.",
+    "uk": "Я приїхав із Мілана. Я вивчаю італійську вже рік.",
+    "zh": "我来自米兰。我学意大利语已经一年了。"
+  },
+  "Vivo in Italia. Vado in treno. Vado in biblioteca.": {
+    "en": "I live in Italy. I go by train. I go to the library.",
+    "fr": "J'habite en Italie. Je vais en train. Je vais à la bibliothèque.",
+    "es": "Vivo en Italia. Voy en tren. Voy a la biblioteca.",
+    "ar": "أعيش في إيطاليا. أذهب بالقطار. أذهب إلى المكتبة.",
+    "uk": "Я живу в Італії. Я їду потягом. Я йду до бібліотеки.",
+    "zh": "我住在意大利。我坐火车去。我去图书馆。"
+  },
+  "Esco con gli amici. Scrivo con la penna.": {
+    "en": "I go out with friends. I write with a pen.",
+    "fr": "Je sors avec mes amis. J'écris avec un stylo.",
+    "es": "Salgo con los amigos. Escribo con el bolígrafo.",
+    "ar": "أخرج مع الأصدقاء. أكتب بالقلم.",
+    "uk": "Я виходжу гуляти з друзями. Я пишу ручкою.",
+    "zh": "我和朋友们出去。我用钢笔写字。"
+  },
+  "Un libro su Roma.": {
+    "en": "A book about Rome.",
+    "fr": "Un livre sur Rome.",
+    "es": "Un libro sobre Roma.",
+    "ar": "كتاب عن روما.",
+    "uk": "Книга про Рим.",
+    "zh": "一本关于罗马的书。"
+  },
+  "Parto per Venezia. Studio per imparare.": {
+    "en": "I'm leaving for Venice. I study in order to learn.",
+    "fr": "Je pars pour Venise. J'étudie pour apprendre.",
+    "es": "Salgo para Venecia. Estudio para aprender.",
+    "ar": "أسافر إلى البندقية. أدرس لكي أتعلّم.",
+    "uk": "Я вирушаю до Венеції. Я навчаюся, щоб навчитися.",
+    "zh": "我动身去威尼斯。我学习是为了掌握知识。"
+  },
+  "Tra la casa e il parco. Arrivo fra dieci minuti.": {
+    "en": "Between the house and the park. I'll arrive in ten minutes.",
+    "fr": "Entre la maison et le parc. J'arrive dans dix minutes.",
+    "es": "Entre la casa y el parque. Llego dentro de diez minutos.",
+    "ar": "بين المنزل والحديقة. سأصل بعد عشر دقائق.",
+    "uk": "Між будинком і парком. Я прибуду через десять хвилин.",
+    "zh": "在房子和公园之间。我十分钟后到。"
+  },
+  "Esatto! Con il verbo PARTIRE per una meta si usa sempre PER!": {
+    "en": "Exact! With the verb PARTIRE (to leave) for a destination, you always use PER!",
+    "fr": "Exact ! Avec le verbe PARTIRE (partir) vers une destination, on utilise toujours PER !",
+    "es": "¡Exacto! Con el verbo PARTIRE (salir/partir) hacia un destino siempre se usa PER.",
+    "ar": "صحيح! مع الفعل PARTIRE (يغادر) نحو وجهة ما نستخدم دائماً PER!",
+    "uk": "Точно! Із дієсловом PARTIRE (вирушати) до пункту призначення завжди вживається PER!",
+    "zh": "没错！动词 PARTIRE（出发）后面接目的地时总是用 PER！"
+  },
+  "CON indica compagnia o strumento, per la meta di partenza si usa PER!": {
+    "en": "CON indicates company or an instrument; for the destination of departure you use PER!",
+    "fr": "CON indique l'accompagnement ou l'instrument ; pour la destination de départ, on utilise PER !",
+    "es": "CON indica compañía o instrumento; para el destino de salida se usa PER.",
+    "ar": "CON يدل على الرفقة أو الأداة، أما لوجهة المغادرة فنستخدم PER!",
+    "uk": "CON вказує на компанію або інструмент, а для напрямку відправлення вживається PER!",
+    "zh": "CON 表示陪伴或工具，表示出发的目的地要用 PER！"
+  },
+  "Con \"partire\" verso una destinazione si usa PER!": {
+    "en": "With \"partire\" (to leave) toward a destination, you use PER!",
+    "fr": "Avec « partire » (partir) vers une destination, on utilise PER !",
+    "es": "Con \"partire\" (partir) hacia un destino se usa PER.",
+    "ar": "مع \"partire\" (يغادر) نحو وجهة نستخدم PER!",
+    "uk": "Із дієсловом «partire» (вирушати) до місця призначення вживається PER!",
+    "zh": "动词“partire”（出发）接目的地时要用 PER！"
+  },
+  "Bravissimo! DA + tempo indica un'azione iniziata nel passato che continua ancora oggi!": {
+    "en": "Great job! DA + time indicates an action started in the past that is still continuing today!",
+    "fr": "Bravo ! DA + temps indique une action commencée dans le passé qui continue encore aujourd'hui !",
+    "es": "¡Muy bien! DA + tiempo indica una acción iniciada en el pasado que continúa todavía hoy.",
+    "ar": "أحسنت! DA + مدة زمنية يدل على فعل بدأ في الماضي ولا يزال مستمراً حتى اليوم!",
+    "uk": "Чудово! DA + час позначає дію, що почалася в минулому й триває досі!",
+    "zh": "太棒了！DA + 时间表示从过去开始并一直持续到现在的动作！"
+  },
+  "FRA indica un tempo futuro (\"fra due anni\"), non una durata già iniziata!": {
+    "en": "FRA indicates a future time (\"fra due anni\" = in two years), not a duration already started!",
+    "fr": "FRA indique un temps futur (« fra due anni » = dans deux ans), pas une durée déjà commencée !",
+    "es": "FRA indica un tiempo futuro (\"fra due anni\" = dentro de dos años), no una duración ya iniciada.",
+    "ar": "FRA يدل على زمن مستقبلي (\"fra due anni\" = بعد سنتين)، وليس مدة بدأت بالفعل!",
+    "uk": "FRA вказує на майбутній час («fra due anni» = через два роки), а не на тривалість, що вже почалася!",
+    "zh": "FRA 表示将来的时间（“fra due anni”= 两年后），而不是已经开始的持续时间！"
+  },
+  "Perfetto! FRA / TRA + tempo indica quanto manca nel futuro!": {
+    "en": "Perfect! FRA / TRA + time indicates how long until something in the future!",
+    "fr": "Parfait ! FRA / TRA + temps indique dans combien de temps dans le futur !",
+    "es": "¡Perfecto! FRA / TRA + tiempo indica cuánto falta en el futuro.",
+    "ar": "ممتاز! FRA / TRA + زمن يدل على المدة المتبقية في المستقبل!",
+    "uk": "Ідеально! FRA / TRA + час показує, скільки часу залишилося в майбутньому!",
+    "zh": "完美！FRA / TRA + 时间表示距离将来的某个时刻还有多久！"
+  },
+  "Per indicare un tempo futuro usiamo FRA o TRA!": {
+    "en": "To indicate a future time, we use FRA or TRA!",
+    "fr": "Pour indiquer un temps futur, on utilise FRA ou TRA !",
+    "es": "Para indicar un tiempo futuro usamos FRA o TRA.",
+    "ar": "للإشارة إلى زمن مستقبلي نستخدم FRA أو TRA!",
+    "uk": "Щоб вказати майбутній час, ми вживаємо FRA або TRA!",
+    "zh": "表示将来时间时，我们用 FRA 或 TRA！"
+  },
+  "Esatto! DI indica il materiale (di lana), A indica a chi appartiene!": {
+    "en": "Exact! DI indicates the material (di lana = made of wool), and A indicates whom it belongs to!",
+    "fr": "Exact ! DI indique la matière (di lana = en laine), et A indique à qui cela appartient !",
+    "es": "¡Exacto! DI indica el material (di lana = de lana) y A indica a quién pertenece.",
+    "ar": "صحيح! DI يدل على المادة (di lana = من الصوف)، و A يدل على المالك!",
+    "uk": "Точно! DI вказує на матеріал (di lana = вовняний), а A — кому річ належить!",
+    "zh": "没错！DI 表示材质（di lana = 羊毛制的），A 表示属于谁！"
+  },
+  "Per il materiale usiamo DI (\"di lana\") e con \"appartenere\" usiamo A!": {
+    "en": "For the material we use DI (\"di lana\" = of wool) and with \"appartenere\" (to belong) we use A!",
+    "fr": "Pour la matière, on utilise DI (« di lana » = en laine) et avec « appartenere » (appartenir), on utilise A !",
+    "es": "Para el material usamos DI (\"di lana\" = de lana) y con \"appartenere\" (pertenecer) usamos A.",
+    "ar": "للمادة نستخدم DI (\"di lana\" = من الصوف) ومع \"appartenere\" (ينتمي إلى) نستخدم A!",
+    "uk": "Для матеріалу ми вживаємо DI («di lana» = з вовни), а з «appartenere» (належати) — A!",
+    "zh": "表示材质我们用 DI（“di lana”= 羊毛的），与“appartenere”（属于）搭配用 A！"
+  },
+  "Ottimo! CON indica la compagnia!": {
+    "en": "Great! CON indicates company (with someone)!",
+    "fr": "Excellent ! CON indique la compagnie !",
+    "es": "¡Excelente! CON indica compañía.",
+    "ar": "رائع! CON يدل على الرفقة!",
+    "uk": "Чудово! CON вказує на компанію!",
+    "zh": "太好了！CON 表示陪伴（和某人一起）！"
+  },
+  "Per la compagnia si usa sempre CON!": {
+    "en": "For company, you always use CON!",
+    "fr": "Pour la compagnie, on utilise toujours CON !",
+    "es": "Para la compañía siempre se usa CON.",
+    "ar": "للرفقة نستخدم دائماً CON!",
+    "uk": "Для компанії завжди вживається CON!",
+    "zh": "表示陪伴总是用 CON！"
+  },
+  "Le 9 preposizioni semplici collegano le parole nella frase: impara gli usi principali di ciascuna!": {
+    "en": "The 9 simple prepositions connect words in a sentence: learn the main uses of each one!",
+    "fr": "Les 9 prépositions simples relient les mots dans la phrase : apprends les principaux usages de chacune !",
+    "es": "Las 9 preposiciones simples conectan las palabras en la frase: ¡aprende los usos principales de cada una!",
+    "ar": "حروف الجر البسيطة التسعة تربط الكلمات في الجملة: تعلّم الاستخدامات الرئيسية لكل منها!",
+    "uk": "9 простих прийменників поєднують слова в реченні: вивчи основні значення кожного з них!",
+    "zh": "9个简单介词在句子中连接词语：掌握它们各自的主要用法！"
+  },
+  "A (città, orario, luogo fisso): \"Vivo a Torino\" · \"Alle otto\" · \"Vado a scuola / a casa\".": {
+    "en": "A (cities, time, fixed places): \"Vivo a Torino\" (I live in Turin) · \"Alle otto\" (At eight) · \"Vado a scuola / a casa\" (I go to school / home).",
+    "fr": "A (villes, heure, lieu fixe) : « Vivo a Torino » (J'habite à Turin) · « Alle otto » (À huit heures) · « Vado a scuola / a casa » (Je vais à l'école / à la maison).",
+    "es": "A (ciudades, hora, lugar fijo): \"Vivo a Torino\" (Vivo en Turín) · \"Alle otto\" (A las ocho) · \"Vado a scuola / a casa\" (Voy a la escuela / a casa).",
+    "ar": "A (المدن، الوقت، الأماكن الثابتة): \"Vivo a Torino\" (أعيش في تورينو) · \"Alle otto\" (الساعة الثامنة) · \"Vado a scuola / a casa\" (أذهب إلى المدرسة / إلى المنزل).",
+    "uk": "A (міста, час, сталі місця): «Vivo a Torino» (Я живу в Турині) · «Alle otto» (О восьмій) · «Vado a scuola / a casa» (Я йду до школи / додому).",
+    "zh": "A（城市、时间、固定地点）：“Vivo a Torino”（我住在都灵）·“Alle otto”（在八点）·“Vado a scuola / a casa”（我去学校 / 回家）。"
+  },
+  "DA (provenienza, persona, durata): \"Vengo da Milano\" · \"Vado dal medico\" · \"Studio italiano da un anno\".": {
+    "en": "DA (origin, person, duration): \"Vengo da Milano\" (I come from Milan) · \"Vado dal medico\" (I go to the doctor's) · \"Studio italiano da un anno\" (I've been studying Italian for a year).",
+    "fr": "DA (provenance, personne, durée) : « Vengo da Milano » (Je viens de Milan) · « Vado dal medico » (Je vais chez le médecin) · « Studio italiano da un anno » (J'étudie l'italien depuis un an).",
+    "es": "DA (procedencia, persona, duración): \"Vengo da Milano\" (Vengo de Milán) · \"Vado dal medico\" (Voy al médico) · \"Studio italiano da un anno\" (Estudio italiano desde hace un año).",
+    "ar": "DA (المصدر، الشخص، المدة): \"Vengo da Milano\" (أنا قادم من ميلانو) · \"Vado dal medico\" (أذهب إلى الطبيب) · \"Studio italiano da un anno\" (أدرس الإيطالية منذ عام).",
+    "uk": "DA (походження, особа, тривалість): «Vengo da Milano» (Я з Мілана) · «Vado dal medico» (Я йду до лікаря) · «Studio italiano da un anno» (Я вивчаю італійську вже рік).",
+    "zh": "DA（来源、某人处、持续时间）：“Vengo da Milano”（我来自米兰）·“Vado dal medico”（我去看医生）·“Studio italiano da un anno”（我学意大利语一年了）。"
+  },
+  "IN (Stati, regioni, mezzi, luoghi): \"Vivo in Italia\" · \"Vado in treno / in biblioteca / in banca\".": {
+    "en": "IN (countries, regions, transport, places): \"Vivo in Italia\" (I live in Italy) · \"Vado in treno / in biblioteca / in banca\" (I go by train / to the library / to the bank).",
+    "fr": "IN (pays, régions, transports, lieux) : « Vivo in Italia » (J'habite en Italie) · « Vado in treno / in biblioteca / in banca » (Je vais en train / à la bibliothèque / à la banque).",
+    "es": "IN (países, regiones, transportes, lugares): \"Vivo in Italia\" (Vivo en Italia) · \"Vado in treno / in biblioteca / in banca\" (Voy en tren / a la biblioteca / al banco).",
+    "ar": "IN (الدول، الأقاليم، وسائل النقل، الأماكن): \"Vivo in Italia\" (أعيش في إيطاليا) · \"Vado in treno / in biblioteca / in banca\" (أذهب بالقطار / إلى المكتبة / إلى البنك).",
+    "uk": "IN (країни, регіони, транспорт, місця): «Vivo in Italia» (Я живу в Італії) · «Vado in treno / in biblioteca / in banca» (Я їду потягом / йду до бібліотеки / в банк).",
+    "zh": "IN（国家、大区、交通工具、场所）：“Vivo in Italia”（我住在意大利）·“Vado in treno / in biblioteca / in banca”（我坐火车 / 去图书馆 / 去银行）。"
+  },
+  "CON (compagnia, strumento): \"Esco con gli amici\" · \"Scrivo con la penna\".": {
+    "en": "CON (company, instrument): \"Esco con gli amici\" (I go out with friends) · \"Scrivo con la penna\" (I write with a pen).",
+    "fr": "CON (compagnie, instrument) : « Esco con gli amici » (Je sors avec mes amis) · « Scrivo con la penna » (J'écris avec un stylo).",
+    "es": "CON (compañía, instrumento): \"Esco con gli amici\" (Salgo con los amigos) · \"Scrivo con la penna\" (Escribo con el bolígrafo).",
+    "ar": "CON (الرفقة، الأداة): \"Esco con gli amici\" (أخرج مع الأصدقاء) · \"Scrivo con la penna\" (أكتب بالقلم).",
+    "uk": "CON (компанія, інструмент): «Esco con gli amici» (Я виходжу з друзями) · «Scrivo con la penna» (Я пишу ручкою).",
+    "zh": "CON（陪伴、工具）：“Esco con gli amici”（我和朋友们出去）·“Scrivo con la penna”（我用钢笔写字）。"
+  },
+  "PER (destinazione con partire, scopo): \"Parto per Venezia\" · \"Studio per imparare\".": {
+    "en": "PER (destination with partire, purpose): \"Parto per Venezia\" (I'm leaving for Venice) · \"Studio per imparare\" (I study to learn).",
+    "fr": "PER (destination avec partire, but) : « Parto per Venezia » (Je pars pour Venise) · « Studio per imparare » (J'étudie pour apprendre).",
+    "es": "PER (destino con partire, finalidad): \"Parto per Venezia\" (Salgo para Venecia) · \"Studio per imparare\" (Estudio para aprender).",
+    "ar": "PER (الوجهة مع partire، الهدف): \"Parto per Venezia\" (أسافر إلى البندقية) · \"Studio per imparare\" (أدرس لكي أتعلّم).",
+    "uk": "PER (напрямок із partire, мета): «Parto per Venezia» (Я вирушаю до Венеції) · «Studio per imparare» (Я вчуся, щоб навчитися).",
+    "zh": "PER（与 partire 搭配表目的地、目的）：“Parto per Venezia”（我动身去威尼斯）·“Studio per imparare”（我学习是为了学会）。"
+  },
+  "TRA / FRA (posizione in mezzo / tempo futuro): \"Tra la casa e il parco\" · \"Arrivo fra dieci minuti\".": {
+    "en": "TRA / FRA (position in between / future time): \"Tra la casa e il parco\" (Between the house and the park) · \"Arrivo fra dieci minuti\" (I'll arrive in ten minutes).",
+    "fr": "TRA / FRA (position au milieu / temps futur) : « Tra la casa e il parco » (Entre la maison et le parc) · « Arrivo fra dieci minuti » (J'arrive dans dix minutes).",
+    "es": "TRA / FRA (posición en medio / tiempo futuro): \"Tra la casa e il parco\" (Entre la casa y el parque) · \"Arrivo fra dieci minuti\" (Llego dentro de diez minutos).",
+    "ar": "TRA / FRA (الموقع في الوسط / زمن مستقبلي): \"Tra la casa e il parco\" (بين المنزل والحديقة) · \"Arrivo fra dieci minuti\" (سأصل بعد عشر دقائق).",
+    "uk": "TRA / FRA (розташування посередині / майбутній час): «Tra la casa e il parco» (Між будинком і парком) · «Arrivo fra dieci minuti» (Я прибуду через десять хвилин).",
+    "zh": "TRA / FRA（中间位置 / 将来时间）：“Tra la casa e il parco”（在房子和公园之间）·“Arrivo fra dieci minuti”（我十分钟后到）。"
+  },
+  "SU": {
+    "en": "SU (on / about)",
+    "fr": "SU (sur)",
+    "es": "SU (sobre)",
+    "ar": "SU (على / عن)",
+    "uk": "SU (на / про)",
+    "zh": "SU（在…上 / 关于）"
+  },
+  "FRA": {
+    "en": "FRA (between / in [time])",
+    "fr": "FRA (entre / dans)",
+    "es": "FRA (entre / dentro de)",
+    "ar": "FRA (بين / بعد)",
+    "uk": "FRA (між / через)",
+    "zh": "FRA（在…之间 / …之后）"
+  },
+  "DI": {
+    "en": "DI (of / from)",
+    "fr": "DI (de)",
+    "es": "DI (de)",
+    "ar": "DI (من / لـ)",
+    "uk": "DI (з / родовий)",
+    "zh": "DI（的 / 来自）"
+  },
+  "CON · IN": {
+    "en": "CON (with) · IN (in)",
+    "fr": "CON (avec) · IN (en/dans)",
+    "es": "CON (con) · IN (en)",
+    "ar": "CON (مع) · IN (في)",
+    "uk": "CON (з) · IN (в/у)",
+    "zh": "CON（和/用）· IN（在…里）"
+  },
+  "🔗 Le Prime 5: DI · A · DA · IN · CON": {
+    "en": "🔗 The First 5: DI · A · DA · IN · CON",
+    "fr": "🔗 Les 5 premières : DI · A · DA · IN · CON",
+    "es": "🔗 Las primeras 5: DI · A · DA · IN · CON",
+    "ar": "🔗 الخمسة الأولى: DI · A · DA · IN · CON",
+    "uk": "🔗 Перші 5: DI · A · DA · IN · CON",
+    "zh": "🔗 前5个介词：DI · A · DA · IN · CON"
+  },
+  "DI (possesso, origine, materia): \"Il libro di Sara\" · \"Sono di Napoli\" · \"Un tavolo di legno\".": {
+    "en": "DI (possession, origin, material): \"Il libro di Sara\" (Sara's book) · \"Sono di Napoli\" (I'm from Naples) · \"Un tavolo di legno\" (A wooden table).",
+    "fr": "DI (possession, origine, matière) : « Il libro di Sara » (Le livre de Sara) · « Sono di Napoli » (Je suis de Naples) · « Un tavolo di legno » (Une table en bois).",
+    "es": "DI (posesión, origen, materia): \"Il libro di Sara\" (El libro de Sara) · \"Sono di Napoli\" (Soy de Nápoles) · \"Un tavolo di legno\" (Una mesa de madera).",
+    "ar": "DI (الملكية، الأصل، المادة): \"Il libro di Sara\" (كتاب سارة) · \"Sono di Napoli\" (أنا من نابولي) · \"Un tavolo di legno\" (طاولة من الخشب).",
+    "uk": "DI (приналежність, походження, матеріал): «Il libro di Sara» (Книга Сари) · «Sono di Napoli» (Я з Неаполя) · «Un tavolo di legno» (Дерев'яний стіл).",
+    "zh": "DI（所属、籍贯、材质）：“Il libro di Sara”（萨拉的书）·“Sono di Napoli”（我来自那不勒斯）·“Un tavolo di legno”（一张木桌）。"
+  },
+  "🔗 Le Altre 4: SU · PER · TRA / FRA": {
+    "en": "🔗 The Other 4: SU · PER · TRA / FRA",
+    "fr": "🔗 Les 4 autres : SU · PER · TRA / FRA",
+    "es": "🔗 Las otras 4: SU · PER · TRA / FRA",
+    "ar": "🔗 الأربعة الأخرى: SU · PER · TRA / FRA",
+    "uk": "🔗 Інші 4: SU · PER · TRA / FRA",
+    "zh": "🔗 另外4个介词：SU · PER · TRA / FRA"
+  },
+  "SU (posizione sopra / argomento): \"Un libro su Roma\" · \"Sul tavolo\".": {
+    "en": "SU (position on top / topic): \"Un libro su Roma\" (A book about Rome) · \"Sul tavolo\" (On the table).",
+    "fr": "SU (position dessus / sujet) : « Un libro su Roma » (Un livre sur Rome) · « Sul tavolo » (Sur la table).",
+    "es": "SU (posición encima / tema): \"Un libro su Roma\" (Un libro sobre Roma) · \"Sul tavolo\" (Sobre la mesa).",
+    "ar": "SU (الموقع فوق / الموضوع): \"Un libro su Roma\" (كتاب عن روما) · \"Sul tavolo\" (على الطاولة).",
+    "uk": "SU (положення зверху / тема): «Un libro su Roma» (Книга про Рим) · «Sul tavolo» (На столі).",
+    "zh": "SU（在上方的位置 / 主题）：“Un libro su Roma”（一本关于罗马的书）·“Sul tavolo”（在桌子上）。"
+  },
+  "1. Completa con la preposizione giusta: \"Il treno parte ___ Milano alle 9:00.\"": {
+    "en": "1. Complete with the right preposition: \"Il treno parte ___ Milano alle 9:00.\" (The train leaves ___ Milan at 9:00.)",
+    "fr": "1. Complète avec la bonne préposition : « Il treno parte ___ Milano alle 9:00. » (Le train part ___ Milan à 9 h 00.)",
+    "es": "1. Completa con la preposición adecuada: \"Il treno parte ___ Milano alle 9:00.\" (El tren sale ___ Milán a las 9:00.)",
+    "ar": "1. أكمل بحرف الجر المناسب: \"Il treno parte ___ Milano alle 9:00.\" (يغادر القطار ___ ميلانو الساعة 9:00.)",
+    "uk": "1. Доповни правильним прийменником: «Il treno parte ___ Milano alle 9:00.» (Потяг вирушає ___ Мілана о 9:00.)",
+    "zh": "1. 填入正确的介词：“Il treno parte ___ Milano alle 9:00.”（火车9:00出发___米兰。）"
+  },
+  "PER": {
+    "en": "PER (for / to)",
+    "fr": "PER (pour)",
+    "es": "PER (para / por)",
+    "ar": "PER (لـ / إلى)",
+    "uk": "PER (для / до)",
+    "zh": "PER（为了 / 前往）"
+  },
+  "2. Completa: \"Abito in Italia ___ due anni e parlo bene italiano!\"": {
+    "en": "2. Complete: \"Abito in Italia ___ due anni e parlo bene italiano!\" (I have lived in Italy ___ two years and I speak Italian well!)",
+    "fr": "2. Complète : « Abito in Italia ___ due anni e parlo bene italiano! » (J'habite en Italie ___ deux ans et je parle bien italien !)",
+    "es": "2. Completa: \"Abito in Italia ___ due anni e parlo bene italiano!\" (¡Vivo en Italia ___ dos años y hablo bien italiano!)",
+    "ar": "2. أكمل: \"Abito in Italia ___ due anni e parlo bene italiano!\" (أعيش في إيطاليا ___ سنتين وأتحدث الإيطالية جيداً!)",
+    "uk": "2. Доповни: «Abito in Italia ___ due anni e parlo bene italiano!» (Я живу в Італії ___ два роки і добре розмовляю італійською!)",
+    "zh": "2. 填空：“Abito in Italia ___ due anni e parlo bene italiano!”（我在意大利住了___两年，意大利语说得很好！）"
+  },
+  "DA": {
+    "en": "DA (from / since)",
+    "fr": "DA (de / depuis)",
+    "es": "DA (de / desde)",
+    "ar": "DA (من / منذ)",
+    "uk": "DA (з / від)",
+    "zh": "DA（从 / 自从）"
+  },
+  "3. Completa: \"L'autobus arriva ___ cinque minuti: aspettiamo qui!\"": {
+    "en": "3. Complete: \"L'autobus arriva ___ cinque minuti: aspettiamo qui!\" (The bus arrives ___ five minutes: let's wait here!)",
+    "fr": "3. Complète : « L'autobus arriva ___ cinque minuti: aspettiamo qui! » (Le bus arrive ___ cinq minutes : attendons ici !)",
+    "es": "3. Completa: \"L'autobus arriva ___ cinque minuti: aspettiamo qui!\" (El autobús llega ___ cinco minutos: ¡esperemos aquí!)",
+    "ar": "3. أكمل: \"L'autobus arriva ___ cinque minuti: aspettiamo qui!\" (تصل الحافلة ___ خمس دقائق: لننتظر هنا!)",
+    "uk": "3. Доповни: «L'autobus arriva ___ cinque minuti: aspettiamo qui!» (Автобус прибуває ___ п'ять хвилин: зачекаймо тут!)",
+    "zh": "3. 填空：“L'autobus arriva ___ cinque minuti: aspettiamo qui!”（公交车___五分钟后到：我们在这儿等吧！）"
+  },
+  "FRA (o TRA)": {
+    "en": "FRA (or TRA) (between / in)",
+    "fr": "FRA (ou TRA) (entre / dans)",
+    "es": "FRA (o TRA) (entre / dentro de)",
+    "ar": "FRA (أو TRA) (بين / بعد)",
+    "uk": "FRA (або TRA) (між / через)",
+    "zh": "FRA（或 TRA）（在…之间 / …之后）"
+  },
+  "4. Completa: \"Questa giacca è ___ lana e appartiene ___ Marco.\"": {
+    "en": "4. Complete: \"Questa giacca è ___ lana e appartiene ___ Marco.\" (This jacket is ___ wool and belongs ___ Marco.)",
+    "fr": "4. Complète : « Questa giacca è ___ lana e appartiene ___ Marco. » (Cette veste est ___ laine et appartient ___ Marco.)",
+    "es": "4. Completa: \"Questa giacca è ___ lana e appartiene ___ Marco.\" (Esta chaqueta es ___ lana y pertenece ___ Marco.)",
+    "ar": "4. أكمل: \"Questa giacca è ___ lana e appartiene ___ Marco.\" (هذه السترة ___ الصوف وتخصّ ___ ماركو.)",
+    "uk": "4. Доповни: «Questa giacca è ___ lana e appartiene ___ Marco.» (Ця куртка ___ вовни й належить ___ Марко.)",
+    "zh": "4. 填空：“Questa giacca è ___ lana e appartiene ___ Marco.”（这件夹克是___羊毛做的，属于___马可。）"
+  },
+  "DI · A": {
+    "en": "DI (of) · A (to)",
+    "fr": "DI (de) · A (à)",
+    "es": "DI (de) · A (a)",
+    "ar": "DI (من) · A (إلى/لـ)",
+    "uk": "DI (з) · A (до/кому)",
+    "zh": "DI（的/材质）· A（属于/到）"
+  },
+  "5. Completa: \"Ogni mattina vado a scuola ___ la mia migliore amica.\"": {
+    "en": "5. Complete: \"Ogni mattina vado a scuola ___ la mia migliore amica.\" (Every morning I go to school ___ my best friend.)",
+    "fr": "5. Complète : « Ogni mattina vado a scuola ___ la mia migliore amica. » (Chaque matin, je vais à l'école ___ ma meilleure amie.)",
+    "es": "5. Completa: \"Ogni mattina vado a scuola ___ la mia migliore amica.\" (Cada mañana voy a la escuela ___ mi mejor amiga.)",
+    "ar": "5. أكمل: \"Ogni mattina vado a scuola ___ la mia migliore amica.\" (كل صباح أذهب إلى المدرسة ___ أفضل صديقة لي.)",
+    "uk": "5. Доповни: «Ogni mattina vado a scuola ___ la mia migliore amica.» (Щоранку я ходжу до школи ___ моєю найкращою подругою.)",
+    "zh": "5. 填空：“Ogni mattina vado a scuola ___ la mia migliore amica.”（每天早上我都___我最好的朋友一起去上学。）"
+  },
+  "LE PREPOSIZIONI ARTICOLATE (TABELLA COMPLETA)": {
+    "en": "ARTICULATED PREPOSITIONS (COMPLETE TABLE)",
+    "fr": "LES PRÉPOSITIONS CONTRACTÉES (TABLEAU COMPLET)",
+    "es": "LAS PREPOSICIONES ARTICULADAS (TABLA COMPLETA)",
+    "ar": "حروف الجر المدمجة مع أداة التعريف (الجدول الكامل)",
+    "uk": "ЗЛИТІ ПРИЙМЕННИКИ (ПОВНА ТАБЛИЦЯ)",
+    "zh": "缩合介词（完整对照表）"
+  },
+  "Del, dello, dell', della, dei, degli, delle.": {
+    "en": "Del, dello, dell', della, dei, degli, delle (of the).",
+    "fr": "Del, dello, dell', della, dei, degli, delle (du, de la, de l', des).",
+    "es": "Del, dello, dell', della, dei, degli, delle (del, de la, de los, de las).",
+    "ar": "Del, dello, dell', della, dei, degli, delle (صيغ di مع أداة التعريف).",
+    "uk": "Del, dello, dell', della, dei, degli, delle (форми di з артиклем).",
+    "zh": "Del, dello, dell', della, dei, degli, delle（di 与定冠词的缩合形式）。"
+  },
+  "Al, allo, all', alla, ai, agli, alle.": {
+    "en": "Al, allo, all', alla, ai, agli, alle (to/at the).",
+    "fr": "Al, allo, all', alla, ai, agli, alle (au, à la, à l', aux).",
+    "es": "Al, allo, all', alla, ai, agli, alle (al, a la, a los, a las).",
+    "ar": "Al, allo, all', alla, ai, agli, alle (صيغ a مع أداة التعريف).",
+    "uk": "Al, allo, all', alla, ai, agli, alle (форми a з артиклем).",
+    "zh": "Al, allo, all', alla, ai, agli, alle（a 与定冠词的缩合形式）。"
+  },
+  "Dal, dallo, dall', dalla, dai, dagli, dalle.": {
+    "en": "Dal, dallo, dall', dalla, dai, dagli, dalle (from the).",
+    "fr": "Dal, dallo, dall', dalla, dai, dagli, dalle (du, de la, de l', des — provenance).",
+    "es": "Dal, dallo, dall', dalla, dai, dagli, dalle (desde el, de la, de los, de las).",
+    "ar": "Dal, dallo, dall', dalla, dai, dagli, dalle (صيغ da مع أداة التعريف).",
+    "uk": "Dal, dallo, dall', dalla, dai, dagli, dalle (форми da з артиклем).",
+    "zh": "Dal, dallo, dall', dalla, dai, dagli, dalle（da 与定冠词的缩合形式）。"
+  },
+  "Nel, nello, nell', nella, nei, negli, nelle.": {
+    "en": "Nel, nello, nell', nella, nei, negli, nelle (in the).",
+    "fr": "Nel, nello, nell', nella, nei, negli, nelle (dans le, dans la, dans l', dans les).",
+    "es": "Nel, nello, nell', nella, nei, negli, nelle (en el, en la, en los, en las).",
+    "ar": "Nel, nello, nell', nella, nei, negli, nelle (صيغ in مع أداة التعريف).",
+    "uk": "Nel, nello, nell', nella, nei, negli, nelle (форми in з артиклем).",
+    "zh": "Nel, nello, nell', nella, nei, negli, nelle（in 与定冠词的缩合形式）。"
+  },
+  "Sul, sullo, sull', sulla, sui, sugli, sulle.": {
+    "en": "Sul, sullo, sull', sulla, sui, sugli, sulle (on the).",
+    "fr": "Sul, sullo, sull', sulla, sui, sugli, sulle (sur le, sur la, sur l', sur les).",
+    "es": "Sul, sullo, sull', sulla, sui, sugli, sulle (sobre el, sobre la, sobre los, sobre las).",
+    "ar": "Sul, sullo, sull', sulla, sui, sugli, sulle (صيغ su مع أداة التعريف).",
+    "uk": "Sul, sullo, sull', sulla, sui, sugli, sulle (форми su з артиклем).",
+    "zh": "Sul, sullo, sull', sulla, sui, sugli, sulle（su 与定冠词的缩合形式）。"
+  },
+  "Esatto! IN + LA diventa sempre NELLA!": {
+    "en": "Exact! IN + LA always becomes NELLA!",
+    "fr": "Exact ! IN + LA devient toujours NELLA !",
+    "es": "¡Exacto! IN + LA siempre se convierte en NELLA.",
+    "ar": "صحيح! IN + LA تصبح دائماً NELLA!",
+    "uk": "Точно! IN + LA завжди перетворюється на NELLA!",
+    "zh": "没错！IN + LA 总是变成 NELLA！"
+  },
+  "IN si trasforma in NE- quando si unisce all'articolo: NELLA!": {
+    "en": "IN turns into NE- when combined with an article: NELLA!",
+    "fr": "IN se transforme en NE- lorsqu'il s'unit à l'article : NELLA !",
+    "es": "IN se transforma en NE- cuando se une al artículo: ¡NELLA!",
+    "ar": "يتحوّل IN إلى NE- عندما يندمج مع أداة التعريف: NELLA!",
+    "uk": "IN перетворюється на NE-, коли поєднується з артиклем: NELLA!",
+    "zh": "IN 与定冠词结合时会变成 NE-：NELLA！"
+  },
+  "SULLA significa \"sopra\" (SU + LA), dentro si dice NELLA!": {
+    "en": "SULLA means \"on top of\" (SU + LA); for \"inside\" you say NELLA!",
+    "fr": "SULLA signifie « sur » (SU + LA), pour « dans » on dit NELLA !",
+    "es": "SULLA significa \"encima\" (SU + LA); para \"dentro\" se dice NELLA.",
+    "ar": "SULLA تعني \"فوق\" (SU + LA)، أما \"في الداخل\" فنقول NELLA!",
+    "uk": "SULLA означає «зверху / на» (SU + LA), а «всередині» — NELLA!",
+    "zh": "SULLA 表示“在……上面”（SU + LA），表示“在里面”要说 NELLA！"
+  },
+  "Bravissimo! A + GLI = AGLI (davanti a s+consonante: studenti)!": {
+    "en": "Great job! A + GLI = AGLI (before s + consonant: studenti)!",
+    "fr": "Bravo ! A + GLI = AGLI (devant s + consonne : studenti) !",
+    "es": "¡Muy bien! A + GLI = AGLI (delante de s + consonante: studenti).",
+    "ar": "أحسنت! A + GLI = AGLI (قبل s + حرف ساكن: studenti)!",
+    "uk": "Чудово! A + GLI = AGLI (перед s + приголосний: studenti)!",
+    "zh": "太棒了！A + GLI = AGLI（在 s + 辅音前：studenti）！"
+  },
+  "Davanti a \"studenti\" l'articolo è GLI, quindi A + GLI = AGLI!": {
+    "en": "Before \"studenti\" (students) the article is GLI, so A + GLI = AGLI!",
+    "fr": "Devant « studenti » (étudiants), l'article est GLI, donc A + GLI = AGLI !",
+    "es": "Delante de \"studenti\" (estudiantes) el artículo es GLI, así que A + GLI = AGLI.",
+    "ar": "قبل \"studenti\" (الطلاب) أداة التعريف هي GLI، لذلك A + GLI = AGLI!",
+    "uk": "Перед «studenti» (студенти) вживається артикль GLI, тому A + GLI = AGLI!",
+    "zh": "在“studenti”（学生们）前面定冠词是 GLI，所以 A + GLI = AGLI！"
+  },
+  "Perfetto! SU + IL = SUL tavolo!": {
+    "en": "Perfect! SU + IL = SUL tavolo (on the table)!",
+    "fr": "Parfait ! SU + IL = SUL tavolo (sur la table) !",
+    "es": "¡Perfecto! SU + IL = SUL tavolo (sobre la mesa).",
+    "ar": "ممتاز! SU + IL = SUL tavolo (على الطاولة)!",
+    "uk": "Ідеально! SU + IL = SUL tavolo (на столі)!",
+    "zh": "完美！SU + IL = SUL tavolo（在桌子上）！"
+  },
+  "DAL indica provenienza (DA + IL), sopra si dice SUL!": {
+    "en": "DAL indicates origin (DA + IL); for \"on top\" you say SUL!",
+    "fr": "DAL indique la provenance (DA + IL), pour « sur » on dit SUL !",
+    "es": "DAL indica procedencia (DA + IL); para \"encima\" se dice SUL.",
+    "ar": "DAL يدل على المصدر (DA + IL)، أما \"فوق\" فنقول SUL!",
+    "uk": "DAL вказує на походження (DA + IL), а «зверху / на» — SUL!",
+    "zh": "DAL 表示来源（DA + IL），表示“在上面”要说 SUL！"
+  },
+  "Esatto! Davanti a Z usiamo LO, quindi DA + LO = DALLO zio!": {
+    "en": "Exact! Before Z we use LO, so DA + LO = DALLO zio (from/at the uncle's)!",
+    "fr": "Exact ! Devant Z on utilise LO, donc DA + LO = DALLO zio (chez/de l'oncle) !",
+    "es": "¡Exacto! Delante de Z usamos LO, así que DA + LO = DALLO zio (donde/del tío).",
+    "ar": "صحيح! قبل حرف Z نستخدم LO، لذلك DA + LO = DALLO zio (من/عند العم)!",
+    "uk": "Точно! Перед Z вживаємо LO, тому DA + LO = DALLO zio (від/у дядька)!",
+    "zh": "没错！在 Z 前面我们用 LO，所以 DA + LO = DALLO zio（从/去叔叔家）！"
+  },
+  "Davanti a \"zio\" l'articolo è LO (non IL): DALLO zio!": {
+    "en": "Before \"zio\" (uncle) the article is LO (not IL): DALLO zio!",
+    "fr": "Devant « zio » (oncle), l'article est LO (pas IL) : DALLO zio !",
+    "es": "Delante de \"zio\" (tío) el artículo es LO (no IL): ¡DALLO zio!",
+    "ar": "قبل \"zio\" (عم/خال) أداة التعريف هي LO (وليس IL): DALLO zio!",
+    "uk": "Перед «zio» (дядько) артикль — LO (не IL): DALLO zio!",
+    "zh": "在“zio”（叔叔）前面定冠词是 LO（不是 IL）：DALLO zio！"
+  },
+  "Ottimo! DI + LE = DELLE foglie!": {
+    "en": "Great! DI + LE = DELLE foglie (of the leaves)!",
+    "fr": "Excellent ! DI + LE = DELLE foglie (des feuilles) !",
+    "es": "¡Excelente! DI + LE = DELLE foglie (de las hojas).",
+    "ar": "رائع! DI + LE = DELLE foglie (الأوراق)!",
+    "uk": "Чудово! DI + LE = DELLE foglie (листя)!",
+    "zh": "太好了！DI + LE = DELLE foglie（树叶的）！"
+  },
+  "\"Foglie\" è femminile plurale (LE foglie): quindi DELLE!": {
+    "en": "\"Foglie\" (leaves) is feminine plural (LE foglie): therefore DELLE!",
+    "fr": "« Foglie » (feuilles) est féminin pluriel (LE foglie) : donc DELLE !",
+    "es": "\"Foglie\" (hojas) es femenino plural (LE foglie): ¡por lo tanto DELLE!",
+    "ar": "\"Foglie\" (أوراق) جمع مؤنث (LE foglie): لذلك DELLE!",
+    "uk": "«Foglie» (листя) — жіночий рід множини (LE foglie): отже DELLE!",
+    "zh": "“Foglie”（树叶）是阴性复数（LE foglie）：所以用 DELLE！"
+  },
+  "Quando DI, A, DA, IN, SU incontrano un articolo determinativo, si fondono in una sola parola:": {
+    "en": "When DI, A, DA, IN, SU meet a definite article, they merge into a single word:",
+    "fr": "Quand DI, A, DA, IN, SU rencontrent un article défini, ils fusionnent en un seul mot :",
+    "es": "Cuando DI, A, DA, IN, SU se encuentran con un artículo determinado, se fusionan en una sola palabra:",
+    "ar": "عندما تلتقي DI وA وDA وIN وSU بأداة تعريف، تندمج في كلمة واحدة:",
+    "uk": "Коли DI, A, DA, IN, SU зустрічаються з означеним артиклем, вони зливаються в одне слово:",
+    "zh": "当 DI, A, DA, IN, SU 遇到定冠词时，会合并成一个词："
+  },
+  "A + il/lo/l'/la/i/gli/le → AL · ALLO · ALL' · ALLA · AI · AGLI · ALLE": {
+    "en": "A (to/at) + il/lo/l'/la/i/gli/le → AL · ALLO · ALL' · ALLA · AI · AGLI · ALLE",
+    "fr": "A (à) + il/lo/l'/la/i/gli/le → AL · ALLO · ALL' · ALLA · AI · AGLI · ALLE",
+    "es": "A (a) + il/lo/l'/la/i/gli/le → AL · ALLO · ALL' · ALLA · AI · AGLI · ALLE",
+    "ar": "A (إلى/في) + il/lo/l'/la/i/gli/le → AL · ALLO · ALL' · ALLA · AI · AGLI · ALLE",
+    "uk": "A (до/в) + il/lo/l'/la/i/gli/le → AL · ALLO · ALL' · ALLA · AI · AGLI · ALLE",
+    "zh": "A（到/在）+ il/lo/l'/la/i/gli/le → AL · ALLO · ALL' · ALLA · AI · AGLI · ALLE"
+  },
+  "DA + il/lo/l'/la/i/gli/le → DAL · DALLO · DALL' · DALLA · DAI · DAGLI · DALLE": {
+    "en": "DA (from) + il/lo/l'/la/i/gli/le → DAL · DALLO · DALL' · DALLA · DAI · DAGLI · DALLE",
+    "fr": "DA (de/depuis) + il/lo/l'/la/i/gli/le → DAL · DALLO · DALL' · DALLA · DAI · DAGLI · DALLE",
+    "es": "DA (desde/de) + il/lo/l'/la/i/gli/le → DAL · DALLO · DALL' · DALLA · DAI · DAGLI · DALLE",
+    "ar": "DA (من/منذ) + il/lo/l'/la/i/gli/le → DAL · DALLO · DALL' · DALLA · DAI · DAGLI · DALLE",
+    "uk": "DA (від/з) + il/lo/l'/la/i/gli/le → DAL · DALLO · DALL' · DALLA · DAI · DAGLI · DALLE",
+    "zh": "DA（从/自从）+ il/lo/l'/la/i/gli/le → DAL · DALLO · DALL' · DALLA · DAI · DAGLI · DALLE"
+  },
+  "IN + il/lo/l'/la/i/gli/le → NEL · NELLO · NELL' · NELLA · NEI · NEGLI · NELLE": {
+    "en": "IN (in) + il/lo/l'/la/i/gli/le → NEL · NELLO · NELL' · NELLA · NEI · NEGLI · NELLE",
+    "fr": "IN (dans/en) + il/lo/l'/la/i/gli/le → NEL · NELLO · NELL' · NELLA · NEI · NEGLI · NELLE",
+    "es": "IN (en) + il/lo/l'/la/i/gli/le → NEL · NELLO · NELL' · NELLA · NEI · NEGLI · NELLE",
+    "ar": "IN (في) + il/lo/l'/la/i/gli/le → NEL · NELLO · NELL' · NELLA · NEI · NEGLI · NELLE",
+    "uk": "IN (у/в) + il/lo/l'/la/i/gli/le → NEL · NELLO · NELL' · NELLA · NEI · NEGLI · NELLE",
+    "zh": "IN（在…里）+ il/lo/l'/la/i/gli/le → NEL · NELLO · NELL' · NELLA · NEI · NEGLI · NELLE"
+  },
+  "SU + il/lo/l'/la/i/gli/le → SUL · SULLO · SULL' · SULLA · SUI · SUGLI · SULLE": {
+    "en": "SU (on) + il/lo/l'/la/i/gli/le → SUL · SULLO · SULL' · SULLA · SUI · SUGLI · SULLE",
+    "fr": "SU (sur) + il/lo/l'/la/i/gli/le → SUL · SULLO · SULL' · SULLA · SUI · SUGLI · SULLE",
+    "es": "SU (sobre) + il/lo/l'/la/i/gli/le → SUL · SULLO · SULL' · SULLA · SUI · SUGLI · SULLE",
+    "ar": "SU (على) + il/lo/l'/la/i/gli/le → SUL · SULLO · SULL' · SULLA · SUI · SUGLI · SULLE",
+    "uk": "SU (на) + il/lo/l'/la/i/gli/le → SUL · SULLO · SULL' · SULLA · SUI · SUGLI · SULLE",
+    "zh": "SU（在…上）+ il/lo/l'/la/i/gli/le → SUL · SULLO · SULL' · SULLA · SUI · SUGLI · SULLE"
+  },
+  "INLA": {
+    "en": "INLA (in + the)",
+    "fr": "INLA (dans + la)",
+    "es": "INLA (en + la)",
+    "ar": "INLA (في + الـ)",
+    "uk": "INLA (в + la)",
+    "zh": "INLA（在 + la）"
+  },
+  "SULLA": {
+    "en": "SULLA (on the)",
+    "fr": "SULLA (sur la)",
+    "es": "SULLA (sobre la)",
+    "ar": "SULLA (على الـ)",
+    "uk": "SULLA (на)",
+    "zh": "SULLA（在…上面）"
+  },
+  "AI": {
+    "en": "AI (to the)",
+    "fr": "AI (aux)",
+    "es": "AI (a los)",
+    "ar": "AI (إلى الـ)",
+    "uk": "AI (до / кому)",
+    "zh": "AI（向 / 给）"
+  },
+  "DAL": {
+    "en": "DAL (from the)",
+    "fr": "DAL (du)",
+    "es": "DAL (del)",
+    "ar": "DAL (من الـ)",
+    "uk": "DAL (від / з)",
+    "zh": "DAL（从…）"
+  },
+  "📊 Tabella delle Preposizioni Articolate": {
+    "en": "📊 Articulated Prepositions Table",
+    "fr": "📊 Tableau des prépositions contractées",
+    "es": "📊 Tabla de preposiciones articuladas",
+    "ar": "📊 جدول حروف الجر المدمجة مع أداة التعريف",
+    "uk": "📊 Таблиця злитих прийменників",
+    "zh": "📊 缩合介词对照表"
+  },
+  "DI + il/lo/l'/la/i/gli/le → DEL · DELLO · DELL' · DELLA · DEI · DEGLI · DELLE": {
+    "en": "DI (of) + il/lo/l'/la/i/gli/le → DEL · DELLO · DELL' · DELLA · DEI · DEGLI · DELLE",
+    "fr": "DI (de) + il/lo/l'/la/i/gli/le → DEL · DELLO · DELL' · DELLA · DEI · DEGLI · DELLE",
+    "es": "DI (de) + il/lo/l'/la/i/gli/le → DEL · DELLO · DELL' · DELLA · DEI · DEGLI · DELLE",
+    "ar": "DI (من/لـ) + il/lo/l'/la/i/gli/le → DEL · DELLO · DELL' · DELLA · DEI · DEGLI · DELLE",
+    "uk": "DI (з/родовий) + il/lo/l'/la/i/gli/le → DEL · DELLO · DELL' · DELLA · DEI · DEGLI · DELLE",
+    "zh": "DI（的）+ il/lo/l'/la/i/gli/le → DEL · DELLO · DELL' · DELLA · DEI · DEGLI · DELLE"
+  },
+  "1. Come si fondono IN + LA in \"Metto il quaderno ___ cartella\"?": {
+    "en": "1. How do IN + LA merge in \"Metto il quaderno ___ cartella\" (I put the notebook ___ the schoolbag)?",
+    "fr": "1. Comment fusionnent IN + LA dans « Metto il quaderno ___ cartella » (Je mets le cahier ___ le cartable) ?",
+    "es": "1. ¿Cómo se fusionan IN + LA en \"Metto il quaderno ___ cartella\" (Pongo el cuaderno ___ la mochila)?",
+    "ar": "1. كيف يندمج IN + LA في \"Metto il quaderno ___ cartella\" (أضع الدفتر ___ الحقيبة المدرسية)؟",
+    "uk": "1. Як зливаються IN + LA у реченні «Metto il quaderno ___ cartella» (Я кладу зошит ___ портфель)?",
+    "zh": "1. 在“Metto il quaderno ___ cartella”（我把笔记本放___书包里）中，IN + LA 如何合并？"
+  },
+  "NELLA": {
+    "en": "NELLA (in the)",
+    "fr": "NELLA (dans la)",
+    "es": "NELLA (en la)",
+    "ar": "NELLA (في الـ)",
+    "uk": "NELLA (у / в)",
+    "zh": "NELLA（在…里面）"
+  },
+  "2. Completa con A + GLI: \"La maestra spiega la lezione ___ studenti.\"": {
+    "en": "2. Complete with A + GLI: \"La maestra spiega la lezione ___ studenti.\" (The teacher explains the lesson ___ the students.)",
+    "fr": "2. Complète avec A + GLI : « La maestra spiega la lezione ___ studenti. » (La maîtresse explique la leçon ___ élèves.)",
+    "es": "2. Completa con A + GLI: \"La maestra spiega la lezione ___ studenti.\" (La maestra explica la lección ___ los estudiantes.)",
+    "ar": "2. أكمل بـ A + GLI: \"La maestra spiega la lezione ___ studenti.\" (المعلّمة تشرح الدرس ___ الطلاب.)",
+    "uk": "2. Доповни за допомогою A + GLI: «La maestra spiega la lezione ___ studenti.» (Вчителька пояснює урок ___ учням.)",
+    "zh": "2. 用 A + GLI 填空：“La maestra spiega la lezione ___ studenti.”（老师___学生们讲解课程。）"
+  },
+  "AGLI": {
+    "en": "AGLI (to the)",
+    "fr": "AGLI (aux)",
+    "es": "AGLI (a los)",
+    "ar": "AGLI (إلى الـ)",
+    "uk": "AGLI (до / кому)",
+    "zh": "AGLI（向 / 给）"
+  },
+  "3. Completa con SU + IL: \"Le chiavi di casa sono ___ tavolo della cucina.\"": {
+    "en": "3. Complete with SU + IL: \"Le chiavi di casa sono ___ tavolo della cucina.\" (The house keys are ___ the kitchen table.)",
+    "fr": "3. Complète avec SU + IL : « Le chiavi di casa sono ___ tavolo della cucina. » (Les clés de la maison sont ___ la table de la cuisine.)",
+    "es": "3. Completa con SU + IL: \"Le chiavi di casa sono ___ tavolo della cucina.\" (Las llaves de casa están ___ la mesa de la cocina.)",
+    "ar": "3. أكمل بـ SU + IL: \"Le chiavi di casa sono ___ tavolo della cucina.\" (مفاتيح المنزل ___ طاولة المطبخ.)",
+    "uk": "3. Доповни за допомогою SU + IL: «Le chiavi di casa sono ___ tavolo della cucina.» (Ключі від дому лежать ___ кухонному столі.)",
+    "zh": "3. 用 SU + IL 填空：“Le chiavi di casa sono ___ tavolo della cucina.”（家门钥匙在厨房桌子___。）"
+  },
+  "SUL": {
+    "en": "SUL (on the)",
+    "fr": "SUL (sur le)",
+    "es": "SUL (sobre el)",
+    "ar": "SUL (على الـ)",
+    "uk": "SUL (на)",
+    "zh": "SUL（在…上面）"
+  },
+  "4. Completa con DA + LO: \"Vado ___ zio che abita vicino al parco.\"": {
+    "en": "4. Complete with DA + LO: \"I am going ___ my uncle who lives near the park.\"",
+    "fr": "4. Complète avec DA + LO : « Je vais ___ l'oncle qui habite près du parc. »",
+    "es": "4. Completa con DA + LO: «Voy ___ tío que vive cerca del parque.»",
+    "ar": "4. أكمل باستخدام DA + LO: \"أنا ذاهب ___ العم الذي يسكن بالقرب من الحديقة.\"",
+    "uk": "4. Доповніть за допомогою DA + LO: «Я йду ___ дядька, який живе біля парку».",
+    "zh": "4. 用 DA + LO 填空：“我去___住在公园附近的叔叔那里。”"
+  },
+  "DALLO": {
+    "en": "DALLO (to/at the)",
+    "fr": "DALLO (chez le / du)",
+    "es": "DALLO (a casa del / del)",
+    "ar": "DALLO (عند / إلى)",
+    "uk": "DALLO (до / від)",
+    "zh": "DALLO（去/在……那里）"
+  },
+  "5. Completa con DI + LE: \"Il colore ___ foglie in autunno è arancione.\"": {
+    "en": "5. Complete with DI + LE: \"The color ___ leaves in autumn is orange.\"",
+    "fr": "5. Complète avec DI + LE : « La couleur ___ feuilles en automne est orange. »",
+    "es": "5. Completa con DI + LE: «El color ___ hojas en otoño es naranja.»",
+    "ar": "5. أكمل باستخدام DI + LE: \"لون ___ أوراق الشجر في الخريف برتقالي.\"",
+    "uk": "5. Доповніть за допомогою DI + LE: «Колір ___ листя восени — помаранчевий».",
+    "zh": "5. 用 DI + LE 填空：“秋天___树叶的颜色是橙色的。”"
+  },
+  "PALESTRA PREPOSIZIONI: A vs IN E LUOGHI QUOTIDIANI": {
+    "en": "PREPOSITIONS GYM: A vs IN AND EVERYDAY PLACES",
+    "fr": "ENTRAÎNEMENT PRÉPOSITIONS : A vs IN ET LIEUX DU QUOTIDIEN",
+    "es": "PRÁCTICA DE PREPOSICIONES: A vs IN Y LUGARES COTIDIANOS",
+    "ar": "تدريب حروف الجر: A مقابل IN والأماكن اليومية",
+    "uk": "ТРЕНАЖЕР ПРИЙМЕННИКІВ: A проти IN ТА ПОВСЯКДЕННІ МІСЦЯ",
+    "zh": "介词练习：A 与 IN 及日常场所"
+  },
+  "A Roma, a casa, a scuola, al bar, al parco, al supermercato.": {
+    "en": "In Rome, at home, at school, at the café, at the park, at the supermarket.",
+    "fr": "À Rome, à la maison, à l'école, au bar, au parc, au supermarché.",
+    "es": "En Roma, en casa, en la escuela, en el bar, en el parque, en el supermercado.",
+    "ar": "في روما، في المنزل، في المدرسة، في المقهى، في الحديقة، في السوبرماركت.",
+    "uk": "У Римі, вдома, у школі, у барі, у парку, у супермаркеті.",
+    "zh": "在罗马、在家、在学校、在咖啡馆、在公园、在超市。"
+  },
+  "In Italia, in Sicilia, in treno, in ufficio, in banca, in farmacia, in pizzeria.": {
+    "en": "In Italy, in Sicily, by train, at the office, at the bank, at the pharmacy, at the pizzeria.",
+    "fr": "En Italie, en Sicile, en train, au bureau, à la banque, à la pharmacie, à la pizzeria.",
+    "es": "En Italia, en Sicilia, en tren, en la oficina, en el banco, en la farmacia, en la pizzería.",
+    "ar": "في إيطاليا، في صقلية، بالقطار، في المكتب، في البنك، في الصيدلية، في مطعم البيتزا.",
+    "uk": "В Італії, на Сицилії, поїздом, в офісі, у банку, в аптеці, у піцерії.",
+    "zh": "在意大利、在西西里、乘火车、在办公室、在银行、在药房、在披萨店。"
+  },
+  "Da Maria, dal medico, dal dentista, dal panettiere.": {
+    "en": "At Maria's, at the doctor's, at the dentist's, at the baker's.",
+    "fr": "Chez Maria, chez le médecin, chez le dentiste, chez le boulanger.",
+    "es": "En casa de Maria, en el médico, en el dentista, en el panadero.",
+    "ar": "عند ماريا، عند الطبيب، عند طبيب الأسنان، عند الخباز.",
+    "uk": "У Марії, у лікаря, у стоматолога, у пекаря.",
+    "zh": "在玛丽亚家、在医生那里、在牙医那里、在面包师那里。"
+  },
+  "Esatto! IN con gli Stati (in Francia), A con le città (a Parigi)!": {
+    "en": "Exactly! Use IN with countries (in Francia — in France), and A with cities (a Parigi — in Paris)!",
+    "fr": "Exact ! On utilise IN avec les pays (in Francia — en France) et A avec les villes (a Parigi — à Paris) !",
+    "es": "¡Exacto! Se usa IN con los países (in Francia — en Francia) y A con las ciudades (a Parigi — en París).",
+    "ar": "بالضبط! نستخدم IN مع الدول (in Francia — في فرنسا)، وA مع المدن (a Parigi — في باريس)!",
+    "uk": "Точно! IN вживається з країнами (in Francia — у Франції), а A — з містами (a Parigi — у Парижі)!",
+    "zh": "完全正确！国家用 IN（in Francia — 在法国），城市用 A（a Parigi — 在巴黎）！"
+  },
+  "È il contrario: IN per le nazioni e A per le città!": {
+    "en": "It is the opposite: IN for nations and A for cities!",
+    "fr": "C'est l'inverse : IN pour les nations et A pour les villes !",
+    "es": "¡Es al revés: IN para los países y A para las ciudades!",
+    "ar": "العكس تماماً: IN للدول وA للمدن!",
+    "uk": "Навпаки: IN — для країн, а A — для міст!",
+    "zh": "正好相反：国家用 IN，城市用 A！"
+  },
+  "Bravissimo! Con le persone/professioni si usa DAL (dal dentista), con i negozi in -IA si usa IN (in farmacia)!": {
+    "en": "Well done! With people/professions we use DAL (dal dentista — to the dentist), and with shops ending in -IA we use IN (in farmacia — to the pharmacy)!",
+    "fr": "Bravo ! Avec les personnes/professions on utilise DAL (dal dentista — chez le dentiste), et avec les commerces en -IA on utilise IN (in farmacia — à la pharmacie) !",
+    "es": "¡Muy bien! Con personas/profesiones se usa DAL (dal dentista — al dentista) y con tiendas terminadas en -IA se usa IN (in farmacia — a la farmacia).",
+    "ar": "أحسنت! مع الأشخاص والمهن نستخدم DAL (dal dentista — عند طبيب الأسنان)، ومع المتاجر المنتهية بـ -IA نستخدم IN (in farmacia — إلى الصيدلية)!",
+    "uk": "Чудово! З людьми та професіями вживається DAL (dal dentista — до стоматолога), а з закладами на -IA — IN (in farmacia — в аптеку)!",
+    "zh": "太棒了！表示人或职业用 DAL（dal dentista — 去牙医那里），表示以 -IA 结尾的商店用 IN（in farmacia — 去药房）！"
+  },
+  "Ricorda: DAL dentista (persona) e IN farmacia (negozio in -ia)!": {
+    "en": "Remember: DAL dentista (person — to the dentist) and IN farmacia (shop ending in -ia — to the pharmacy)!",
+    "fr": "Retiens : DAL dentista (personne — chez le dentiste) et IN farmacia (commerce en -ia — à la pharmacie) !",
+    "es": "¡Recuerda: DAL dentista (persona — al dentista) e IN farmacia (tienda en -ia — a la farmacia)!",
+    "ar": "تذكر: DAL dentista (شخص — عند طبيب الأسنان) وIN farmacia (متجر ينتهي بـ -ia — في الصيدلية)!",
+    "uk": "Запам'ятай: DAL dentista (людина — до стоматолога) та IN farmacia (заклад на -ia — в аптеку)!",
+    "zh": "记住：DAL dentista（人 — 去牙医那里）和 IN farmacia（以 -ia 结尾的商店 — 去药房）！"
+  },
+  "Perfetto! Con i mezzi si usa IN, solo \"a piedi\" usa A!": {
+    "en": "Perfect! With means of transport we use IN; only \"a piedi\" (on foot) uses A!",
+    "fr": "Parfait ! Avec les moyens de transport on utilise IN ; seul « a piedi » (à pied) utilise A !",
+    "es": "¡Perfecto! Con los medios de transporte se usa IN; solo «a piedi» (a pie) usa A.",
+    "ar": "ممتاز! مع وسائل النقل نستخدم IN، فقط \"a piedi\" (سيراً على الأقدام) تستخدم A!",
+    "uk": "Ідеально! З видами транспорту вживається IN, лише «a piedi» (пішки) вживається з A!",
+    "zh": "完美！交通工具用 IN，只有 “a piedi”（步行）用 A！"
+  },
+  "Con i mezzi di trasporto si usa sempre IN!": {
+    "en": "With means of transport you always use IN!",
+    "fr": "Avec les moyens de transport, on utilise toujours IN !",
+    "es": "¡Con los medios de transporte siempre se usa IN!",
+    "ar": "مع وسائل النقل نستخدم دائماً IN!",
+    "uk": "З видами транспорту завжди вживається IN!",
+    "zh": "交通工具总是用 IN！"
+  },
+  "Esatto! IN pizzeria (negozio in -ia) e AL cinema!": {
+    "en": "Exactly! IN pizzeria (shop ending in -ia — at the pizzeria) and AL cinema (to the cinema)!",
+    "fr": "Exact ! IN pizzeria (commerce en -ia — à la pizzeria) et AL cinema (au cinéma) !",
+    "es": "¡Exacto! IN pizzeria (local en -ia — en la pizzería) y AL cinema (al cine).",
+    "ar": "بالضبط! IN pizzeria (متجر ينتهي بـ -ia — في مطعم البيتزا) وAL cinema (إلى السينما)!",
+    "uk": "Точно! IN pizzeria (заклад на -ia — у піцерії) та AL cinema (у кіно)!",
+    "zh": "完全正确！IN pizzeria（以 -ia 结尾的店 — 在披萨店）和 AL cinema（去电影院）！"
+  },
+  "Ricorda: IN pizzeria e AL cinema!": {
+    "en": "Remember: IN pizzeria (at the pizzeria) and AL cinema (to the cinema)!",
+    "fr": "Retiens : IN pizzeria (à la pizzeria) et AL cinema (au cinéma) !",
+    "es": "¡Recuerda: IN pizzeria (en la pizzería) y AL cinema (al cine)!",
+    "ar": "تذكر: IN pizzeria (في مطعم البيتزا) وAL cinema (إلى السينما)!",
+    "uk": "Запам'ятай: IN pizzeria (у піцерії) та AL cinema (у кіно)!",
+    "zh": "记住：IN pizzeria（在披萨店）和 AL cinema（去电影院）！"
+  },
+  "Ottimo! \"A casa\" è senza articolo, mentre \"al parco\" usa A + IL!": {
+    "en": "Great! \"A casa\" (home) has no article, whereas \"al parco\" (to the park) uses A + IL!",
+    "fr": "Très bien ! « A casa » (à la maison) n'a pas d'article, tandis que « al parco » (au parc) utilise A + IL !",
+    "es": "¡Excelente! «A casa» (a casa) no lleva artículo, mientras que «al parco» (al parque) usa A + IL.",
+    "ar": "رائع! \"A casa\" (إلى المنزل) بدون أداة تعريف، بينما \"al parco\" (إلى الحديقة) تستخدم A + IL!",
+    "uk": "Чудово! «A casa» (додому) вживається без артикля, а «al parco» (у парк) використовує A + IL!",
+    "zh": "很好！“A casa”（回家）不加冠词，而 “al parco”（去公园）用 A + IL！"
+  },
+  "Con il verbo andare/tornare diciamo \"a casa\" e \"al parco\"!": {
+    "en": "With the verb andare/tornare (to go/return) we say \"a casa\" (home) and \"al parco\" (to the park)!",
+    "fr": "Avec les verbes andare/tornare (aller/rentrer), on dit « a casa » (à la maison) et « al parco » (au parc) !",
+    "es": "Con los verbos andare/tornare (ir/volver) decimos «a casa» (a casa) y «al parco» (al parque).",
+    "ar": "مع الفعل andare/tornare (يذهب/يعود) نقول \"a casa\" (إلى المنزل) و\"al parco\" (إلى الحديقة)!",
+    "uk": "З дієсловами andare/tornare (йти/повертатися) ми кажемо «a casa» (додому) та «al parco» (у парк)!",
+    "zh": "搭配动词 andare/tornare（去/回）时，我们说 “a casa”（回家）和 “al parco”（去公园）！"
+  },
+  "Allenati a scegliere senza errori tra A, IN, DA e le preposizioni articolate nei contesti di ogni giorno:": {
+    "en": "Practice choosing without mistakes between A, IN, DA, and articulated prepositions in everyday contexts:",
+    "fr": "Entraîne-toi à choisir sans erreur entre A, IN, DA et les prépositions articulées dans des contextes du quotidien :",
+    "es": "Practica cómo elegir sin errores entre A, IN, DA y las preposiciones articuladas en contextos cotidianos:",
+    "ar": "تدرّب على الاختيار دون أخطاء بين A وIN وDA وحروف الجر المركّبة في المواقف اليومية:",
+    "uk": "Тренуйтеся безпомилково обирати між A, IN, DA та злитими прийменниками у повсякденних ситуаціях:",
+    "zh": "练习在日常语境中准确选择 A、IN、DA 及缩合前置词："
+  },
+  "Usiamo IN con: STATI e REGIONI (in Italia, in Sicilia), mezzi (in treno, in bici, in auto), in ufficio, in banca, in farmacia, in pizzeria, in vacanza.": {
+    "en": "We use IN with: COUNTRIES and REGIONS (in Italia — in Italy, in Sicilia — in Sicily), transport (in treno — by train, in bici — by bike, in auto — by car), at the office (in ufficio), at the bank (in banca), at the pharmacy (in farmacia), at the pizzeria (in pizzeria), on vacation (in vacanza).",
+    "fr": "On utilise IN avec : PAYS et RÉGIONS (in Italia — en Italie, in Sicilia — en Sicile), transports (in treno — en train, in bici — à vélo, in auto — en voiture), au bureau (in ufficio), à la banque (in banca), à la pharmacie (in farmacia), à la pizzeria (in pizzeria), en vacances (in vacanza).",
+    "es": "Usamos IN con: PAÍSES y REGIONES (in Italia — en Italia, in Sicilia — en Sicilia), medios de transporte (in treno — en tren, in bici — en bici, in auto — en coche), en la oficina (in ufficio), en el banco (in banca), en la farmacia (in farmacia), en la pizzería (in pizzeria), de vacaciones (in vacanza).",
+    "ar": "نستخدم IN مع: الدول والأقاليم (in Italia — في إيطاليا، in Sicilia — في صقلية)، ووسائل النقل (in treno — بالقطار، in bici — بالدراجة، in auto — بالسيارة)، وفي المكتب (in ufficio)، وفي البنك (in banca)، وفي الصيدلية (in farmacia)، وفي مطعم البيتزا (in pizzeria)، وفي إجازة (in vacanza).",
+    "uk": "Ми вживаємо IN з: КРАЇНАМИ та РЕГІОНАМИ (in Italia — в Італії, in Sicilia — на Сицилії), транспортом (in treno — поїздом, in bici — велосипедом, in auto — машиною), в офісі (in ufficio), у банку (in banca), в аптеці (in farmacia), у піцерії (in pizzeria), у відпустці (in vacanza).",
+    "zh": "我们用 IN 搭配：国家和地区（in Italia — 在意大利，in Sicilia — 在西西里）、交通工具（in treno — 乘火车，in bici — 骑自行车，in auto — 乘汽车）、在办公室（in ufficio）、在银行（in banca）、在药房（in farmacia）、在披萨店（in pizzeria）、在度假（in vacanza）。"
+  },
+  "Usiamo DA (o DAL/DALLA) con le PERSONE e professioni: da Maria, dal medico, dal dentista, dal panettiere.": {
+    "en": "We use DA (or DAL/DALLA) with PEOPLE and professions: da Maria (at Maria's), dal medico (at the doctor's), dal dentista (at the dentist's), dal panettiere (at the baker's).",
+    "fr": "On utilise DA (ou DAL/DALLA) avec les PERSONNES et professions : da Maria (chez Maria), dal medico (chez le médecin), dal dentista (chez le dentiste), dal panettiere (chez le boulanger).",
+    "es": "Usamos DA (o DAL/DALLA) con PERSONAS y profesiones: da Maria (en casa de Maria), dal medico (en el médico), dal dentista (en el dentista), dal panettiere (en el panadero).",
+    "ar": "نستخدم DA (أو DAL/DALLA) مع الأشخاص والمهن: da Maria (عند ماريا)، dal medico (عند الطبيب)، dal dentista (عند طبيب الأسنان)، dal panettiere (عند الخباز).",
+    "uk": "Ми вживаємо DA (або DAL/DALLA) з ЛЮДЬМИ та професіями: da Maria (у Марії), dal medico (у лікаря), dal dentista (у стоматолога), dal panettiere (у пекаря).",
+    "zh": "我们用 DA（或 DAL/DALLA）搭配人和职业：da Maria（在玛丽亚家）、dal medico（在医生那里）、dal dentista（在牙医那里）、dal panettiere（在面包师那里）。"
+  },
+  "A · IN": {
+    "en": "A (to/at) · IN (in)",
+    "fr": "A (à) · IN (en/dans)",
+    "es": "A (a/en) · IN (en)",
+    "ar": "A (إلى/في) · IN (في)",
+    "uk": "A (до/в) · IN (в/у)",
+    "zh": "A（在/去） · IN（在/去）"
+  },
+  "AL · A": {
+    "en": "AL (to/at the) · A (to/at)",
+    "fr": "AL (au) · A (à)",
+    "es": "AL (al) · A (a/en)",
+    "ar": "AL (إلى الـ) · A (إلى/في)",
+    "uk": "AL (до/в) · A (до/в)",
+    "zh": "AL（去/在那个） · A（去/在）"
+  },
+  "Vado A bicicletta / A treno": {
+    "en": "I go by bicycle / by train (a bicicletta / a treno)",
+    "fr": "Je vais à vélo / en train (a bicicletta / a treno)",
+    "es": "Voy en bicicleta / en tren (a bicicletta / a treno)",
+    "ar": "أذهب بالدراجة / بالقطار (a bicicletta / a treno)",
+    "uk": "Я їду велосипедом / поїздом (a bicicletta / a treno)",
+    "zh": "我骑自行车 / 乘火车去（a bicicletta / a treno）"
+  },
+  "AL · IN": {
+    "en": "AL (to/at the) · IN (in)",
+    "fr": "AL (au) · IN (en/dans)",
+    "es": "AL (al) · IN (en)",
+    "ar": "AL (إلى الـ) · IN (في)",
+    "uk": "AL (до/в) · IN (в/у)",
+    "zh": "AL（去/在那个） · IN（在/去）"
+  },
+  "IN · NEL": {
+    "en": "IN (in) · NEL (in the)",
+    "fr": "IN (en/dans) · NEL (dans le)",
+    "es": "IN (en) · NEL (en el)",
+    "ar": "IN (في) · NEL (في الـ)",
+    "uk": "IN (в/у) · NEL (у тому)",
+    "zh": "IN（在） · NEL（在那个里面）"
+  },
+  "🎯 Regola d'Oro: A oppure IN?": {
+    "en": "🎯 Golden Rule: A or IN?",
+    "fr": "🎯 Règle d'or : A ou IN ?",
+    "es": "🎯 Regla de oro: ¿A o IN?",
+    "ar": "🎯 القاعدة الذهبية: A أم IN؟",
+    "uk": "🎯 Золоте правило: A чи IN?",
+    "zh": "🎯 黄金法则：用 A 还是 IN？"
+  },
+  "Usiamo A (o AL/ALLA) con: CITTÀ (a Roma, a Bari), a casa, a scuola, a letto, al bar, al parco, al supermercato, al cinema.": {
+    "en": "We use A (or AL/ALLA) with: CITIES (a Roma — in Rome, a Bari — in Bari), at home (a casa), at school (a scuola), in bed (a letto), at the café (al bar), at the park (al parco), at the supermarket (al supermercato), at the cinema (al cinema).",
+    "fr": "On utilise A (ou AL/ALLA) avec : VILLES (a Roma — à Rome, a Bari — à Bari), à la maison (a casa), à l'école (a scuola), au lit (a letto), au bar (al bar), au parc (al parco), au supermarché (al supermarché), au cinéma (al cinema).",
+    "es": "Usamos A (o AL/ALLA) con: CIUDADES (a Roma — en Roma, a Bari — en Bari), en casa (a casa), en la escuela (a scuola), en la cama (a letto), en el bar (al bar), en el parque (al parco), en el supermercado (al supermercato), en el cine (al cinema).",
+    "ar": "نستخدم A (أو AL/ALLA) مع: المدن (a Roma — في روما، a Bari — في باري)، في المنزل (a casa)، في المدرسة (a scuola)، في السرير (a letto)، في المقهى (al bar)، في الحديقة (al parco)، في السوبرماركت (al supermercato)، في السينما (al cinema).",
+    "uk": "Ми вживаємо A (або AL/ALLA) з: МІСТАМИ (a Roma — у Римі, a Bari — у Барі), вдома (a casa), у школі (a scuola), у ліжку (a letto), у барі (al bar), у парку (al parco), у супермаркеті (al supermercato), у кіно (al cinema).",
+    "zh": "我们用 A（或 AL/ALLA）搭配：城市（a Roma — 在罗马，a Bari — 在巴里）、在家（a casa）、在学校（a scuola）、在床上（a letto）、在咖啡馆（al bar）、在公园（al parco）、在超市（al supermercato）、在电影院（al cinema）。"
+  },
+  "1. Completa: \"Mia cugina vive ___ Francia, ___ Parigi.\"": {
+    "en": "1. Complete: \"My cousin lives ___ France, ___ Paris.\"",
+    "fr": "1. Complète : « Ma cousine vit ___ France, ___ Paris. »",
+    "es": "1. Completa: «Mi prima vive ___ Francia, ___ París.»",
+    "ar": "1. أكمل: \"ابنة عمي تعيش ___ فرنسا، ___ باريس.\"",
+    "uk": "1. Доповніть: «Моя двоюрідна сестра живе ___ Франції, ___ Парижі».",
+    "zh": "1. 填空：“我的表姐住在 ___ 法国，___ 巴黎。”"
+  },
+  "IN · A": {
+    "en": "IN (in) · A (to/at)",
+    "fr": "IN (en/dans) · A (à)",
+    "es": "IN (en) · A (a/en)",
+    "ar": "IN (في) · A (إلى/في)",
+    "uk": "IN (в/у) · A (до/в)",
+    "zh": "IN（在/去） · A（在/去）"
+  },
+  "2. Completa: \"Oggi pomeriggio devo andare ___ dentista e poi ___ farmacia.\"": {
+    "en": "2. Complete: \"This afternoon I have to go ___ the dentist and then ___ the pharmacy.\"",
+    "fr": "2. Complète : « Cet après-midi je dois aller ___ dentiste et ensuite ___ pharmacie. »",
+    "es": "2. Completa: «Esta tarde tengo que ir ___ dentista y luego ___ farmacia.»",
+    "ar": "2. أكمل: \"بعد ظهر اليوم يجب أن أذهب ___ طبيب الأسنان ثم ___ الصيدلية.\"",
+    "uk": "2. Доповніть: «Сьогодні вдень я маю піти ___ стоматолога, а потім ___ аптеку».",
+    "zh": "2. 填空：“今天下午我得去 ___ 牙医那里，然后去 ___ 药房。”"
+  },
+  "DAL · IN": {
+    "en": "DAL (to/at the) · IN (in)",
+    "fr": "DAL (chez le) · IN (à/en)",
+    "es": "DAL (al) · IN (a/en)",
+    "ar": "DAL (عند / إلى) · IN (إلى / في)",
+    "uk": "DAL (до) · IN (в/у)",
+    "zh": "DAL（去……那里） · IN（去/在）"
+  },
+  "3. Come dici correttamente che usi la bicicletta o il treno per spostarti?": {
+    "en": "3. How do you correctly say that you use a bicycle or a train to get around?",
+    "fr": "3. Comment dis-tu correctement que tu utilises le vélo ou le train pour te déplacer ?",
+    "es": "3. ¿Cómo dices correctamente que usas la bicicleta o el tren para desplazarte?",
+    "ar": "3. كيف تقول بشكل صحيح إنك تستخدم الدراجة أو القطار للتنقل؟",
+    "uk": "3. Як правильно сказати, що ви користуєтеся велосипедом або поїздом для пересування?",
+    "zh": "3. 如何正确表达你骑自行车或乘火车出行？"
+  },
+  "Vado IN bicicletta / IN treno (ma A piedi!)": {
+    "en": "I go by bicycle / by train (in bicicletta / in treno — but on foot: a piedi!)",
+    "fr": "Je vais à vélo / en train (in bicicletta / in treno — mais à pied : a piedi !)",
+    "es": "Voy en bicicleta / en tren (in bicicletta / in treno — ¡pero a pie: a piedi!)",
+    "ar": "أذهب بالدراجة / بالقطار (in bicicletta / in treno — لكن سيراً على الأقدام: a piedi!)",
+    "uk": "Я їду велосипедом / поїздом (in bicicletta / in treno — але пішки: a piedi!)",
+    "zh": "我骑自行车 / 乘火车去（in bicicletta / in treno —— 但步行用 a piedi！）"
+  },
+  "4. Completa: \"Sabato sera mangiamo una pizza ___ pizzeria e poi andiamo ___ cinema.\"": {
+    "en": "4. Complete: \"On Saturday evening we eat a pizza ___ the pizzeria and then we go ___ the cinema.\"",
+    "fr": "4. Complète : « Samedi soir nous mangeons une pizza ___ pizzeria et ensuite nous allons ___ cinéma. »",
+    "es": "4. Completa: «El sábado por la noche comemos una pizza ___ pizzería y luego vamos ___ cine.»",
+    "ar": "4. أكمل: \"مساء السبت نأكل بيتزا ___ مطعم البيتزا ثم نذهب ___ السينما.\"",
+    "uk": "4. Доповніть: «У суботу ввечері ми їмо піцу ___ піцерії, а потім ідемо ___ кіно».",
+    "zh": "4. 填空：“周六晚上我们在 ___ 披萨店吃披萨，然后去 ___ 电影院。”"
+  },
+  "IN · AL": {
+    "en": "IN (in) · AL (to/at the)",
+    "fr": "IN (en/dans) · AL (au)",
+    "es": "IN (en) · AL (al)",
+    "ar": "IN (في) · AL (إلى الـ)",
+    "uk": "IN (в/у) · AL (до/в)",
+    "zh": "IN（在） · AL（去/在那个）"
+  },
+  "5. Completa: \"Torno ___ casa alle 14:00 e dopo pranzo vado ___ parco con mio fratello.\"": {
+    "en": "5. Complete: \"I return ___ home at 2:00 PM and after lunch I go ___ the park with my brother.\"",
+    "fr": "5. Complète : « Je rentre ___ la maison à 14 h 00 et après le déjeuner je vais ___ parc avec mon frère. »",
+    "es": "5. Completa: «Vuelvo ___ casa a las 14:00 y después de comer voy ___ parque con mi hermano.»",
+    "ar": "5. أكمل: \"أعود ___ المنزل الساعة 14:00 وبعد الغداء أذهب ___ الحديقة مع أخي.\"",
+    "uk": "5. Доповніть: «Я повертаюся ___ додому о 14:00, а після обіду йду ___ парку з братом».",
+    "zh": "5. 填空：“我 14:00 回 ___ 家，午饭后和弟弟去 ___ 公园。”"
+  },
+  "A · AL": {
+    "en": "A (to/at) · AL (to/at the)",
+    "fr": "A (à) · AL (au)",
+    "es": "A (a) · AL (al)",
+    "ar": "A (إلى) · AL (إلى الـ)",
+    "uk": "A (до/в) · AL (до/в)",
+    "zh": "A（去/在） · AL（去/在那个）"
+  },
+  "ESSERE E AVERE NEI 3 TEMPI + PAROLE DEL TEMPO": {
+    "en": "ESSERE (TO BE) AND AVERE (TO HAVE) IN 3 TENSES + TIME WORDS",
+    "fr": "ESSERE (ÊTRE) ET AVERE (AVOIR) AUX 3 TEMPS + MOTS DU TEMPS",
+    "es": "ESSERE (SER/ESTAR) Y AVERE (TENER/HABER) EN 3 TIEMPOS + PALABRAS DE TIEMPO",
+    "ar": "فعلا ESSERE (يكون) وAVERE (يملك) في 3 أزمنة + كلمات الوقت",
+    "uk": "ESSERE (БУТИ) І AVERE (МАТИ) У 3 ЧАСАХ + СЛОВА ЧАСУ",
+    "zh": "ESSERE（是）与 AVERE（有）的三种时态 + 时间词"
+  },
+  "L'altro ieri, ieri, la settimana scorsa, l'anno scorso.": {
+    "en": "The day before yesterday, yesterday, last week, last year.",
+    "fr": "Avant-hier, hier, la semaine dernière, l'année dernière.",
+    "es": "Anteayer, ayer, la semana pasada, el año pasado.",
+    "ar": "أول أمس، أمس، الأسبوع الماضي، العام الماضي.",
+    "uk": "Позавчора, учора, минулого тижня, минулого року.",
+    "zh": "前天、昨天、上周、去年。"
+  },
+  "Oggi, adesso, questo mese, quest'anno.": {
+    "en": "Today, now, this month, this year.",
+    "fr": "Aujourd'hui, maintenant, ce mois-ci, cette année.",
+    "es": "Hoy, ahora, este mes, este año.",
+    "ar": "اليوم، الآن، هذا الشهر، هذا العام.",
+    "uk": "Сьогодні, зараз, цього місяця, цього року.",
+    "zh": "今天、现在、这个月、今年。"
+  },
+  "Domani, dopodomani, la settimana prossima, l'anno prossimo.": {
+    "en": "Tomorrow, the day after tomorrow, next week, next year.",
+    "fr": "Demain, après-demain, la semaine prochaine, l'année prochaine.",
+    "es": "Mañana, pasado mañana, la próxima semana, el próximo año.",
+    "ar": "غداً، بعد غد، الأسبوع القادم، العام القادم.",
+    "uk": "Завтра, післязавтра, наступного тижня, наступного року.",
+    "zh": "明天、后天、下周、明年。"
+  },
+  "Ieri ero, oggi sono, domani sarò. Ieri era martedì, oggi è mercoledì, domani sarà giovedì.": {
+    "en": "Yesterday I was, today I am, tomorrow I will be. Yesterday was Tuesday, today is Wednesday, tomorrow will be Thursday.",
+    "fr": "Hier j'étais, aujourd'hui je suis, demain je serai. Hier c'était mardi, aujourd'hui c'est mercredi, demain ce sera jeudi.",
+    "es": "Ayer era/estaba, hoy soy/estoy, mañana seré/estaré. Ayer fue martes, hoy es miércoles, mañana será jueves.",
+    "ar": "أمس كنتُ، اليوم أنا أكون، غداً سأكون. أمس كان الثلاثاء، اليوم هو الأربعاء، غداً سيكون الخميس.",
+    "uk": "Учора я був, сьогодні я є, завтра я буду. Учора був вівторок, сьогодні середа, завтра буде четвер.",
+    "zh": "昨天我是，今天我是，明天我将是。昨天是星期二，今天是星期三，明天将是星期四。"
+  },
+  "Ieri avevo, oggi ho, domani avrò.": {
+    "en": "Yesterday I had, today I have, tomorrow I will have.",
+    "fr": "Hier j'avais, aujourd'hui j'ai, demain j'aurai.",
+    "es": "Ayer tenía, hoy tengo, mañana tendré.",
+    "ar": "أمس كان لديّ، اليوم لديّ، غداً سيكون لديّ.",
+    "uk": "Учора я мав, сьогодні я маю, завтра я матиму.",
+    "zh": "昨天我有，今天我有，明天我将有。"
+  },
+  "Esatto! Al passato diciamo: Ieri ERA martedì!": {
+    "en": "Exactly! In the past we say: Yesterday was Tuesday (Ieri ERA martedì)!",
+    "fr": "Exact ! Au passé on dit : Hier c'était mardi (Ieri ERA martedì) !",
+    "es": "¡Exacto! En pasado decimos: Ayer era martes (Ieri ERA martedì).",
+    "ar": "بالضبط! في الماضي نقول: أمس كان الثلاثاء (Ieri ERA martedì)!",
+    "uk": "Точно! У минулому часі ми кажемо: Учора був вівторок (Ieri ERA martedì)!",
+    "zh": "完全正确！表示过去时我们说：昨天是星期二（Ieri ERA martedì）！"
+  },
+  "SARÀ è futuro (domani), non passato (ieri)!": {
+    "en": "SARÀ (will be) is future (tomorrow), not past (yesterday)!",
+    "fr": "SARÀ (sera) est au futur (demain), pas au passé (hier) !",
+    "es": "¡SARÀ (será) es futuro (mañana), no pasado (ayer)!",
+    "ar": "SARÀ (سيكون) للمستقبل (غداً)، وليس للماضي (أمس)!",
+    "uk": "SARÀ (буде) — це майбутній час (завтра), а не минулий (учора)!",
+    "zh": "SARÀ（将是）是将来时（明天），不是过去时（昨天）！"
+  },
+  "È indica il presente (oggi)!": {
+    "en": "È (is) indicates the present (today)!",
+    "fr": "È (est) indique le présent (aujourd'hui) !",
+    "es": "¡È (es) indica el presente (hoy)!",
+    "ar": "È (هو/يكون) تدل على الحاضر (اليوم)!",
+    "uk": "È (є) вказує на теперішній час (сьогодні)!",
+    "zh": "È（是）表示现在时（今天）！"
+  },
+  "Bravissimo! Con \"domani\" usiamo il futuro: SARÀ!": {
+    "en": "Well done! With \"domani\" (tomorrow) we use the future: SARÀ (will be)!",
+    "fr": "Bravo ! Avec « domani » (demain) on utilise le futur : SARÀ (sera) !",
+    "es": "¡Muy bien! Con «domani» (mañana) usamos el futuro: SARÀ (será).",
+    "ar": "أحسنت! مع \"domani\" (غداً) نستخدم المستقبل: SARÀ (سيكون)!",
+    "uk": "Чудово! З «domani» (завтра) вживаємо майбутній час: SARÀ (буде)!",
+    "zh": "太棒了！搭配 “domani”（明天）我们用将来时：SARÀ（将是）！"
+  },
+  "ERA è passato, \"domani\" vuole il futuro SARÀ!": {
+    "en": "ERA (was) is past; \"domani\" (tomorrow) requires the future SARÀ (will be)!",
+    "fr": "ERA (était) est au passé ; « domani » (demain) demande le futur SARÀ (sera) !",
+    "es": "ERA (era) es pasado; «domani» (mañana) requiere el futuro SARÀ (será).",
+    "ar": "ERA (كان) للماضي، أما \"domani\" (غداً) فتتطلب المستقبل SARÀ (سيكون)!",
+    "uk": "ERA (був) — це минулий час, а «domani» (завтра) вимагає майбутнього SARÀ (буде)!",
+    "zh": "ERA（曾是）是过去时，“domani”（明天）需要用将来时 SARÀ（将是）！"
+  },
+  "Perfetto! L'altro ieri = 2 giorni fa; dopodomani = fra 2 giorni!": {
+    "en": "Perfect! L'altro ieri (the day before yesterday) = 2 days ago; dopodomani (the day after tomorrow) = in 2 days!",
+    "fr": "Parfait ! L'altro ieri (avant-hier) = il y a 2 jours ; dopodomani (après-demain) = dans 2 jours !",
+    "es": "¡Perfecto! L'altro ieri (anteayer) = hace 2 días; dopodomani (pasado mañana) = dentro de 2 días.",
+    "ar": "ممتاز! L'altro ieri (أول أمس) = قبل يومين؛ dopodomani (بعد غد) = بعد يومين!",
+    "uk": "Ідеально! L'altro ieri (позавчора) = 2 дні тому; dopodomani (післязавтра) = через 2 дні!",
+    "zh": "完美！L'altro ieri（前天）= 2天前；dopodomani（后天）= 2天后！"
+  },
+  "Dopodomani è il giorno DOPO domani (nel futuro)!": {
+    "en": "Dopodomani (the day after tomorrow) is the day AFTER tomorrow (in the future)!",
+    "fr": "Dopodomani (après-demain) est le jour APRÈS demain (dans le futur) !",
+    "es": "¡Dopodomani (pasado mañana) es el día DESPUÉS de mañana (en el futuro)!",
+    "ar": "Dopodomani (بعد غد) هو اليوم الذي يلي الغد (في المستقبل)!",
+    "uk": "Dopodomani (післязавтра) — це день ПІСЛЯ завтра (у майбутньому)!",
+    "zh": "Dopodomani（后天）是明天之后的那一天（在将来）！"
+  },
+  "Esatto! Passato = AVEVO, presente = HO, futuro = AVRÒ!": {
+    "en": "Exactly! Past = AVEVO (I had), present = HO (I have), future = AVRÒ (I will have)!",
+    "fr": "Exact ! Passé = AVEVO (j'avais), présent = HO (j'ai), futur = AVRÒ (j'aurai) !",
+    "es": "¡Exacto! Pasado = AVEVO (tenía), presente = HO (tengo), futuro = AVRÒ (tendré).",
+    "ar": "بالضبط! الماضي = AVEVO (كان لديّ)، الحاضر = HO (لديّ)، المستقبل = AVRÒ (سيكون لديّ)!",
+    "uk": "Точно! Минулий = AVEVO (я мав), теперішній = HO (я маю), майбутній = AVRÒ (я матиму)!",
+    "zh": "完全正确！过去时 = AVEVO（我有过），现在时 = HO（我有），将来时 = AVRÒ（我将有）！"
+  },
+  "Attenzione all'ordine: l'anno scorso è passato (AVEVO), l'anno prossimo è futuro (AVRÒ)!": {
+    "en": "Pay attention to the order: last year (l'anno scorso) is past (AVEVO — I had), next year (l'anno prossimo) is future (AVRÒ — I will have)!",
+    "fr": "Attention à l'ordre : l'année dernière (l'anno scorso) est au passé (AVEVO — j'avais), l'année prochaine (l'anno prossimo) est au futur (AVRÒ — j'aurai) !",
+    "es": "¡Atención al orden: el año pasado (l'anno scorso) es pasado (AVEVO — tenía), el próximo año (l'anno prossimo) es futuro (AVRÒ — tendré)!",
+    "ar": "انتبه للترتيب: العام الماضي (l'anno scorso) هو ماضٍ (AVEVO — كان لديّ)، والعام القادم (l'anno prossimo) هو مستقبل (AVRÒ — سيكون لديّ)!",
+    "uk": "Зверніть увагу на порядок: минулий рік (l'anno scorso) — це минуле (AVEVO — я мав), наступний рік (l'anno prossimo) — це майбутнє (AVRÒ — я матиму)!",
+    "zh": "注意顺序：去年（l'anno scorso）是过去（AVEVO — 我曾有），明年（l'anno prossimo）是将来（AVRÒ — 我将有）！"
+  },
+  "Ottimo! \"Io ero\" è l'imperfetto del verbo ESSERE!": {
+    "en": "Great! \"Io ero\" (I was) is the imperfect tense of the verb ESSERE (to be)!",
+    "fr": "Très bien ! « Io ero » (j'étais) est l'imparfait du verbe ESSERE (être) !",
+    "es": "¡Excelente! «Io ero» (yo era/estaba) es el imperfecto del verbo ESSERE (ser/estar).",
+    "ar": "رائع! \"Io ero\" (كنتُ) هو الزمن الماضي الناقص للفعل ESSERE (يكون)!",
+    "uk": "Чудово! «Io ero» (я був) — це імперфект дієслова ESSERE (бути)!",
+    "zh": "很好！“Io ero”（我曾是）是动词 ESSERE（是）的未完成过去时！"
+  },
+  "L'imperfetto di AVERE è \"io avevo\"; \"io ero\" viene da ESSERE!": {
+    "en": "The imperfect of AVERE (to have) is \"io avevo\" (I had); \"io ero\" (I was) comes from ESSERE (to be)!",
+    "fr": "L'imparfait de AVERE (avoir) est « io avevo » (j'avais) ; « io ero » (j'étais) vient de ESSERE (être) !",
+    "es": "El imperfecto de AVERE (tener) es «io avevo» (yo tenía); «io ero» (yo era) viene de ESSERE (ser/estar).",
+    "ar": "الماضي الناقص للفعل AVERE (يملك) هو \"io avevo\" (كان لديّ)؛ أما \"io ero\" (كنتُ) فيأتي من ESSERE (يكون)!",
+    "uk": "Імперфект від AVERE (мати) — це «io avevo» (я мав); «io ero» (я був) походить від ESSERE (бути)!",
+    "zh": "AVERE（有）的未完成过去时是 “io avevo”（我曾有）；“io ero”（我曾是）来自 ESSERE（是）！"
+  },
+  "Confronta ESSERE e AVERE tra passato, presente e futuro usando gli indicatori temporali:": {
+    "en": "Compare ESSERE (to be) and AVERE (to have) across past, present, and future using time expressions:",
+    "fr": "Compare ESSERE (être) et AVERE (avoir) entre passé, présent et futur à l'aide des indicateurs temporels :",
+    "es": "Compara ESSERE (ser/estar) y AVERE (tener/haber) entre pasado, presente y futuro usando los marcadores temporales:",
+    "ar": "قارن بين ESSERE (يكون) وAVERE (يملك) في الماضي والحاضر والمستقبل باستخدام المؤشرات الزمنية:",
+    "uk": "Порівняйте ESSERE (бути) та AVERE (мати) у минулому, теперішньому та майбутньому часах за допомогою часових маркерів:",
+    "zh": "结合时间状语，对比 ESSERE（是）和 AVERE（有）的过去、现在和将来时态："
+  },
+  "PRESENTE: oggi · adesso · questo mese · quest'anno.": {
+    "en": "PRESENT: today · now · this month · this year.",
+    "fr": "PRÉSENT : aujourd'hui · maintenant · ce mois-ci · cette année.",
+    "es": "PRESENTE: hoy · ahora · este mes · este año.",
+    "ar": "الحاضر: اليوم · الآن · هذا الشهر · هذا العام.",
+    "uk": "ТЕПЕРІШНІЙ ЧАС: сьогодні · зараз · цього місяця · цього року.",
+    "zh": "现在时：今天 · 现在 · 这个月 · 今年。"
+  },
+  "FUTURO: domani · dopodomani · la settimana prossima · l'anno prossimo.": {
+    "en": "FUTURE: tomorrow · the day after tomorrow · next week · next year.",
+    "fr": "FUTUR : demain · après-demain · la semaine prochaine · l'année prochaine.",
+    "es": "FUTURO: mañana · pasado mañana · la próxima semana · el próximo año.",
+    "ar": "المستقبل: غداً · بعد غد · الأسبوع القادم · العام القادم.",
+    "uk": "МАЙБУТНІЙ ЧАС: завтра · післязавтра · наступного тижня · наступного року.",
+    "zh": "将来时：明天 · 后天 · 下周 · 明年。"
+  },
+  "AVERE: ieri AVEVO / HO AVUTO · oggi HO · domani AVRÒ (ieri avevo febbre, oggi sto bene, domani avrò lezione).": {
+    "en": "AVERE (to have): yesterday I had (AVEVO / HO AVUTO) · today I have (HO) · tomorrow I will have (AVRÒ) (yesterday I had a fever, today I feel well, tomorrow I will have class).",
+    "fr": "AVERE (avoir) : hier j'avais / j'ai eu (AVEVO / HO AVUTO) · aujourd'hui j'ai (HO) · demain j'aurai (AVRÒ) (hier j'avais de la fièvre, aujourd'hui je vais bien, demain j'aurai cours).",
+    "es": "AVERE (tener): ayer tenía / tuve (AVEVO / HO AVUTO) · hoy tengo (HO) · mañana tendré (AVRÒ) (ayer tenía fiebre, hoy estoy bien, mañana tendré clase).",
+    "ar": "AVERE (يملك): أمس كان لديّ (AVEVO / HO AVUTO) · اليوم لديّ (HO) · غداً سيكون لديّ (AVRÒ) (أمس كانت لديّ حمى، اليوم أنا بخير، غداً سيكون لديّ درس).",
+    "uk": "AVERE (мати): учора я мав (AVEVO / HO AVUTO) · сьогодні я маю (HO) · завтра я матиму (AVRÒ) (учора в мене була температура, сьогодні я почуваюся добре, завтра в мене буде урок).",
+    "zh": "AVERE（有）：昨天我有（AVEVO / HO AVUTO）· 今天我有（HO）· 明天我将有（AVRÒ）（昨天我发烧了，今天我感觉很好，明天我有课）。"
+  },
+  "SARÀ": {
+    "en": "will be (SARÀ)",
+    "fr": "sera (SARÀ)",
+    "es": "será (SARÀ)",
+    "ar": "سيكون (SARÀ)",
+    "uk": "буде (SARÀ)",
+    "zh": "将是（SARÀ）"
+  },
+  "È": {
+    "en": "is (È)",
+    "fr": "est (È)",
+    "es": "es (È)",
+    "ar": "يكون / هو (È)",
+    "uk": "є (È)",
+    "zh": "是（È）"
+  },
+  "ERA": {
+    "en": "was (ERA)",
+    "fr": "était (ERA)",
+    "es": "era (ERA)",
+    "ar": "كان (ERA)",
+    "uk": "був / була / було (ERA)",
+    "zh": "曾是（ERA）"
+  },
+  "AVRÒ · AVEVO": {
+    "en": "I will have (AVRÒ) · I had (AVEVO)",
+    "fr": "j'aurai (AVRÒ) · j'avais (AVEVO)",
+    "es": "tendré (AVRÒ) · tenía (AVEVO)",
+    "ar": "سيكون لديّ (AVRÒ) · كان لديّ (AVEVO)",
+    "uk": "я матиму (AVRÒ) · я мав (AVEVO)",
+    "zh": "我将有（AVRÒ）· 我曾有（AVEVO）"
+  },
+  "AVERE": {
+    "en": "to have (AVERE)",
+    "fr": "avoir (AVERE)",
+    "es": "tener / haber (AVERE)",
+    "ar": "يملك (AVERE)",
+    "uk": "мати (AVERE)",
+    "zh": "有（AVERE）"
+  },
+  "⏳ Linea del Tempo: Passato · Presente · Futuro": {
+    "en": "⏳ Timeline: Past · Present · Future",
+    "fr": "⏳ Ligne du temps : Passé · Présent · Futur",
+    "es": "⏳ Línea del tiempo: Pasado · Presente · Futuro",
+    "ar": "⏳ خط الزمن: الماضي · الحاضر · المستقبل",
+    "uk": "⏳ Лінія часу: Минулий · Теперішній · Майбутній",
+    "zh": "⏳ 时间轴：过去 · 现在 · 将来"
+  },
+  "PASSATO: l'altro ieri · ieri · la settimana scorsa · l'anno scorso.": {
+    "en": "PAST: the day before yesterday · yesterday · last week · last year.",
+    "fr": "PASSÉ : avant-hier · hier · la semaine dernière · l'année dernière.",
+    "es": "PASADO: anteayer · ayer · la semana pasada · el año pasado.",
+    "ar": "الماضي: أول أمس · أمس · الأسبوع الماضي · العام الماضي.",
+    "uk": "МИНУЛИЙ ЧАС: позавчора · учора · минулого тижня · минулого року.",
+    "zh": "过去时：前天 · 昨天 · 上周 · 去年。"
+  },
+  "🔑 ESSERE e AVERE nei 3 Tempi": {
+    "en": "🔑 ESSERE (to be) and AVERE (to have) in the 3 Tenses",
+    "fr": "🔑 ESSERE (être) et AVERE (avoir) aux 3 temps",
+    "es": "🔑 ESSERE (ser/estar) y AVERE (tener/haber) en los 3 tiempos",
+    "ar": "🔑 ESSERE (يكون) وAVERE (يملك) في الأزمنة الثلاثة",
+    "uk": "🔑 ESSERE (бути) та AVERE (мати) у 3 часах",
+    "zh": "🔑 ESSERE（是）和 AVERE（有）的三种时态"
+  },
+  "ESSERE: ieri ERO / SONO STATO · oggi SONO · domani SARÒ (ieri era martedì, oggi è mercoledì, domani sarà giovedì).": {
+    "en": "ESSERE (to be): yesterday I was (ERO / SONO STATO) · today I am (SONO) · tomorrow I will be (SARÒ) (yesterday was Tuesday, today is Wednesday, tomorrow will be Thursday).",
+    "fr": "ESSERE (être) : hier j'étais / j'ai été (ERO / SONO STATO) · aujourd'hui je suis (SONO) · demain je serai (SARÒ) (hier c'était mardi, aujourd'hui c'est mercredi, demain ce sera jeudi).",
+    "es": "ESSERE (ser/estar): ayer era / fui (ERO / SONO STATO) · hoy soy (SONO) · mañana seré (SARÒ) (ayer fue martes, hoy es miércoles, mañana será jueves).",
+    "ar": "ESSERE (يكون): أمس كنتُ (ERO / SONO STATO) · اليوم أكون (SONO) · غداً سأكون (SARÒ) (أمس كان الثلاثاء، اليوم الأربعاء، غداً سيكون الخميس).",
+    "uk": "ESSERE (бути): учора я був (ERO / SONO STATO) · сьогодні я є (SONO) · завтра я буду (SARÒ) (учора був вівторок, сьогодні середа, завтра буде четвер).",
+    "zh": "ESSERE（是）：昨天我是（ERO / SONO STATO）· 今天我是（SONO）· 明天我将是（SARÒ）（昨天是星期二，今天是星期三，明天将是星期四）。"
+  },
+  "1. Oggi è mercoledì 15. Completa la frase al passato: \"Ieri ___ martedì 14.\"": {
+    "en": "1. Today is Wednesday the 15th. Complete the sentence in the past: \"Yesterday ___ Tuesday the 14th.\"",
+    "fr": "1. Aujourd'hui c'est mercredi 15. Complète la phrase au passé : « Hier ___ mardi 14. »",
+    "es": "1. Hoy es miércoles 15. Completa la frase en pasado: «Ayer ___ martes 14.»",
+    "ar": "1. اليوم هو الأربعاء 15. أكمل الجملة في الماضي: \"أمس ___ الثلاثاء 14.\"",
+    "uk": "1. Сьогодні середа, 15-те. Доповніть речення в минулому часі: «Учора ___ вівторок, 14-те».",
+    "zh": "1. 今天是15日星期三。用过去时填空：“昨天 ___ 14日星期二。”"
+  },
+  "2. Oggi è il 31 dicembre. Completa al futuro: \"Domani ___ il primo gennaio!\"": {
+    "en": "2. Today is December 31st. Complete in the future: \"Tomorrow ___ January 1st!\"",
+    "fr": "2. Aujourd'hui c'est le 31 décembre. Complète au futur : « Demain ___ le premier janvier ! »",
+    "es": "2. Hoy es 31 de diciembre. Completa en futuro: «¡Mañana ___ primero de enero!»",
+    "ar": "2. اليوم هو 31 ديسمبر. أكمل في المستقبل: \"غداً ___ الأول من يناير!\"",
+    "uk": "2. Сьогодні 31 грудня. Доповніть у майбутньому часі: «Завтра ___ перше січня!»",
+    "zh": "2. 今天是12月31日。用将来时填空：“明天 ___ 1月1日！”"
+  },
+  "3. Come si chiama il giorno PRIMA di ieri?": {
+    "en": "3. What is the day BEFORE yesterday called?",
+    "fr": "3. Comment s'appelle le jour AVANT hier ?",
+    "es": "3. ¿Cómo se llama el día ANTES de ayer?",
+    "ar": "3. ماذا يُسمّى اليوم الذي قبل أمس؟",
+    "uk": "3. Як називається день ПЕРЕД учорашнім?",
+    "zh": "3. 昨天之前的那一天叫什么？"
+  },
+  "4. Completa con AVERE al passato e al futuro: \"L'anno scorso ___ 10 anni, l'anno prossimo ne ___ 12.\"": {
+    "en": "4. Complete with AVERE (to have) in the past and future: \"Last year I ___ 10 years old, next year I ___ 12.\"",
+    "fr": "4. Complète avec AVERE (avoir) au passé et au futur : « L'année dernière j'___ 10 ans, l'année prochaine j'en ___ 12. »",
+    "es": "4. Completa con AVERE (tener) en pasado y futuro: «El año pasado ___ 10 años, el próximo año ___ 12.»",
+    "ar": "4. أكمل بالفعل AVERE في الماضي والمستقبل: \"في العام الماضي ___ عمري 10 سنوات، وفي العام القادم ___ 12.\"",
+    "uk": "4. Доповніть дієсловом AVERE у минулому та майбутньому часах: «Минулого року мені ___ 10 років, а наступного року ___ 12».",
+    "zh": "4. 用 AVERE 的过去时和将来时填空：“去年我 ___ 10岁，明年我 ___ 12岁。”"
+  },
+  "AVEVO · AVRÒ": {
+    "en": "I had (AVEVO) · I will have (AVRÒ)",
+    "fr": "j'avais (AVEVO) · j'aurai (AVRÒ)",
+    "es": "tenía (AVEVO) · tendré (AVRÒ)",
+    "ar": "كان لديّ (AVEVO) · سيكون لديّ (AVRÒ)",
+    "uk": "я мав (AVEVO) · я матиму (AVRÒ)",
+    "zh": "我曾有（AVEVO）· 我将有（AVRÒ）"
+  },
+  "5. Qual è l'infinito della forma passata \"io ero\"?": {
+    "en": "5. What is the infinitive of the past form \"io ero\" (I was)?",
+    "fr": "5. Quel est l'infinitif de la forme passée « io ero » (j'étais) ?",
+    "es": "5. ¿Cuál es el infinitivo de la forma pasada «io ero» (yo era)?",
+    "ar": "5. ما هو مصدر الصيغة الماضية \"io ero\" (كنتُ)؟",
+    "uk": "5. Який інфінітив має форма минулого часу «io ero» (я був)?",
+    "zh": "5. 过去式 “io ero”（我曾是）的动词原形是什么？"
+  },
+  "ESSERE": {
+    "en": "to be (ESSERE)",
+    "fr": "être (ESSERE)",
+    "es": "ser / estar (ESSERE)",
+    "ar": "يكون (ESSERE)",
+    "uk": "бути (ESSERE)",
+    "zh": "是（ESSERE）"
+  },
+  "PASSATO PROSSIMO: ESSERE O AVERE? PARTICIPI IRREGOLARI": {
+    "en": "PASSATO PROSSIMO (PRESENT PERFECT): ESSERE OR AVERE? IRREGULAR PARTICIPLES",
+    "fr": "PASSÉ COMPOSÉ (PASSATO PROSSIMO) : ESSERE OU AVERE ? PARTICIPES IRRÉGULIERS",
+    "es": "PRETÉRITO PERFECTO (PASSATO PROSSIMO): ¿ESSERE O AVERE? PARTICIPIOS IRREGULARES",
+    "ar": "الماضي القريب (PASSATO PROSSIMO): ESSERE أم AVERE؟ أسماء المفعول الشاذة",
+    "uk": "PASSATO PROSSIMO (МИНУЛИЙ ЧАС): ESSERE ЧИ AVERE? НЕПРАВИЛЬНІ ДІЄПРИКМЕТНИКИ",
+    "zh": "近过去时（PASSATO PROSSIMO）：用 ESSERE 还是 AVERE？不规则过去分词"
+  },
+  "Ho mangiato, hai parlato, abbiamo studiato.": {
+    "en": "I ate, you spoke, we studied.",
+    "fr": "J'ai mangé, tu as parlé, nous avons étudié.",
+    "es": "He comido, has hablado, hemos estudiado.",
+    "ar": "أكلتُ، تحدثتَ، درسنا.",
+    "uk": "Я поїв, ти поговорив, ми повчилися.",
+    "zh": "我吃了，你说了，我们学习了。"
+  },
+  "Sono andato, sono andata, siamo partiti, siamo partite.": {
+    "en": "I went (masc.), I went (fem.), we left (masc./mixed), we left (fem.).",
+    "fr": "Je suis allé, je suis allée, nous sommes partis, nous sommes parties.",
+    "es": "He ido (masc.), he ido (fem.), nos hemos ido (masc.), nos hemos ido (fem.).",
+    "ar": "ذهبتُ (مذكر)، ذهبتُ (مؤنث)، غادرنا (مذكر)، غادرنا (مؤنث).",
+    "uk": "Я пішов, я пішла, ми поїхали (чол./зміш.), ми поїхали (жін.).",
+    "zh": "我去了（阳性）、我去了（阴性）、我们出发了（阳性）、我们出发了（阴性）。"
+  },
+  "Fare fatto, dire detto, scrivere scritto, leggere letto.": {
+    "en": "To do → done (fare fatto), to say → said (dire detto), to write → written (scrivere scritto), to read → read (leggere letto).",
+    "fr": "Faire → fait (fare fatto), dire → dit (dire detto), écrire → écrit (scrivere scritto), lire → lu (leggere letto).",
+    "es": "Hacer → hecho (fare fatto), decir → dicho (dire detto), escribir → escrito (scrivere scritto), leer → leído (leggere letto).",
+    "ar": "يفعل → مفعول (fare fatto)، يقول → مقول (dire detto)، يكتب → مكتوب (scrivere scritto)، يقرأ → مقروء (leggere letto).",
+    "uk": "Робити → зроблено (fare fatto), казати → сказано (dire detto), писати → написано (scrivere scritto), читати → прочитано (leggere letto).",
+    "zh": "做 → 做了（fare fatto）、说 → 说了（dire detto）、写 → 写了（scrivere scritto）、读 → 读了（leggere letto）。"
+  },
+  "Prendere preso, vedere visto, aprire aperto, venire venuto.": {
+    "en": "To take → taken (prendere preso), to see → seen (vedere visto), to open → opened (aprire aperto), to come → come (venire venuto).",
+    "fr": "Prendre → pris (prendere preso), voir → vu (vedere visto), ouvrir → ouvert (aprire aperto), venir → venu (venire venuto).",
+    "es": "Tomar → tomado (prendere preso), ver → visto (vedere visto), abrir → abierto (aprire aperto), venir → venido (venire venuto).",
+    "ar": "يأخذ → مأخوذ (prendere preso)، يرى → مرئي (vedere visto)، يفتح → مفتوح (aprire aperto)، يأتي → آتٍ (venire venuto).",
+    "uk": "Брати → взято (prendere preso), бачити → побачено (vedere visto), відкривати → відкрито (aprire aperto), приходити → прийшов (venire venuto).",
+    "zh": "拿/乘 → 拿了（prendere preso）、看 → 看了（vedere visto）、打开 → 打开了（aprire aperto）、来 → 来了（venire venuto）。"
+  },
+  "Esatto! ANDARE vuole ESSERE, e siccome parla Sara (femminile) si accorda: SONO ANDATA!": {
+    "en": "Exactly! ANDARE (to go) takes ESSERE, and since Sara (feminine) is speaking it agrees: SONO ANDATA!",
+    "fr": "Exact ! ANDARE (aller) utilise ESSERE, et comme c'est Sara (féminin) qui parle, on accorde : SONO ANDATA !",
+    "es": "¡Exacto! ANDARE (ir) usa ESSERE, y como habla Sara (femenino) concuerda: SONO ANDATA.",
+    "ar": "بالضبط! الفعل ANDARE (يذهب) يأخذ ESSERE، وبما أن المتحدثة هي سارة (مؤنث) يتطابق اسم المفعول: SONO ANDATA!",
+    "uk": "Точно! ANDARE (йти/їхати) вживається з ESSERE, а оскільки говорить Сара (жіночий рід), дієприкметник узгоджується: SONO ANDATA!",
+    "zh": "完全正确！ANDARE（去）搭配 ESSERE，而且因为说话人是 Sara（阴性），过去分词要变格一致：SONO ANDATA！"
+  },
+  "ANDARE è un verbo di movimento e usa sempre ESSERE!": {
+    "en": "ANDARE (to go) is a verb of movement and always uses ESSERE!",
+    "fr": "ANDARE (aller) est un verbe de mouvement et utilise toujours ESSERE !",
+    "es": "¡ANDARE (ir) es un verbo de movimiento y siempre usa ESSERE!",
+    "ar": "ANDARE (يذهب) فعل حركة ويستخدم دائماً ESSERE!",
+    "uk": "ANDARE (йти/їхати) — це дієслово руху, яке завжди вживається з ESSERE!",
+    "zh": "ANDARE（去）是位移动词，总是使用 ESSERE！"
+  },
+  "Bravissimo! SCRIVERE ha il participio irregolare SCRITTO!": {
+    "en": "Well done! SCRIVERE (to write) has the irregular participle SCRITTO!",
+    "fr": "Bravo ! SCRIVERE (écrire) a le participe irrégulier SCRITTO !",
+    "es": "¡Muy bien! SCRIVERE (escribir) tiene el participio irregular SCRITTO.",
+    "ar": "أحسنت! الفعل SCRIVERE (يكتب) له اسم مفعول شاذ هو SCRITTO!",
+    "uk": "Чудово! SCRIVERE (писати) має неправильний дієприкметник SCRITTO!",
+    "zh": "太棒了！SCRIVERE（写）的不规则过去分词是 SCRITTO！"
+  },
+  "SCRIVERE è irregolare: il participio è SCRITTO!": {
+    "en": "SCRIVERE (to write) is irregular: the participle is SCRITTO!",
+    "fr": "SCRIVERE (écrire) est irrégulier : le participe est SCRITTO !",
+    "es": "¡SCRIVERE (escribir) es irregular: el participio es SCRITTO!",
+    "ar": "SCRIVERE (يكتب) فعل شاذ: اسم المفعول منه هو SCRITTO!",
+    "uk": "SCRIVERE (писати) — неправильне дієслово: дієприкметник SCRITTO!",
+    "zh": "SCRIVERE（写）是不规则动词：过去分词是 SCRITTO！"
+  },
+  "Perfetto! FARE → FATTO, PRENDERE → PRESO!": {
+    "en": "Perfect! FARE (to do) → FATTO, PRENDERE (to take) → PRESO!",
+    "fr": "Parfait ! FARE (faire) → FATTO, PRENDERE (prendre) → PRESO !",
+    "es": "¡Perfecto! FARE (hacer) → FATTO, PRENDERE (tomar) → PRESO.",
+    "ar": "ممتاز! FARE (يفعل) → FATTO، وPRENDERE (يأخذ) → PRESO!",
+    "uk": "Ідеально! FARE (робити) → FATTO, PRENDERE (брати) → PRESO!",
+    "zh": "完美！FARE（做）→ FATTO，PRENDERE（拿/乘）→ PRESO！"
+  },
+  "Ricorda i participi irregolari: FATTO (con due T) e PRESO!": {
+    "en": "Remember the irregular participles: FATTO (with two Ts) and PRESO!",
+    "fr": "Retiens les participes irréguliers : FATTO (avec deux T) et PRESO !",
+    "es": "¡Recuerda los participios irregulares: FATTO (con dos T) y PRESO!",
+    "ar": "تذكر أسماء المفعول الشاذة: FATTO (بحرفَي T) وPRESO!",
+    "uk": "Запам'ятай неправильні дієприкметники: FATTO (з двома T) і PRESO!",
+    "zh": "记住不规则过去分词：FATTO（两个 T）和 PRESO！"
+  },
+  "Esatto! Con ESSERE il participio concorda: Giulia e Anna (femminile plurale) → PARTITE!": {
+    "en": "Exactly! With ESSERE the participle agrees: Giulia and Anna (feminine plural) → PARTITE!",
+    "fr": "Exact ! Avec ESSERE le participe s'accorde : Giulia et Anna (féminin pluriel) → PARTITE !",
+    "es": "¡Exacto! Con ESSERE el participio concuerda: Giulia y Anna (femenino plural) → PARTITE.",
+    "ar": "بالضبط! مع ESSERE يتطابق اسم المفعول: جوليا وآنا (جمع مؤنث) → PARTITE!",
+    "uk": "Точно! З ESSERE дієприкметник узгоджується: Джулія та Анна (жіночий рід, множина) → PARTITE!",
+    "zh": "完全正确！搭配 ESSERE 时过去分词要变格一致：Giulia 和 Anna（阴性复数）→ PARTITE！"
+  },
+  "Con ESSERE al femminile plurale il participio finisce in -E: PARTITE!": {
+    "en": "With ESSERE in the feminine plural, the participle ends in -E: PARTITE!",
+    "fr": "Avec ESSERE au féminin pluriel, le participe se termine en -E : PARTITE !",
+    "es": "¡Con ESSERE en femenino plural, el participio termina en -E: PARTITE!",
+    "ar": "مع ESSERE في جمع المؤنث ينتهي اسم المفعول بـ -E: PARTITE!",
+    "uk": "З ESSERE у жіночому роді множини дієприкметник закінчується на -E: PARTITE!",
+    "zh": "搭配 ESSERE 时，阴性复数的过去分词以 -E 结尾：PARTITE！"
+  },
+  "Ottimo! Il participio di VEDERE usato ogni giorno è VISTO!": {
+    "en": "Great! The participle of VEDERE (to see) used every day is VISTO!",
+    "fr": "Très bien ! Le participe de VEDERE (voir) utilisé tous les jours est VISTO !",
+    "es": "¡Excelente! El participio de VEDERE (ver) usado todos los días es VISTO.",
+    "ar": "رائع! اسم المفعول من VEDERE (يرى) المستخدم يومياً هو VISTO!",
+    "uk": "Чудово! Повсякденний дієприкметник від VEDERE (бачити) — це VISTO!",
+    "zh": "很好！VEDERE（看）日常使用的过去分词是 VISTO！"
+  },
+  "VEDERE è irregolare: il participio è VISTO!": {
+    "en": "VEDERE (to see) is irregular: the participle is VISTO!",
+    "fr": "VEDERE (voir) est irrégulier : le participe est VISTO !",
+    "es": "¡VEDERE (ver) es irregular: el participio es VISTO!",
+    "ar": "VEDERE (يرى) فعل شاذ: اسم المفعول منه هو VISTO!",
+    "uk": "VEDERE (бачити) — неправильне дієслово: дієприкметник VISTO!",
+    "zh": "VEDERE（看）是不规则动词：过去分词是 VISTO！"
+  },
+  "Il passato prossimo si forma con ESSERE o AVERE + il participio passato. Impara le regole e gli irregolari:": {
+    "en": "The passato prossimo is formed with ESSERE or AVERE + the past participle. Learn the rules and irregular forms:",
+    "fr": "Le passato prossimo se forme avec ESSERE ou AVERE + le participe passé. Apprends les règles et les irréguliers :",
+    "es": "El passato prossimo se forma con ESSERE o AVERE + el participio pasado. Aprende las reglas y los irregulares:",
+    "ar": "يتكوّن الماضي القريب (passato prossimo) من ESSERE أو AVERE + اسم المفعول. تعلّم القواعد والأفعال الشاذة:",
+    "uk": "Passato prossimo утворюється за допомогою ESSERE або AVERE + дієприкметника минулого часу. Вивчіть правила та винятки:",
+    "zh": "近过去时（passato prossimo）由 ESSERE 或 AVERE + 过去分词构成。学习规则和不规则形式："
+  },
+  "Con ESSERE (movimento, stato, cambiamento): sono andato/a · sei arrivato/a · siamo partiti/e (il participio cambia genere e numero!).": {
+    "en": "With ESSERE (movement, state, change): I went (sono andato/a) · you arrived (sei arrivato/a) · we left (siamo partiti/e) (the participle changes in gender and number!).",
+    "fr": "Avec ESSERE (mouvement, état, changement) : je suis allé(e) (sono andato/a) · tu es arrivé(e) (sei arrivato/a) · nous sommes parti(e)s (siamo partiti/e) (le participe s'accorde en genre et en nombre !).",
+    "es": "Con ESSERE (movimiento, estado, cambio): fui (sono andato/a) · llegaste (sei arrivato/a) · salimos (siamo partiti/e) (¡el participio cambia de género y número!).",
+    "ar": "مع ESSERE (الحركة، الحالة، التغيّر): ذهبتُ (sono andato/a) · وصلتَ/تِ (sei arrivato/a) · غادرنا (siamo partiti/e) (يتغيّر اسم المفعول حسب الجنس والعدد!).",
+    "uk": "З ESSERE (рух, стан, зміна): я пішов/пішла (sono andato/a) · ти прибув/прибула (sei arrivato/a) · ми вирушили (siamo partiti/e) (дієприкметник змінюється за родом і числом!).",
+    "zh": "搭配 ESSERE（位移、状态、变化）：我去了（sono andato/a）· 你到了（sei arrivato/a）· 我们出发了（siamo partiti/e）（过去分词会随性数变化！）。"
+  },
+  "PRENDERE → PRESO · VEDERE → VISTO · APRIRE → APERTO · VENIRE → VENUTO": {
+    "en": "PRENDERE (take) → PRESO · VEDERE (see) → VISTO · APRIRE (open) → APERTO · VENIRE (come) → VENUTO",
+    "fr": "PRENDERE (prendre) → PRESO · VEDERE (voir) → VISTO · APRIRE (ouvrir) → APERTO · VENIRE (venir) → VENUTO",
+    "es": "PRENDERE (tomar) → PRESO · VEDERE (ver) → VISTO · APRIRE (abrir) → APERTO · VENIRE (venir) → VENUTO",
+    "ar": "PRENDERE (يأخذ) → PRESO · VEDERE (يرى) → VISTO · APRIRE (يفتح) → APERTO · VENIRE (يأتي) → VENUTO",
+    "uk": "PRENDERE (брати) → PRESO · VEDERE (бачити) → VISTO · APRIRE (відкривати) → APERTO · VENIRE (приходити) → VENUTO",
+    "zh": "PRENDERE（拿/乘）→ PRESO · VEDERE（看）→ VISTO · APRIRE（打开）→ APERTO · VENIRE（来）→ VENUTO"
+  },
+  "HO ANDATO": {
+    "en": "I went (HO ANDATO)",
+    "fr": "je suis allé(e) (HO ANDATO)",
+    "es": "fui (HO ANDATO)",
+    "ar": "ذهبتُ (HO ANDATO)",
+    "uk": "я пішов / пішла (HO ANDATO)",
+    "zh": "我去了（HO ANDATO）"
+  },
+  "ABBIAMO SCRIVUTO": {
+    "en": "we wrote (ABBIAMO SCRIVUTO)",
+    "fr": "nous avons écrit (ABBIAMO SCRIVUTO)",
+    "es": "escribimos (ABBIAMO SCRIVUTO)",
+    "ar": "كتبنا (ABBIAMO SCRIVUTO)",
+    "uk": "ми написали (ABBIAMO SCRIVUTO)",
+    "zh": "我们写了（ABBIAMO SCRIVUTO）"
+  },
+  "FATO · PRENDUTO": {
+    "en": "done · taken (FATO · PRENDUTO)",
+    "fr": "fait · pris (FATO · PRENDUTO)",
+    "es": "hecho · tomado (FATO · PRENDUTO)",
+    "ar": "فعلتُ · أخذتُ (FATO · PRENDUTO)",
+    "uk": "зроблено · взято (FATO · PRENDUTO)",
+    "zh": "做了 · 乘了（FATO · PRENDUTO）"
+  },
+  "PARTITO": {
+    "en": "left (PARTITO)",
+    "fr": "parti (PARTITO)",
+    "es": "salido (PARTITO)",
+    "ar": "غادر (PARTITO)",
+    "uk": "вирушив (PARTITO)",
+    "zh": "出发了（PARTITO）"
+  },
+  "Ieri sera abbiamo VEDITO un bellissimo film.": {
+    "en": "Last night we saw a wonderful movie (VEDITO).",
+    "fr": "Hier soir, nous avons vu un très beau film (VEDITO).",
+    "es": "Anoche vimos una película muy bonita (VEDITO).",
+    "ar": "الليلة الماضية شاهدنا فيلماً جميلاً جداً (VEDITO).",
+    "uk": "Учора ввечері ми подивилися дуже гарний фільм (VEDITO).",
+    "zh": "昨晚我们看了一部非常精彩的电影（VEDITO）。"
+  },
+  "⚡ AVERE o ESSERE?": {
+    "en": "⚡ AVERE or ESSERE?",
+    "fr": "⚡ AVERE ou ESSERE ?",
+    "es": "⚡ ¿AVERE o ESSERE?",
+    "ar": "⚡ AVERE أم ESSERE؟",
+    "uk": "⚡ AVERE чи ESSERE?",
+    "zh": "⚡ 用 AVERE 还是 ESSERE？"
+  },
+  "Con AVERE (la maggior parte dei verbi di azione): ho mangiato · hai parlato · abbiamo studiato.": {
+    "en": "With AVERE (most action verbs): I ate (ho mangiato) · you spoke (hai parlato) · we studied (abbiamo studiato).",
+    "fr": "Avec AVERE (la plupart des verbes d'action) : j'ai mangé (ho mangiato) · tu as parlé (hai parlato) · nous avons étudié (abbiamo studiato).",
+    "es": "Con AVERE (la mayoría de los verbos de acción): he comido (ho mangiato) · has hablado (hai parlato) · hemos estudiado (abbiamo studiato).",
+    "ar": "مع AVERE (معظم أفعال الحركة والنشاط): أكلتُ (ho mangiato) · تحدثتَ (hai parlato) · درسنا (abbiamo studiato).",
+    "uk": "З AVERE (більшість дієслів дії): я поїв (ho mangiato) · ти поговорив (hai parlato) · ми повчилися (abbiamo studiato).",
+    "zh": "搭配 AVERE（大多数动作动词）：我吃了（ho mangiato）· 你说了（hai parlato）· 我们学习了（abbiamo studiato）。"
+  },
+  "🌟 Participi Irregolari Indispensabili": {
+    "en": "🌟 Essential Irregular Participles",
+    "fr": "🌟 Participes irréguliers indispensables",
+    "es": "🌟 Participios irregulares indispensables",
+    "ar": "🌟 أسماء المفعول الشاذة الأساسية",
+    "uk": "🌟 Необхідні неправильні дієприкметники",
+    "zh": "🌟 必备不规则过去分词"
+  },
+  "FARE → FATTO · DIRE → DETTO · SCRIVERE → SCRITTO · LEGGERE → LETTO": {
+    "en": "FARE (do) → FATTO · DIRE (say) → DETTO · SCRIVERE (write) → SCRITTO · LEGGERE (read) → LETTO",
+    "fr": "FARE (faire) → FATTO · DIRE (dire) → DETTO · SCRIVERE (écrire) → SCRITTO · LEGGERE (lire) → LETTO",
+    "es": "FARE (hacer) → FATTO · DIRE (decir) → DETTO · SCRIVERE (escribir) → SCRITTO · LEGGERE (leer) → LETTO",
+    "ar": "FARE (يفعل) → FATTO · DIRE (يقول) → DETTO · SCRIVERE (يكتب) → SCRITTO · LEGGERE (يقرأ) → LETTO",
+    "uk": "FARE (робити) → FATTO · DIRE (казати) → DETTO · SCRIVERE (писати) → SCRITTO · LEGGERE (читати) → LETTO",
+    "zh": "FARE（做）→ FATTO · DIRE（说）→ DETTO · SCRIVERE（写）→ SCRITTO · LEGGERE（读）→ LETTO"
+  },
+  "1. Sara racconta il suo weekend: \"Sabato scorso ___ al mare con la mia famiglia.\"": {
+    "en": "1. Sara talks about her weekend: \"Last Saturday I ___ to the beach with my family.\"",
+    "fr": "1. Sara raconte son week-end : « Samedi dernier je ___ à la mer avec ma famille. »",
+    "es": "1. Sara cuenta su fin de semana: «El sábado pasado ___ al mar con mi familia.»",
+    "ar": "1. تحكي سارة عن عطلة نهاية الأسبوع: \"السبت الماضي ___ إلى البحر مع عائلتي.\"",
+    "uk": "1. Сара розповідає про свої вихідні: «Минулої суботи я ___ на море зі своєю сім'єю».",
+    "zh": "1. Sara 讲述她的周末：“上周六我和家人 ___ 海边。”"
+  },
+  "SONO ANDATA": {
+    "en": "I went (SONO ANDATA)",
+    "fr": "je suis allée (SONO ANDATA)",
+    "es": "fui (SONO ANDATA)",
+    "ar": "ذهبتُ (SONO ANDATA)",
+    "uk": "я поїхала (SONO ANDATA)",
+    "zh": "我去了（SONO ANDATA）"
+  },
+  "2. Qual è il passato prossimo corretto di SCRIVERE (\"Ieri noi ___ una lettera\")?": {
+    "en": "2. What is the correct passato prossimo of SCRIVERE (\"Yesterday we ___ a letter\")?",
+    "fr": "2. Quel est le passato prossimo correct de SCRIVERE (« Hier nous ___ une lettre ») ?",
+    "es": "2. ¿Cuál es el passato prossimo correcto de SCRIVERE («Ayer nosotros ___ una carta»)?",
+    "ar": "2. ما هو الماضي القريب الصحيح للفعل SCRIVERE (\"أمس نحن ___ رسالة\")؟",
+    "uk": "2. Яка правильна форма passato prossimo для SCRIVERE («Учора ми ___ листа»)?",
+    "zh": "2. SCRIVERE 的正确近过去时是什么（“昨天我们 ___ 一封信”）？"
+  },
+  "ABBIAMO SCRITTO": {
+    "en": "we wrote (ABBIAMO SCRITTO)",
+    "fr": "nous avons écrit (ABBIAMO SCRITTO)",
+    "es": "escribimos (ABBIAMO SCRITTO)",
+    "ar": "كتبنا (ABBIAMO SCRITTO)",
+    "uk": "ми написали (ABBIAMO SCRITTO)",
+    "zh": "我们写了（ABBIAMO SCRITTO）"
+  },
+  "3. Completa con il participio corretto di FARE e PRENDERE: \"Ieri ho ___ i compiti e poi ho ___ l'autobus.\"": {
+    "en": "3. Complete with the correct participle of FARE and PRENDERE: \"Yesterday I ___ my homework and then I ___ the bus.\"",
+    "fr": "3. Complète avec le participe correct de FARE et PRENDERE : « Hier j'ai ___ mes devoirs et puis j'ai ___ le bus. »",
+    "es": "3. Completa con el participio correcto de FARE y PRENDERE: «Ayer he ___ los deberes y luego he ___ el autobús.»",
+    "ar": "3. أكمل باسم المفعول الصحيح للفعلين FARE وPRENDERE: \"أمس ___ واجباتي ثم ___ الحافلة.\"",
+    "uk": "3. Доповніть правильним дієприкметником від FARE і PRENDERE: «Учора я ___ домашнє завдання, а потім ___ автобус».",
+    "zh": "3. 用 FARE 和 PRENDERE 的正确过去分词填空：“昨天我 ___ 了作业，然后 ___ 了公交车。”"
+  },
+  "FATTO · PRESO": {
+    "en": "done · taken (FATTO · PRESO)",
+    "fr": "fait · pris (FATTO · PRESO)",
+    "es": "hecho · tomado (FATTO · PRESO)",
+    "ar": "فعلتُ · أخذتُ (FATTO · PRESO)",
+    "uk": "зроблено · взято (FATTO · PRESO)",
+    "zh": "做了 · 乘了（FATTO · PRESO）"
+  },
+  "4. Completa con l'accordo corretto: \"Giulia e Anna sono ___ presto stamattina.\" (partire)": {
+    "en": "4. Complete with the correct agreement: \"Giulia and Anna ___ early this morning.\" (partire — to leave)",
+    "fr": "4. Complète avec le bon accord : « Giulia et Anna sont ___ tôt ce matin. » (partire — partir)",
+    "es": "4. Completa con la concordancia correcta: «Giulia y Anna han ___ temprano esta mañana.» (partire — salir)",
+    "ar": "4. أكمل بالمطابقة الصحيحة: \"جوليا وآنا ___ مبكراً هذا الصباح.\" (partire — يغادر)",
+    "uk": "4. Доповніть із правильним узгодженням: «Джулія та Анна ___ рано сьогодні вранці». (partire — вирушати)",
+    "zh": "4. 用正确的性数配合填空：“Giulia 和 Anna 今天一早就 ___。”（partire — 出发）"
+  },
+  "PARTITE": {
+    "en": "left (PARTITE)",
+    "fr": "parties (PARTITE)",
+    "es": "salido (PARTITE)",
+    "ar": "غادرن (PARTITE)",
+    "uk": "вирушили (PARTITE)",
+    "zh": "出发了（PARTITE）"
+  },
+  "5. Quale di queste frasi contiene il participio irregolare corretto di VEDERE?": {
+    "en": "5. Which of these sentences contains the correct irregular participle of VEDERE (to see)?",
+    "fr": "5. Laquelle de ces phrases contient le participe irrégulier correct de VEDERE (voir) ?",
+    "es": "5. ¿Cuál de estas frases contiene el participio irregular correcto de VEDERE (ver)?",
+    "ar": "5. أيّ من هذه الجمل تحتوي على اسم المفعول الشاذ الصحيح للفعل VEDERE (يرى)؟",
+    "uk": "5. Яке з цих речень містить правильний неправильний дієприкметник від VEDERE (бачити)?",
+    "zh": "5. 以下哪句话包含 VEDERE（看）的正确不规则过去分词？"
+  },
+  "Ieri sera abbiamo VISTO un bellissimo film.": {
+    "en": "Last night we saw a wonderful movie (VISTO).",
+    "fr": "Hier soir, nous avons vu un très beau film (VISTO).",
+    "es": "Anoche vimos una película muy bonita (VISTO).",
+    "ar": "الليلة الماضية شاهدنا فيلماً جميلاً جداً (VISTO).",
+    "uk": "Учора ввечері ми подивилися дуже гарний фільм (VISTO).",
+    "zh": "昨晚我们看了一部非常精彩的电影（VISTO）。"
+  },
+  "IMPERFETTO VS PASSATO PROSSIMO": {
+    "en": "IMPERFETTO (IMPERFECT) VS PASSATO PROSSIMO (PRESENT PERFECT)",
+    "fr": "IMPARFAIT (IMPERFETTO) VS PASSÉ COMPOSÉ (PASSATO PROSSIMO)",
+    "es": "IMPERFECTO (IMPERFETTO) VS PRETÉRITO PERFECTO (PASSATO PROSSIMO)",
+    "ar": "الماضي الناقص (IMPERFETTO) مقابل الماضي القريب (PASSATO PROSSIMO)",
+    "uk": "IMPERFETTO ПРОТИ PASSATO PROSSIMO",
+    "zh": "未完成过去时（IMPERFETTO）对比近过去时（PASSATO PROSSIMO）"
+  },
+  "Parlavo, leggevo, dormivo, facevo.": {
+    "en": "I used to speak, I used to read, I used to sleep, I used to do.",
+    "fr": "Je parlais, je lisais, je dormais, je faisais.",
+    "es": "Hablaba, leía, dormía, hacía.",
+    "ar": "كنتُ أتحدث، كنتُ أقرأ، كنتُ أنام، كنتُ أفعل.",
+    "uk": "Я говорив, я читав, я спав, я робив.",
+    "zh": "我那时说着、读着、睡着、做着。"
+  },
+  "Da piccolo giocavo sempre. Pioveva forte. Mentre camminavo.": {
+    "en": "When I was little I always used to play. It was raining heavily. While I was walking.",
+    "fr": "Quand j'étais petit je jouais toujours. Il pleuvait fort. Pendant que je marchais.",
+    "es": "De pequeño siempre jugaba. Llovía fuerte. Mientras caminaba.",
+    "ar": "عندما كنتُ صغيراً كنتُ ألعب دائماً. كانت تمطر بغزارة. بينما كنتُ أمشي.",
+    "uk": "У дитинстві я завжди грався. Ішов сильний дощ. Поки я йшов.",
+    "zh": "小时候我总是玩耍。那时正下着大雨。当我正走着的时候。"
+  },
+  "Mentre camminavo, all'improvviso ho incontrato Luca!": {
+    "en": "While I was walking, suddenly I ran into Luca!",
+    "fr": "Pendant que je marchais, j'ai soudainement rencontré Luca !",
+    "es": "¡Mientras caminaba, de repente me encontré con Luca!",
+    "ar": "بينما كنتُ أمشي، قابلتُ لوكا فجأة!",
+    "uk": "Поки я йшов, раптом я зустрів Луку!",
+    "zh": "当我正走着的时候，突然遇到了 Luca！"
+  },
+  "Mentre dormivo, è suonata la sveglia!": {
+    "en": "While I was sleeping, the alarm clock rang!",
+    "fr": "Pendant que je dormais, le réveil a sonné !",
+    "es": "¡Mientras dormía, sonó el despertador!",
+    "ar": "بينما كنتُ نائماً، رنّ المنبّه!",
+    "uk": "Поки я спав, задзвонив будильник!",
+    "zh": "当我正在睡觉时，闹钟响了！"
+  },
+  "Esatto! Per le abitudini ripetute nel passato (\"ogni estate\") si usa l'IMPERFETTO!": {
+    "en": "Exactly! For repeated habits in the past (\"ogni estate\" — every summer) we use the IMPERFETTO!",
+    "fr": "Exact ! Pour les habitudes répétées dans le passé (« ogni estate » — chaque été), on utilise l'IMPERFETTO !",
+    "es": "¡Exacto! Para los hábitos repetidos en el pasado («ogni estate» — cada verano) se usa el IMPERFETTO.",
+    "ar": "بالضبط! للعادات المتكررة في الماضي (\"ogni estate\" — كل صيف) نستخدم IMPERFETTO!",
+    "uk": "Точно! Для повторюваних звичок у минулому («ogni estate» — щоліта) вживається IMPERFETTO!",
+    "zh": "完全正确！表示过去反复发生的习惯（“ogni estate” — 每年夏天）时用未完成过去时（IMPERFETTO）！"
+  },
+  "\"Ogni estate\" indica un'abitudine ripetuta: ci vuole l'imperfetto ANDAVO!": {
+    "en": "\"Ogni estate\" (every summer) indicates a repeated habit: you need the imperfect ANDAVO (I used to go)!",
+    "fr": "« Ogni estate » (chaque été) indique une habitude répétée : il faut l'imparfait ANDAVO (j'allais) !",
+    "es": "«Ogni estate» (cada verano) indica un hábito repetido: se necesita el imperfecto ANDAVO (iba).",
+    "ar": "\"Ogni estate\" (كل صيف) تدل على عادة متكررة: نحتاج إلى الماضي الناقص ANDAVO (كنتُ أذهب)!",
+    "uk": "«Ogni estate» (щоліта) вказує на повторювану звичку: потрібен імперфект ANDAVO (я їздив)!",
+    "zh": "“Ogni estate”（每年夏天）表示重复的习惯：需要用未完成过去时 ANDAVO（我常去）！"
+  },
+  "Bravissimo! Azione in corso = IMPERFETTO (tornavo), evento improvviso = PASSATO PROSSIMO (ho incontrato)!": {
+    "en": "Well done! Ongoing action = IMPERFETTO (tornavo — I was returning), sudden event = PASSATO PROSSIMO (ho incontrato — I met)!",
+    "fr": "Bravo ! Action en cours = IMPERFETTO (tornavo — je rentrais), événement soudain = PASSATO PROSSIMO (ho incontrato — j'ai rencontré) !",
+    "es": "¡Muy bien! Acción en curso = IMPERFETTO (tornavo — volvía), evento repentino = PASSATO PROSSIMO (ho incontrato — me encontré).",
+    "ar": "أحسنت! الفعل المستمر = IMPERFETTO (tornavo — كنتُ عائداً)، والحدث المفاجئ = PASSATO PROSSIMO (ho incontrato — قابلتُ)!",
+    "uk": "Чудово! Тривала дія = IMPERFETTO (tornavo — я повертався), раптова подія = PASSATO PROSSIMO (ho incontrato — я зустрів)!",
+    "zh": "太棒了！正在进行的动作 = IMPERFETTO（tornavo — 我正回去），突发事件 = PASSATO PROSSIMO（ho incontrato — 我遇到了）！"
+  },
+  "Con \"mentre\" si usa sempre l'imperfetto per l'azione in corso!": {
+    "en": "With \"mentre\" (while) we always use the imperfect for the ongoing action!",
+    "fr": "Avec « mentre » (pendant que), on utilise toujours l'imparfait pour l'action en cours !",
+    "es": "Con «mentre» (mientras) siempre se usa el imperfecto para la acción en curso.",
+    "ar": "مع \"mentre\" (بينما) نستخدم دائماً الماضي الناقص للفعل الجاري!",
+    "uk": "З «mentre» (поки) завжди вживається імперфект для тривалої дії!",
+    "zh": "搭配 “mentre”（当……时）表示正在进行的动作时，总是用未完成过去时！"
+  },
+  "Perfetto! Per descrivere il meteo come sfondo si usa l'imperfetto!": {
+    "en": "Perfect! To describe the weather as background, we use the imperfect!",
+    "fr": "Parfait ! Pour décrire la météo comme arrière-plan, on utilise l'imparfait !",
+    "es": "¡Perfecto! Para describir el tiempo como fondo se usa el imperfecto.",
+    "ar": "ممتاز! لوصف الطقس كخلفية في القصة نستخدم الماضي الناقص!",
+    "uk": "Ідеально! Для опису погоди як тла подій вживається імперфект!",
+    "zh": "完美！把天气作为背景来描述时，使用未完成过去时！"
+  },
+  "Per lo sfondo meteorologico al passato usiamo l'imperfetto (faceva, pioveva)!": {
+    "en": "For weather background in the past we use the imperfect (faceva — it was, pioveva — it was raining)!",
+    "fr": "Pour l'arrière-plan météorologique au passé on utilise l'imparfait (faceva — il faisait, pioveva — il pleuvait) !",
+    "es": "Para el fondo meteorológico en el pasado usamos el imperfecto (faceva — hacía, pioveva — llovía).",
+    "ar": "لخلفية الطقس في الماضي نستخدم الماضي الناقص (faceva — كان الجو، pioveva — كانت تمطر)!",
+    "uk": "Для опису погоди в минулому ми вживаємо імперфект (faceva — було, pioveva — ішов дощ)!",
+    "zh": "描述过去的天气背景时，我们用未完成过去时（faceva — 天气是，pioveva — 正下雨）！"
+  },
+  "Esatto! Un'azione unica e conclusa in un momento preciso vuole il passato prossimo!": {
+    "en": "Exactly! A single completed action at a specific time takes the passato prossimo!",
+    "fr": "Exact ! Une action unique et terminée à un moment précis demande le passato prossimo !",
+    "es": "¡Exacto! Una acción única y concluida en un momento preciso requiere el passato prossimo.",
+    "ar": "بالضبط! الفعل الفردي المكتمل في وقت محدد يتطلب الماضي القريب (passato prossimo)!",
+    "uk": "Точно! Одноразова завершена дія в конкретний момент вимагає passato prossimo!",
+    "zh": "完全正确！在特定时间点发生的单一已完成动作要用近过去时（passato prossimo）！"
+  },
+  "Un singolo evento concluso ieri alle 18:00 richiede il passato prossimo!": {
+    "en": "A single completed event yesterday at 6:00 PM requires the passato prossimo!",
+    "fr": "Un seul événement terminé hier à 18 h 00 demande le passato prossimo !",
+    "es": "Un único evento concluido ayer a las 18:00 requiere el passato prossimo.",
+    "ar": "الحدث الفردي المكتمل أمس الساعة 18:00 يتطلب الماضي القريب (passato prossimo)!",
+    "uk": "Одноразова завершена подія вчора о 18:00 вимагає passato prossimo!",
+    "zh": "昨天 18:00 发生的单一已完成事件需要用近过去时（passato prossimo）！"
+  },
+  "Ottimo! Gli stati fisici o emotivi di sfondo nel passato usano l'imperfetto (aveva, era stanco)!": {
+    "en": "Great! Background physical or emotional states in the past use the imperfect (aveva — he had, era stanco — he was tired)!",
+    "fr": "Très bien ! Les états physiques ou émotionnels d'arrière-plan au passé utilisent l'imparfait (aveva — il avait, era stanco — il était fatigué) !",
+    "es": "¡Excelente! Los estados físicos o emocionales de fondo en el pasado usan el imperfecto (aveva — tenía, era stanco — estaba cansado).",
+    "ar": "رائع! الحالات الجسدية أو العاطفية كخلفية في الماضي تستخدم الماضي الناقص (aveva — كان لديه، era stanco — كان متعباً)!",
+    "uk": "Чудово! Фізичні або емоційні стани як тло в минулому передаються імперфектом (aveva — він мав, era stanco — він був утомлений)!",
+    "zh": "很好！过去作为背景的身体或情绪状态用未完成过去时（aveva — 他有，era stanco — 他很累）！"
+  },
+  "AVRÀ è futuro, qui raccontiamo un motivo del passato!": {
+    "en": "AVRÀ (will have) is future; here we are talking about a reason in the past!",
+    "fr": "AVRÀ (aura) est au futur ; ici nous racontons une raison dans le passé !",
+    "es": "AVRÀ (tendrá) es futuro; aquí contamos un motivo del pasado.",
+    "ar": "AVRÀ (سيكون لديه) للمستقبل، وهنا نروي سبباً في الماضي!",
+    "uk": "AVRÀ (матиме) — це майбутній час, а тут ми пояснюємо причину в минулому!",
+    "zh": "AVRÀ（将有）是将来时，这里我们在讲述过去的原因！"
+  },
+  "Nel racconto al passato i due tempi lavorano insieme come lo sfondo e l'azione improvvisa:": {
+    "en": "When telling a story in the past, the two tenses work together like background and sudden action:",
+    "fr": "Dans un récit au passé, les deux temps fonctionnent ensemble comme l'arrière-plan et l'action soudaine :",
+    "es": "En un relato en pasado, los dos tiempos trabajan juntos como el fondo y la acción repentina:",
+    "ar": "عند السرد في الماضي يعمل الزمنان معاً مثل الخلفية والحدث المفاجئ:",
+    "uk": "У розповіді про минуле ці два часи працюють разом, як тло і раптова дія:",
+    "zh": "在叙述过去的故事时，这两种时态就像背景和突发动作一样配合使用："
+  },
+  "Si usa per: abitudini (\"Da piccolo giocavo sempre\"), descrizioni (\"Era alto\"), tempo/meteo (\"Pioveva forte\"), azioni in corso (\"Mentre camminavo...\").": {
+    "en": "Used for: habits (\"When I was little I always played\"), descriptions (\"He was tall\"), weather (\"It was raining heavily\"), ongoing actions (\"While I was walking...\").",
+    "fr": "S'utilise pour : les habitudes (« Quand j'étais petit je jouais toujours »), les descriptions (« Il était grand »), la météo (« Il pleuvait fort »), les actions en cours (« Pendant que je marchais... »).",
+    "es": "Se usa para: hábitos («De pequeño siempre jugaba»), descripciones («Era alto»), el tiempo/clima («Llovía fuerte»), acciones en curso («Mientras caminaba...»).",
+    "ar": "يُستخدم لـ: العادات (\"عندما كنت صغيراً كنت ألعب دائماً\")، الأوصاف (\"كان طويلاً\")، الطقس (\"كانت تمطر بغزارة\")، الأفعال الجارية (\"بينما كنت أمشي...\").",
+    "uk": "Вживається для: звичок («У дитинстві я завжди грався»), описів («Він був високим»), погоди («Ішов сильний дощ»), тривалих дій («Поки я йшов...»).",
+    "zh": "用于：习惯（“小时候我总是玩耍”）、描写（“他很高”）、天气（“那时正下着大雨”）、正在进行的动作（“当我正走着的时候……”）。"
+  },
+  "Frase modello: \"Mentre DORMIVO (imperfetto), È SUONATA la sveglia (passato prossimo)!\"": {
+    "en": "Model sentence: \"While I WAS SLEEPING (imperfetto — dormivo), the alarm clock RANG (passato prossimo — è suonata)!\"",
+    "fr": "Phrase modèle : « Pendant que je DORMAIS (imperfetto — dormivo), le réveil A SONNÉ (passato prossimo — è suonata) ! »",
+    "es": "Frase modelo: «¡Mientras DORMÍA (imperfetto — dormivo), SONÓ el despertador (passato prossimo — è suonata)!»",
+    "ar": "جملة نموذجية: \"بينما كنتُ نائماً (imperfetto — dormivo)، رنّ المنبّه (passato prossimo — è suonata)!\"",
+    "uk": "Зразкове речення: «Поки я СПАВ (imperfetto — dormivo), ЗАДЗВОНИВ будильник (passato prossimo — è suonata)!»",
+    "zh": "例句：“当我正在睡觉时（未完成过去时 — dormivo），闹钟响了（近过去时 — è suonata）！”"
+  },
+  "SONO ANDATO (passato prossimo)": {
+    "en": "I went (SONO ANDATO — passato prossimo)",
+    "fr": "je suis allé (SONO ANDATO — passato prossimo)",
+    "es": "fui (SONO ANDATO — passato prossimo)",
+    "ar": "ذهبتُ (SONO ANDATO — الماضي القريب)",
+    "uk": "я поїхав (SONO ANDATO — passato prossimo)",
+    "zh": "我去了（SONO ANDATO — 近过去时）"
+  },
+  "SONO TORNATO · INCONTRAVO": {
+    "en": "I returned (SONO TORNATO) · I was meeting (INCONTRAVO)",
+    "fr": "je suis rentré (SONO TORNATO) · je rencontrais (INCONTRAVO)",
+    "es": "volví (SONO TORNATO) · encontraba (INCONTRAVO)",
+    "ar": "عدتُ (SONO TORNATO) · كنتُ أقابل (INCONTRAVO)",
+    "uk": "я повернувся (SONO TORNATO) · я зустрічав (INCONTRAVO)",
+    "zh": "我回去了（SONO TORNATO）· 我那时遇见（INCONTRAVO）"
+  },
+  "HA FATTO · PIOVE": {
+    "en": "it was (HA FATTO) · it rains (PIOVE)",
+    "fr": "il a fait (HA FATTO) · il pleut (PIOVE)",
+    "es": "ha hecho (HA FATTO) · llueve (PIOVE)",
+    "ar": "كان الجو (HA FATTO) · تمطر (PIOVE)",
+    "uk": "було (HA FATTO) · іде дощ (PIOVE)",
+    "zh": "天气曾是（HA FATTO）· 正在下雨（PIOVE）"
+  },
+  "IMPERFETTO: \"Ieri alle 18:00 compravo sempre le scarpe.\"": {
+    "en": "IMPERFETTO: \"Yesterday at 6:00 PM I always used to buy shoes.\"",
+    "fr": "IMPERFETTO : « Hier à 18 h 00 j'achetais toujours les chaussures. »",
+    "es": "IMPERFETTO: «Ayer a las 18:00 compraba siempre los zapatos.»",
+    "ar": "IMPERFETTO: \"أمس الساعة 18:00 كنتُ دائماً أشتري الحذاء.\"",
+    "uk": "IMPERFETTO: «Учора о 18:00 я завжди купував взуття».",
+    "zh": "IMPERFETTO：“昨天 18:00 我总是买鞋。”"
+  },
+  "AVRÀ": {
+    "en": "will have (AVRÀ)",
+    "fr": "aura (AVRÀ)",
+    "es": "tendrá (AVRÀ)",
+    "ar": "سيكون لديه (AVRÀ)",
+    "uk": "матиме (AVRÀ)",
+    "zh": "将有（AVRÀ）"
+  },
+  "🎨 IMPERFETTO (Sfondo, Abitudini, Descrizioni)": {
+    "en": "🎨 IMPERFETTO (Background, Habits, Descriptions)",
+    "fr": "🎨 IMPERFETTO (Arrière-plan, Habitudes, Descriptions)",
+    "es": "🎨 IMPERFETTO (Fondo, Hábitos, Descripciones)",
+    "ar": "🎨 الماضي الناقص IMPERFETTO (الخلفية، العادات، الأوصاف)",
+    "uk": "🎨 IMPERFETTO (Тло, звички, описи)",
+    "zh": "🎨 未完成过去时 IMPERFETTO（背景、习惯、描写）"
+  },
+  "Desinenze regolari: -AVO / -EVO / -IVO (parlavo, leggevo, dormivo; facevo, bevevo, dicevo).": {
+    "en": "Regular endings: -AVO / -EVO / -IVO (parlavo — I spoke, leggevo — I read, dormivo — I slept; facevo — I did, bevevo — I drank, dicevo — I said).",
+    "fr": "Terminaisons régulières : -AVO / -EVO / -IVO (parlavo — je parlais, leggevo — je lisais, dormivo — je dormais ; facevo — je faisais, bevevo — je buvais, dicevo — je disais).",
+    "es": "Terminaciones regulares: -AVO / -EVO / -IVO (parlavo — hablaba, leggevo — leía, dormivo — dormía; facevo — hacía, bevevo — bebía, dicevo — decía).",
+    "ar": "النهايات القياسية: -AVO / -EVO / -IVO (parlavo — كنتُ أتحدث، leggevo — كنتُ أقرأ، dormivo — كنتُ أنام؛ facevo — كنتُ أفعل، bevevo — كنتُ أشرب، dicevo — كنتُ أقول).",
+    "uk": "Регулярні закінчення: -AVO / -EVO / -IVO (parlavo — я говорив, leggevo — я читав, dormivo — я спав; facevo — я робив, bevevo — я пив, dicevo — я казав).",
+    "zh": "规则词尾：-AVO / -EVO / -IVO（parlavo — 我说，leggevo — 我读，dormivo — 我睡；facevo — 我做，bevevo — 我喝，dicevo — 我讲）。"
+  },
+  "⚡ PASSATO PROSSIMO (Azione Puntuale e Conclusa)": {
+    "en": "⚡ PASSATO PROSSIMO (Specific Completed Action)",
+    "fr": "⚡ PASSATO PROSSIMO (Action ponctuelle et terminée)",
+    "es": "⚡ PASSATO PROSSIMO (Acción puntual y concluida)",
+    "ar": "⚡ الماضي القريب PASSATO PROSSIMO (فعل محدد ومكتمل)",
+    "uk": "⚡ PASSATO PROSSIMO (Конкретна завершена дія)",
+    "zh": "⚡ 近过去时 PASSATO PROSSIMO（具体且已完成的动作）"
+  },
+  "Si usa per: fatti precisi con inizio e fine (\"Ieri ho incontrato Luca\"), eventi improvvisi (\"...all'improvviso è squillato il telefono!\").": {
+    "en": "Used for: specific events with a beginning and end (\"Yesterday I met Luca\"), sudden events (\"...suddenly the phone rang!\").",
+    "fr": "S'utilise pour : des faits précis avec un début et une fin (« Hier j'ai rencontré Luca »), des événements soudains (« ...soudainement le téléphone a sonné ! »).",
+    "es": "Se usa para: hechos precisos con inicio y fin («Ayer me encontré con Luca»), eventos repentinos («...¡de repente sonó el teléfono!»).",
+    "ar": "يُستخدم لـ: أحداث محددة لها بداية ونهاية (\"أمس قابلتُ لوكا\")، وأحداث مفاجئة (\"...وفجأة رنّ الهاتف!\").",
+    "uk": "Вживається для: конкретних подій із початком і кінцем («Учора я зустрів Луку»), раптових подій («...раптом задзвонив телефон!»).",
+    "zh": "用于：有明确起止的具体事件（“昨天我遇到了 Luca”）、突发事件（“……突然电话响了！”）。"
+  },
+  "1. Completa questa abitudine dell'infanzia: \"Quando ero piccolo, ogni estate ___ dai nonni.\"": {
+    "en": "1. Complete this childhood habit: \"When I was little, every summer I ___ to my grandparents'.\"",
+    "fr": "1. Complète cette habitude d'enfance : « Quand j'étais petit, chaque été je ___ chez mes grands-parents. »",
+    "es": "1. Completa este hábito de la infancia: «Cuando era pequeño, cada verano ___ a casa de los abuelos.»",
+    "ar": "1. أكمل هذه العادة من الطفولة: \"عندما كنتُ صغيراً، كل صيف ___ إلى بيت أجدادي.\"",
+    "uk": "1. Доповніть цю дитячу звичку: «Коли я був малим, щоліта я ___ до дідуся й бабусі».",
+    "zh": "1. 补全这个童年习惯：“我小时候，每年夏天我都 ___ 祖父母家。”"
+  },
+  "ANDAVO (imperfetto)": {
+    "en": "I used to go (ANDAVO — imperfetto)",
+    "fr": "j'allais (ANDAVO — imperfetto)",
+    "es": "iba (ANDAVO — imperfetto)",
+    "ar": "كنتُ أذهب (ANDAVO — الماضي الناقص)",
+    "uk": "я їздив (ANDAVO — imperfetto)",
+    "zh": "我常去（ANDAVO — 未完成过去时）"
+  },
+  "2. Completa lo sfondo + l'evento improvviso: \"Mentre ___ a casa, ___ il mio professore!\"": {
+    "en": "2. Complete the background + sudden event: \"While I ___ home, I ___ my teacher!\"",
+    "fr": "2. Complète l'arrière-plan + l'événement soudain : « Pendant que je ___ à la maison, j'___ mon professeur ! »",
+    "es": "2. Completa el fondo + el evento repentino: «¡Mientras ___ a casa, ___ a mi profesor!»",
+    "ar": "2. أكمل الخلفية + الحدث المفاجئ: \"بينما ___ إلى المنزل، ___ أستاذي!\"",
+    "uk": "2. Доповніть тло + раптову подію: «Поки я ___ додому, я ___ свого викладача!»",
+    "zh": "2. 补全背景 + 突发事件：“当我正 ___ 家时，我 ___ 了我的老师！”"
+  },
+  "TORNAVO · HO INCONTRATO": {
+    "en": "I was returning (TORNAVO) · I met (HO INCONTRATO)",
+    "fr": "je rentrais (TORNAVO) · j'ai rencontré (HO INCONTRATO)",
+    "es": "volvía (TORNAVO) · me encontré (HO INCONTRATO)",
+    "ar": "كنتُ عائداً (TORNAVO) · قابلتُ (HO INCONTRATO)",
+    "uk": "я повертався (TORNAVO) · я зустрів (HO INCONTRATO)",
+    "zh": "我正回去（TORNAVO）· 我遇到了（HO INCONTRATO）"
+  },
+  "3. Descrivi il tempo atmosferico di ieri mattina: \"Ieri mattina ___ molto freddo e ___.\"": {
+    "en": "3. Describe yesterday morning's weather: \"Yesterday morning it ___ very cold and it ___.\"",
+    "fr": "3. Décris la météo d'hier matin : « Hier matin il ___ très froid et il ___. »",
+    "es": "3. Describe el tiempo atmosférico de ayer por la mañana: «Ayer por la mañana ___ mucho frío y ___.»",
+    "ar": "3. صف حالة الطقس صباح أمس: \"صباح أمس ___ بارداً جداً و___.\"",
+    "uk": "3. Опишіть погоду вчора вранці: «Учора вранці ___ дуже холодно і ___».",
+    "zh": "3. 描述昨天早上的天气：“昨天早上天气 ___ 很冷，而且 ___。”"
+  },
+  "FACEVA · PIOVEVA": {
+    "en": "it was (FACEVA) · it was raining (PIOVEVA)",
+    "fr": "il faisait (FACEVA) · il pleuvait (PIOVEVA)",
+    "es": "hacía (FACEVA) · llovía (PIOVEVA)",
+    "ar": "كان الجو (FACEVA) · كانت تمطر (PIOVEVA)",
+    "uk": "було (FACEVA) · ішов дощ (PIOVEVA)",
+    "zh": "天气是（FACEVA）· 正下着雨（PIOVEVA）"
+  },
+  "4. Quale tempo scegli per un fatto preciso accaduto una sola volta ieri alle 18:00?": {
+    "en": "4. Which tense do you choose for a specific event that happened only once yesterday at 6:00 PM?",
+    "fr": "4. Quel temps choisis-tu pour un fait précis arrivé une seule fois hier à 18 h 00 ?",
+    "es": "4. ¿Qué tiempo eliges para un hecho preciso ocurrido una sola vez ayer a las 18:00?",
+    "ar": "4. أيّ زمن تختار لحدث محدد وقع مرة واحدة فقط أمس الساعة 18:00؟",
+    "uk": "4. Який час ви оберете для конкретної події, що сталася лише один раз учора о 18:00?",
+    "zh": "4. 对于昨天 18:00 仅发生一次的具体事件，你应该选择哪种时态？"
+  },
+  "PASSATO PROSSIMO: \"Ieri alle 18:00 ho comprato le scarpe.\"": {
+    "en": "PASSATO PROSSIMO: \"Yesterday at 6:00 PM I bought the shoes.\"",
+    "fr": "PASSATO PROSSIMO : « Hier à 18 h 00 j'ai acheté les chaussures. »",
+    "es": "PASSATO PROSSIMO: «Ayer a las 18:00 compré los zapatos.»",
+    "ar": "PASSATO PROSSIMO: \"أمس الساعة 18:00 اشتريتُ الحذاء.\"",
+    "uk": "PASSATO PROSSIMO: «Учора о 18:00 я купив взуття».",
+    "zh": "PASSATO PROSSIMO：“昨天 18:00 我买了鞋。”"
+  },
+  "5. Completa: \"Ieri Marco non è venuto a scuola perché ___ mal di gola.\"": {
+    "en": "5. Complete: \"Yesterday Marco did not come to school because he ___ a sore throat.\"",
+    "fr": "5. Complète : « Hier Marco n'est pas venu à l'école parce qu'il ___ mal à la gorge. »",
+    "es": "5. Completa: «Ayer Marco no vino a la escuela porque ___ dolor de garganta.»",
+    "ar": "5. أكمل: \"أمس لم يأتِ ماركو إلى المدرسة لأنه ___ التهاب في الحلق.\"",
+    "uk": "5. Доповніть: «Учора Марко не прийшов до школи, тому що в нього ___ біль у горлі».",
+    "zh": "5. 填空：“昨天 Marco 没来上学，因为他 ___ 喉咙痛。”"
+  },
+  "AVEVA (stato fisico nel passato)": {
+    "en": "he had (AVEVA — physical state in the past)",
+    "fr": "il avait (AVEVA — état physique dans le passé)",
+    "es": "tenía (AVEVA — estado físico en el pasado)",
+    "ar": "كان لديه (AVEVA — حالة جسدية في الماضي)",
+    "uk": "він мав (AVEVA — фізичний стан у минулому)",
+    "zh": "他有（AVEVA — 过去的身体状态）"
+  },
+  "IL FUTURO SEMPLICE: PROGETTI CON \"DOMANI\"": {
+    "en": "THE SIMPLE FUTURE: PLANS WITH \"DOMANI\" (TOMORROW)",
+    "fr": "LE FUTUR SIMPLE : PROJETS AVEC « DOMANI » (DEMAIN)",
+    "es": "EL FUTURO SIMPLE: PROYECTOS CON «DOMANI» (MAÑANA)",
+    "ar": "المستقبل البسيط: خطط مع \"DOMANI\" (غداً)",
+    "uk": "ПРОСТИЙ МАЙБУТНІЙ ЧАС: ПЛАНИ З «DOMANI» (ЗАВТРА)",
+    "zh": "简单将来时：用 “DOMANI”（明天）谈计划"
+  },
+  "Parlerò, parlerai, parlerà, parleremo, parlerete, parleranno.": {
+    "en": "I will speak, you will speak, he/she will speak, we will speak, you (pl.) will speak, they will speak.",
+    "fr": "Je parlerai, tu parleras, il/elle parlera, nous parlerons, vous parlerez, ils/elles parleront.",
+    "es": "Hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán.",
+    "ar": "سأتحدث، ستتحدث، سيتحدث، سنتحدث، ستتحدثون، سيتحدثون.",
+    "uk": "Я говоритиму, ти говоритимеш, він/вона говоритиме, ми говоритимемо, ви говоритимете, вони говоритимуть.",
+    "zh": "我将说、你将说、他/她将说、我们将说、你们将说、他们将说。"
+  },
+  "Prenderò, prenderai, prenderà. Partirò, partirai, partirà.": {
+    "en": "I will take, you will take, he/she will take. I will leave, you will leave, he/she will leave.",
+    "fr": "Je prendrai, tu prendras, il/elle prendra. Je partirai, tu partiras, il/elle partira.",
+    "es": "Tomaré, tomarás, tomará. Saldré, saldrás, saldrá.",
+    "ar": "سآخذ، ستأخذ، سيأخذ. سأغادر، ستغادر، سيغادر.",
+    "uk": "Я візьму, ти візьмеш, він/вона візьме. Я вирушу, ти вирушиш, він/вона вирушить.",
+    "zh": "我将拿、你将拿、他/她将拿。我将出发、你将出发、他/她将出发。"
+  },
+  "Sarò, avrò, farò, andrò.": {
+    "en": "I will be, I will have, I will do, I will go.",
+    "fr": "Je serai, j'aurai, je ferai, j'irai.",
+    "es": "Seré, tendré, haré, iré.",
+    "ar": "سأكون، سيكون لديّ، سأفعل، سأذهب.",
+    "uk": "Я буду, я матиму, я зроблю, я піду.",
+    "zh": "我将是、我将有、我将做、我将去。"
+  },
+  "Verrò, potrò, vorrò, vedrò.": {
+    "en": "I will come, I will be able to, I will want, I will see.",
+    "fr": "Je viendrai, je pourrai, je voudrai, je verrai.",
+    "es": "Vendré, podré, querré, veré.",
+    "ar": "سآتي، سأستطيع، سأريد، سأرى.",
+    "uk": "Я прийду, я зможу, я захочу, я побачу.",
+    "zh": "我将来到、我将能够、我将想要、我将看见。"
+  },
+  "Esatto! I verbi in -ARE al futuro prendono -ERÒ: studierò!": {
+    "en": "Exactly! Verbs ending in -ARE take -ERÒ in the future: studierò (I will study)!",
+    "fr": "Exact ! Les verbes en -ARE prennent -ERÒ au futur : studierò (j'étudierai) !",
+    "es": "¡Exacto! Los verbos en -ARE toman -ERÒ en futuro: studierò (estudiaré).",
+    "ar": "بالضبط! الأفعال المنتهية بـ -ARE تأخذ -ERÒ في المستقبل: studierò (سأدرس)!",
+    "uk": "Точно! Дієслова на -ARE у майбутньому часі отримують -ERÒ: studierò (я вивчатиму)!",
+    "zh": "完全正确！以 -ARE 结尾的动词在将来时词尾变为 -ERÒ：studierò（我将学习）！"
+  },
+  "Attenzione: al futuro la A di -ARE cambia sempre in E: STUDIERÒ!": {
+    "en": "Watch out: in the future, the A of -ARE always changes to E: STUDIERÒ!",
+    "fr": "Attention : au futur, le A de -ARE change toujours en E : STUDIERÒ !",
+    "es": "¡Atención: en futuro, la A de -ARE siempre cambia a E: STUDIERÒ!",
+    "ar": "انتبه: في المستقبل يتحوّل حرف A في -ARE دائماً إلى E: STUDIERÒ!",
+    "uk": "Увага: у майбутньому часі літера A в -ARE завжди змінюється на E: STUDIERÒ!",
+    "zh": "注意：在将来时中，-ARE 的 A 总是变成 E：STUDIERÒ！"
+  },
+  "Bravissimo! ANDARE è irregolare al futuro: io andrò, noi ANDREMO!": {
+    "en": "Well done! ANDARE (to go) is irregular in the future: io andrò (I will go), noi ANDREMO (we will go)!",
+    "fr": "Bravo ! ANDARE (aller) est irrégulier au futur : io andrò (j'irai), noi ANDREMO (nous irons) !",
+    "es": "¡Muy bien! ANDARE (ir) es irregular en futuro: io andrò (yo iré), noi ANDREMO (nosotros iremos).",
+    "ar": "أحسنت! الفعل ANDARE (يذهب) شاذ في المستقبل: io andrò (سأذهب)، وnoi ANDREMO (سنذهب)!",
+    "uk": "Чудово! ANDARE (йти/їхати) — неправильне в майбутньому часі: io andrò (я поїду), noi ANDREMO (ми поїдемо)!",
+    "zh": "太棒了！ANDARE（去）的将来时是不规则的：io andrò（我将去），noi ANDREMO（我们将去）！"
+  },
+  "ANDARE perde la E centrale: ANDREMO!": {
+    "en": "ANDARE drops the middle E: ANDREMO!",
+    "fr": "ANDARE perd le E central : ANDREMO !",
+    "es": "¡ANDARE pierde la E central: ANDREMO!",
+    "ar": "يفقد الفعل ANDARE حرف E الأوسط: ANDREMO!",
+    "uk": "ANDARE втрачає середню літеру E: ANDREMO!",
+    "zh": "ANDARE 去掉中间的 E：ANDREMO！"
+  },
+  "Perfetto! PARTIRE (verbo in -IRE) mantiene la I: PARTIRÀ!": {
+    "en": "Perfect! PARTIRE (an -IRE verb) keeps the I: PARTIRÀ (will leave)!",
+    "fr": "Parfait ! PARTIRE (verbe en -IRE) garde le I : PARTIRÀ (partira) !",
+    "es": "¡Perfecto! PARTIRE (verbo en -IRE) mantiene la I: PARTIRÀ (saldrá).",
+    "ar": "ممتاز! الفعل PARTIRE (ينتهي بـ -IRE) يحتفظ بحرف I: PARTIRÀ (سيغادر)!",
+    "uk": "Ідеально! PARTIRE (дієслово на -IRE) зберігає I: PARTIRÀ (вирушить)!",
+    "zh": "完美！PARTIRE（以 -IRE 结尾的动词）保留字母 I：PARTIRÀ（将出发）！"
+  },
+  "\"Il treno\" è terza persona singolare (lui/esso): quindi PARTIRÀ!": {
+    "en": "\"Il treno\" (the train) is third person singular (he/it): therefore PARTIRÀ (will leave)!",
+    "fr": "« Il treno » (le train) est à la troisième personne du singulier (il) : donc PARTIRÀ (partira) !",
+    "es": "«Il treno» (el tren) es tercera persona del singular (él): por lo tanto PARTIRÀ (saldrá).",
+    "ar": "\"Il treno\" (القطار) ضمير غائب مفرد (هو): لذلك PARTIRÀ (سيغادر)!",
+    "uk": "«Il treno» (поїзд) — це третя особа однини (він): отже, PARTIRÀ (вирушить)!",
+    "zh": "“Il treno”（火车）是第三人称单数（它）：所以用 PARTIRÀ（将出发）！"
+  },
+  "Esatto! VENIRE al futuro ha la doppia R: verrò, verrai, VERRANNO!": {
+    "en": "Exactly! VENIRE (to come) has a double R in the future: verrò, verrai, VERRANNO (they will come)!",
+    "fr": "Exact ! VENIRE (venir) a un double R au futur : verrò, verrai, VERRANNO (ils/elles viendront) !",
+    "es": "¡Exacto! VENIRE (venir) tiene doble R en futuro: verrò, verrai, VERRANNO (vendrán).",
+    "ar": "بالضبط! الفعل VENIRE (يأتي) يأخذ حرف R مضاعفاً في المستقبل: verrò, verrai, VERRANNO (سيأتون)!",
+    "uk": "Точно! VENIRE (приходити) у майбутньому часі має подвійне R: verrò, verrai, VERRANNO (вони прийдуть)!",
+    "zh": "完全正确！VENIRE（来）在将来时有双写 R：verrò、verrai、VERRANNO（他们将来）！"
+  },
+  "VENIRE è irregolare al futuro: usa la doppia R (VERRANNO)!": {
+    "en": "VENIRE (to come) is irregular in the future: it uses a double R (VERRANNO)!",
+    "fr": "VENIRE (venir) est irrégulier au futur : il utilise le double R (VERRANNO) !",
+    "es": "¡VENIRE (venir) es irregular en futuro: usa doble R (VERRANNO)!",
+    "ar": "VENIRE (يأتي) شاذ في المستقبل: يستخدم حرف R مضاعفاً (VERRANNO)!",
+    "uk": "VENIRE (приходити) — неправильне в майбутньому часі: вживається подвійне R (VERRANNO)!",
+    "zh": "VENIRE（来）的将来时是不规则的：使用双写 R（VERRANNO）！"
+  },
+  "Ottimo! ESSERE → SARÒ, FARE → FARÒ: frase perfetta!": {
+    "en": "Great! ESSERE (to be) → SARÒ, FARE (to do/be) → FARÒ: perfect sentence!",
+    "fr": "Très bien ! ESSERE (être) → SARÒ, FARE (faire) → FARÒ : phrase parfaite !",
+    "es": "¡Excelente! ESSERE (ser) → SARÒ, FARE (hacer) → FARÒ: ¡frase perfecta!",
+    "ar": "رائع! ESSERE (يكون) → SARÒ، وFARE (يفعل/يعمل) → FARÒ: جملة مثالية!",
+    "uk": "Чудово! ESSERE (бути) → SARÒ, FARE (робити/стати) → FARÒ: ідеальне речення!",
+    "zh": "很好！ESSERE（是）→ SARÒ，FARE（做/当）→ FARÒ：完美的句子！"
+  },
+  "ERO e FACEVO sono passato, qui parliamo di un sogno futuro!": {
+    "en": "ERO (I was) and FACEVO (I did) are past; here we are talking about a future dream!",
+    "fr": "ERO (j'étais) et FACEVO (je faisais) sont au passé ; ici nous parlons d'un rêve futur !",
+    "es": "ERO (era) y FACEVO (hacía) son pasado; aquí hablamos de un sueño futuro.",
+    "ar": "ERO (كنتُ) وFACEVO (كنتُ أفعل) للماضي، وهنا نتحدث عن حلم مستقبلي!",
+    "uk": "ERO (я був) і FACEVO (я робив) — це минулий час, а тут ідеться про мрію на майбутнє!",
+    "zh": "ERO（我曾是）和 FACEVO（我曾做）是过去时，这里我们谈论的是未来的梦想！"
+  },
+  "Impara a parlare di domani, della prossima settimana e dei tuoi progetti futuri in italiano:": {
+    "en": "Learn to talk about tomorrow, next week, and your future plans in Italian:",
+    "fr": "Apprends à parler de demain, de la semaine prochaine et de tes projets futurs en italien :",
+    "es": "Aprende a hablar de mañana, de la próxima semana y de tus proyectos futuros en italiano:",
+    "ar": "تعلّم التحدث عن الغد والأسبوع القادم وخططك المستقبلية بالإيطالية:",
+    "uk": "Навчіться розповідати про завтра, наступний тиждень і свої плани на майбутнє італійською:",
+    "zh": "学习用意大利语谈论明天、下周以及你的未来计划："
+  },
+  "PRENDERE: prenderò · prenderai · prenderà · PARTIRE: partirò · partirai · partirà.": {
+    "en": "PRENDERE (to take): I will take (prenderò) · you will take (prenderai) · he/she will take (prenderà) · PARTIRE (to leave): I will leave (partirò) · you will leave (partirai) · he/she will leave (partirà).",
+    "fr": "PRENDERE (prendre) : je prendrai (prenderò) · tu prendras (prenderai) · il/elle prendra (prenderà) · PARTIRE (partir) : je partirai (partirò) · tu partiras (partirai) · il/elle partira (partirà).",
+    "es": "PRENDERE (tomar): tomaré (prenderò) · tomarás (prenderai) · tomará (prenderà) · PARTIRE (salir): saldré (partirò) · saldrás (partirai) · saldrá (partirà).",
+    "ar": "PRENDERE (يأخذ): سآخذ (prenderò) · ستأخذ (prenderai) · سيأخذ (prenderà) · PARTIRE (يغادر): سأغادر (partirò) · ستغادر (partirai) · سيغادر (partirà).",
+    "uk": "PRENDERE (брати): я візьму (prenderò) · ти візьмеш (prenderai) · він/вона візьме (prenderà) · PARTIRE (вирушати): я вирушу (partirò) · ти вирушиш (partirai) · він/вона вирушить (partirà).",
+    "zh": "PRENDERE（拿/乘）：我将拿（prenderò）· 你将拿（prenderai）· 他/她将拿（prenderà）· PARTIRE（出发）：我将出发（partirò）· 你将出发（partirai）· 他/她将出发（partirà）。"
+  },
+  "VENIRE → VERRÒ · POTERE → POTRÒ · VOLERE → VORRÒ · VEDERE → VEDRÒ": {
+    "en": "VENIRE (come) → VERRÒ · POTERE (can) → POTRÒ · VOLERE (want) → VORRÒ · VEDERE (see) → VEDRÒ",
+    "fr": "VENIRE (venir) → VERRÒ · POTERE (pouvoir) → POTRÒ · VOLERE (vouloir) → VORRÒ · VEDERE (voir) → VEDRÒ",
+    "es": "VENIRE (venir) → VERRÒ · POTERE (poder) → POTRÒ · VOLERE (querer) → VORRÒ · VEDERE (ver) → VEDRÒ",
+    "ar": "VENIRE (يأتي) → VERRÒ · POTERE (يستطيع) → POTRÒ · VOLERE (يريد) → VORRÒ · VEDERE (يرى) → VEDRÒ",
+    "uk": "VENIRE (приходити) → VERRÒ · POTERE (могти) → POTRÒ · VOLERE (хотіти) → VORRÒ · VEDERE (бачити) → VEDRÒ",
+    "zh": "VENIRE（来）→ VERRÒ · POTERE（能够）→ POTRÒ · VOLERE（想要）→ VORRÒ · VEDERE（看）→ VEDRÒ"
+  },
+  "STUDIARÒ": {
+    "en": "I will study (STUDIARÒ)",
+    "fr": "j'étudierai (STUDIARÒ)",
+    "es": "estudiaré (STUDIARÒ)",
+    "ar": "سأدرس (STUDIARÒ)",
+    "uk": "я вивчатиму (STUDIARÒ)",
+    "zh": "我将学习（STUDIARÒ）"
+  },
+  "ANDEREMO": {
+    "en": "we will go (ANDEREMO)",
+    "fr": "nous irons (ANDEREMO)",
+    "es": "iremos (ANDEREMO)",
+    "ar": "سنذهب (ANDEREMO)",
+    "uk": "ми поїдемо (ANDEREMO)",
+    "zh": "我们将去（ANDEREMO）"
+  },
+  "PARTIRÒ": {
+    "en": "I will leave (PARTIRÒ)",
+    "fr": "je partirai (PARTIRÒ)",
+    "es": "saldré (PARTIRÒ)",
+    "ar": "سأغادر (PARTIRÒ)",
+    "uk": "я вирушу (PARTIRÒ)",
+    "zh": "我将出发（PARTIRÒ）"
+  },
+  "VENIRANNO": {
+    "en": "they will come (VENIRANNO)",
+    "fr": "ils/elles viendront (VENIRANNO)",
+    "es": "vendrán (VENIRANNO)",
+    "ar": "سيأتون (VENIRANNO)",
+    "uk": "вони прийдуть (VENIRANNO)",
+    "zh": "他们将来（VENIRANNO）"
+  },
+  "ERO · FACEVO": {
+    "en": "I was (ERO) · I did (FACEVO)",
+    "fr": "j'étais (ERO) · je faisais (FACEVO)",
+    "es": "era (ERO) · hacía (FACEVO)",
+    "ar": "كنتُ (ERO) · كنتُ أفعل (FACEVO)",
+    "uk": "я був (ERO) · я робив (FACEVO)",
+    "zh": "我曾是（ERO）· 我曾做（FACEVO）"
+  },
+  "🚀 Futuro Regolare (-ARE / -ERE → -ERÒ · -IRE → -IRÒ)": {
+    "en": "🚀 Regular Future (-ARE / -ERE → -ERÒ · -IRE → -IRÒ)",
+    "fr": "🚀 Futur régulier (-ARE / -ERE → -ERÒ · -IRE → -IRÒ)",
+    "es": "🚀 Futuro regular (-ARE / -ERE → -ERÒ · -IRE → -IRÒ)",
+    "ar": "🚀 المستقبل القياسي (-ARE / -ERE → -ERÒ · -IRE → -IRÒ)",
+    "uk": "🚀 Регулярний майбутній час (-ARE / -ERE → -ERÒ · -IRE → -IRÒ)",
+    "zh": "🚀 规则将来时（-ARE / -ERE → -ERÒ · -IRE → -IRÒ）"
+  },
+  "PARLARE: io parlerò · tu parlerai · lui/lei parlerà · noi parleremo · voi parlerete · loro parleranno.": {
+    "en": "PARLARE (to speak): I will speak (io parlerò) · you will speak (tu parlerai) · he/she will speak (lui/lei parlerà) · we will speak (noi parleremo) · you pl. will speak (voi parlerete) · they will speak (loro parleranno).",
+    "fr": "PARLARE (parler) : je parlerai (io parlerò) · tu parleras (tu parlerai) · il/elle parlera (lui/lei parlerà) · nous parlerons (noi parleremo) · vous parlerez (voi parlerete) · ils/elles parleront (loro parleranno).",
+    "es": "PARLARE (hablar): hablaré (io parlerò) · hablarás (tu parlerai) · hablará (lui/lei parlerà) · hablaremos (noi parleremo) · hablaréis (voi parlerete) · hablarán (loro parleranno).",
+    "ar": "PARLARE (يتحدث): سأتحدث (io parlerò) · ستتحدث (tu parlerai) · سيتحدث/ستتحدث (lui/lei parlerà) · سنتحدث (noi parleremo) · ستتحدثون (voi parlerete) · سيتحدثون (loro parleranno).",
+    "uk": "PARLARE (говорити): я говоритиму (io parlerò) · ти говоритимеш (tu parlerai) · він/вона говоритиме (lui/lei parlerà) · ми говоритимемо (noi parleremo) · ви говоритимете (voi parlerete) · вони говоритимуть (loro parleranno).",
+    "zh": "PARLARE（说）：我将说（io parlerò）· 你将说（tu parlerai）· 他/她将说（lui/lei parlerà）· 我们将说（noi parleremo）· 你们将说（voi parlerete）· 他们将说（loro parleranno）。"
+  },
+  "⭐ Futuri Irregolari Più Usati": {
+    "en": "⭐ Most Used Irregular Futures",
+    "fr": "⭐ Futurs irréguliers les plus utilisés",
+    "es": "⭐ Futuros irregulares más usados",
+    "ar": "⭐ أكثر صيغ المستقبل الشاذة استخداماً",
+    "uk": "⭐ Найуживаніші неправильні форми майбутнього часу",
+    "zh": "⭐ 最常用的不规则将来时"
+  },
+  "ESSERE → SARÒ · AVERE → AVRÒ · FARE → FARÒ · ANDARE → ANDRÒ": {
+    "en": "ESSERE (be) → SARÒ · AVERE (have) → AVRÒ · FARE (do) → FARÒ · ANDARE (go) → ANDRÒ",
+    "fr": "ESSERE (être) → SARÒ · AVERE (avoir) → AVRÒ · FARE (faire) → FARÒ · ANDARE (aller) → ANDRÒ",
+    "es": "ESSERE (ser) → SARÒ · AVERE (tener) → AVRÒ · FARE (hacer) → FARÒ · ANDARE (ir) → ANDRÒ",
+    "ar": "ESSERE (يكون) → SARÒ · AVERE (يملك) → AVRÒ · FARE (يفعل) → FARÒ · ANDARE (يذهب) → ANDRÒ",
+    "uk": "ESSERE (бути) → SARÒ · AVERE (мати) → AVRÒ · FARE (робити) → FARÒ · ANDARE (йти) → ANDRÒ",
+    "zh": "ESSERE（是）→ SARÒ · AVERE（有）→ AVRÒ · FARE（做）→ FARÒ · ANDARE（去）→ ANDRÒ"
+  },
+  "1. Trasforma al futuro con DOMANI: \"Oggi io studio italiano. Domani io ___ storia.\"": {
+    "en": "1. Change to the future with DOMANI (tomorrow): \"Today I study Italian. Tomorrow I ___ history.\"",
+    "fr": "1. Transforme au futur avec DOMANI (demain) : « Aujourd'hui j'étudie l'italien. Demain j'___ l'histoire. »",
+    "es": "1. Transforma al futuro con DOMANI (mañana): «Hoy estudio italiano. Mañana ___ historia.»",
+    "ar": "1. حوّل إلى المستقبل باستخدام DOMANI (غداً): \"اليوم أدرس الإيطالية. غداً ___ التاريخ.\"",
+    "uk": "1. Перетворіть у майбутній час із DOMANI (завтра): «Сьогодні я вивчаю італійську. Завтра я ___ історію».",
+    "zh": "1. 用 DOMANI（明天）改写为将来时：“今天我学习意大利语。明天我 ___ 历史。”"
+  },
+  "STUDIERÒ": {
+    "en": "I will study (STUDIERÒ)",
+    "fr": "j'étudierai (STUDIERÒ)",
+    "es": "estudiaré (STUDIERÒ)",
+    "ar": "سأدرس (STUDIERÒ)",
+    "uk": "я вивчатиму (STUDIERÒ)",
+    "zh": "我将学习（STUDIERÒ）"
+  },
+  "2. Completa il progetto per il weekend: \"Domenica prossima noi ___ in montagna.\" (andare)": {
+    "en": "2. Complete the weekend plan: \"Next Sunday we ___ to the mountains.\" (andare — to go)",
+    "fr": "2. Complète le projet pour le week-end : « Dimanche prochain nous ___ à la montagne. » (andare — aller)",
+    "es": "2. Completa el plan para el fin de semana: «El próximo domingo nosotros ___ a la montaña.» (andare — ir)",
+    "ar": "2. أكمل خطة عطلة نهاية الأسبوع: \"الأحد القادم نحن ___ إلى الجبل.\" (andare — يذهب)",
+    "uk": "2. Доповніть план на вихідні: «Наступної неділі ми ___ в гори». (andare — їхати)",
+    "zh": "2. 补全周末计划：“下周日我们 ___ 山里。”（andare — 去）"
+  },
+  "ANDREMO": {
+    "en": "we will go (ANDREMO)",
+    "fr": "nous irons (ANDREMO)",
+    "es": "iremos (ANDREMO)",
+    "ar": "سنذهب (ANDREMO)",
+    "uk": "ми поїдемо (ANDREMO)",
+    "zh": "我们将去（ANDREMO）"
+  },
+  "3. Completa con il futuro di PARTIRE: \"Il treno per Napoli ___ alle 14:30.\"": {
+    "en": "3. Complete with the future of PARTIRE (to leave): \"The train to Naples ___ at 2:30 PM.\"",
+    "fr": "3. Complète avec le futur de PARTIRE (partir) : « Le train pour Naples ___ à 14 h 30. »",
+    "es": "3. Completa con el futuro de PARTIRE (salir): «El tren hacia Nápoles ___ a las 14:30.»",
+    "ar": "3. أكمل بمستقبل الفعل PARTIRE (يغادر): \"القطار المتجه إلى نابولي ___ الساعة 14:30.\"",
+    "uk": "3. Доповніть майбутнім часом від PARTIRE (вирушати): «Поїзд до Неаполя ___ о 14:30».",
+    "zh": "3. 用 PARTIRE（出发）的将来时填空：“开往那不勒斯的火车在 14:30 ___。”"
+  },
+  "PARTIRÀ": {
+    "en": "will leave (PARTIRÀ)",
+    "fr": "partira (PARTIRÀ)",
+    "es": "saldrá (PARTIRÀ)",
+    "ar": "سيغادر (PARTIRÀ)",
+    "uk": "вирушить (PARTIRÀ)",
+    "zh": "将出发（PARTIRÀ）"
+  },
+  "4. Completa con VENIRE al futuro: \"Domani sera i miei amici ___ a cena da noi.\"": {
+    "en": "4. Complete with VENIRE (to come) in the future: \"Tomorrow evening my friends ___ to our place for dinner.\"",
+    "fr": "4. Complète avec VENIRE (venir) au futur : « Demain soir mes amis ___ dîner chez nous. »",
+    "es": "4. Completa con VENIRE (venir) en futuro: «Mañana por la noche mis amigos ___ a cenar a nuestra casa.»",
+    "ar": "4. أكمل بالفعل VENIRE (يأتي) في المستقبل: \"مساء الغد أصدقائي ___ لتناول العشاء عندنا.\"",
+    "uk": "4. Доповніть майбутнім часом від VENIRE (приходити): «Завтра ввечері мої друзі ___ до нас на вечерю».",
+    "zh": "4. 用 VENIRE（来）的将来时填空：“明天晚上我的朋友们 ___ 我们家吃晚饭。”"
+  },
+  "VERRANNO": {
+    "en": "they will come (VERRANNO)",
+    "fr": "ils/elles viendront (VERRANNO)",
+    "es": "vendrán (VERRANNO)",
+    "ar": "سيأتون (VERRANNO)",
+    "uk": "вони прийдуть (VERRANNO)",
+    "zh": "他们将来（VERRANNO）"
+  },
+  "5. Completa il dialogo sul futuro: \"Quando ___ grande, ___ il medico o l'ingegnere!\"": {
+    "en": "5. Complete the dialogue about the future: \"When I ___ grown up, I ___ a doctor or an engineer!\"",
+    "fr": "5. Complète le dialogue sur le futur : « Quand je ___ grand(e), je ___ médecin ou ingénieur ! »",
+    "es": "5. Completa el diálogo sobre el futuro: «¡Cuando ___ mayor, ___ médico o ingeniero!»",
+    "ar": "5. أكمل الحوار عن المستقبل: \"عندما ___ كبيراً، ___ طبيباً أو مهندساً!\"",
+    "uk": "5. Доповніть діалог про майбутнє: «Коли я ___ дорослим, я ___ лікарем або інженером!»",
+    "zh": "5. 补全关于未来的对话：“当我 ___ 长大时，我 ___ 医生或工程师！”"
+  },
+  "SARÒ · FARÒ": {
+    "en": "I will be (SARÒ) · I will be/do (FARÒ)",
+    "fr": "je serai (SARÒ) · je ferai (FARÒ)",
+    "es": "seré (SARÒ) · haré (FARÒ)",
+    "ar": "سأكون (SARÒ) · سأعمل (FARÒ)",
+    "uk": "я буду (SARÒ) · я стану/робитиму (FARÒ)",
+    "zh": "我将是（SARÒ）· 我将当（FARÒ）"
   }
 };

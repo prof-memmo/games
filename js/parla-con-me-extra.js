@@ -4150,13 +4150,1117 @@
         ]
     });
 
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 6 (LA CITTÀ & I SERVIZI) — Uffici, Moduli, Imperativo
+    // =========================================================================
+
+    registerSheet({
+        id: 1062,
+        unit: 6,
+        unitName: 'La Città & I Servizi',
+        title: 'UFFICI PUBBLICI E SERVIZI IN CITTÀ',
+        headerTitle: 'Uffici Pubblici e Servizi in Città',
+        label: 'Uffici Pubblici e Servizi in Città',
+        accent: '#c2410c',
+        subheadline: 'Ascolta i principali uffici e servizi della città italiana e scopri cosa si fa in ciascuno:',
+        wordCards: [
+            { label: 'LE POSTE', sub: 'Lettere, pacchi, bollette', icon: '📮', speak: 'Le poste: per spedire lettere e pagare le bollette' },
+            { label: 'LA BANCA', sub: 'Conto, prelievi, bonifici', icon: '🏦', speak: 'La banca: per aprire un conto e prelevare soldi' },
+            { label: 'L\'ANAGRAFE', sub: 'Certificati e residenza', icon: '🏛️', speak: 'L\'anagrafe in Comune: per i certificati e la carta d\'identità' },
+            { label: 'LA QUESTURA', sub: 'Permesso e passaporto', icon: '🪪', speak: 'La questura: per il permesso di soggiorno e il passaporto' },
+            { label: 'I CARABINIERI', sub: 'Sicurezza e denunce', icon: '🚔', speak: 'I carabinieri e la polizia: per la sicurezza e le denunce' },
+            { label: 'LA TABACCHERIA', sub: 'Marche da bollo e biglietti', icon: '🏪', speak: 'La tabaccheria: per marche da bollo e biglietti dell\'autobus' },
+            { label: 'L\'EDICOLA', sub: 'Giornali e riviste', icon: '📰', speak: 'L\'edicola: per comprare giornali e riviste' },
+            { label: 'LA BIBLIOTECA', sub: 'Libri gratis e studio', icon: '📚', speak: 'La biblioteca: per prendere libri in prestito gratis' }
+        ],
+        questions: [
+            {
+                prompt: 'In quale ufficio del Comune vai per chiedere un certificato di residenza o la carta d\'identità?',
+                emoji: '🏛️',
+                options: [
+                    { label: 'ALL\'ANAGRAFE', ok: true, msg: 'Esatto! L\'anagrafe del Comune registra i residenti e rilascia la carta d\'identità!' },
+                    { label: 'IN EDICOLA', ok: false, msg: 'In edicola si comprano giornali e riviste!' },
+                    { label: 'IN FARMACIA', ok: false, msg: 'In farmacia si comprano le medicine.' }
+                ]
+            },
+            {
+                prompt: 'Dove vai per spedire un pacco o pagare un bollettino postale?',
+                emoji: '📮',
+                options: [
+                    { label: 'ALLE POSTE', ok: true, msg: 'Bravissimo! Alle poste si spediscono lettere e pacchi e si pagano le bollette!' },
+                    { label: 'IN BIBLIOTECA', ok: false, msg: 'In biblioteca si leggono e si prendono in prestito i libri.' }
+                ]
+            },
+            {
+                prompt: 'Quale ufficio si occupa del rilascio e del rinnovo del permesso di soggiorno?',
+                emoji: '🪪',
+                options: [
+                    { label: 'LA QUESTURA', ok: true, msg: 'Perfetto! L\'ufficio immigrazione della Questura gestisce il permesso di soggiorno!' },
+                    { label: 'LA TABACCHERIA', ok: false, msg: 'In tabaccheria si comprano marche da bollo o biglietti dell\'autobus.' }
+                ]
+            },
+            {
+                prompt: 'Hai perso il portafoglio con i documenti: a chi ti rivolgi per fare una denuncia di smarrimento?',
+                emoji: '🚔',
+                options: [
+                    { label: 'AI CARABINIERI O ALLA POLIZIA', ok: true, msg: 'Ottimo! Per denunciare uno smarrimento o un furto si va dai Carabinieri o in Polizia!' },
+                    { label: 'IN PANETTERIA', ok: false, msg: 'La panetteria vende pane e focacce!' }
+                ]
+            },
+            {
+                prompt: 'Dove puoi comprare una marca da bollo o un biglietto dell\'autobus urbano?',
+                emoji: '🏪',
+                options: [
+                    { label: 'IN TABACCHERIA', ok: true, msg: 'Esatto! In Italia la tabaccheria (con l\'insegna T) vende marche da bollo e biglietti!' },
+                    { label: 'DAL FRUTTIVENDOLO', ok: false, msg: 'Il fruttivendolo vende frutta e verdura.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1063,
+        unit: 6,
+        unitName: 'La Città & I Servizi',
+        title: 'DOCUMENTI E MODULI ANAGRAFICI',
+        headerTitle: 'Documenti e Moduli Anagrafici',
+        label: 'Documenti e Moduli Anagrafici',
+        accent: '#c2410c',
+        subheadline: 'Impara le voci fondamentali per compilare un modulo in un ufficio pubblico o a scuola:',
+        infoBoxes: [
+            {
+                title: '📝 Esempio di Modulo Compilato',
+                color: '#c2410c',
+                lines: [
+                    { text: 'COGNOME: Benali · NOME: Karim · LUOGO DI NASCITA: Rabat · DATA DI NASCITA: 14/05/2012', speak: 'Cognome: Benali. Nome: Karim. Luogo di nascita: Rabat. Data di nascita: quattordici maggio duemiladodici.' },
+                    { text: 'RESIDENZA / INDIRIZZO: Via Garibaldi 28 · CAP: 00153 · CITTÀ: Roma · CITTADINANZA: Marocchina', speak: 'Indirizzo: Via Garibaldi ventotto. CAP: zero zero uno cinque tre. Città: Roma.' },
+                    { text: 'DOCUMENTI PRINCIPALI: Carta d\'identità · Codice Fiscale · Tessera Sanitaria · Permesso di soggiorno', speak: 'Carta d\'identità, codice fiscale, tessera sanitaria, permesso di soggiorno.' },
+                    { text: 'In fondo al modulo servono sempre: LUOGO, DATA e FIRMA (scritta a mano).', speak: 'In fondo al modulo servono sempre luogo, data e firma.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Su un modulo trovi la casella "COGNOME". Che cosa devi scrivere?',
+                emoji: '✍️',
+                options: [
+                    { label: 'Il nome della tua famiglia (es. Rossi, Benali)', ok: true, msg: 'Esatto! Il cognome è il nome di famiglia, diverso dal nome proprio!' },
+                    { label: 'Il nome della tua città', ok: false, msg: 'Il nome della città va nella casella "Città" o "Comune"!' }
+                ]
+            },
+            {
+                prompt: 'Che cosa indica la sigla "CAP" su un indirizzo italiano (es. 00153 o 20121)?',
+                emoji: '📮',
+                options: [
+                    { label: 'Il Codice di Avviamento Postale (5 cifre)', ok: true, msg: 'Bravissimo! Il CAP ha sempre 5 cifre e identifica la zona postale!' },
+                    { label: 'Il numero di telefono cellulare', ok: false, msg: 'Il cellulare ha di solito 10 cifre, il CAP ne ha 5!' }
+                ]
+            },
+            {
+                prompt: 'Quale documento italiano contiene un codice di 16 caratteri (lettere e numeri) usato per lavoro, banca e sanità?',
+                emoji: '💳',
+                options: [
+                    { label: 'IL CODICE FISCALE', ok: true, msg: 'Perfetto! Il Codice Fiscale identifica ogni cittadino e residente in Italia!' },
+                    { label: 'LO SCONTRINO', ok: false, msg: 'Lo scontrino è la ricevuta di un acquisto in negozio.' }
+                ]
+            },
+            {
+                prompt: 'Alla voce "LUOGO DI NASCITA" di un modulo devi indicare:',
+                emoji: '🌍',
+                options: [
+                    { label: 'La città o lo Stato in cui sei nato', ok: true, msg: 'Esatto! "Luogo di nascita" significa dove sei nato; "Residenza" è dove vivi ora!' },
+                    { label: 'L\'indirizzo della tua scuola attuale', ok: false, msg: 'Quello è l\'indirizzo della scuola, non il luogo di nascita.' }
+                ]
+            },
+            {
+                prompt: 'Prima di consegnare un modulo allo sportello, che cosa devi mettere nello spazio in basso a destra?',
+                emoji: '🖊️',
+                options: [
+                    { label: 'LA FIRMA', ok: true, msg: 'Ottimo! Senza la firma il modulo non è valido!' },
+                    { label: 'IL PREZZO', ok: false, msg: 'In fondo al modulo si scrivono data e firma.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1064,
+        unit: 6,
+        unitName: 'La Città & I Servizi',
+        title: 'GRAMMATICA: L\'IMPERATIVO (ISTRUZIONI E DIVIETI)',
+        headerTitle: 'Grammatica: L\'Imperativo (Istruzioni e Divieti)',
+        label: 'Grammatica: L\'Imperativo (Istruzioni e Divieti)',
+        accent: '#c2410c',
+        subheadline: 'Usiamo l\'imperativo per dare istruzioni, indicazioni stradali o regole negli uffici pubblici:',
+        infoBoxes: [
+            {
+                title: '👉 Imperativo informale (TU) e formale (LEI)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Verbi in -ARE: tu GIR-A / FIRMA! · Lei GIR-I / FIRMI! (es. "Firmi qui, per favore")', speak: 'Gira, firmi. Firmi qui, per favore.' },
+                    { text: 'Verbi in -ERE / -IRE: tu PREND-I / APR-I! · Lei PREND-A / APR-A! (es. "Prenda il numero")', speak: 'Prendi, apra. Prenda il numero per la fila.' },
+                    { text: 'Imperativo NEGATIVO (TU) = NON + INFINITO: "Non correre!" · "Non fumare!" · "Non parcheggiare!"', speak: 'Non correre! Non fumare! Non parcheggiare!' }
+                ]
+            },
+            {
+                title: '🚦 Permesso o Vietato?',
+                color: '#0284c7',
+                lines: [
+                    { text: 'È VIETATO (= proibito): "È vietato fumare negli uffici e nei bar al chiuso."', speak: 'È vietato fumare negli uffici e nei bar al chiuso.' },
+                    { text: 'È PERMESSO (= si può fare): "È permesso chiedere informazioni allo sportello."', speak: 'È permesso chiedere informazioni allo sportello.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Come trasformi in divieto (tu) il verbo FUMARE?',
+                emoji: '🚭',
+                options: [
+                    { label: 'NON FUMARE!', ok: true, msg: 'Esatto! L\'imperativo negativo con "tu" usa sempre NON + INFINITO!' },
+                    { label: 'NON FUMA!', ok: false, msg: 'Attenzione: con "tu" al negativo si usa l\'infinito (NON + FUMARE)!' }
+                ]
+            },
+            {
+                prompt: 'L\'impiegato allo sportello parla dando del "Lei". Quale istruzione è corretta?',
+                emoji: '🏢',
+                options: [
+                    { label: 'Compili questo modulo e firmi in basso, per favore.', ok: true, msg: 'Perfetto! Con "Lei" i verbi in -ARE terminano in -I: compili, firmi!' },
+                    { label: 'Compila questo modulo subito!', ok: false, msg: '"Compila" è informale (tu), non formale (Lei)!' }
+                ]
+            },
+            {
+                prompt: 'Dai un\'indicazione stradale a un tuo amico (tu): "___ dritto e poi ___ a sinistra!"',
+                emoji: '🧭',
+                options: [
+                    { label: 'VAI · GIRA', ok: true, msg: 'Bravissimo! Con "tu" diciamo: Vai dritto e gira a sinistra!' },
+                    { label: 'VADA · GIRI', ok: false, msg: '"Vada" e "giri" si usano con il "Lei" formale!' }
+                ]
+            },
+            {
+                prompt: 'In Italia fumare dentro un bar o un ufficio pubblico è:',
+                emoji: '⚖️',
+                options: [
+                    { label: 'VIETATO dalla legge', ok: true, msg: 'Esatto! Nei locali pubblici al chiuso in Italia è vietato fumare!' },
+                    { label: 'PERMESSO sempre', ok: false, msg: 'No, nei luoghi pubblici chiusi fumare è vietato!' }
+                ]
+            },
+            {
+                prompt: 'Completa il cartello all\'ingresso dell\'ufficio postale (Lei): "___ il biglietto e ___ il Suo turno."',
+                emoji: '🎟️',
+                options: [
+                    { label: 'PRENDA · ASPETTI', ok: true, msg: 'Ottimo! PRENDERE → PRENDA, ASPETTARE → ASPETTI con il Lei!' },
+                    { label: 'PRENDI · ASPETTA', ok: false, msg: 'Queste sono le forme informali del "tu", sul cartello pubblico si usa il "Lei"!' }
+                ]
+            }
+        ]
+    });
+
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 7 (LE INDICAZIONI STRADALI) — Strada, Segnali, Cartina
+    // =========================================================================
+
+    registerSheet({
+        id: 1065,
+        unit: 7,
+        unitName: 'Le Indicazioni Stradali',
+        title: 'IN STRADA: PAROLE DEL TRAFFICO E DELLA CITTÀ',
+        headerTitle: 'In Strada: Parole del Traffico e della Città',
+        label: 'In Strada: Parole del Traffico e della Città',
+        accent: '#c2410c',
+        subheadline: 'Ascolta le parole fondamentali per muoverti in sicurezza nelle strade italiane:',
+        wordCards: [
+            { label: 'IL PEDONE', sub: 'Chi cammina a piedi', icon: '🚶', speak: 'Il pedone cammina sul marciapiede' },
+            { label: 'LE STRISCE PEDONALI', sub: 'Per attraversare', icon: '🦓', speak: 'Le strisce pedonali servono per attraversare la strada' },
+            { label: 'IL MARCIAPIEDE', sub: 'Spazio sicuro ai lati', icon: '🛣️', speak: 'Il marciapiede è riservato ai pedoni' },
+            { label: 'L\'INCROCIO', sub: 'Dove si incontrano vie', icon: '➕', speak: 'L\'incrocio è il punto dove si incrociano due strade' },
+            { label: 'IL SEMAFORO', sub: 'Rosso, giallo, verde', icon: '🚦', speak: 'Il semaforo regola il traffico con rosso, giallo e verde' },
+            { label: 'IL VIGILE', sub: 'Polizia locale', icon: '👮', speak: 'Il vigile urbano controlla il traffico in città' },
+            { label: 'LA PIAZZA', sub: 'Spazio aperto centrale', icon: '⛲', speak: 'La piazza è il cuore della città' },
+            { label: 'L\'ANGOLO', sub: 'Dove gira la strada', icon: '📐', speak: 'All\'angolo della strada c\'è una farmacia' }
+        ],
+        questions: [
+            {
+                prompt: 'Dove deve camminare il pedone per essere al sicuro dalle automobili?',
+                emoji: '🚶',
+                options: [
+                    { label: 'SUL MARCIAPIEDE', ok: true, msg: 'Esatto! I pedoni camminano sul marciapiede, mentre le auto circolano sulla carreggiata!' },
+                    { label: 'IN MEZZO ALLA CARREGGIATA', ok: false, msg: 'La carreggiata è la parte riservata ai veicoli: camminarci è pericoloso!' }
+                ]
+            },
+            {
+                prompt: 'Quale parte della strada è dipinta con righe bianche per far attraversare i pedoni?',
+                emoji: '🦓',
+                options: [
+                    { label: 'LE STRISCE PEDONALI', ok: true, msg: 'Bravissimo! Si attraversa sempre sulle strisce pedonali!' },
+                    { label: 'IL PARCHEGGIO', ok: false, msg: 'Nel parcheggio si lasciano ferme le automobili.' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama il punto in cui due o più strade si incontrano?',
+                emoji: '🚦',
+                options: [
+                    { label: 'L\'INCROCIO', ok: true, msg: 'Perfetto! All\'incrocio bisogna fare molta attenzione al semaforo o allo stop!' },
+                    { label: 'LA FERMATA', ok: false, msg: 'La fermata è il punto in cui si aspetta l\'autobus.' }
+                ]
+            },
+            {
+                prompt: 'Qual è la differenza tra "una via" e "un corso" in una città italiana?',
+                emoji: '🏙️',
+                options: [
+                    { label: 'Il corso è di solito una strada grande e importante, spesso con molti negozi', ok: true, msg: 'Esatto! In Italia trovi vie, viali alberati, corsi principali e piazze!' },
+                    { label: 'Il corso è un fiume dove passano solo le barche', ok: false, msg: 'In città "Corso" indica un\'ampia strada principale (es. Corso Italia)!' }
+                ]
+            },
+            {
+                prompt: 'Chi è il "vigile urbano" (agente di Polizia Locale)?',
+                emoji: '👮',
+                options: [
+                    { label: 'L\'agente che regola il traffico e aiuta i cittadini in città', ok: true, msg: 'Ottimo! Puoi anche chiedere indicazioni stradali a un vigile urbano!' },
+                    { label: 'L\'autista del treno regionale', ok: false, msg: 'Chi guida il treno è il macchinista!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1066,
+        unit: 7,
+        unitName: 'Le Indicazioni Stradali',
+        title: 'SEGNALI STRADALI E REGOLE DI SICUREZZA',
+        headerTitle: 'Segnali Stradali e Regole di Sicurezza',
+        label: 'Segnali Stradali e Regole di Sicurezza',
+        accent: '#c2410c',
+        subheadline: 'Impara a riconoscere le forme dei segnali stradali e le regole base del codice della strada:',
+        infoBoxes: [
+            {
+                title: '🛑 Le 4 Forme dei Cartelli Stradali',
+                color: '#c2410c',
+                lines: [
+                    { text: '⚠️ TRIANGOLO con bordo rosso = PERICOLO (es. attraversamento pedoni, curva, scuola).', speak: 'Triangolo rosso: pericolo. Per esempio attraversamento pedoni o scuola.' },
+                    { text: '🚫 CERCHIO con bordo rosso = DIVIETO (es. divieto di sosta, senso vietato, limite 50 km/h).', speak: 'Cerchio rosso: divieto. Per esempio divieto di sosta o limite cinquanta.' },
+                    { text: '🔵 CERCHIO BLU = OBBLIGO (es. pista ciclabile, direzione obbligatoria a destra).', speak: 'Cerchio blu: obbligo. Per esempio pista ciclabile o direzione obbligatoria.' },
+                    { text: '🟦 RETTANGOLO / QUADRATO = INDICAZIONE (es. parcheggio P, ospedale H, senso unico).', speak: 'Rettangolo o quadrato: indicazione. Per esempio parcheggio o ospedale.' }
+                ]
+            },
+            {
+                title: '🚗 Sicurezza e Patente',
+                color: '#059669',
+                lines: [
+                    { text: 'In auto è obbligatoria la CINTURA di sicurezza · In moto o scooter è obbligatorio il CASCO.', speak: 'In auto è obbligatoria la cintura di sicurezza. In moto è obbligatorio il casco.' },
+                    { text: 'Per guidare un\'automobile in Italia serve la PATENTE B (dai 18 anni).', speak: 'Per guidare un\'automobile serve la patente B.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Vedi un cartello a forma di TRIANGOLO con il bordo rosso: che tipo di segnale è?',
+                emoji: '⚠️',
+                options: [
+                    { label: 'UN SEGNALE DI PERICOLO', ok: true, msg: 'Esatto! Il triangolo rosso avvisa sempre di un pericolo vicino!' },
+                    { label: 'UN SEGNALE DI PARCHEGGIO', ok: false, msg: 'Il parcheggio è indicato da un quadrato blu con la lettera P!' }
+                ]
+            },
+            {
+                prompt: 'Che cosa devi fare davanti al segnale ottagonale rosso con la scritta "STOP"?',
+                emoji: '🛑',
+                options: [
+                    { label: 'Fermarti completamente e dare la precedenza agli altri veicoli', ok: true, msg: 'Bravissimo! Allo STOP bisogna fermarsi sempre e controllare prima di ripartire!' },
+                    { label: 'Accelerare per passare più in fretta', ok: false, msg: 'Mai accelerare allo STOP: è obbligatorio fermarsi!' }
+                ]
+            },
+            {
+                prompt: 'Un cartello ROTONDO BLU con il disegno di una bicicletta indica:',
+                emoji: '🚲',
+                options: [
+                    { label: 'OBBLIGO: pista ciclabile riservata alle biciclette', ok: true, msg: 'Perfetto! Il cerchio blu indica sempre un obbligo o un percorso riservato!' },
+                    { label: 'DIVIETO di usare la bicicletta', ok: false, msg: 'Il divieto è un cerchio bianco con il bordo rosso!' }
+                ]
+            },
+            {
+                prompt: 'Quale protezione è obbligatoria per legge quando viaggi in motorino o in moto?',
+                emoji: '🏍️',
+                options: [
+                    { label: 'IL CASCO ALLACCIATO', ok: true, msg: 'Esatto! Il casco protegge la testa ed è sempre obbligatorio su moto e scooter!' },
+                    { label: 'GLI OCCHIALI DA SOLE', ok: false, msg: 'Gli occhiali da sole sono facoltativi, il casco invece è obbligatorio!' }
+                ]
+            },
+            {
+                prompt: 'Vedi un segnale rotondo con bordo rosso e il numero "50" al centro. Cosa significa?',
+                emoji: '🚗',
+                options: [
+                    { label: 'Limite massimo di velocità: non superare i 50 km all\'ora', ok: true, msg: 'Ottimo! È il limite di velocità classico nei centri abitati in Italia!' },
+                    { label: 'Mancano 50 chilometri alla prossima città', ok: false, msg: 'Il cerchio rosso con un numero indica il limite massimo di velocità!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1067,
+        unit: 7,
+        unitName: 'Le Indicazioni Stradali',
+        title: 'LEGGERE UNA CARTINA E CHIEDERE L\'INDIRIZZO',
+        headerTitle: 'Leggere una Cartina e Chiedere l\'Indirizzo',
+        label: 'Leggere una Cartina e Chiedere l\'Indirizzo',
+        accent: '#c2410c',
+        subheadline: 'Leggi e ascolta il percorso sulla cartina del centro e rispondi alle domande di orientamento:',
+        infoBoxes: [
+            {
+                title: '🗺️ Percorso: Dalla Stazione al Comune',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Passante: "Scusi, per andare in Comune (all\'anagrafe) da qui?"', speak: 'Scusi, per andare in Comune da qui?' },
+                    { text: 'Cittadino: "È molto semplice! Esca dalla stazione e vada sempre dritto lungo Viale Roma per 200 metri."', speak: 'Esca dalla stazione e vada sempre dritto lungo Viale Roma per duecento metri.' },
+                    { text: 'Cittadino: "Al primo semaforo giri a destra in Via Mazzini. Passi davanti alla chiesa e alla farmacia."', speak: 'Al primo semaforo giri a destra in Via Mazzini. Passi davanti alla chiesa e alla farmacia.' },
+                    { text: 'Cittadino: "In fondo alla via c\'è Piazza Libertà: il Comune è proprio all\'angolo, di fronte alla banca!"', speak: 'In fondo alla via c\'è Piazza Libertà: il Comune è proprio all\'angolo, di fronte alla banca.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Da dove parte il percorso descritto nelle indicazioni?',
+                emoji: '🚉',
+                options: [
+                    { label: 'Dalla stazione', ok: true, msg: 'Esatto! Si parte uscendo dalla stazione su Viale Roma!' },
+                    { label: 'Dall\'ospedale', ok: false, msg: 'Rileggi la prima indicazione del cittadino!' }
+                ]
+            },
+            {
+                prompt: 'Che cosa bisogna fare al primo semaforo?',
+                emoji: '🚦',
+                options: [
+                    { label: 'Girare a destra in Via Mazzini', ok: true, msg: 'Bravissimo! Al primo semaforo si gira a destra in Via Mazzini!' },
+                    { label: 'Tornare indietro alla stazione', ok: false, msg: 'Rileggi attentamente la seconda indicazione!' }
+                ]
+            },
+            {
+                prompt: 'Dove si trova esattamente il Comune rispetto alla banca?',
+                emoji: '🏛️',
+                options: [
+                    { label: 'All\'angolo di Piazza Libertà, di fronte alla banca', ok: true, msg: 'Perfetto! Hai seguito con precisione tutta la mappa mentale!' },
+                    { label: 'Fuori città, vicino all\'autostrada', ok: false, msg: 'Rileggi l\'ultima riga del dialogo!' }
+                ]
+            },
+            {
+                prompt: 'Quale frase è più educata per chiedere la strada a uno sconosciuto?',
+                emoji: '💬',
+                options: [
+                    { label: 'Scusi, mi sa dire dov\'è la fermata dell\'autobus, per favore?', ok: true, msg: 'Ottimo! "Scusi, mi sa dire..." è la formula italiana più chiara e gentile!' },
+                    { label: 'Ehi tu, dimmi la fermata!', ok: false, msg: 'Con gli sconosciuti usiamo "Scusi" e il registro cortese!' }
+                ]
+            }
+        ]
+    });
+
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 8 (I TRASPORTI & IN VIAGGIO) — Stazione, Verbi moto, Dialogo
+    // =========================================================================
+
+    registerSheet({
+        id: 1068,
+        unit: 8,
+        unitName: 'I Trasporti & In Viaggio',
+        title: 'IN STAZIONE E SULL\'AUTOBUS',
+        headerTitle: 'In Stazione e sull\'Autobus',
+        label: 'In Stazione e sull\'Autobus',
+        accent: '#c2410c',
+        subheadline: 'Ascolta il lessico pratico per viaggiare con i mezzi pubblici in Italia senza imprevisti:',
+        wordCards: [
+            { label: 'IL BIGLIETTO', sub: 'Andata o andata e ritorno', icon: '🎫', speak: 'Il biglietto di andata e ritorno' },
+            { label: 'L\'ABBONAMENTO', sub: 'Mensile o annuale', icon: '🪪', speak: 'L\'abbonamento mensile per autobus e metro' },
+            { label: 'CONVALIDARE', sub: 'Timbrare prima di salire', icon: '✅', speak: 'Convalidare il biglietto alla macchinetta' },
+            { label: 'IL BINARIO', sub: 'Dove parte il treno', icon: '🚆', speak: 'Il treno parte dal binario quattro' },
+            { label: 'IL RITARDO', sub: 'Quando arriva più tardi', icon: '⏱️', speak: 'Il treno ha dieci minuti di ritardo' },
+            { label: 'LA COINCIDENZA', sub: 'Cambio di treno o bus', icon: '🔄', speak: 'Devo cambiare treno: ho una coincidenza a Bologna' },
+            { label: 'IL CAPOLINEA', sub: 'Ultima fermata della linea', icon: '🏁', speak: 'Scendo al capolinea dell\'autobus' },
+            { label: 'IL CONTROLLORE', sub: 'Verifica i biglietti', icon: '🧑‍✈️', speak: 'Il controllore controlla i biglietti sul treno' }
+        ],
+        questions: [
+            {
+                prompt: 'Prima di salire su un treno regionale con un biglietto cartaceo, che cosa devi fare obbligatoriamente?',
+                emoji: '🎫',
+                options: [
+                    { label: 'CONVALIDARLO (timbrarlo) alla macchinetta in stazione', ok: true, msg: 'Esatto! Un biglietto cartaceo non convalidato non è valido e fa rischiare la multa!' },
+                    { label: 'Piegarlo in quattro senza timbrarlo', ok: false, msg: 'Bisogna sempre convalidarlo prima della partenza!' }
+                ]
+            },
+            {
+                prompt: 'Prendi l\'autobus tutti i giorni per andare a scuola o al lavoro: che cosa ti conviene comprare?',
+                emoji: '🪪',
+                options: [
+                    { label: 'UN ABBONAMENTO MENSILE O ANNUALE', ok: true, msg: 'Bravissimo! L\'abbonamento costa molto meno rispetto a comprare un biglietto ogni giorno!' },
+                    { label: 'Un biglietto aereo', ok: false, msg: 'Per gli autobus urbani si fa l\'abbonamento mensile o annuale!' }
+                ]
+            },
+            {
+                prompt: 'Sul tabellone luminoso della stazione leggi: "BINARIO 7 · RITARDO 15 MIN". Che cosa significa?',
+                emoji: '🚆',
+                options: [
+                    { label: 'Il treno parte dal binario 7 con 15 minuti di ritardo', ok: true, msg: 'Perfetto! Sai leggere perfettamente i tabelloni delle stazioni italiane!' },
+                    { label: 'Il treno è partito 15 minuti in anticipo', ok: false, msg: '"Ritardo" significa che arriva o parte più tardi dell\'orario previsto!' }
+                ]
+            },
+            {
+                prompt: 'Che cos\'è il "capolinea" di un autobus o della metropolitana?',
+                emoji: '🏁',
+                options: [
+                    { label: 'La prima o l\'ultima fermata del percorso della linea', ok: true, msg: 'Esatto! Al capolinea il mezzo finisce la corsa e poi riparte nel senso opposto!' },
+                    { label: 'Il negozio dove si comprano le valigie', ok: false, msg: 'Il capolinea è la fermata iniziale o finale di una linea.' }
+                ]
+            },
+            {
+                prompt: 'Se il tuo viaggio non è diretto e devi cambiare treno in un\'altra stazione, devi prendere:',
+                emoji: '🔄',
+                options: [
+                    { label: 'UNA COINCIDENZA', ok: true, msg: 'Ottimo! La coincidenza è il secondo treno o autobus collegato al primo!' },
+                    { label: 'UNA PATENTE', ok: false, msg: 'La patente serve per guidare un veicolo privato.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1069,
+        unit: 8,
+        unitName: 'I Trasporti & In Viaggio',
+        title: 'IN VIAGGIO: ANDARE, VENIRE, TORNARE E VACANZE',
+        headerTitle: 'In Viaggio: Andare, Venire, Tornare e Vacanze',
+        label: 'In Viaggio: Andare, Venire, Tornare e Vacanze',
+        accent: '#c2410c',
+        subheadline: 'Impara a distinguere ANDARE, VENIRE e TORNARE e le parole utili per una vacanza:',
+        infoBoxes: [
+            {
+                title: '🧭 ANDARE · VENIRE · TORNARE',
+                color: '#c2410c',
+                lines: [
+                    { text: 'ANDARE = muoversi verso un altro luogo: "Mattia va in vacanza in montagna."', speak: 'Mattia va in vacanza in montagna.' },
+                    { text: 'VENIRE = muoversi verso chi parla o chi ascolta: "Domani viene Leonardo a casa mia!"', speak: 'Domani viene Leonardo a casa mia!' },
+                    { text: 'TORNARE = rientrare nel posto di partenza: "Lucrezia torna a casa domani sera."', speak: 'Lucrezia torna a casa domani sera.' }
+                ]
+            },
+            {
+                title: '🏖️ Parole delle Vacanze',
+                color: '#0284c7',
+                lines: [
+                    { text: 'Mete: al mare · in montagna · in una città d\'arte · al lago · in campagna.', speak: 'Al mare, in montagna, in una città d\'arte, al lago, in campagna.' },
+                    { text: 'OMAGGIO = regalo gratuito (non si paga!) · SOUVENIR = ricordo comprato in viaggio.', speak: 'L\'omaggio è gratuito. Il souvenir è un ricordo del viaggio.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Sei a casa tua e inviti un amico. Quale verbo usi?',
+                emoji: '🏠',
+                options: [
+                    { label: 'VIENI a casa mia oggi pomeriggio?', ok: true, msg: 'Esatto! Usiamo VENIRE quando qualcuno si muove verso il luogo in cui siamo!' },
+                    { label: 'VAI a casa mia oggi pomeriggio?', ok: false, msg: 'Se sei già a casa tua, verso di te si usa VENIRE!' }
+                ]
+            },
+            {
+                prompt: 'Dopo una settimana di vacanza al mare, domenica sera la famiglia rientra nella propria città. Quale verbo è preciso?',
+                emoji: '🚗',
+                options: [
+                    { label: 'TORNA a casa', ok: true, msg: 'Bravissimo! TORNARE significa rientrare al punto di partenza!' },
+                    { label: 'NASCE a casa', ok: false, msg: 'Per rientrare da un viaggio si usa TORNARE!' }
+                ]
+            },
+            {
+                prompt: 'In albergo o in un negozio trovi un piccolo "omaggio" per i clienti. Che significa?',
+                emoji: '🎁',
+                options: [
+                    { label: 'È gratuito: è un regalo e non devi pagarlo', ok: true, msg: 'Perfetto! "In omaggio" significa sempre gratis!' },
+                    { label: 'Costa il doppio del prezzo normale', ok: false, msg: 'Al contrario: l\'omaggio è completamente gratuito!' }
+                ]
+            },
+            {
+                prompt: 'Completa correttamente le preposizioni delle vacanze: "Quest\'estate andiamo ___ mare o ___ montagna?"',
+                emoji: '⛰️',
+                options: [
+                    { label: 'AL mare · IN montagna', ok: true, msg: 'Esatto! In italiano si dice sempre AL mare e IN montagna!' },
+                    { label: 'IN mare · AL montagna', ok: false, msg: 'Ricorda la coppia fissa: AL mare / IN montagna!' }
+                ]
+            },
+            {
+                prompt: 'Che cos\'è un "souvenir" che compri quando visiti una città d\'arte come Venezia o Roma?',
+                emoji: '🛍️',
+                options: [
+                    { label: 'Un piccolo oggetto ricordo del viaggio', ok: true, msg: 'Ottimo! Una calamita, una cartolina o un portachiavi sono classici souvenir!' },
+                    { label: 'Il biglietto del tram urbano', ok: false, msg: 'Il souvenir è un oggetto ricordo che si porta a casa da un viaggio.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1070,
+        unit: 8,
+        unitName: 'I Trasporti & In Viaggio',
+        title: 'ASCOLTO E DIALOGO: ALLA BIGLIETTERIA',
+        headerTitle: 'Ascolto e Dialogo: Alla Biglietteria',
+        label: 'Ascolto e Dialogo: Alla Biglietteria',
+        accent: '#c2410c',
+        subheadline: 'Ascolta il dialogo tra un viaggiatore e l\'addetto della biglietteria ferroviaria, poi rispondi:',
+        infoBoxes: [
+            {
+                title: '🚆 Dialogo in Stazione',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Viaggiatore: "Buongiorno! A che ora parte il prossimo treno regionale per Firenze?"', speak: 'Buongiorno! A che ora parte il prossimo treno regionale per Firenze?' },
+                    { text: 'Addetto: "Il prossimo parte alle 10:25 dal binario 3 ed è diretto, senza cambi."', speak: 'Il prossimo parte alle dieci e venticinque dal binario tre ed è diretto, senza cambi.' },
+                    { text: 'Viaggiatore: "Perfetto! Vorrei un biglietto di andata e ritorno in seconda classe, per favore. Quanto costa?"', speak: 'Perfetto! Vorrei un biglietto di andata e ritorno in seconda classe, per favore. Quanto costa?' },
+                    { text: 'Addetto: "Sono 18 euro in totale. Ecco il biglietto: ricordi di convalidarlo prima di salire sul treno!"', speak: 'Sono diciotto euro in totale. Ecco il biglietto: ricordi di convalidarlo prima di salire sul treno!' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'A che ora e da quale binario parte il treno per Firenze?',
+                emoji: '🕙',
+                options: [
+                    { label: 'Alle 10:25 dal binario 3', ok: true, msg: 'Esatto! Hai colto sia l\'orario sia il numero del binario!' },
+                    { label: 'Alle 18:00 dal binario 10', ok: false, msg: 'Rileggi la seconda battuta dell\'addetto!' }
+                ]
+            },
+            {
+                prompt: 'Il viaggiatore deve cambiare treno durante il tragitto?',
+                emoji: '🔄',
+                options: [
+                    { label: 'No, il treno è diretto (senza cambi)', ok: true, msg: 'Bravissimo! Un treno diretto arriva a destinazione senza coincidenze!' },
+                    { label: 'Sì, deve fare due cambi', ok: false, msg: 'L\'addetto dice chiaramente che è diretto!' }
+                ]
+            },
+            {
+                prompt: 'Che tipo di biglietto compra il viaggiatore e quanto paga?',
+                emoji: '💶',
+                options: [
+                    { label: 'Andata e ritorno in seconda classe, 18 euro', ok: true, msg: 'Perfetto! 18 euro in totale per andata e ritorno!' },
+                    { label: 'Solo andata in prima classe, 30 euro', ok: false, msg: 'Rileggi le ultime due battute del dialogo!' }
+                ]
+            },
+            {
+                prompt: 'Che cosa ricorda l\'addetto al viaggiatore alla fine del dialogo?',
+                emoji: '✅',
+                options: [
+                    { label: 'Di convalidare il biglietto prima di salire', ok: true, msg: 'Ottimo! Convalidare il biglietto regionale è fondamentale!' },
+                    { label: 'Di comprare un ombrello', ok: false, msg: 'Rileggi l\'ultima frase dell\'addetto!' }
+                ]
+            }
+        ]
+    });
+
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 9 (LE PREPOSIZIONI) — Semplici, Articolate, Palestra
+    // =========================================================================
+
+    registerSheet({
+        id: 1071,
+        unit: 9,
+        unitName: 'Le Preposizioni',
+        title: 'PREPOSIZIONI SEMPLICI: DI, A, DA, IN, CON, SU, PER, TRA/FRA',
+        headerTitle: 'Preposizioni Semplici: Di, A, Da, In, Con, Su, Per, Tra/Fra',
+        label: 'Preposizioni Semplici: Di, A, Da, In, Con, Su, Per, Tra/Fra',
+        accent: '#c2410c',
+        subheadline: 'Le 9 preposizioni semplici collegano le parole nella frase: impara gli usi principali di ciascuna!',
+        infoBoxes: [
+            {
+                title: '🔗 Le Prime 5: DI · A · DA · IN · CON',
+                color: '#c2410c',
+                lines: [
+                    { text: 'DI (possesso, origine, materia): "Il libro di Sara" · "Sono di Napoli" · "Un tavolo di legno".', speak: 'Il libro di Sara. Sono di Napoli. Un tavolo di legno.' },
+                    { text: 'A (città, orario, luogo fisso): "Vivo a Torino" · "Alle otto" · "Vado a scuola / a casa".', speak: 'Vivo a Torino. Vado a scuola. Torno a casa.' },
+                    { text: 'DA (provenienza, persona, durata): "Vengo da Milano" · "Vado dal medico" · "Studio italiano da un anno".', speak: 'Vengo da Milano. Studio italiano da un anno.' },
+                    { text: 'IN (Stati, regioni, mezzi, luoghi): "Vivo in Italia" · "Vado in treno / in biblioteca / in banca".', speak: 'Vivo in Italia. Vado in treno. Vado in biblioteca.' },
+                    { text: 'CON (compagnia, strumento): "Esco con gli amici" · "Scrivo con la penna".', speak: 'Esco con gli amici. Scrivo con la penna.' }
+                ]
+            },
+            {
+                title: '🔗 Le Altre 4: SU · PER · TRA / FRA',
+                color: '#0284c7',
+                lines: [
+                    { text: 'SU (posizione sopra / argomento): "Un libro su Roma" · "Sul tavolo".', speak: 'Un libro su Roma.' },
+                    { text: 'PER (destinazione con partire, scopo): "Parto per Venezia" · "Studio per imparare".', speak: 'Parto per Venezia. Studio per imparare.' },
+                    { text: 'TRA / FRA (posizione in mezzo / tempo futuro): "Tra la casa e il parco" · "Arrivo fra dieci minuti".', speak: 'Tra la casa e il parco. Arrivo fra dieci minuti.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa con la preposizione giusta: "Il treno parte ___ Milano alle 9:00."',
+                emoji: '🚆',
+                options: [
+                    { label: 'PER', ok: true, msg: 'Esatto! Con il verbo PARTIRE per una meta si usa sempre PER!' },
+                    { label: 'CON', ok: false, msg: 'CON indica compagnia o strumento, per la meta di partenza si usa PER!' },
+                    { label: 'SU', ok: false, msg: 'Con "partire" verso una destinazione si usa PER!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Abito in Italia ___ due anni e parlo bene italiano!"',
+                emoji: '📅',
+                options: [
+                    { label: 'DA', ok: true, msg: 'Bravissimo! DA + tempo indica un\'azione iniziata nel passato che continua ancora oggi!' },
+                    { label: 'FRA', ok: false, msg: 'FRA indica un tempo futuro ("fra due anni"), non una durata già iniziata!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "L\'autobus arriva ___ cinque minuti: aspettiamo qui!"',
+                emoji: '⏱️',
+                options: [
+                    { label: 'FRA (o TRA)', ok: true, msg: 'Perfetto! FRA / TRA + tempo indica quanto manca nel futuro!' },
+                    { label: 'DI', ok: false, msg: 'Per indicare un tempo futuro usiamo FRA o TRA!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Questa giacca è ___ lana e appartiene ___ Marco."',
+                emoji: '🧥',
+                options: [
+                    { label: 'DI · A', ok: true, msg: 'Esatto! DI indica il materiale (di lana), A indica a chi appartiene!' },
+                    { label: 'CON · IN', ok: false, msg: 'Per il materiale usiamo DI ("di lana") e con "appartenere" usiamo A!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Ogni mattina vado a scuola ___ la mia migliore amica."',
+                emoji: '🤝',
+                options: [
+                    { label: 'CON', ok: true, msg: 'Ottimo! CON indica la compagnia!' },
+                    { label: 'SU', ok: false, msg: 'Per la compagnia si usa sempre CON!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1072,
+        unit: 9,
+        unitName: 'Le Preposizioni',
+        title: 'LE PREPOSIZIONI ARTICOLATE (TABELLA COMPLETA)',
+        headerTitle: 'Le Preposizioni Articolate (Tabella Completa)',
+        label: 'Le Preposizioni Articolate (Tabella Completa)',
+        accent: '#c2410c',
+        subheadline: 'Quando DI, A, DA, IN, SU incontrano un articolo determinativo, si fondono in una sola parola:',
+        infoBoxes: [
+            {
+                title: '📊 Tabella delle Preposizioni Articolate',
+                color: '#c2410c',
+                lines: [
+                    { text: 'DI + il/lo/l\'/la/i/gli/le → DEL · DELLO · DELL\' · DELLA · DEI · DEGLI · DELLE', speak: 'Del, dello, dell\', della, dei, degli, delle.' },
+                    { text: 'A + il/lo/l\'/la/i/gli/le → AL · ALLO · ALL\' · ALLA · AI · AGLI · ALLE', speak: 'Al, allo, all\', alla, ai, agli, alle.' },
+                    { text: 'DA + il/lo/l\'/la/i/gli/le → DAL · DALLO · DALL\' · DALLA · DAI · DAGLI · DALLE', speak: 'Dal, dallo, dall\', dalla, dai, dagli, dalle.' },
+                    { text: 'IN + il/lo/l\'/la/i/gli/le → NEL · NELLO · NELL\' · NELLA · NEI · NEGLI · NELLE', speak: 'Nel, nello, nell\', nella, nei, negli, nelle.' },
+                    { text: 'SU + il/lo/l\'/la/i/gli/le → SUL · SULLO · SULL\' · SULLA · SUI · SUGLI · SULLE', speak: 'Sul, sullo, sull\', sulla, sui, sugli, sulle.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Come si fondono IN + LA in "Metto il quaderno ___ cartella"?',
+                emoji: '🎒',
+                options: [
+                    { label: 'NELLA', ok: true, msg: 'Esatto! IN + LA diventa sempre NELLA!' },
+                    { label: 'INLA', ok: false, msg: 'IN si trasforma in NE- quando si unisce all\'articolo: NELLA!' },
+                    { label: 'SULLA', ok: false, msg: 'SULLA significa "sopra" (SU + LA), dentro si dice NELLA!' }
+                ]
+            },
+            {
+                prompt: 'Completa con A + GLI: "La maestra spiega la lezione ___ studenti."',
+                emoji: '👩‍🏫',
+                options: [
+                    { label: 'AGLI', ok: true, msg: 'Bravissimo! A + GLI = AGLI (davanti a s+consonante: studenti)!' },
+                    { label: 'AI', ok: false, msg: 'Davanti a "studenti" l\'articolo è GLI, quindi A + GLI = AGLI!' }
+                ]
+            },
+            {
+                prompt: 'Completa con SU + IL: "Le chiavi di casa sono ___ tavolo della cucina."',
+                emoji: '🔑',
+                options: [
+                    { label: 'SUL', ok: true, msg: 'Perfetto! SU + IL = SUL tavolo!' },
+                    { label: 'DAL', ok: false, msg: 'DAL indica provenienza (DA + IL), sopra si dice SUL!' }
+                ]
+            },
+            {
+                prompt: 'Completa con DA + LO: "Vado ___ zio che abita vicino al parco."',
+                emoji: '🚶',
+                options: [
+                    { label: 'DALLO', ok: true, msg: 'Esatto! Davanti a Z usiamo LO, quindi DA + LO = DALLO zio!' },
+                    { label: 'DAL', ok: false, msg: 'Davanti a "zio" l\'articolo è LO (non IL): DALLO zio!' }
+                ]
+            },
+            {
+                prompt: 'Completa con DI + LE: "Il colore ___ foglie in autunno è arancione."',
+                emoji: '🍂',
+                options: [
+                    { label: 'DELLE', ok: true, msg: 'Ottimo! DI + LE = DELLE foglie!' },
+                    { label: 'DEI', ok: false, msg: '"Foglie" è femminile plurale (LE foglie): quindi DELLE!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1073,
+        unit: 9,
+        unitName: 'Le Preposizioni',
+        title: 'PALESTRA PREPOSIZIONI: A vs IN E LUOGHI QUOTIDIANI',
+        headerTitle: 'Palestra Preposizioni: A vs IN e Luoghi Quotidiani',
+        label: 'Palestra Preposizioni: A vs IN e Luoghi Quotidiani',
+        accent: '#c2410c',
+        subheadline: 'Allenati a scegliere senza errori tra A, IN, DA e le preposizioni articolate nei contesti di ogni giorno:',
+        infoBoxes: [
+            {
+                title: '🎯 Regola d\'Oro: A oppure IN?',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Usiamo A (o AL/ALLA) con: CITTÀ (a Roma, a Bari), a casa, a scuola, a letto, al bar, al parco, al supermercato, al cinema.', speak: 'A Roma, a casa, a scuola, al bar, al parco, al supermercato.' },
+                    { text: 'Usiamo IN con: STATI e REGIONI (in Italia, in Sicilia), mezzi (in treno, in bici, in auto), in ufficio, in banca, in farmacia, in pizzeria, in vacanza.', speak: 'In Italia, in Sicilia, in treno, in ufficio, in banca, in farmacia, in pizzeria.' },
+                    { text: 'Usiamo DA (o DAL/DALLA) con le PERSONE e professioni: da Maria, dal medico, dal dentista, dal panettiere.', speak: 'Da Maria, dal medico, dal dentista, dal panettiere.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa: "Mia cugina vive ___ Francia, ___ Parigi."',
+                emoji: '🗺️',
+                options: [
+                    { label: 'IN · A', ok: true, msg: 'Esatto! IN con gli Stati (in Francia), A con le città (a Parigi)!' },
+                    { label: 'A · IN', ok: false, msg: 'È il contrario: IN per le nazioni e A per le città!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Oggi pomeriggio devo andare ___ dentista e poi ___ farmacia."',
+                emoji: '🦷',
+                options: [
+                    { label: 'DAL · IN', ok: true, msg: 'Bravissimo! Con le persone/professioni si usa DAL (dal dentista), con i negozi in -IA si usa IN (in farmacia)!' },
+                    { label: 'AL · A', ok: false, msg: 'Ricorda: DAL dentista (persona) e IN farmacia (negozio in -ia)!' }
+                ]
+            },
+            {
+                prompt: 'Come dici correttamente che usi la bicicletta o il treno per spostarti?',
+                emoji: '🚲',
+                options: [
+                    { label: 'Vado IN bicicletta / IN treno (ma A piedi!)', ok: true, msg: 'Perfetto! Con i mezzi si usa IN, solo "a piedi" usa A!' },
+                    { label: 'Vado A bicicletta / A treno', ok: false, msg: 'Con i mezzi di trasporto si usa sempre IN!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Sabato sera mangiamo una pizza ___ pizzeria e poi andiamo ___ cinema."',
+                emoji: '🍕',
+                options: [
+                    { label: 'IN · AL', ok: true, msg: 'Esatto! IN pizzeria (negozio in -ia) e AL cinema!' },
+                    { label: 'AL · IN', ok: false, msg: 'Ricorda: IN pizzeria e AL cinema!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Torno ___ casa alle 14:00 e dopo pranzo vado ___ parco con mio fratello."',
+                emoji: '🌳',
+                options: [
+                    { label: 'A · AL', ok: true, msg: 'Ottimo! "A casa" è senza articolo, mentre "al parco" usa A + IL!' },
+                    { label: 'IN · NEL', ok: false, msg: 'Con il verbo andare/tornare diciamo "a casa" e "al parco"!' }
+                ]
+            }
+        ]
+    });
+
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 10 (PASSATO & TEMPI VERBALI) — 3 tempi, Passato, Imperfetto, Futuro
+    // =========================================================================
+
+    registerSheet({
+        id: 1074,
+        unit: 10,
+        unitName: 'Raccontare al Passato & Tempi Verbali',
+        title: 'ESSERE E AVERE NEI 3 TEMPI + PAROLE DEL TEMPO',
+        headerTitle: 'Essere e Avere nei 3 Tempi + Parole del Tempo',
+        label: 'Essere e Avere nei 3 Tempi + Parole del Tempo',
+        accent: '#c2410c',
+        subheadline: 'Confronta ESSERE e AVERE tra passato, presente e futuro usando gli indicatori temporali:',
+        infoBoxes: [
+            {
+                title: '⏳ Linea del Tempo: Passato · Presente · Futuro',
+                color: '#c2410c',
+                lines: [
+                    { text: 'PASSATO: l\'altro ieri · ieri · la settimana scorsa · l\'anno scorso.', speak: 'L\'altro ieri, ieri, la settimana scorsa, l\'anno scorso.' },
+                    { text: 'PRESENTE: oggi · adesso · questo mese · quest\'anno.', speak: 'Oggi, adesso, questo mese, quest\'anno.' },
+                    { text: 'FUTURO: domani · dopodomani · la settimana prossima · l\'anno prossimo.', speak: 'Domani, dopodomani, la settimana prossima, l\'anno prossimo.' }
+                ]
+            },
+            {
+                title: '🔑 ESSERE e AVERE nei 3 Tempi',
+                color: '#0284c7',
+                lines: [
+                    { text: 'ESSERE: ieri ERO / SONO STATO · oggi SONO · domani SARÒ (ieri era martedì, oggi è mercoledì, domani sarà giovedì).', speak: 'Ieri ero, oggi sono, domani sarò. Ieri era martedì, oggi è mercoledì, domani sarà giovedì.' },
+                    { text: 'AVERE: ieri AVEVO / HO AVUTO · oggi HO · domani AVRÒ (ieri avevo febbre, oggi sto bene, domani avrò lezione).', speak: 'Ieri avevo, oggi ho, domani avrò.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Oggi è mercoledì 15. Completa la frase al passato: "Ieri ___ martedì 14."',
+                emoji: '📆',
+                options: [
+                    { label: 'ERA', ok: true, msg: 'Esatto! Al passato diciamo: Ieri ERA martedì!' },
+                    { label: 'SARÀ', ok: false, msg: 'SARÀ è futuro (domani), non passato (ieri)!' },
+                    { label: 'È', ok: false, msg: 'È indica il presente (oggi)!' }
+                ]
+            },
+            {
+                prompt: 'Oggi è il 31 dicembre. Completa al futuro: "Domani ___ il primo gennaio!"',
+                emoji: '🎆',
+                options: [
+                    { label: 'SARÀ', ok: true, msg: 'Bravissimo! Con "domani" usiamo il futuro: SARÀ!' },
+                    { label: 'ERA', ok: false, msg: 'ERA è passato, "domani" vuole il futuro SARÀ!' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama il giorno PRIMA di ieri?',
+                emoji: '⏪',
+                options: [
+                    { label: 'L\'ALTRO IERI', ok: true, msg: 'Perfetto! L\'altro ieri = 2 giorni fa; dopodomani = fra 2 giorni!' },
+                    { label: 'DOPODOMANI', ok: false, msg: 'Dopodomani è il giorno DOPO domani (nel futuro)!' }
+                ]
+            },
+            {
+                prompt: 'Completa con AVERE al passato e al futuro: "L\'anno scorso ___ 10 anni, l\'anno prossimo ne ___ 12."',
+                emoji: '🎂',
+                options: [
+                    { label: 'AVEVO · AVRÒ', ok: true, msg: 'Esatto! Passato = AVEVO, presente = HO, futuro = AVRÒ!' },
+                    { label: 'AVRÒ · AVEVO', ok: false, msg: 'Attenzione all\'ordine: l\'anno scorso è passato (AVEVO), l\'anno prossimo è futuro (AVRÒ)!' }
+                ]
+            },
+            {
+                prompt: 'Qual è l\'infinito della forma passata "io ero"?',
+                emoji: '📖',
+                options: [
+                    { label: 'ESSERE', ok: true, msg: 'Ottimo! "Io ero" è l\'imperfetto del verbo ESSERE!' },
+                    { label: 'AVERE', ok: false, msg: 'L\'imperfetto di AVERE è "io avevo"; "io ero" viene da ESSERE!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1075,
+        unit: 10,
+        unitName: 'Raccontare al Passato & Tempi Verbali',
+        title: 'PASSATO PROSSIMO: ESSERE O AVERE? PARTICIPI IRREGOLARI',
+        headerTitle: 'Passato Prossimo: Essere o Avere? Participi Irregolari',
+        label: 'Passato Prossimo: Essere o Avere? Participi Irregolari',
+        accent: '#c2410c',
+        subheadline: 'Il passato prossimo si forma con ESSERE o AVERE + il participio passato. Impara le regole e gli irregolari:',
+        infoBoxes: [
+            {
+                title: '⚡ AVERE o ESSERE?',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Con AVERE (la maggior parte dei verbi di azione): ho mangiato · hai parlato · abbiamo studiato.', speak: 'Ho mangiato, hai parlato, abbiamo studiato.' },
+                    { text: 'Con ESSERE (movimento, stato, cambiamento): sono andato/a · sei arrivato/a · siamo partiti/e (il participio cambia genere e numero!).', speak: 'Sono andato, sono andata, siamo partiti, siamo partite.' }
+                ]
+            },
+            {
+                title: '🌟 Participi Irregolari Indispensabili',
+                color: '#7c3aed',
+                lines: [
+                    { text: 'FARE → FATTO · DIRE → DETTO · SCRIVERE → SCRITTO · LEGGERE → LETTO', speak: 'Fare fatto, dire detto, scrivere scritto, leggere letto.' },
+                    { text: 'PRENDERE → PRESO · VEDERE → VISTO · APRIRE → APERTO · VENIRE → VENUTO', speak: 'Prendere preso, vedere visto, aprire aperto, venire venuto.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Sara racconta il suo weekend: "Sabato scorso ___ al mare con la mia famiglia."',
+                emoji: '🏖️',
+                options: [
+                    { label: 'SONO ANDATA', ok: true, msg: 'Esatto! ANDARE vuole ESSERE, e siccome parla Sara (femminile) si accorda: SONO ANDATA!' },
+                    { label: 'HO ANDATO', ok: false, msg: 'ANDARE è un verbo di movimento e usa sempre ESSERE!' }
+                ]
+            },
+            {
+                prompt: 'Qual è il passato prossimo corretto di SCRIVERE ("Ieri noi ___ una lettera")?',
+                emoji: '✉️',
+                options: [
+                    { label: 'ABBIAMO SCRITTO', ok: true, msg: 'Bravissimo! SCRIVERE ha il participio irregolare SCRITTO!' },
+                    { label: 'ABBIAMO SCRIVUTO', ok: false, msg: 'SCRIVERE è irregolare: il participio è SCRITTO!' }
+                ]
+            },
+            {
+                prompt: 'Completa con il participio corretto di FARE e PRENDERE: "Ieri ho ___ i compiti e poi ho ___ l\'autobus."',
+                emoji: '🚌',
+                options: [
+                    { label: 'FATTO · PRESO', ok: true, msg: 'Perfetto! FARE → FATTO, PRENDERE → PRESO!' },
+                    { label: 'FATO · PRENDUTO', ok: false, msg: 'Ricorda i participi irregolari: FATTO (con due T) e PRESO!' }
+                ]
+            },
+            {
+                prompt: 'Completa con l\'accordo corretto: "Giulia e Anna sono ___ presto stamattina." (partire)',
+                emoji: '🚆',
+                options: [
+                    { label: 'PARTITE', ok: true, msg: 'Esatto! Con ESSERE il participio concorda: Giulia e Anna (femminile plurale) → PARTITE!' },
+                    { label: 'PARTITO', ok: false, msg: 'Con ESSERE al femminile plurale il participio finisce in -E: PARTITE!' }
+                ]
+            },
+            {
+                prompt: 'Quale di queste frasi contiene il participio irregolare corretto di VEDERE?',
+                emoji: '🎬',
+                options: [
+                    { label: 'Ieri sera abbiamo VISTO un bellissimo film.', ok: true, msg: 'Ottimo! Il participio di VEDERE usato ogni giorno è VISTO!' },
+                    { label: 'Ieri sera abbiamo VEDITO un bellissimo film.', ok: false, msg: 'VEDERE è irregolare: il participio è VISTO!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1076,
+        unit: 10,
+        unitName: 'Raccontare al Passato & Tempi Verbali',
+        title: 'IMPERFETTO VS PASSATO PROSSIMO',
+        headerTitle: 'Imperfetto vs Passato Prossimo',
+        label: 'Imperfetto vs Passato Prossimo',
+        accent: '#c2410c',
+        subheadline: 'Nel racconto al passato i due tempi lavorano insieme come lo sfondo e l\'azione improvvisa:',
+        infoBoxes: [
+            {
+                title: '🎨 IMPERFETTO (Sfondo, Abitudini, Descrizioni)',
+                color: '#0284c7',
+                lines: [
+                    { text: 'Desinenze regolari: -AVO / -EVO / -IVO (parlavo, leggevo, dormivo; facevo, bevevo, dicevo).', speak: 'Parlavo, leggevo, dormivo, facevo.' },
+                    { text: 'Si usa per: abitudini ("Da piccolo giocavo sempre"), descrizioni ("Era alto"), tempo/meteo ("Pioveva forte"), azioni in corso ("Mentre camminavo...").', speak: 'Da piccolo giocavo sempre. Pioveva forte. Mentre camminavo.' }
+                ]
+            },
+            {
+                title: '⚡ PASSATO PROSSIMO (Azione Puntuale e Conclusa)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Si usa per: fatti precisi con inizio e fine ("Ieri ho incontrato Luca"), eventi improvvisi ("...all\'improvviso è squillato il telefono!").', speak: 'Mentre camminavo, all\'improvviso ho incontrato Luca!' },
+                    { text: 'Frase modello: "Mentre DORMIVO (imperfetto), È SUONATA la sveglia (passato prossimo)!"', speak: 'Mentre dormivo, è suonata la sveglia!' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa questa abitudine dell\'infanzia: "Quando ero piccolo, ogni estate ___ dai nonni."',
+                emoji: '🏡',
+                options: [
+                    { label: 'ANDAVO (imperfetto)', ok: true, msg: 'Esatto! Per le abitudini ripetute nel passato ("ogni estate") si usa l\'IMPERFETTO!' },
+                    { label: 'SONO ANDATO (passato prossimo)', ok: false, msg: '"Ogni estate" indica un\'abitudine ripetuta: ci vuole l\'imperfetto ANDAVO!' }
+                ]
+            },
+            {
+                prompt: 'Completa lo sfondo + l\'evento improvviso: "Mentre ___ a casa, ___ il mio professore!"',
+                emoji: '👋',
+                options: [
+                    { label: 'TORNAVO · HO INCONTRATO', ok: true, msg: 'Bravissimo! Azione in corso = IMPERFETTO (tornavo), evento improvviso = PASSATO PROSSIMO (ho incontrato)!' },
+                    { label: 'SONO TORNATO · INCONTRAVO', ok: false, msg: 'Con "mentre" si usa sempre l\'imperfetto per l\'azione in corso!' }
+                ]
+            },
+            {
+                prompt: 'Descrivi il tempo atmosferico di ieri mattina: "Ieri mattina ___ molto freddo e ___."',
+                emoji: '🌧️',
+                options: [
+                    { label: 'FACEVA · PIOVEVA', ok: true, msg: 'Perfetto! Per descrivere il meteo come sfondo si usa l\'imperfetto!' },
+                    { label: 'HA FATTO · PIOVE', ok: false, msg: 'Per lo sfondo meteorologico al passato usiamo l\'imperfetto (faceva, pioveva)!' }
+                ]
+            },
+            {
+                prompt: 'Quale tempo scegli per un fatto preciso accaduto una sola volta ieri alle 18:00?',
+                emoji: '🕕',
+                options: [
+                    { label: 'PASSATO PROSSIMO: "Ieri alle 18:00 ho comprato le scarpe."', ok: true, msg: 'Esatto! Un\'azione unica e conclusa in un momento preciso vuole il passato prossimo!' },
+                    { label: 'IMPERFETTO: "Ieri alle 18:00 compravo sempre le scarpe."', ok: false, msg: 'Un singolo evento concluso ieri alle 18:00 richiede il passato prossimo!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Ieri Marco non è venuto a scuola perché ___ mal di gola."',
+                emoji: '🤒',
+                options: [
+                    { label: 'AVEVA (stato fisico nel passato)', ok: true, msg: 'Ottimo! Gli stati fisici o emotivi di sfondo nel passato usano l\'imperfetto (aveva, era stanco)!' },
+                    { label: 'AVRÀ', ok: false, msg: 'AVRÀ è futuro, qui raccontiamo un motivo del passato!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1077,
+        unit: 10,
+        unitName: 'Raccontare al Passato & Tempi Verbali',
+        title: 'IL FUTURO SEMPLICE: PROGETTI CON "DOMANI"',
+        headerTitle: 'Il Futuro Semplice: Progetti con "Domani"',
+        label: 'Il Futuro Semplice: Progetti con "Domani"',
+        accent: '#c2410c',
+        subheadline: 'Impara a parlare di domani, della prossima settimana e dei tuoi progetti futuri in italiano:',
+        infoBoxes: [
+            {
+                title: '🚀 Futuro Regolare (-ARE / -ERE → -ERÒ · -IRE → -IRÒ)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'PARLARE: io parlerò · tu parlerai · lui/lei parlerà · noi parleremo · voi parlerete · loro parleranno.', speak: 'Parlerò, parlerai, parlerà, parleremo, parlerete, parleranno.' },
+                    { text: 'PRENDERE: prenderò · prenderai · prenderà · PARTIRE: partirò · partirai · partirà.', speak: 'Prenderò, prenderai, prenderà. Partirò, partirai, partirà.' }
+                ]
+            },
+            {
+                title: '⭐ Futuri Irregolari Più Usati',
+                color: '#059669',
+                lines: [
+                    { text: 'ESSERE → SARÒ · AVERE → AVRÒ · FARE → FARÒ · ANDARE → ANDRÒ', speak: 'Sarò, avrò, farò, andrò.' },
+                    { text: 'VENIRE → VERRÒ · POTERE → POTRÒ · VOLERE → VORRÒ · VEDERE → VEDRÒ', speak: 'Verrò, potrò, vorrò, vedrò.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Trasforma al futuro con DOMANI: "Oggi io studio italiano. Domani io ___ storia."',
+                emoji: '📚',
+                options: [
+                    { label: 'STUDIERÒ', ok: true, msg: 'Esatto! I verbi in -ARE al futuro prendono -ERÒ: studierò!' },
+                    { label: 'STUDIARÒ', ok: false, msg: 'Attenzione: al futuro la A di -ARE cambia sempre in E: STUDIERÒ!' }
+                ]
+            },
+            {
+                prompt: 'Completa il progetto per il weekend: "Domenica prossima noi ___ in montagna." (andare)',
+                emoji: '⛰️',
+                options: [
+                    { label: 'ANDREMO', ok: true, msg: 'Bravissimo! ANDARE è irregolare al futuro: io andrò, noi ANDREMO!' },
+                    { label: 'ANDEREMO', ok: false, msg: 'ANDARE perde la E centrale: ANDREMO!' }
+                ]
+            },
+            {
+                prompt: 'Completa con il futuro di PARTIRE: "Il treno per Napoli ___ alle 14:30."',
+                emoji: '🚆',
+                options: [
+                    { label: 'PARTIRÀ', ok: true, msg: 'Perfetto! PARTIRE (verbo in -IRE) mantiene la I: PARTIRÀ!' },
+                    { label: 'PARTIRÒ', ok: false, msg: '"Il treno" è terza persona singolare (lui/esso): quindi PARTIRÀ!' }
+                ]
+            },
+            {
+                prompt: 'Completa con VENIRE al futuro: "Domani sera i miei amici ___ a cena da noi."',
+                emoji: '🍝',
+                options: [
+                    { label: 'VERRANNO', ok: true, msg: 'Esatto! VENIRE al futuro ha la doppia R: verrò, verrai, VERRANNO!' },
+                    { label: 'VENIRANNO', ok: false, msg: 'VENIRE è irregolare al futuro: usa la doppia R (VERRANNO)!' }
+                ]
+            },
+            {
+                prompt: 'Completa il dialogo sul futuro: "Quando ___ grande, ___ il medico o l\'ingegnere!"',
+                emoji: '🌟',
+                options: [
+                    { label: 'SARÒ · FARÒ', ok: true, msg: 'Ottimo! ESSERE → SARÒ, FARE → FARÒ: frase perfetta!' },
+                    { label: 'ERO · FACEVO', ok: false, msg: 'ERO e FACEVO sono passato, qui parliamo di un sogno futuro!' }
+                ]
+            }
+        ]
+    });
+
     // Registro degli innesti nel percorso di Quaderno 2 (A2)
     window.PARLA_EXTRA_INSERTS.q2 = [
         { after: 140, ids: [1047, 1048] },                   // Unità 1 · Consolidamento & Ortografia
         { after: 144, ids: [1049, 1050, 1051] },             // Unità 2 · La Casa & C'è / Ci sono
         { after: 148, ids: [1052, 1053] },                   // Unità 3 · Fare la Spesa & Il Mercato
         { after: 152, ids: [1054, 1055, 1056] },             // Unità 4 · Al Bar, a Mensa & Cortesia
-        { after: 156, ids: [1057, 1058, 1059, 1060, 1061] }  // Unità 5 · Salute, Corpo & Dal Medico
+        { after: 156, ids: [1057, 1058, 1059, 1060, 1061] }, // Unità 5 · Salute, Corpo & Dal Medico
+        { after: 160, ids: [1062, 1063, 1064] },             // Unità 6 · La Città & I Servizi
+        { after: 164, ids: [1065, 1066, 1067] },             // Unità 7 · Le Indicazioni Stradali
+        { after: 168, ids: [1068, 1069, 1070] },             // Unità 8 · I Trasporti & In Viaggio
+        { after: 172, ids: [1071, 1072, 1073] },             // Unità 9 · Le Preposizioni
+        { after: 176, ids: [1074, 1075, 1076, 1077] }        // Unità 10 · Passato, Imperfetto & Futuro
     ];
 
     // Registro degli innesti nel percorso di Quaderno 1 (A1)

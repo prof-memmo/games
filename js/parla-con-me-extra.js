@@ -5249,6 +5249,1138 @@
         ]
     });
 
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 11 (RACCONTARE AL PASSATO 2) — Micro-letture & Riflessivi
+    // =========================================================================
+
+    registerSheet({
+        id: 1078,
+        unit: 11,
+        unitName: 'Raccontare al Passato (2)',
+        title: 'MICRO-LETTURE AL PASSATO: DUE STORIE BREVI',
+        headerTitle: 'Micro-Letture al Passato: Due Storie Brevi',
+        label: 'Micro-Letture al Passato: Due Storie Brevi',
+        accent: '#c2410c',
+        subheadline: 'Leggi e ascolta due brevi racconti al passato e dimostra di aver capito fatti, cause e tempi:',
+        infoBoxes: [
+            {
+                title: '📖 Storia 1: Un Incontro sul Treno',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Sabato mattina Nadia ha preso il treno regionale per andare a trovare sua zia a Bologna.', speak: 'Sabato mattina Nadia ha preso il treno regionale per andare a trovare sua zia a Bologna.' },
+                    { text: 'Mentre leggeva un libro vicino al finestrino, ha riconosciuto Amir, un vecchio compagno delle scuole elementari.', speak: 'Mentre leggeva un libro vicino al finestrino, ha riconosciuto Amir, un vecchio compagno delle scuole elementari.' },
+                    { text: 'Non si vedevano da tre anni! Hanno parlato per tutto il viaggio e si sono scambiati i numeri di telefono.', speak: 'Non si vedevano da tre anni! Hanno parlato per tutto il viaggio e si sono scambiati i numeri di telefono.' }
+                ]
+            },
+            {
+                title: '🚲 Storia 2: Un Pomeriggio al Parco',
+                color: '#059669',
+                lines: [
+                    { text: 'Domenica pomeriggio c\'era un bel sole tiepido e Matteo è andato al parco in bicicletta con la sorella.', speak: 'Domenica pomeriggio c\'era un bel sole tiepido e Matteo è andato al parco in bicicletta con la sorella.' },
+                    { text: 'Verso le cinque però sono arrivate nuvole scure e ha iniziato a piovere forte, così sono tornati di corsa a casa.', speak: 'Verso le cinque però sono arrivate nuvole scure e ha iniziato a piovere forte, così sono tornati di corsa a casa.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Nella Storia 1, perché Nadia ha preso il treno sabato mattina?',
+                emoji: '🚆',
+                options: [
+                    { label: 'Per andare a trovare sua zia a Bologna', ok: true, msg: 'Esatto! Hai individuato subito lo scopo del viaggio!' },
+                    { label: 'Per andare al mare in vacanza', ok: false, msg: 'Rileggi la prima frase della Storia 1!' }
+                ]
+            },
+            {
+                prompt: 'Che cosa stava facendo Nadia quando ha riconosciuto Amir?',
+                emoji: '📚',
+                options: [
+                    { label: 'Leggeva un libro vicino al finestrino', ok: true, msg: 'Bravissimo! "Mentre leggeva" è l\'azione di sfondo all\'imperfetto!' },
+                    { label: 'Dormiva profondamente', ok: false, msg: 'Rileggi la seconda frase della Storia 1!' }
+                ]
+            },
+            {
+                prompt: 'Da quanto tempo Nadia e Amir non si incontravano?',
+                emoji: '⏳',
+                options: [
+                    { label: 'Da tre anni', ok: true, msg: 'Perfetto! Non si vedevano da tre anni e si sono scambiati i numeri!' },
+                    { label: 'Da ieri sera', ok: false, msg: 'Rileggi l\'ultima frase della Storia 1!' }
+                ]
+            },
+            {
+                prompt: 'Nella Storia 2, come era il tempo all\'inizio del pomeriggio?',
+                emoji: '☀️',
+                options: [
+                    { label: 'C\'era un bel sole tiepido', ok: true, msg: 'Esatto! All\'inizio c\'era il sole, poi verso le cinque ha iniziato a piovere!' },
+                    { label: 'Nevicava molto forte', ok: false, msg: 'Rileggi la prima frase della Storia 2!' }
+                ]
+            },
+            {
+                prompt: 'Perché Matteo e sua sorella sono tornati di corsa a casa verso le cinque?',
+                emoji: '🌧️',
+                options: [
+                    { label: 'Perché sono arrivate nuvole scure e ha iniziato a piovere forte', ok: true, msg: 'Ottimo! Hai collegato perfettamente causa ed effetto nel racconto!' },
+                    { label: 'Perché avevano perso le chiavi della bici', ok: false, msg: 'Rileggi l\'ultima frase della Storia 2!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1079,
+        unit: 11,
+        unitName: 'Raccontare al Passato (2)',
+        title: 'GRAMMATICA: VERBI RIFLESSIVI (PRESENTE E PASSATO)',
+        headerTitle: 'Grammatica: Verbi Riflessivi (Presente e Passato)',
+        label: 'Grammatica: Verbi Riflessivi (Presente e Passato)',
+        accent: '#c2410c',
+        subheadline: 'Nei verbi riflessivi (-ARSI, -ERSI, -IRSI) l\'azione ricade sul soggetto e al passato usano sempre ESSERE:',
+        infoBoxes: [
+            {
+                title: '🪞 Presente Riflessivo (SVEGLIARSI · VESTIRSI)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'io MI sveglio · tu TI svegli · lui/lei SI sveglia · noi CI svegliamo · voi VI svegliate · loro SI svegliano.', speak: 'Mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano.' },
+                    { text: 'Altri verbi utili: lavarsi · pettinarsi · vestirsi · prepararsi · divertirsi · sentirsi · incontrarsi.', speak: 'Lavarsi, pettinarsi, vestirsi, prepararsi, divertirsi, sentirsi, incontrarsi.' }
+                ]
+            },
+            {
+                title: '⏰ Passato Prossimo Riflessivo = SEMPRE CON ESSERE!',
+                color: '#0284c7',
+                lines: [
+                    { text: 'Regola d\'oro: Pronome + ESSERE + participio accordato! Es.: "Io mi sono svegliato/a alle 7:00."', speak: 'Io mi sono svegliato alle sette. Io mi sono svegliata alle sette.' },
+                    { text: 'Plurale: "Ieri noi CI SIAMO DIVERTITI molto alla festa!" · "Le ragazze SI SONO PREPARATE presto."', speak: 'Ieri noi ci siamo divertiti molto alla festa! Le ragazze si sono preparate presto.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa al presente: "Ogni mattina noi ___ alle sette e ___ in fretta." (svegliarsi, vestirsi)',
+                emoji: '⏰',
+                options: [
+                    { label: 'CI SVEGLIAMO · CI VESTIAMO', ok: true, msg: 'Esatto! Con "noi" il pronome riflessivo è sempre CI!' },
+                    { label: 'MI SVEGLIAMO · SI VESTIAMO', ok: false, msg: 'Con "noi" si usa il pronome CI!' }
+                ]
+            },
+            {
+                prompt: 'Quale ausiliare si usa SEMPRE al passato prossimo con i verbi riflessivi?',
+                emoji: '🔑',
+                options: [
+                    { label: 'ESSERE (con accordo del participio)', ok: true, msg: 'Bravissimo! Tutti i verbi riflessivi al passato prossimo vogliono ESSERE!' },
+                    { label: 'AVERE (senza accordo)', ok: false, msg: 'I verbi riflessivi non usano mai AVERE: vogliono sempre ESSERE!' }
+                ]
+            },
+            {
+                prompt: 'Chiara (femminile) racconta la sua giornata: "Stamattina ___ i denti dopo colazione." (lavarsi)',
+                emoji: '🪥',
+                options: [
+                    { label: 'MI SONO LAVATA', ok: true, msg: 'Perfetto! Pronome MI + SONO + LAVATA (accordo con Chiara)!' },
+                    { label: 'MI HO LAVATO', ok: false, msg: 'I riflessivi vogliono sempre ESSERE, mai AVERE!' }
+                ]
+            },
+            {
+                prompt: 'Completa al passato prossimo: "Sabato sera alla festa di compleanno voi ___ tantissimo!" (divertirsi)',
+                emoji: '🎉',
+                options: [
+                    { label: 'VI SIETE DIVERTITI', ok: true, msg: 'Esatto! Con "voi" usiamo VI + SIETE + DIVERTITI!' },
+                    { label: 'VI AVETE DIVERTITO', ok: false, msg: 'Con i riflessivi si usa sempre l\'ausiliare ESSERE (vi siete divertiti)!' }
+                ]
+            },
+            {
+                prompt: 'Completa il dialogo: "Come ___ oggi, Karim?" — "Grazie, oggi ___ molto meglio!" (sentirsi)',
+                emoji: '😊',
+                options: [
+                    { label: 'TI SENTI · MI SENTO', ok: true, msg: 'Ottimo! Tu TI senti / Io MI sento!' },
+                    { label: 'SI SENTI · TI SENTO', ok: false, msg: 'Ricorda le coppie: tu → TI, io → MI!' }
+                ]
+            }
+        ]
+    });
+
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 12 (LAVORO, AUTONOMIA & PRONOMI) — 4 schede
+    // =========================================================================
+
+    registerSheet({
+        id: 1080,
+        unit: 12,
+        unitName: 'Lavoro, Autonomia & Pronomi',
+        title: 'IL MONDO DEL LAVORO E I MESTIERI',
+        headerTitle: 'Il Mondo del Lavoro e i Mestieri',
+        label: 'Il Mondo del Lavoro e i Mestieri',
+        accent: '#c2410c',
+        subheadline: 'Ascolta i mestieri e le parole chiave per capire diritti, doveri e contratti nel lavoro in Italia:',
+        wordCards: [
+            { label: 'L\'INSEGNANTE', sub: 'Educa e spiega a scuola', icon: '👩‍🏫', speak: 'L\'insegnante lavora a scuola' },
+            { label: 'L\'IDRAULICO', sub: 'Ripara tubi e rubinetti', icon: '🔧', speak: 'L\'idraulico ripara tubi e acqua' },
+            { label: 'IL CUOCO', sub: 'Prepara i piatti in cucina', icon: '👨‍🍳', speak: 'Il cuoco prepara i pasti al ristorante' },
+            { label: 'IL COMMESSO', sub: 'Aiuta i clienti in negozio', icon: '🛍️', speak: 'Il commesso vende nei negozi' },
+            { label: 'L\'INFERMIERE', sub: 'Assiste i pazienti', icon: '🩺', speak: 'L\'infermiere assiste i malati in ospedale' },
+            { label: 'IL NETTURBINO', sub: 'Pulisce strade e rifiuti', icon: '🧹', speak: 'Il netturbino tiene pulita la città' },
+            { label: 'LO STIPENDIO', sub: 'Paga mensile del lavoro', icon: '💶', speak: 'Lo stipendio è la paga mensile' },
+            { label: 'LA PENSIONE', sub: 'Dopo gli anni di lavoro', icon: '🧓', speak: 'La pensione spetta dopo gli anni di lavoro' }
+        ],
+        infoBoxes: [
+            {
+                title: '⚖️ Diritti e Regole del Lavoro in Italia',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Lavorare in proprio / libero professionista = lavorare da solo · Dipendente = lavorare per un\'azienda.', speak: 'Il libero professionista lavora da solo. Il dipendente lavora per un\'azienda.' },
+                    { text: 'Lavoro regolare (con contratto, ferie, permessi, tasse per i servizi pubblici) vs lavoro in nero (illegale, senza diritti né tutele!).', speak: 'Il lavoro regolare ha un contratto e diritti. Il lavoro in nero è senza diritti e senza tutele.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Erika gestisce uno studio dove cura i denti dei pazienti: che lavoro fa?',
+                emoji: '🦷',
+                options: [
+                    { label: 'LA DENTISTA', ok: true, msg: 'Esatto! La dentista (o odontoiatra) cura i denti!' },
+                    { label: 'LA PARRUCCHIERA', ok: false, msg: 'La parrucchiera taglia e cura i capelli!' }
+                ]
+            },
+            {
+                prompt: 'Che cosa significa "lavorare in proprio" (o essere un libero professionista)?',
+                emoji: '💼',
+                options: [
+                    { label: 'Lavorare in modo autonomo per sé stessi, non come dipendente di un\'azienda', ok: true, msg: 'Bravissimo! Un lavoratore autonomo organizza la propria attività!' },
+                    { label: 'Lavorare solo la domenica', ok: false, msg: '"In proprio" significa lavorare autonomamente senza un datore di lavoro!' }
+                ]
+            },
+            {
+                prompt: 'Che cosa significa l\'espressione "lavorare in nero"?',
+                emoji: '⚠️',
+                options: [
+                    { label: 'Lavorare senza contratto regolare, senza diritti, senza sicurezza né contributi', ok: true, msg: 'Perfetto! Il lavoro in nero è illegale e toglie diritti fondamentali al lavoratore!' },
+                    { label: 'Indossare una divisa di colore scuro', ok: false, msg: '"In nero" in ambito lavorativo significa irregolare, senza contratto!' }
+                ]
+            },
+            {
+                prompt: 'Perché una parte dello stipendio viene pagata allo Stato sotto forma di TASSE?',
+                emoji: '🏛️',
+                options: [
+                    { label: 'Per finanziare i servizi pubblici di tutti (scuole, ospedali, strade, trasporti)', ok: true, msg: 'Esatto! Le tasse permettono a tutti i cittadini di avere scuole, sanità e servizi!' },
+                    { label: 'Per comprare regali ai turisti', ok: false, msg: 'Le tasse finanziano i servizi essenziali per tutta la collettività!' }
+                ]
+            },
+            {
+                prompt: 'Chi è il professionista che tiene pulite le strade e raccoglie i rifiuti urbani?',
+                emoji: '🧹',
+                options: [
+                    { label: 'IL NETTURBINO (operatore ecologico)', ok: true, msg: 'Ottimo! È un lavoro preziosissimo per la salute e il decoro della città!' },
+                    { label: 'L\'AVVOCATO', ok: false, msg: 'L\'avvocato si occupa di leggi e tribunali.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1081,
+        unit: 12,
+        unitName: 'Lavoro, Autonomia & Pronomi',
+        title: 'FORMAZIONE, COLLOQUIO E "SE + INDICATIVO"',
+        headerTitle: 'Formazione, Colloquio e "Se + Indicativo"',
+        label: 'Formazione, Colloquio e "Se + Indicativo"',
+        accent: '#c2410c',
+        subheadline: 'Impara i passi per cercare lavoro o un corso professionale e la struttura reale "SE + presente/futuro":',
+        infoBoxes: [
+            {
+                title: '📄 Cercare Lavoro e Formarsi',
+                color: '#c2410c',
+                lines: [
+                    { text: 'CURRICULUM VITAE (CV) = documento con i tuoi dati, studi, lingue conosciute ed esperienze.', speak: 'Il curriculum vitae raccoglie i tuoi studi, le lingue e le esperienze.' },
+                    { text: 'COLLOQUIO = incontro di presentazione con l\'azienda · TIROCINIO / STAGE = pratica guidata per imparare un mestiere.', speak: 'Il colloquio è l\'incontro con l\'azienda. Il tirocinio serve per imparare sul campo.' },
+                    { text: 'CORSO DI FORMAZIONE = corso pratico per ottenere una qualifica (es. cuoco, meccanico, informatico).', speak: 'Il corso di formazione offre una qualifica professionale.' }
+                ]
+            },
+            {
+                title: '💡 Struttura: SE + PRESENTE → PRESENTE / FUTURO / IMPERATIVO',
+                color: '#0284c7',
+                lines: [
+                    { text: 'Causa e risultato reale: "SE studi l\'italiano ogni giorno, IMPARI (o imparerai) in fretta!"', speak: 'Se studi l\'italiano ogni giorno, imparerai in fretta!' },
+                    { text: 'Consiglio: "SE cerchi lavoro, PREPARA un buon curriculum e controlla gli annunci!"', speak: 'Se cerchi lavoro, prepara un buon curriculum!' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Quale documento prepari per presentare i tuoi studi, le lingue e le tue esperienze a un\'azienda?',
+                emoji: '📄',
+                options: [
+                    { label: 'IL CURRICULUM VITAE (CV)', ok: true, msg: 'Esatto! Il CV è il biglietto da visita fondamentale per cercare lavoro!' },
+                    { label: 'LA LISTA DELLA SPESA', ok: false, msg: 'Per candidarsi a un lavoro si invia il Curriculum Vitae!' }
+                ]
+            },
+            {
+                prompt: 'Che cos\'è un "colloquio di lavoro"?',
+                emoji: '🤝',
+                options: [
+                    { label: 'Un incontro in cui l\'azienda ti conosce e valuta se sei adatto al ruolo', ok: true, msg: 'Bravissimo! Al colloquio è importante arrivare puntuali, vestiti ordinati e preparati!' },
+                    { label: 'Una vacanza pagata al mare', ok: false, msg: 'Il colloquio è il momento di selezione prima di essere assunti!' }
+                ]
+            },
+            {
+                prompt: 'Completa la frase ipotetica reale: "Se ___ bene a questo corso, ___ subito un certificato."',
+                emoji: '🎓',
+                options: [
+                    { label: 'STUDI · OTTERRAI', ok: true, msg: 'Perfetto! SE + presente (studi) → futuro (otterrai)!' },
+                    { label: 'STUDIAVI · OTTENESTI', ok: false, msg: 'Per una condizione reale nel presente/futuro usiamo presente + presente/futuro!' }
+                ]
+            },
+            {
+                prompt: 'Che cos\'è un "tirocinio" (o stage) durante la formazione professionale?',
+                emoji: '🛠️',
+                options: [
+                    { label: 'Un periodo di pratica guidata in un\'azienda per imparare il lavoro dal vivo', ok: true, msg: 'Esatto! Il tirocinio unisce studio teorico ed esperienza pratica!' },
+                    { label: 'Un esame solo scritto di geografia', ok: false, msg: 'Lo stage è un\'esperienza pratica sul campo in azienda o laboratorio!' }
+                ]
+            },
+            {
+                prompt: 'Completa il consiglio pratico: "Se non capisci una domanda al colloquio, ___ gentilmente di ripeterla!"',
+                emoji: '💬',
+                options: [
+                    { label: 'CHIEDI', ok: true, msg: 'Ottimo! SE + presente → imperativo (chiedi): chiaro, onesto ed educato!' },
+                    { label: 'SCAPPA', ok: false, msg: 'Chiedere gentilmente di ripetere dimostra attenzione e serietà!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1082,
+        unit: 12,
+        unitName: 'Lavoro, Autonomia & Pronomi',
+        title: 'PRONOMI DIRETTI, INDIRETTI E ACCOPPIATI',
+        headerTitle: 'Pronomi Diretti, Indiretti e Accoppiati',
+        label: 'Pronomi Diretti, Indiretti e Accoppiati',
+        accent: '#c2410c',
+        subheadline: 'Sostituisci i nomi per non ripeterli sempre: impara i pronomi diretti, indiretti e le coppie più usate!',
+        infoBoxes: [
+            {
+                title: '🎯 Diretti (CHI? CHE COSA?) vs Indiretti (A CHI?)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'DIRETTI: LO (m.s.) · LA (f.s.) · LI (m.p.) · LE (f.p.) → "Compri il pane?" "Sì, LO compro!"', speak: 'Compri il pane? Sì, lo compro!' },
+                    { text: 'INDIRETTI (= a me, a te, a lui, a lei, a noi, a voi): MI · TI · GLI (a lui) · LE (a lei) · CI · VI → "Dai a me il libro" = "MI dai il libro?"', speak: 'Dai a me il libro diventa: mi dai il libro? Parlo a lui diventa: gli parlo.' }
+                ]
+            },
+            {
+                title: '🔗 Pronomi Accoppiati (INDIRETTO + DIRETTO)',
+                color: '#7c3aed',
+                lines: [
+                    { text: 'MI/TI/CI/VI + lo/la/li/le → ME LO · TE LA · CE LI · VE LE ("Me lo presti il quaderno?" "Te lo presto!")', speak: 'Me lo presti il quaderno? Sì, te lo presto!' },
+                    { text: 'GLI / LE + lo/la/li/le → GLIELO · GLIELA · GLIELI · GLIELE (una sola parola! "Glielo dico domani.")', speak: 'Glielo dico domani. Gliela porto subito.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Sostituisci "le mele" con il pronome diretto: "Mangi le mele?" — "Sì, ___ mangio ogni giorno!"',
+                emoji: '🍎',
+                options: [
+                    { label: 'LE', ok: true, msg: 'Esatto! "Le mele" è femminile plurale → pronome diretto LE!' },
+                    { label: 'LI', ok: false, msg: 'LI si usa per il maschile plurale, per il femminile plurale ci vuole LE!' },
+                    { label: 'LO', ok: false, msg: 'LO è maschile singolare!' }
+                ]
+            },
+            {
+                prompt: 'Trasforma "Telefono a mia sorella (a lei)" usando il pronome indiretto corretto:',
+                emoji: '📞',
+                options: [
+                    { label: 'LE telefono stasera.', ok: true, msg: 'Bravissimo! A lei = LE; a lui = GLI!' },
+                    { label: 'GLI telefono stasera.', ok: false, msg: 'GLI significa "a lui", per "a lei" (femminile singolare) si usa LE!' }
+                ]
+            },
+            {
+                prompt: 'Come trasformi "Dai a me il biglietto?" usando i pronomi accoppiati?',
+                emoji: '🎫',
+                options: [
+                    { label: 'ME LO dai?', ok: true, msg: 'Perfetto! MI + LO diventa ME LO!' },
+                    { label: 'MI LO dai?', ok: false, msg: 'Davanti a lo/la/li/le la I diventa E: ME LO (mai "mi lo")!' }
+                ]
+            },
+            {
+                prompt: 'Unisci GLI (a Marco) + LA (la chiave): "Quando restituisci la chiave a Marco?" — "___ restituisco oggi!"',
+                emoji: '🔑',
+                options: [
+                    { label: 'GLIELA', ok: true, msg: 'Esatto! GLI + LA si fondono in una sola parola: GLIELA!' },
+                    { label: 'GLI LA', ok: false, msg: 'Con GLI/LE i pronomi accoppiati si uniscono sempre in una sola parola: GLIELA!' }
+                ]
+            },
+            {
+                prompt: 'Completa la risposta con TE + LI: "Mi presti i tuoi appunti?" — "Certo, ___ presto subito!"',
+                emoji: '📓',
+                options: [
+                    { label: 'TE LI', ok: true, msg: 'Ottimo! "I tuoi appunti" (m.p.) = LI, "a te" = TE → TE LI presto!' },
+                    { label: 'TE LO', ok: false, msg: '"Appunti" è maschile plurale: quindi LI → TE LI!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1083,
+        unit: 12,
+        unitName: 'Lavoro, Autonomia & Pronomi',
+        title: 'PRONOMI RELATIVI, INTERROGATIVI ED ESCLAMATIVI',
+        headerTitle: 'Pronomi Relativi, Interrogativi ed Esclamativi',
+        label: 'Pronomi Relativi, Interrogativi ed Esclamativi',
+        accent: '#c2410c',
+        subheadline: 'Collega due frasi con CHE e CUI, fai domande precise e costruisci esclamazioni naturali:',
+        infoBoxes: [
+            {
+                title: '🔗 Pronomi RELATIVI (CHE · CUI)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'CHE (senza preposizione, soggetto o oggetto): "Il film CHE ho visto è bello." · "L\'amica CHE parla italiano."', speak: 'Il film che ho visto è bello. L\'amica che parla italiano.' },
+                    { text: 'PREPOSIZIONE + CUI (in cui, con cui, di cui, a cui, per cui): "La città IN CUI vivo" · "Il ragazzo CON CUI studio".', speak: 'La città in cui vivo. Il ragazzo con cui studio.' }
+                ]
+            },
+            {
+                title: '❓ Interrogativi & ❗ Esclamativi',
+                color: '#0284c7',
+                lines: [
+                    { text: 'INTERROGATIVI: CHI? (persone) · CHE COSA? (cose) · QUALE/QUALI? (scelta) · QUANTO/A/I/E? (quantità).', speak: 'Chi è? Che cosa fai? Quale preferisci? Quanti anni hai?' },
+                    { text: 'ESCLAMATIVI: CHE...! / QUANTO...! ("Che bella sorpresa!" · "Quanti libri hai letto!" · "Che caldo fa oggi!").', speak: 'Che bella sorpresa! Quanti libri hai letto!' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Unisci le due frasi con il relativo giusto: "Ho letto il libro ___ mi hai prestato."',
+                emoji: '📖',
+                options: [
+                    { label: 'CHE', ok: true, msg: 'Esatto! Senza preposizione usiamo sempre il pronome relativo CHE!' },
+                    { label: 'CUI', ok: false, msg: 'CUI si usa sempre preceduto da una preposizione (di cui, con cui, in cui)!' }
+                ]
+            },
+            {
+                prompt: 'Completa con preposizione + CUI: "Questa è la scuola ___ imparo l\'italiano."',
+                emoji: '🏫',
+                options: [
+                    { label: 'IN CUI', ok: true, msg: 'Bravissimo! "Imparo nella scuola" → "La scuola IN CUI imparo"!' },
+                    { label: 'IN CHE', ok: false, msg: 'Dopo una preposizione non si usa CHE, ma sempre CUI: IN CUI!' }
+                ]
+            },
+            {
+                prompt: 'Scegli il pronome interrogativo per fare una scelta tra due opzioni: "___ treno prendiamo, quello delle 8 o delle 9?"',
+                emoji: '🚆',
+                options: [
+                    { label: 'QUALE', ok: true, msg: 'Perfetto! QUALE serve per scegliere tra più opzioni!' },
+                    { label: 'CHI', ok: false, msg: 'CHI si usa solo per le persone!' }
+                ]
+            },
+            {
+                prompt: 'Completa la frase con CON CUI: "Luca è il compagno ___ faccio i compiti di matematica."',
+                emoji: '🤝',
+                options: [
+                    { label: 'CON CUI', ok: true, msg: 'Esatto! "Faccio i compiti con Luca" → "il compagno CON CUI faccio i compiti"!' },
+                    { label: 'CHE CON', ok: false, msg: 'La preposizione va sempre PRIMA di CUI: CON CUI!' }
+                ]
+            },
+            {
+                prompt: 'Quale frase è un\'ESCLAMAZIONE corretta in italiano?',
+                emoji: '✨',
+                options: [
+                    { label: 'Che bella giornata di sole!', ok: true, msg: 'Ottimo! "Che + aggettivo + nome!" è l\'esclamazione italiana più naturale!' },
+                    { label: 'Chi bella giornata di sole!', ok: false, msg: 'CHI è solo per persone; nelle esclamazioni si usa CHE!' }
+                ]
+            }
+        ]
+    });
+
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 13 (SCUOLA, COMUNICAZIONE & AVVERBI) — 2 schede
+    // =========================================================================
+
+    registerSheet({
+        id: 1084,
+        unit: 13,
+        unitName: 'Scuola, Comunicazione & Media',
+        title: 'COMUNICARE: TELEFONO, MEDIA E COMPUTER',
+        headerTitle: 'Comunicare: Telefono, Media e Computer',
+        label: 'Comunicare: Telefono, Media e Computer',
+        accent: '#c2410c',
+        subheadline: 'Ascolta le frasi tipiche per telefonare in italiano e il lessico di TV, giornale e computer:',
+        infoBoxes: [
+            {
+                title: '📞 Al Telefono in Italia',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Rispondere: "Pronto?" (parola tipica italiana!) · Presentarsi: "Pronto, sono Sara!"', speak: 'Pronto? Buongiorno, sono Sara.' },
+                    { text: 'Chiedere di qualcuno: "C\'è Claudio?" · "Mi passi Mirella, per favore?" · "Posso parlare con Giovanna?"', speak: 'C\'è Claudio? Mi passi Mirella, per favore? Posso parlare con Giovanna?' },
+                    { text: 'Risposte utili: "Un attimo, te la passo subito!" · "Mi dispiace, non c\'è: vuole lasciare un messaggio?"', speak: 'Un attimo, te la passo subito! Vuole lasciare un messaggio?' }
+                ]
+            },
+            {
+                title: '💻 TV, Radio, Giornale e Computer',
+                color: '#0284c7',
+                lines: [
+                    { text: 'Media: telegiornale (TG) · quotidiano (giornale di ogni giorno) · articolo · programma radiofonico.', speak: 'Il telegiornale, il quotidiano, l\'articolo, la radio.' },
+                    { text: 'Digitale: computer · tastiera · schermo · email · allegato (file inviato con l\'email) · password (segreta!).', speak: 'Computer, tastiera, schermo, email, allegato, password.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Qual è la parola tipica che gli italiani dicono appena rispondono al telefono?',
+                emoji: '📞',
+                options: [
+                    { label: 'PRONTO?', ok: true, msg: 'Esatto! In Italia si risponde quasi sempre dicendo "Pronto?"!' },
+                    { label: 'ARRIVEDERCI?', ok: false, msg: '"Arrivederci" si dice alla fine della telefonata per salutare!' }
+                ]
+            },
+            {
+                prompt: 'Telefoni in un ufficio per parlare con la signora Giovanna: quale frase è educata e corretta?',
+                emoji: '🏢',
+                options: [
+                    { label: 'Buongiorno, posso parlare con la signora Giovanna, per favore?', ok: true, msg: 'Bravissimo! "Posso parlare con...?" è perfetto sia in contesti formali sia gentili!' },
+                    { label: 'Dammi Giovanna adesso!', ok: false, msg: 'Al telefono si usano formule cortesi come "Posso parlare con...?" o "Mi passa...?"!' }
+                ]
+            },
+            {
+                prompt: 'Quando mandi un\'email alla scuola e aggiungi un documento PDF dentro il messaggio, quel file si chiama:',
+                emoji: '📎',
+                options: [
+                    { label: 'UN ALLEGATO', ok: true, msg: 'Perfetto! "In allegato trova il modulo compilato" è una frase utilissima!' },
+                    { label: 'UN QUOTIDIANO', ok: false, msg: 'Il quotidiano è il giornale stampato che esce ogni giorno!' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama il programma televisivo che trasmette le notizie del giorno?',
+                emoji: '📺',
+                options: [
+                    { label: 'IL TELEGIORNALE (TG)', ok: true, msg: 'Esatto! Guardare il telegiornale in italiano aiuta tantissimo a migliorare l\'ascolto!' },
+                    { label: 'IL FUMETTO', ok: false, msg: 'Il fumetto è una storia disegnata su carta.' }
+                ]
+            },
+            {
+                prompt: 'Quale regola di sicurezza è fondamentale per la tua PASSWORD online?',
+                emoji: '🔒',
+                options: [
+                    { label: 'Deve essere segreta, sicura e non va condivisa con sconosciuti', ok: true, msg: 'Ottimo! La password protegge i tuoi dati personali e scolastici!' },
+                    { label: 'Va scritta sul muro della classe', ok: false, msg: 'La password è personale e deve restare sempre riservata!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1085,
+        unit: 13,
+        unitName: 'Scuola, Comunicazione & Media',
+        title: 'GRAMMATICA: GLI AVVERBI (MODO, QUANTITÀ, FREQUENZA)',
+        headerTitle: 'Grammatica: Gli Avverbi (Modo, Quantità, Frequenza)',
+        label: 'Grammatica: Gli Avverbi (Modo, Quantità, Frequenza)',
+        accent: '#c2410c',
+        subheadline: 'Gli avverbi sono parole invariabili che spiegano COME, QUANTO o QUANTO SPESSO succede un\'azione:',
+        infoBoxes: [
+            {
+                title: '📐 Avverbi di MODO (Aggettivo femminile + -MENTE)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'lento → LENTAMENTE · chiaro → CHIARAMENTE · educato → EDUCATAMENTE · sicuro → SICURAMENTE.', speak: 'Lentamente, chiaramente, educatamente, sicuramente.' },
+                    { text: 'In -LE/-RE (senza la E finale): facile → FACILMENTE · veloce → VELOCEMENTE · regolare → REGOLARMENTE.', speak: 'Facilmente, velocemente, regolarmente.' },
+                    { text: 'Irregolari essenziali: BENE (contrario: MALE) · MEGLIO (contrario: PEGGIO).', speak: 'Bene, male, meglio, peggio.' }
+                ]
+            },
+            {
+                title: '📊 Quantità e Frequenza',
+                color: '#059669',
+                lines: [
+                    { text: 'QUANTITÀ: molto · tanto · abbastanza · un po\' · poco · troppo ("Parla un po\' più lentamente!").', speak: 'Molto, tanto, abbastanza, un po\', poco, troppo.' },
+                    { text: 'FREQUENZA: sempre (100%) · spesso · qualche volta · raramente · mai (0%).', speak: 'Sempre, spesso, qualche volta, raramente, mai.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Qual è l\'avverbio di modo formato dall\'aggettivo LENTO?',
+                emoji: '🐢',
+                options: [
+                    { label: 'LENTAMENTE', ok: true, msg: 'Esatto! Femminile LENTA + -MENTE = LENTAMENTE!' },
+                    { label: 'LENTOMENTE', ok: false, msg: 'Si parte sempre dalla forma femminile in -A: LENTA + MENTE!' }
+                ]
+            },
+            {
+                prompt: 'Come si trasforma in avverbio l\'aggettivo FACILE?',
+                emoji: '✨',
+                options: [
+                    { label: 'FACILMENTE', ok: true, msg: 'Bravissimo! Gli aggettivi in -LE perdono la E finale: FACILMENTE!' },
+                    { label: 'FACILEMENTE', ok: false, msg: 'Davanti a -MENTE la E di -LE cade: FACILMENTE!' }
+                ]
+            },
+            {
+                prompt: 'Scegli l\'avverbio corretto: "Questo compito è riuscito davvero ___!"',
+                emoji: '👍',
+                options: [
+                    { label: 'BENE', ok: true, msg: 'Perfetto! BENE è l\'avverbio (accompagna il verbo); BUONO è l\'aggettivo (accompagna il nome)!' },
+                    { label: 'BUONO', ok: false, msg: 'BUONO è un aggettivo ("un buon piatto"), con un verbo si usa l\'avverbio BENE!' }
+                ]
+            },
+            {
+                prompt: 'Quale serie di avverbi di frequenza è ordinata dal 100% allo 0%?',
+                emoji: '📊',
+                options: [
+                    { label: 'SEMPRE → SPESSO → QUALCHE VOLTA → MAI', ok: true, msg: 'Esatto! Hai messo in ordine perfetto tutta la scala della frequenza!' },
+                    { label: 'MAI → SEMPRE → SPESSO → QUALCHE VOLTA', ok: false, msg: 'MAI corrisponde allo 0% e SEMPRE al 100%!' }
+                ]
+            },
+            {
+                prompt: 'Completa con l\'avverbio di quantità giusto: "Scusi, non ho capito: può parlare ___ più piano?"',
+                emoji: '🗣️',
+                options: [
+                    { label: 'UN PO\'', ok: true, msg: 'Ottimo! "Un po\'" (con l\'apostrofo!) significa "una piccola quantità"!' },
+                    { label: 'TROPPI', ok: false, msg: 'Gli avverbi sono invariabili: qui serve "un po\'"!' }
+                ]
+            }
+        ]
+    });
+
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 14 (EMOZIONI & CONFRONTI) — Comparativi & Superlativi
+    // =========================================================================
+
+    registerSheet({
+        id: 1086,
+        unit: 14,
+        unitName: 'Emozioni, Empatia & Confronti',
+        title: 'GRAMMATICA: I COMPARATIVI (PIÙ, MENO, COME)',
+        headerTitle: 'Grammatica: I Comparativi (Più, Meno, Come)',
+        label: 'Grammatica: I Comparativi (Più, Meno, Come)',
+        accent: '#c2410c',
+        subheadline: 'Impara a confrontare persone, città, oggetti ed esperienze con i comparativi italiani:',
+        infoBoxes: [
+            {
+                title: '⚖️ I 3 Tipi di Comparativo',
+                color: '#c2410c',
+                lines: [
+                    { text: 'MAGGIORANZA: PIÙ ... DI (tra due nomi/pronomi): "Il treno è PIÙ veloce DELL\'autobus."', speak: 'Il treno è più veloce dell\'autobus.' },
+                    { text: 'MINORANZA: MENO ... DI: "Questa giacca è MENO cara DI quella."', speak: 'Questa giacca è meno cara di quella.' },
+                    { text: 'UGUAGLIANZA: (TANTO) ... QUANTO / (COSÌ) ... COME: "Sara è alta COME Lucia."', speak: 'Sara è alta come Lucia.' },
+                    { text: 'Con due aggettivi o due verbi usiamo CHE: "È più facile leggere CHE scrivere!"', speak: 'È più facile leggere che scrivere!' }
+                ]
+            },
+            {
+                title: '⭐ Comparativi Irregolari Speciali',
+                color: '#7c3aed',
+                lines: [
+                    { text: 'buono → MIGLIORE (= più buono) · cattivo → PEGGIORE (= più cattivo)', speak: 'Buono diventa migliore. Cattivo diventa peggiore.' },
+                    { text: 'grande → MAGGIORE (es. fratello maggiore) · piccolo → MINORE (es. sorella minore).', speak: 'Fratello maggiore, sorella minore.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Confronta due mezzi di trasporto: "L\'aereo è ___ veloce ___ treno."',
+                emoji: '✈️',
+                options: [
+                    { label: 'PIÙ · DEL', ok: true, msg: 'Esatto! Tra due nomi usiamo PIÙ ... DI (+ articolo: DEL treno)!' },
+                    { label: 'PIÙ · COME', ok: false, msg: 'COME si usa per l\'uguaglianza, con PIÙ si usa DI/DEL!' }
+                ]
+            },
+            {
+                prompt: 'Confronta due azioni (due verbi): "Per me è più divertente nuotare ___ correre."',
+                emoji: '🏊',
+                options: [
+                    { label: 'CHE', ok: true, msg: 'Bravissimo! Quando confrontiamo due verbi o due aggettivi usiamo CHE!' },
+                    { label: 'DI', ok: false, msg: 'Tra due verbi all\'infinito si usa sempre CHE!' }
+                ]
+            },
+            {
+                prompt: 'Completa il comparativo di uguaglianza: "Oggi Roma è calda ___ Napoli."',
+                emoji: '☀️',
+                options: [
+                    { label: 'COME (o QUANTO)', ok: true, msg: 'Perfetto! Per l\'uguaglianza usiamo COME o QUANTO!' },
+                    { label: 'DI', ok: false, msg: 'DI si usa con PIÙ o MENO, per l\'uguaglianza serve COME/QUANTO!' }
+                ]
+            },
+            {
+                prompt: 'Qual è la forma elegante di "più buono" nella frase: "Questo gelato è ___ di quello di ieri!"?',
+                emoji: '🍨',
+                options: [
+                    { label: 'MIGLIORE', ok: true, msg: 'Esatto! MIGLIORE è il comparativo speciale di BUONO!' },
+                    { label: 'PEGGIORE', ok: false, msg: 'PEGGIORE significa "più cattivo"!' }
+                ]
+            },
+            {
+                prompt: 'Omar ha 16 anni e suo fratello Rami ne ha 12. Quindi Omar è il fratello:',
+                emoji: '👦',
+                options: [
+                    { label: 'MAGGIORE', ok: true, msg: 'Ottimo! Il fratello maggiore è il più grande d\'età; il minore è il più piccolo!' },
+                    { label: 'MINORE', ok: false, msg: 'MINORE indica il fratello più giovane (Rami)!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1087,
+        unit: 14,
+        unitName: 'Emozioni, Empatia & Confronti',
+        title: 'SUPERLATIVO RELATIVO E SUPERLATIVO ASSOLUTO',
+        headerTitle: 'Superlativo Relativo e Superlativo Assoluto',
+        label: 'Superlativo Relativo e Superlativo Assoluto',
+        accent: '#c2410c',
+        subheadline: 'Impara a esprimere il grado massimo di una qualità in italiano (-ISSIMO e IL PIÙ... DI):',
+        infoBoxes: [
+            {
+                title: '🏆 Superlativo RELATIVO (in un gruppo)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Articolo + PIÙ / MENO + aggettivo + DI: "Il Monte Bianco è LA montagna PIÙ alta D\'Italia."', speak: 'Il Monte Bianco è la montagna più alta d\'Italia.' },
+                    { text: '"Karim è IL PIÙ veloce DELLA classe." · "Questa è LA scarpa MENO costosa DEL negozio."', speak: 'Karim è il più veloce della classe.' }
+                ]
+            },
+            {
+                title: '🌟 Superlativo ASSOLUTO (grado massimo senza confronto)',
+                color: '#059669',
+                lines: [
+                    { text: 'Aggettivo senza ultima vocale + -ISSIMO/A/I/E: bello → BELLISSIMO · bravo → BRAVISSIMO · felice → FELICISSIMO.', speak: 'Bellissimo, bravissimo, felicissimo.' },
+                    { text: 'Forme speciali: buono → OTTIMO · cattivo → PESSIMO · grande → MASSIMO · piccolo → MINIMO.', speak: 'Buono diventa ottimo. Cattivo diventa pessimo.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Qual è il superlativo assoluto di "BRAVA" (riferito a una studentessa)?',
+                emoji: '🌟',
+                options: [
+                    { label: 'BRAVISSIMA', ok: true, msg: 'Esatto! Il superlativo in -ISSIMO concorda in genere e numero: BRAVISSIMA!' },
+                    { label: 'BRAVISSIMO', ok: false, msg: 'Riferito a una studentessa (femminile singolare) concorda in -A: BRAVISSIMA!' }
+                ]
+            },
+            {
+                prompt: 'Completa il superlativo relativo: "Il Po è ___ fiume ___ lungo d\'Italia."',
+                emoji: '🌊',
+                options: [
+                    { label: 'IL · PIÙ', ok: true, msg: 'Bravissimo! Articolo (IL) + PIÙ + aggettivo (lungo) + di!' },
+                    { label: 'UN · LUNGHISSIMO', ok: false, msg: 'Con "d\'Italia" (un gruppo preciso) si usa il superlativo relativo: IL PIÙ lungo!' }
+                ]
+            },
+            {
+                prompt: 'Qual è il superlativo assoluto speciale che significa "molto buono / eccellente"?',
+                emoji: '🍽️',
+                options: [
+                    { label: 'OTTIMO', ok: true, msg: 'Perfetto! OTTIMO (es. "Un ottimo lavoro!" o "Una pizza ottima!")!' },
+                    { label: 'PESSIMO', ok: false, msg: 'PESSIMO è il contrario: significa "molto cattivo"!' }
+                ]
+            },
+            {
+                prompt: 'Trasforma in superlativo assoluto l\'aggettivo VELOCE (maschile plurale: "treni"):',
+                emoji: '🚄',
+                options: [
+                    { label: 'VELOCISSIMI', ok: true, msg: 'Esatto! I treni ad alta velocità sono VELOCISSIMI!' },
+                    { label: 'VELOCEMENTE', ok: false, msg: '"Velocemente" è un avverbio, non un aggettivo superlativo!' }
+                ]
+            },
+            {
+                prompt: 'Quale frase usa correttamente il superlativo relativo?',
+                emoji: '🏆',
+                options: [
+                    { label: 'Roma è la città più popolosa d\'Italia.', ok: true, msg: 'Ottimo! "La città più popolosa d\'Italia" è un superlativo relativo perfetto!' },
+                    { label: 'Roma è più popolosissima d\'Italia.', ok: false, msg: 'Non si mette mai "più" davanti a "-issimo"!' }
+                ]
+            }
+        ]
+    });
+
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 15 (TEMPO LIBERO, CULTURA & FESTE) — 2 schede
+    // =========================================================================
+
+    registerSheet({
+        id: 1088,
+        unit: 15,
+        unitName: 'Tempo Libero, Sport & Cultura',
+        title: 'MUSICA, CINEMA, SPORT E SPETTACOLI',
+        headerTitle: 'Musica, Cinema, Sport e Spettacoli',
+        label: 'Musica, Cinema, Sport e Spettacoli',
+        accent: '#c2410c',
+        subheadline: 'Ascolta il lessico culturale e sportivo per organizzare il tuo tempo libero in città:',
+        wordCards: [
+            { label: 'LO STADIO', sub: 'Partite di calcio dal vivo', icon: '🏟️', speak: 'La partita di calcio si guarda allo stadio o in TV' },
+            { label: 'LA PALESTRA', sub: 'Allenamento e fitness', icon: '🏋️', speak: 'Vado in palestra due volte a settimana' },
+            { label: 'LA PISCINA', sub: 'Nuoto in acqua', icon: '🏊', speak: 'Nuoto in piscina con gli amici' },
+            { label: 'LA PALLAVOLO', sub: 'Sport di squadra con rete', icon: '🏐', speak: 'Gioco a pallavolo in squadra' },
+            { label: 'IL CONCERTO', sub: 'Musica dal vivo sul palco', icon: '🎸', speak: 'Ascolto musica dal vivo a un concerto' },
+            { label: 'IL CINEMA', sub: 'Film sul grande schermo', icon: '🎬', speak: 'Vado al cinema a vedere un film' },
+            { label: 'IL MUSEO', sub: 'Arte, quadri e storia', icon: '🖼️', speak: 'Visito un museo d\'arte' },
+            { label: 'BIGLIETTO RIDOTTO', sub: 'Sconto per studenti/giovani', icon: '🎟️', speak: 'Chiedo il biglietto ridotto per studenti' }
+        ],
+        questions: [
+            {
+                prompt: 'Dove si va per guardare dal vivo una grande partita di calcio?',
+                emoji: '⚽',
+                options: [
+                    { label: 'ALLO STADIO (oppure in televisione da casa)', ok: true, msg: 'Esatto! Allo stadio si tifa dal vivo insieme a migliaia di spettatori!' },
+                    { label: 'IN BIBLIOTECA', ok: false, msg: 'In biblioteca si legge e si studia in silenzio!' }
+                ]
+            },
+            {
+                prompt: 'Sei uno studente e vai al museo o al cinema: quale biglietto ti conviene chiedere alla cassa?',
+                emoji: '🎟️',
+                options: [
+                    { label: 'IL BIGLIETTO RIDOTTO (scontato per studenti)', ok: true, msg: 'Bravissimo! In moltissimi musei, cinema e teatri italiani gli studenti hanno lo sconto!' },
+                    { label: 'Il biglietto doppio', ok: false, msg: 'Il biglietto scontato si chiama "biglietto ridotto"!' }
+                ]
+            },
+            {
+                prompt: 'Quale verbo usiamo in italiano con uno strumento musicale (es. "___ la chitarra / il pianoforte")?',
+                emoji: '🎸',
+                options: [
+                    { label: 'SUONARE', ok: true, msg: 'Perfetto! In italiano si dice GIOCARE a calcio/pallavolo, ma SUONARE uno strumento!' },
+                    { label: 'GIOCARE', ok: false, msg: 'Attenzione: con gli strumenti musicali in italiano si usa SUONARE (non "giocare")!' }
+                ]
+            },
+            {
+                prompt: 'In quale luogo pubblico puoi vedere quadri, statue e oggetti antichi?',
+                emoji: '🖼️',
+                options: [
+                    { label: 'AL MUSEO', ok: true, msg: 'Esatto! In Italia la prima domenica del mese molti musei statali sono persino gratuiti!' },
+                    { label: 'IN PALESTRA', ok: false, msg: 'In palestra si fa attività fisica e sport!' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama uno spettacolo in cui un cantante o un gruppo esegue musica dal vivo?',
+                emoji: '🎤',
+                options: [
+                    { label: 'UN CONCERTO', ok: true, msg: 'Ottimo! Andare a un concerto significa ascoltare musica dal vivo!' },
+                    { label: 'UN QUOTIDIANO', ok: false, msg: 'Il quotidiano è un giornale, lo spettacolo musicale dal vivo è il concerto!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1089,
+        unit: 15,
+        unitName: 'Tempo Libero, Sport & Cultura',
+        title: 'LE FESTE, GLI INVITI E GLI AUGURI IN ITALIA',
+        headerTitle: 'Le Feste, gli Inviti e gli Auguri in Italia',
+        label: 'Le Feste, gli Inviti e gli Auguri in Italia',
+        accent: '#c2410c',
+        subheadline: 'Impara le feste principali del calendario italiano e le frasi per fare un invito, accettare o fare gli auguri:',
+        infoBoxes: [
+            {
+                title: '🎉 Invitare, Accettare e Rifiutare Gentilmente',
+                color: '#c2410c',
+                lines: [
+                    { text: 'INVITARE: "Ti va di venire alla mia festa sabato?" · "Vuoi venire al parco con noi?"', speak: 'Ti va di venire alla mia festa sabato?' },
+                    { text: 'ACCETTARE: "Sì, volentieri! Grazie dell\'invito!" · "Che bella idea, ci sarò!"', speak: 'Sì, volentieri! Grazie dell\'invito!' },
+                    { text: 'RIFIUTARE GENTILMENTE: "Mi dispiace molto, ma sabato non posso. Sarà per la prossima volta!"', speak: 'Mi dispiace molto, ma sabato non posso. Sarà per la prossima volta!' }
+                ]
+            },
+            {
+                title: '🥂 Auguri e Feste Tipiche',
+                color: '#7c3aed',
+                lines: [
+                    { text: 'Compleanno: "Buon compleanno! Tanti auguri!" · Successo/Esame: "Congratulazioni!" / "Bravissimo!"', speak: 'Buon compleanno! Tanti auguri! Congratulazioni!' },
+                    { text: 'Prima di una prova: "In bocca al lupo!" (si risponde: "Crepi il lupo!" oppure "Viva il lupo!").', speak: 'In bocca al lupo! Crepi il lupo!' },
+                    { text: 'Feste del calendario: Capodanno (1° gennaio) · Pasqua (primavera) · Ferragosto (15 agosto) · Natale (25 dicembre).', speak: 'Capodanno, Pasqua, Ferragosto, Natale.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Un tuo compagno ti invita alla sua festa di compleanno e sei felice di andare. Come rispondi?',
+                emoji: '🎂',
+                options: [
+                    { label: 'Sì, volentieri! Grazie mille dell\'invito!', ok: true, msg: 'Esatto! "Volentieri" è la parola perfetta per accettare con entusiasmo!' },
+                    { label: 'No, mai.', ok: false, msg: 'Per accettare un invito usiamo "Sì, volentieri! Grazie!"' }
+                ]
+            },
+            {
+                prompt: 'Prima di un esame importante, un amico italiano ti dice: "In bocca al lupo!". Che cosa significa?',
+                emoji: '🍀',
+                options: [
+                    { label: 'Buona fortuna! (è un augurio affettuoso)', ok: true, msg: 'Bravissimo! È il modo italiano più famoso per augurare buona fortuna!' },
+                    { label: 'Attenzione, c\'è un lupo nel corridoio!', ok: false, msg: 'È un modo di dire affettuoso che significa "Buona fortuna!"!' }
+                ]
+            },
+            {
+                prompt: 'Quale festa italiana si celebra il 15 agosto, nel cuore dell\'estate?',
+                emoji: '🏖️',
+                options: [
+                    { label: 'FERRAGOSTO', ok: true, msg: 'Perfetto! Il 15 agosto in Italia è Ferragosto, una festa estiva molto sentita!' },
+                    { label: 'CAPODANNO', ok: false, msg: 'Capodanno è il 1° gennaio!' }
+                ]
+            },
+            {
+                prompt: 'Non puoi partecipare a una cena a cui sei stato invitato. Come rifiuti in modo educato?',
+                emoji: '💬',
+                options: [
+                    { label: 'Grazie dell\'invito, ma mi dispiace: purtroppo ho già un impegno.', ok: true, msg: 'Ottimo! Ringraziare e scusarsi gentilmente è la regola d\'oro della cortesia!' },
+                    { label: 'Non mi interessa venire.', ok: false, msg: 'Questa risposta è scortese: meglio dire "Mi dispiace, non posso"!' }
+                ]
+            }
+        ]
+    });
+
+    // =========================================================================
+    // QUADERNO 2 · UNITÀ 16 (L'ITALIA, TAVOLE VERBI & VERIFICA COMPLETA A2)
+    // =========================================================================
+
+    registerSheet({
+        id: 1090,
+        unit: 16,
+        unitName: 'L\'Italia & Consolidamento A2',
+        title: 'L\'ITALIA: LE 20 REGIONI E I GRANDI CAPOLUOGHI',
+        headerTitle: 'L\'Italia: Le 20 Regioni e i Grandi Capoluoghi',
+        label: 'L\'Italia: Le 20 Regioni e i Grandi Capoluoghi',
+        accent: '#c2410c',
+        subheadline: 'Scopri la geografia dell\'Italia, le sue 20 regioni e i principali capoluoghi da Nord a Sud:',
+        infoBoxes: [
+            {
+                title: '🗺️ Nord · Centro · Sud e Isole',
+                color: '#c2410c',
+                lines: [
+                    { text: 'NORD: Lombardia (Milano) · Piemonte (Torino) · Veneto (Venezia) · Liguria (Genova) · Emilia-Romagna (Bologna).', speak: 'Milano in Lombardia, Torino in Piemonte, Venezia in Veneto, Genova in Liguria, Bologna in Emilia-Romagna.' },
+                    { text: 'CENTRO: Lazio (Roma, la capitale!) · Toscana (Firenze) · Umbria (Perugia) · Marche (Ancona).', speak: 'Roma nel Lazio è la capitale d\'Italia. Firenze è in Toscana.' },
+                    { text: 'SUD E ISOLE: Campania (Napoli) · Puglia (Bari) · Calabria (Catanzaro) · Sicilia (Palermo) · Sardegna (Cagliari).', speak: 'Napoli in Campania, Bari in Puglia, Palermo in Sicilia, Cagliari in Sardegna.' }
+                ]
+            },
+            {
+                title: '⛰️ Montagne e Mari della Penisola',
+                color: '#0284c7',
+                lines: [
+                    { text: 'L\'Italia ha 20 REGIONI · Due grandi catene montuose: le ALPI (a Nord) e gli APPENNINI (lungo tutta la penisola).', speak: 'L\'Italia ha venti regioni, le Alpi a nord e gli Appennini lungo la penisola.' },
+                    { text: 'È circondata dal Mar Mediterraneo (Mar Tirreno a ovest, Mar Adriatico a est, Mar Ionio a sud).', speak: 'Il Mar Tirreno, il Mar Adriatico e il Mar Ionio.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Quante sono in totale le regioni dell\'Italia?',
+                emoji: '🇮🇹',
+                options: [
+                    { label: '20 REGIONI', ok: true, msg: 'Esatto! L\'Italia è divisa in 20 regioni (di cui 5 a statuto speciale)!' },
+                    { label: '5 REGIONI', ok: false, msg: 'Le regioni italiane sono 20 in tutto!' }
+                ]
+            },
+            {
+                prompt: 'Qual è la capitale d\'Italia e in quale regione si trova?',
+                emoji: '🏛️',
+                options: [
+                    { label: 'ROMA, nel LAZIO', ok: true, msg: 'Bravissimo! Roma è la capitale della Repubblica Italiana e capoluogo del Lazio!' },
+                    { label: 'MILANO, in TOSCANA', ok: false, msg: 'Milano è il capoluogo della Lombardia; la capitale d\'Italia è Roma nel Lazio!' }
+                ]
+            },
+            {
+                prompt: 'Associa correttamente la regione al suo capoluogo:',
+                emoji: '🧭',
+                options: [
+                    { label: 'Toscana → Firenze · Campania → Napoli · Veneto → Venezia', ok: true, msg: 'Perfetto! Tre grandi città d\'arte famose in tutto il mondo!' },
+                    { label: 'Toscana → Palermo · Campania → Torino · Veneto → Bari', ok: false, msg: 'Attenzione: Palermo è in Sicilia, Torino in Piemonte e Bari in Puglia!' }
+                ]
+            },
+            {
+                prompt: 'Quali sono le due grandi isole italiane che sono anche regioni?',
+                emoji: '🏝️',
+                options: [
+                    { label: 'SICILIA e SARDEGNA', ok: true, msg: 'Esatto! Sicilia (capoluogo Palermo) e Sardegna (capoluogo Cagliari)!' },
+                    { label: 'PIEMONTE e LOMBARDIA', ok: false, msg: 'Piemonte e Lombardia sono regioni montuose e pianeggianti del Nord Italia!' }
+                ]
+            },
+            {
+                prompt: 'Quale grande catena montuosa si trova al confine Nord dell\'Italia?',
+                emoji: '🏔️',
+                options: [
+                    { label: 'LE ALPI', ok: true, msg: 'Ottimo! Le Alpi a Nord e gli Appennini da Nord a Sud lungo tutta la penisola!' },
+                    { label: 'IL MAR ADRIATICO', ok: false, msg: 'L\'Adriatico è un mare, la catena montuosa a Nord sono le Alpi!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1091,
+        unit: 16,
+        unitName: 'L\'Italia & Consolidamento A2',
+        title: 'TAVOLE DEI VERBI FONDAMENTALI (INDICATIVO A2)',
+        headerTitle: 'Tavole dei Verbi Fondamentali (Indicativo A2)',
+        label: 'Tavole dei Verbi Fondamentali (Indicativo A2)',
+        accent: '#c2410c',
+        subheadline: 'Consulta lo schema rapido dei verbi irregolari più usati nei 4 tempi del livello A2 e mettiti alla prova:',
+        infoBoxes: [
+            {
+                title: '📋 Tavola Rapida: Presente · Passato Prossimo · Imperfetto · Futuro',
+                color: '#c2410c',
+                lines: [
+                    { text: 'ESSERE: sono · sono stato/a · ero · sarò  |  AVERE: ho · ho avuto · avevo · avrò', speak: 'Essere: sono, sono stato, ero, sarò. Avere: ho, ho avuto, avevo, avrò.' },
+                    { text: 'FARE: faccio · ho fatto · facevo · farò  |  ANDARE: vado · sono andato/a · andavo · andrò', speak: 'Fare: faccio, ho fatto, facevo, farò. Andare: vado, sono andato, andavo, andrò.' },
+                    { text: 'VENIRE: vengo · sono venuto/a · venivo · verrò  |  DIRE: dico · ho detto · dicevo · dirò', speak: 'Venire: vengo, sono venuto, venivo, verrò. Dire: dico, ho detto, dicevo, dirò.' },
+                    { text: 'POTERE: posso · ho potuto · potevo · potrò  |  VOLERE: voglio · ho voluto · volevo · vorrò  |  DOVERE: devo · ho dovuto · dovevo · dovrò', speak: 'Posso, potrò. Voglio, vorrò. Devo, dovrò.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Qual è la sequenza corretta (Presente → Passato Prossimo → Futuro) di FARE alla 1ª persona (io)?',
+                emoji: '🛠️',
+                options: [
+                    { label: 'FACCIO → HO FATTO → FARÒ', ok: true, msg: 'Esatto! Conosci alla perfezione uno dei verbi più usati in italiano!' },
+                    { label: 'FACIO → HO FATO → FACERÒ', ok: false, msg: 'Ricorda le forme irregolari di FARE: faccio, ho fatto, farò!' }
+                ]
+            },
+            {
+                prompt: 'Qual è l\'imperfetto corretto del verbo DIRE ("Quando ero piccolo, il nonno mi ___ sempre storie")?',
+                emoji: '📖',
+                options: [
+                    { label: 'DICEVA', ok: true, msg: 'Bravissimo! L\'imperfetto di DIRE viene dalla radice antica DIC-: io dicevo, lui DICEVA!' },
+                    { label: 'DIRÀ', ok: false, msg: 'DIRÀ è futuro, per il racconto nel passato serve l\'imperfetto DICEVA!' }
+                ]
+            },
+            {
+                prompt: 'Completa con il passato prossimo corretto di VENIRE: "Ieri sera le mie cugine ___ a cena da noi."',
+                emoji: '🍝',
+                options: [
+                    { label: 'SONO VENUTE', ok: true, msg: 'Perfetto! VENIRE usa ESSERE e si accorda al femminile plurale: SONO VENUTE!' },
+                    { label: 'HANNO VENUTO', ok: false, msg: 'VENIRE è un verbo di movimento e vuole sempre l\'ausiliare ESSERE!' }
+                ]
+            },
+            {
+                prompt: 'Quale futuro semplice corrisponde al verbo POTERE ("Domani tu ___ venire al parco?")?',
+                emoji: '🗓️',
+                options: [
+                    { label: 'POTRAI', ok: true, msg: 'Esatto! POTERE perde la E al futuro: potrò, POTRAI, potrà!' },
+                    { label: 'POTERAI', ok: false, msg: 'POTERE al futuro si contrae: POTRAI!' }
+                ]
+            },
+            {
+                prompt: 'Quale tempo verbale è "VOLEVO" nella frase "Scusi, volevo chiedere un\'informazione"?',
+                emoji: '💬',
+                options: [
+                    { label: 'IMPERFETTO (usato anche come imperfetto di cortesia!)', ok: true, msg: 'Ottimo! In italiano "volevo..." si usa spesso anche per chiedere con gentilezza!' },
+                    { label: 'FUTURO SEMPLICE', ok: false, msg: 'Il futuro di volere è "vorrò"; "volevo" è l\'imperfetto!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1092,
+        unit: 16,
+        unitName: 'Verifica Completa A2',
+        title: 'VERIFICA COMPLETA A2 · PARTE 1 (GRAMMATICA)',
+        headerTitle: 'Verifica Completa A2 · Parte 1 (Grammatica)',
+        label: 'Verifica Completa A2 · Parte 1 (Grammatica)',
+        accent: '#c2410c',
+        subheadline: 'Prima parte della verifica finale del Quaderno 2: metti alla prova tutte le strutture grammaticali A2!',
+        infoBoxes: [
+            {
+                title: '📝 Istruzioni · Verifica Finale Livello A2 (Grammatica)',
+                color: '#c2410c',
+                lines: [
+                    { text: '5 sfide trasversali su: partitivo, preposizioni articolate, imperfetto vs passato prossimo, pronomi accoppiati e comparativi.', speak: 'Prima parte della verifica finale A2: grammatica e strutture della frase.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: '1. Articolo partitivo: "Al mercato compro ___ zucchine e ___ olio extravergine."',
+                emoji: '🛒',
+                options: [
+                    { label: 'DELLE · DELL\'', ok: true, msg: 'Esatto! Zucchine (f.p.) → DELLE; olio (m.s. con vocale) → DELL\'!' },
+                    { label: 'DEI · DEL', ok: false, msg: 'Zucchine è femminile plurale (DELLE) e olio inizia per vocale (DELL\')!' }
+                ]
+            },
+            {
+                prompt: '2. Preposizioni: "Vengo ___ Marocco, ora abito ___ Italia, ___ Milano, e vado a scuola ___ autobus."',
+                emoji: '🌍',
+                options: [
+                    { label: 'DAL · IN · A · IN', ok: true, msg: 'Bravissimo! DAL Marocco, IN Italia, A Milano, IN autobus: 4 su 4 perfette!' },
+                    { label: 'DI · A · IN · A', ok: false, msg: 'Ricorda: IN per gli Stati e i mezzi, A per le città, DA/DAL per la provenienza!' }
+                ]
+            },
+            {
+                prompt: '3. Tempi del passato: "Mentre ___ la televisione, all\'improvviso ___ la luce!"',
+                emoji: '💡',
+                options: [
+                    { label: 'GUARDAVO · È ANDATA VIA', ok: true, msg: 'Perfetto! Sfondo in corso all\'imperfetto + evento improvviso al passato prossimo!' },
+                    { label: 'HO GUARDATO · ANDAVA VIA', ok: false, msg: 'Con "mentre" l\'azione in corso vuole l\'imperfetto (guardavo)!' }
+                ]
+            },
+            {
+                prompt: '4. Pronomi accoppiati: "Quando porti il libro a Sara?" — "___ porto domani mattina!"',
+                emoji: '📚',
+                options: [
+                    { label: 'GLIELO', ok: true, msg: 'Esatto! LE (a Sara) + LO (il libro) si fondono sempre in GLIELO!' },
+                    { label: 'LE LO', ok: false, msg: 'Con LE/GLI + lo/la/li/le si forma una sola parola: GLIELO!' }
+                ]
+            },
+            {
+                prompt: '5. Cortesia e comparativi: "___ un cappuccino, per favore: qui il caffè è ___ di tutto il quartiere!"',
+                emoji: '☕',
+                options: [
+                    { label: 'VORREI · IL MIGLIORE', ok: true, msg: 'Eccezionale! Condizionale di cortesia + superlativo relativo perfetto!' },
+                    { label: 'VOGLIO · PIÙ MIGLIORE', ok: false, msg: 'Al bar si usa VORREI, e non si dice mai "più migliore"!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1093,
+        unit: 16,
+        unitName: 'Verifica Completa A2',
+        title: 'VERIFICA COMPLETA A2 · PARTE 2 (VITA REALE & CULTURA)',
+        headerTitle: 'Verifica Completa A2 · Parte 2 (Vita Reale & Cultura)',
+        label: 'Verifica Completa A2 · Parte 2 (Vita Reale & Cultura)',
+        accent: '#c2410c',
+        subheadline: 'Seconda parte della verifica finale del Quaderno 2: orientati con sicurezza nella vita quotidiana in Italia!',
+        infoBoxes: [
+            {
+                title: '🏆 Istruzioni · Verifica Finale Livello A2 (Competenze Comunicative)',
+                color: '#059669',
+                lines: [
+                    { text: '5 situazioni reali: uffici pubblici, emergenze sanitarie, trasporti, mondo del lavoro e geografia dell\'Italia!', speak: 'Seconda parte della verifica finale A2: vita reale, servizi e cultura italiana.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: '1. Uffici pubblici: Devi rinnovare la carta d\'identità e chiedere un certificato di residenza. Dove vai?',
+                emoji: '🏛️',
+                options: [
+                    { label: 'ALL\'ANAGRAFE DEL COMUNE', ok: true, msg: 'Esatto! L\'anagrafe del Comune rilascia certificati di residenza e carte d\'identità!' },
+                    { label: 'IN TABACCHERIA', ok: false, msg: 'La carta d\'identità e i certificati si fanno all\'anagrafe del Comune!' }
+                ]
+            },
+            {
+                prompt: '2. Emergenza sanitaria: Una persona cade e si fa molto male in strada. Quale numero gratuito chiami subito?',
+                emoji: '🚑',
+                options: [
+                    { label: '112 (Numero Unico di Emergenza) o 118, dando subito l\'indirizzo preciso', ok: true, msg: 'Bravissimo! Sai esattamente come reagire in un\'emergenza!' },
+                    { label: 'Non chiami nessuno e aspetti il giorno dopo', ok: false, msg: 'In caso di emergenza si chiama subito il 112 o il 118!' }
+                ]
+            },
+            {
+                prompt: '3. Trasporti: Compri un biglietto regionale cartaceo in stazione. Che cosa fai prima di salire sul treno?',
+                emoji: '🚆',
+                options: [
+                    { label: 'Lo convalido (timbro) alla macchinetta e controllo il numero del binario', ok: true, msg: 'Perfetto! Così viaggi tranquillo e in regola!' },
+                    { label: 'Lo lascio in biglietteria', ok: false, msg: 'Devi portarlo con te sul treno dopo averlo convalidato!' }
+                ]
+            },
+            {
+                prompt: '4. Lavoro e diritti: Quale affermazione sul lavoro in Italia è VERA?',
+                emoji: '💼',
+                options: [
+                    { label: 'Un lavoro regolare prevede contratto, stipendio, ferie, sicurezza e tasse per i servizi pubblici', ok: true, msg: 'Esatto! Conosci i diritti e i doveri fondamentali del lavoro!' },
+                    { label: 'Il lavoro in nero offre più diritti e una pensione più alta', ok: false, msg: 'Il lavoro in nero è illegale e priva il lavoratore di tutele e pensione!' }
+                ]
+            },
+            {
+                prompt: '5. Cultura e Geografia: Completa la carta d\'identità dell\'Italia!',
+                emoji: '🇮🇹',
+                options: [
+                    { label: '20 regioni, capitale Roma (Lazio), Alpi a Nord, due grandi isole: Sicilia e Sardegna', ok: true, msg: 'CONGRATULAZIONI! Hai superato con successo la Verifica Completa del Livello A2!' },
+                    { label: '8 regioni, capitale Torino, nessuna isola', ok: false, msg: 'L\'Italia ha 20 regioni, capitale Roma e due grandi isole (Sicilia e Sardegna)!' }
+                ]
+            }
+        ]
+    });
+
     // Registro degli innesti nel percorso di Quaderno 2 (A2)
     window.PARLA_EXTRA_INSERTS.q2 = [
         { after: 140, ids: [1047, 1048] },                   // Unità 1 · Consolidamento & Ortografia
@@ -5260,7 +6392,14 @@
         { after: 164, ids: [1065, 1066, 1067] },             // Unità 7 · Le Indicazioni Stradali
         { after: 168, ids: [1068, 1069, 1070] },             // Unità 8 · I Trasporti & In Viaggio
         { after: 172, ids: [1071, 1072, 1073] },             // Unità 9 · Le Preposizioni
-        { after: 176, ids: [1074, 1075, 1076, 1077] }        // Unità 10 · Passato, Imperfetto & Futuro
+        { after: 176, ids: [1074, 1075, 1076, 1077] },       // Unità 10 · Passato, Imperfetto & Futuro
+        { after: 180, ids: [1078, 1079] },                   // Unità 11 · Raccontare al Passato (2) & Riflessivi
+        { after: 184, ids: [1080, 1081, 1082, 1083] },       // Unità 12 · Lavoro, Formazione & Pronomi
+        { after: 188, ids: [1084, 1085] },                   // Unità 13 · Comunicazione, Media & Avverbi
+        { after: 192, ids: [1086, 1087] },                   // Unità 14 · Comparativi & Superlativi
+        { after: 196, ids: [1088, 1089] },                   // Unità 15 · Musica, Cinema, Sport & Feste
+        { after: 200, ids: [1090, 1091] },                   // Unità 16 · L'Italia & Tavole Verbi A2
+        { after: 201, ids: [1092, 1093] }                    // Unità 16 · Verifica Completa A2 (prima del Gran Traguardo 202)
     ];
 
     // Registro degli innesti nel percorso di Quaderno 1 (A1)

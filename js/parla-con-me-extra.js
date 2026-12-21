@@ -7298,6 +7298,681 @@
         }
     ]);
 
+    // =========================================================================
+    // BLOCCO 8 · QUADERNO 3 (B1) — Congiuntivo, Repubblica, Conversazione 3°/4° tipo, Verifica B1
+    // 10 nuove schede (ID 1094–1103, +50 quesiti, accento Q3 #6d28d9)
+    // =========================================================================
+
+    registerSheet({
+        id: 1094,
+        unit: 1,
+        unitName: 'Lingua dello Studio & Grammatica B1',
+        title: 'CONGIUNTIVO PRESENTE BASE: OPINIONI, DUBBI E SPERANZE',
+        headerTitle: 'Congiuntivo Presente Base: Opinioni, Dubbi e Speranze',
+        label: 'Congiuntivo Presente Base: Opinioni, Dubbi e Speranze',
+        accent: '#6d28d9',
+        subheadline: 'Nel livello B1 usiamo il congiuntivo presente dopo verbi di opinione, speranza, dubbio o necessità (penso che, spero che, bisogna che):',
+        infoBoxes: [
+            {
+                title: '💜 ESSERE e AVERE al Congiuntivo Presente',
+                color: '#6d28d9',
+                lines: [
+                    { text: 'ESSERE: che io SIA · che tu SIA · che lui/lei SIA · che noi SIAMO · che voi SIATE · che loro SIANO.', speak: 'Che io sia, che tu sia, che lui sia, che noi siamo, che voi siate, che loro siano.' },
+                    { text: 'AVERE: che io ABBIA · che tu ABBIA · che lui/lei ABBIA · che noi ABBIAMO · che voi ABBIATE · che loro ABBIANO.', speak: 'Che io abbia, che tu abbia, che lui abbia, che noi abbiamo, che voi abbiate, che loro abbiano.' }
+                ]
+            },
+            {
+                title: '📌 Quando si usa? + Verbi Regolari',
+                color: '#0284c7',
+                lines: [
+                    { text: 'Dopo: PENSO CHE · CREDO CHE · SPERO CHE · MI SEMBRA CHE · È IMPORTANTE CHE · BISOGNA CHE.', speak: 'Penso che sia giusto. Spero che tu abbia tempo. È importante che tutti studino.' },
+                    { text: 'Regolari al singolare: -ARE → -I (che lui parli) · -ERE / -IRE → -A (che lui scriva, che lei parta).', speak: 'Credo che Marco parli bene italiano. Spero che Chiara parta presto.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa con il congiuntivo presente di ESSERE: "Penso che questa idea ___ davvero ottima!"',
+                emoji: '💡',
+                options: [
+                    { label: 'SIA', ok: true, msg: 'Esatto! Dopo "penso che" usiamo il congiuntivo presente: SIA!' },
+                    { label: 'SONO', ok: false, msg: 'SONO è indicativo (1ª persona), qui serve il congiuntivo di ESSERE: SIA!' },
+                    { label: 'ERA', ok: false, msg: 'ERA è imperfetto indicativo, dopo "penso che" ci vuole il congiuntivo SIA!' }
+                ]
+            },
+            {
+                prompt: 'Completa con AVERE al congiuntivo presente: "Spero che tu ___ capito tutta la lezione di storia!"',
+                emoji: '📚',
+                options: [
+                    { label: 'ABBIA', ok: true, msg: 'Bravissimo! Con "spero che tu..." usiamo ABBIA (congiuntivo di AVERE)!' },
+                    { label: 'AVRAI', ok: false, msg: 'AVRAI è futuro indicativo, dopo "spero che" usiamo il congiuntivo ABBIA!' }
+                ]
+            },
+            {
+                prompt: 'Completa con il congiuntivo di ESSERE al plurale: "È importante che tutti gli studenti ___ puntuali."',
+                emoji: '⏰',
+                options: [
+                    { label: 'SIANO', ok: true, msg: 'Perfetto! "Tutti gli studenti" (loro) → che loro SIANO!' },
+                    { label: 'SIAMO', ok: false, msg: 'SIAMO è per "noi"; per "loro" (tutti gli studenti) si usa SIANO!' }
+                ]
+            },
+            {
+                prompt: 'Completa con il congiuntivo di PARLARE (-ARE): "Credo che il nuovo compagno ___ già bene l\'italiano."',
+                emoji: '🗣️',
+                options: [
+                    { label: 'PARLI', ok: true, msg: 'Esatto! Al congiuntivo presente i verbi in -ARE prendono la desinenza -I: PARLI!' },
+                    { label: 'PARLA', ok: false, msg: 'PARLA è indicativo; al congiuntivo i verbi in -ARE terminano in -I: PARLI!' }
+                ]
+            },
+            {
+                prompt: 'Completa con il congiuntivo di SCRIVERE (-ERE): "Il professore vuole che Sara ___ un riassunto chiaro."',
+                emoji: '✍️',
+                options: [
+                    { label: 'SCRIVA', ok: true, msg: 'Ottimo! I verbi in -ERE al congiuntivo presente singolare terminano in -A: SCRIVA!' },
+                    { label: 'SCRIVE', ok: false, msg: 'SCRIVE è indicativo; al congiuntivo diventa SCRIVA!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1095,
+        unit: 1,
+        unitName: 'Lingua dello Studio & Grammatica B1',
+        title: 'CONGIUNTIVO IMPERFETTO E IPOTESI ("SE FOSSI...")',
+        headerTitle: 'Congiuntivo Imperfetto e Ipotesi ("Se Fossi...")',
+        label: 'Congiuntivo Imperfetto e Ipotesi ("Se Fossi...")',
+        accent: '#6d28d9',
+        subheadline: 'Impara a immaginare ipotesi e desideri con "SE + congiuntivo imperfetto → condizionale":',
+        infoBoxes: [
+            {
+                title: '🌟 Congiuntivo Imperfetto (Desinenza -SS-)',
+                color: '#6d28d9',
+                lines: [
+                    { text: 'ESSERE: se io FOSSI · se tu FOSSI · se lui/lei FOSSE · se noi FOSSIMO · se voi FOSTE · se loro FOSSERO.', speak: 'Se io fossi, se tu fossi, se lui fosse, se noi fossimo, se voi foste, se loro fossero.' },
+                    { text: 'AVERE: se io AVESSI · se tu AVESSI · se lui AVESSE · se noi AVESSIMO · se voi AVESTE · se loro AVESSERO.', speak: 'Se io avessi, se tu avessi, se lui avesse, se noi avessimo.' },
+                    { text: 'Altri verbi: parlare → parlassi · potere → potessi · fare → facessi · andare → andassi.', speak: 'Se potessi, se facessi, se andassi.' }
+                ]
+            },
+            {
+                title: '💭 Formula d\'Oro dell\'Ipotesi',
+                color: '#059669',
+                lines: [
+                    { text: 'SE + Congiuntivo Imperfetto → Condizionale Presente! Es.: "Se AVESSI più tempo, VIAGGEREI in tutta Italia!"', speak: 'Se avessi più tempo, viaggerei in tutta Italia!' },
+                    { text: 'Mai usare due condizionali insieme: si dice "Se FOSSI in te, studierei", NON "Se sarei in te"!', speak: 'Se fossi in te, studierei di più!' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa correttamente la frase ipotetica: "Se ___ più tempo libero, imparerei a suonare il violino."',
+                emoji: '🎻',
+                options: [
+                    { label: 'AVESSI', ok: true, msg: 'Esatto! Dopo SE nell\'ipotesi si usa sempre il congiuntivo imperfetto: AVESSI!' },
+                    { label: 'AVREI', ok: false, msg: 'Attenzione: dopo SE non si mette mai il condizionale ("se avrei"), ma il congiuntivo AVESSI!' }
+                ]
+            },
+            {
+                prompt: 'Quale frase usa correttamente la formula del consiglio "al tuo posto"?',
+                emoji: '💬',
+                options: [
+                    { label: 'Se FOSSI in te, chiederei aiuto al professore.', ok: true, msg: 'Bravissimo! "Se fossi in te, + condizionale" è un\'espressione B1 impeccabile!' },
+                    { label: 'Se SAREI in te, chiederei aiuto al professore.', ok: false, msg: 'Ricorda la regola d\'oro: dopo SE ci vuole FOSSI (congiuntivo), mai SAREI!' }
+                ]
+            },
+            {
+                prompt: 'Completa con POTERE al congiuntivo imperfetto: "Se noi ___ scegliere la meta della gita, andremmo a Venezia!"',
+                emoji: '🚤',
+                options: [
+                    { label: 'POTESSIMO', ok: true, msg: 'Perfetto! "Se noi POTESSIMO... andremmo": accordo perfetto alla 1ª persona plurale!' },
+                    { label: 'POTREMMO', ok: false, msg: 'Dopo SE usiamo il congiuntivo imperfetto POTESSIMO, non il condizionale!' }
+                ]
+            },
+            {
+                prompt: 'Completa il desiderio: "Magari domani ___ una bella giornata di sole!" (essere)',
+                emoji: '☀️',
+                options: [
+                    { label: 'FOSSE', ok: true, msg: 'Esatto! Dopo "magari" (desiderio) si usa il congiuntivo imperfetto: FOSSE!' },
+                    { label: 'SIA', ok: false, msg: 'Con "magari" per esprimere un desiderio usiamo il congiuntivo imperfetto: FOSSE!' }
+                ]
+            },
+            {
+                prompt: 'Quale di queste coppie completa la frase: "Se tu ___ attentamente, ___ subito la risposta!"?',
+                emoji: '🧠',
+                options: [
+                    { label: 'LEGGESSI · TROVERESTI', ok: true, msg: 'Ottimo! SE + congiuntivo imperfetto (leggessi) → condizionale presente (troveresti)!' },
+                    { label: 'LEGGERESTI · TROVASSI', ok: false, msg: 'L\'ordine è invertito: il congiuntivo va subito dopo SE, il condizionale nella frase principale!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1096,
+        unit: 13,
+        unitName: 'Cittadinanza & Costituzione',
+        title: 'L\'ORDINAMENTO DELLA REPUBBLICA ITALIANA',
+        headerTitle: 'L\'Ordinamento della Repubblica Italiana',
+        label: 'L\'Ordinamento della Repubblica Italiana',
+        accent: '#6d28d9',
+        subheadline: 'Scopri come è organizzato lo Stato italiano secondo la Costituzione e la separazione dei tre poteri:',
+        infoBoxes: [
+            {
+                title: '🏛️ I Tre Poteri dello Stato Democratico',
+                color: '#6d28d9',
+                lines: [
+                    { text: 'POTERE LEGISLATIVO (fa le leggi) → IL PARLAMENTO, diviso in due Camere elette dai cittadini: Camera dei Deputati e Senato della Repubblica.', speak: 'Il Parlamento ha il potere legislativo e si divide in Camera dei Deputati e Senato della Repubblica.' },
+                    { text: 'POTERE ESECUTIVO (applica le leggi e governa) → IL GOVERNO, guidato dal Presidente del Consiglio e dai Ministri.', speak: 'Il Governo ha il potere esecutivo ed è formato dal Presidente del Consiglio e dai Ministri.' },
+                    { text: 'POTERE GIUDIZIARIO (fa rispettare le leggi e giudica) → LA MAGISTRATURA, autonoma e indipendente.', speak: 'La Magistratura esercita il potere giudiziario in modo indipendente.' }
+                ]
+            },
+            {
+                title: '🇮🇹 I Garanti della Costituzione',
+                color: '#059669',
+                lines: [
+                    { text: 'IL PRESIDENTE DELLA REPUBBLICA: è il Capo dello Stato, rappresenta l\'unità nazionale, vive al Quirinale e resta in carica 7 anni.', speak: 'Il Presidente della Repubblica è il Capo dello Stato e rappresenta l\'unità nazionale.' },
+                    { text: 'LA CORTE COSTITUZIONALE: controlla che tutte le leggi rispettino sempre la Costituzione italiana!', speak: 'La Corte Costituzionale vigila sul rispetto della Costituzione.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Quale organo della Repubblica Italiana ha il compito di discutere e approvare le LEGGI (potere legislativo)?',
+                emoji: '📜',
+                options: [
+                    { label: 'IL PARLAMENTO (Camera dei Deputati e Senato)', ok: true, msg: 'Esatto! Il Parlamento eletto dai cittadini esercita il potere legislativo!' },
+                    { label: 'LA MAGISTRATURA', ok: false, msg: 'La Magistratura applica la giustizia nei tribunali (potere giudiziario)!' }
+                ]
+            },
+            {
+                prompt: 'Chi guida il GOVERNO italiano (potere esecutivo) insieme ai Ministri?',
+                emoji: '🏛️',
+                options: [
+                    { label: 'IL PRESIDENTE DEL CONSIGLIO DEI MINISTRI', ok: true, msg: 'Bravissimo! Il Presidente del Consiglio e i Ministri formano il Governo!' },
+                    { label: 'Il sindaco di una singola città', ok: false, msg: 'Il sindaco governa il singolo Comune; lo Stato è governato dal Presidente del Consiglio e dai Ministri!' }
+                ]
+            },
+            {
+                prompt: 'Qual è il ruolo del PRESIDENTE DELLA REPUBBLICA secondo la Costituzione?',
+                emoji: '🇮🇹',
+                options: [
+                    { label: 'È il Capo dello Stato, garante della Costituzione e simbolo dell\'unità nazionale (in carica 7 anni)', ok: true, msg: 'Perfetto! Il Presidente della Repubblica è eletto dal Parlamento in seduta comune!' },
+                    { label: 'Scrive da solo tutte le leggi senza votazioni', ok: false, msg: 'In una democrazia le leggi sono votate dal Parlamento eletto dal popolo!' }
+                ]
+            },
+            {
+                prompt: 'Perché la MAGISTRATURA deve essere autonoma e indipendente dagli altri poteri?',
+                emoji: '⚖️',
+                options: [
+                    { label: 'Perché i giudici devono applicare la legge in modo imparziale e uguale per tutti', ok: true, msg: 'Esatto! L\'indipendenza dei giudici tutela i diritti di ogni cittadino!' },
+                    { label: 'Perché deve organizzare le elezioni sportive', ok: false, msg: 'La Magistratura amministra la giustizia in nome del popolo!' }
+                ]
+            },
+            {
+                prompt: 'Quale organo speciale controlla che una nuova legge non violi i principi della Costituzione?',
+                emoji: '🛡️',
+                options: [
+                    { label: 'LA CORTE COSTITUZIONALE', ok: true, msg: 'Ottimo! La Corte Costituzionale è la custode della nostra Costituzione!' },
+                    { label: 'La Questura', ok: false, msg: 'La Questura si occupa di pubblica sicurezza e documenti, non della costituzionalità delle leggi!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1097,
+        unit: 13,
+        unitName: 'Cittadinanza & Costituzione',
+        title: 'LE FESTE CIVILI E LA MEMORIA DELLA REPUBBLICA',
+        headerTitle: 'Le Feste Civili e la Memoria della Repubblica',
+        label: 'Le Feste Civili e la Memoria della Repubblica',
+        accent: '#6d28d9',
+        subheadline: 'Conosci le date civili più importanti del calendario italiano che ricordano libertà, lavoro e democrazia:',
+        infoBoxes: [
+            {
+                title: '📅 Le Date Fondamentali della Repubblica Italiana',
+                color: '#6d28d9',
+                lines: [
+                    { text: '🕯️ 27 GENNAIO — Giorno della Memoria: si ricordano le vittime della Shoah e delle persecuzioni per difendere i diritti umani.', speak: 'Ventisette gennaio: Giorno della Memoria.' },
+                    { text: '🕊️ 25 APRILE — Festa della Liberazione: celebra la fine della dittatura e della guerra nel 1945 e il ritorno alla libertà.', speak: 'Venticinque aprile: Festa della Liberazione.' },
+                    { text: '🛠️ 1° MAGGIO — Festa dei Lavoratori: dedicata ai diritti, alla dignità e alla sicurezza di chi lavora.', speak: 'Primo maggio: Festa dei Lavoratori.' },
+                    { text: '🇮🇹 2 GIUGNO — Festa della Repubblica: ricorda il referendum del 2 giugno 1946 in cui gli italiani (per la prima volta anche le donne!) scelsero la Repubblica.', speak: 'Due giugno: Festa della Repubblica.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Che cosa si celebra in Italia il 2 GIUGNO di ogni anno?',
+                emoji: '🇮🇹',
+                options: [
+                    { label: 'LA FESTA DELLA REPUBBLICA (referendum del 1946)', ok: true, msg: 'Esatto! Il 2 giugno 1946 nacque la Repubblica Italiana con il voto di uomini e donne!' },
+                    { label: 'La festa dell\'inizio dell\'autunno', ok: false, msg: 'Il 2 giugno è la Festa Nazionale della Repubblica Italiana!' }
+                ]
+            },
+            {
+                prompt: 'Quale grande novità storica avvenne nelle votazioni del 2 giugno 1946 in Italia?',
+                emoji: '🗳️',
+                options: [
+                    { label: 'Per la prima volta nella storia nazionale votarono anche tutte le DONNE (suffragio universale)', ok: true, msg: 'Bravissimo! Fu una conquista storica fondamentale per l\'uguaglianza e la democrazia!' },
+                    { label: 'Votarono solo i cittadini con più di 60 anni', ok: false, msg: 'Nel 1946 si votò finalmente a suffragio universale, includendo tutte le donne!' }
+                ]
+            },
+            {
+                prompt: 'Quale ricorrenza si celebra il 25 APRILE in tutta Italia?',
+                emoji: '🕊️',
+                options: [
+                    { label: 'LA FESTA DELLA LIBERAZIONE (1945)', ok: true, msg: 'Perfetto! Il 25 aprile celebra la liberazione dalla dittatura e il ritorno della libertà!' },
+                    { label: 'La Festa dei Lavoratori', ok: false, msg: 'La Festa dei Lavoratori si celebra il 1° maggio!' }
+                ]
+            },
+            {
+                prompt: 'A che cosa è dedicato il 1° MAGGIO in Italia e in molti Paesi del mondo?',
+                emoji: '🛠️',
+                options: [
+                    { label: 'Ai diritti, alla dignità e alla sicurezza delle lavoratrici e dei lavoratori', ok: true, msg: 'Esatto! Anche l\'articolo 1 della Costituzione dice: "L\'Italia è una Repubblica democratica, fondata sul lavoro"!' },
+                    { label: 'All\'apertura delle spiagge estive', ok: false, msg: 'Il 1° maggio è la Festa Internazionale dei Lavoratori!' }
+                ]
+            },
+            {
+                prompt: 'Perché il 27 GENNAIO si celebra il Giorno della Memoria nelle scuole e nelle piazze?',
+                emoji: '🕯️',
+                options: [
+                    { label: 'Per ricordare le vittime della Shoah e difendere ogni giorno il rispetto e i diritti umani', ok: true, msg: 'Ottimo! Ricordare la storia aiuta a costruire un presente di pace e rispetto!' },
+                    { label: 'Per festeggiare la fine dell\'inverno', ok: false, msg: 'Il 27 gennaio è dedicato alla memoria storica della Shoah e contro ogni discriminazione!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1098,
+        unit: 15,
+        unitName: 'Esposizione Orale & Conversazione B1',
+        title: 'CONVERSAZIONE 3° TIPO: COSTRUIRE DOMANDE CON LO SLASH (/)',
+        headerTitle: 'Conversazione 3° Tipo: Costruire Domande con lo Slash (/)',
+        label: 'Conversazione 3° Tipo: Costruire Domande con lo Slash (/)',
+        accent: '#6d28d9',
+        subheadline: 'Allenati con il metodo del 3° tipo: trasforma le parole separate da "/" in domande italiane naturali e con la giusta intonazione!',
+        infoBoxes: [
+            {
+                title: '❓ Come Trasformare una Traccia "/" in una Domanda Perfetta',
+                color: '#6d28d9',
+                lines: [
+                    { text: '1. Coniuga il verbo alla persona e al tempo giusti ("tu / andare / scuola" → "Vai a scuola?").', speak: 'Vai a scuola?' },
+                    { text: '2. Aggiungi preposizioni e articoli mancanti ("quando / partire / treno / Roma" → "Quando parte il treno per Roma?").', speak: 'Quando parte il treno per Roma?' },
+                    { text: '3. Usa l\'intonazione crescente alla fine della domanda: in italiano basta il tono della voce per fare una domanda!', speak: 'Hai già preparato il discorso per domani?' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Trasforma in domanda corretta (tu, presente): "tu / abitare / vicino / stazione"',
+                emoji: '🚉',
+                options: [
+                    { label: 'Abiti vicino alla stazione?', ok: true, msg: 'Esatto! Hai coniugato "abitare" (abiti) e aggiunto la preposizione articolata "alla"!' },
+                    { label: 'Tu abitare vicino stazione?', ok: false, msg: 'Bisogna coniugare il verbo (abiti) e inserire la preposizione articolata (alla)!' }
+                ]
+            },
+            {
+                prompt: 'Trasforma in domanda corretta (passato prossimo): "voi / visitare / già / museo / storia"',
+                emoji: '🏛️',
+                options: [
+                    { label: 'Avete già visitato il museo di storia?', ok: true, msg: 'Bravissimo! Tempo passato prossimo corretto, avverbio "già" al posto giusto e preposizione "di"!' },
+                    { label: 'Siete visitare museo storia?', ok: false, msg: 'VISITARE usa AVERE (avete visitato) e servono articolo e preposizione!' }
+                ]
+            },
+            {
+                prompt: 'Trasforma in domanda formale (Lei, condizionale di cortesia): "Lei / potere / ripetere / domanda / per favore"',
+                emoji: '🗣️',
+                options: [
+                    { label: 'Potrebbe ripetere la domanda, per favore?', ok: true, msg: 'Perfetto! Registro formale impeccabile per una lezione o un ufficio!' },
+                    { label: 'Puoi ripetere domanda?', ok: false, msg: 'Con "Lei" e cortesia usiamo POTREBBE + articolo LA!' }
+                ]
+            },
+            {
+                prompt: 'Trasforma in domanda al futuro: "a che ora / cominciare / domani / lezione / geografia"',
+                emoji: '🌍',
+                options: [
+                    { label: 'A che ora comincerà domani la lezione di geografia?', ok: true, msg: 'Esatto! Futuro semplice (comincerà) + articolo LA + preposizione DI!' },
+                    { label: 'A che ora cominciavo la lezione?', ok: false, msg: 'Con "domani" serve il futuro (comincerà), non il passato!' }
+                ]
+            },
+            {
+                prompt: 'Trasforma in domanda corretta: "quanto tempo / studiare / tu / italiano"',
+                emoji: '⏳',
+                options: [
+                    { label: 'Da quanto tempo studi italiano?', ok: true, msg: 'Ottimo! Per chiedere una durata ancora in corso in italiano si inizia con "DA quanto tempo...?"!' },
+                    { label: 'Con quanto tempo studiare italiano?', ok: false, msg: 'La formula corretta per la durata è "DA quanto tempo studi...?"!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1099,
+        unit: 15,
+        unitName: 'Esposizione Orale & Conversazione B1',
+        title: 'ASCOLTO, APPUNTO E AZIONE: RICHIESTE CORTESI E RISPOSTE',
+        headerTitle: 'Ascolto, Appunto e Azione: Richieste Cortesi e Risposte',
+        label: 'Ascolto, Appunto e Azione: Richieste Cortesi e Risposte',
+        accent: '#6d28d9',
+        subheadline: 'Ascolta le richieste e i comandi cortesi in classe e scegli la risposta o l\'azione più appropriata:',
+        infoBoxes: [
+            {
+                title: '🎧 Laboratorio: Ascolta, Prendi Appunti e Metti in Pratica',
+                color: '#6d28d9',
+                lines: [
+                    { text: 'Richieste gentili di informazioni: "Posso sapere come ti chiami?" · "Posso sapere quando sei nato?" · "Posso sapere se fai sport?"', speak: 'Posso sapere come ti chiami? Posso sapere quando sei nato? Posso sapere se fai sport?' },
+                    { text: 'Richieste di azioni in classe: "Puoi aprire la finestra, per favore?" · "Puoi spegnere la luce?" · "Puoi spostarti un attimo?"', speak: 'Puoi aprire la finestra, per favore? Puoi spegnere la luce? Puoi spostarti un attimo?' },
+                    { text: 'Risposte naturali: "Sì, certo, lo faccio subito!" · "Volentieri!" · "Mi dispiace, adesso non posso perché..."', speak: 'Sì, certo, lo faccio subito! Mi dispiace, adesso non posso.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'L\'insegnante ti chiede in classe: "Puoi aprire un po\' la finestra, per favore?". Come rispondi e agisci?',
+                emoji: '🪟',
+                options: [
+                    { label: 'Rispondi "Sì, certo, la apro subito!" e ti alzi ad aprire la finestra', ok: true, msg: 'Esatto! Hai capito la richiesta, usato il pronome diretto LA e svolto l\'azione!' },
+                    { label: 'Rispondi "No, ho dieci anni" e chiudi il quaderno', ok: false, msg: 'Ascolta bene la domanda: riguarda aprire la finestra!' }
+                ]
+            },
+            {
+                prompt: 'Un nuovo compagno ti domanda: "Posso sapere se fai qualche sport nel tempo libero?". Qual è la risposta coerente?',
+                emoji: '⚽',
+                options: [
+                    { label: 'Sì, gioco a pallavolo due volte a settimana (oppure: No, ma mi piace nuotare).', ok: true, msg: 'Bravissimo! Risposta completa, chiara e coerente con la domanda!' },
+                    { label: 'Abito al secondo piano con ascensore.', ok: false, msg: 'La domanda chiedeva informazioni sullo sport, non sull\'indirizzo!' }
+                ]
+            },
+            {
+                prompt: 'Durante una proiezione alla LIM, il professore chiede: "Puoi spegnere la luce, per favore?". Quale risposta usa il pronome corretto?',
+                emoji: '💡',
+                options: [
+                    { label: 'Sì, prof, LA spengo subito!', ok: true, msg: 'Perfetto! "La luce" (femminile singolare) → pronome diretto LA!' },
+                    { label: 'Sì, prof, LO spengo subito!', ok: false, msg: '"Luce" è femminile (la luce), quindi il pronome è LA, non LO!' }
+                ]
+            },
+            {
+                prompt: 'In mensa o a scuola ti manca un foglio per prendere appunti. Qual è la richiesta più educata?',
+                emoji: '📄',
+                options: [
+                    { label: 'Professore, posso avere un foglio, per favore?', ok: true, msg: 'Esatto! "Posso avere..., per favore?" è la formula cortese perfetta!' },
+                    { label: 'Dammi un foglio adesso!', ok: false, msg: 'Con un insegnante o un compagno usiamo sempre "Posso avere..., per favore?"!' }
+                ]
+            },
+            {
+                prompt: 'Qualcuno ti chiede "Torni presto stasera o torni tardi?". Come rispondi in modo completo?',
+                emoji: '🕗',
+                options: [
+                    { label: 'Stasera torno presto, prima delle otto per cena!', ok: true, msg: 'Ottimo! Riprendere il verbo della domanda ("torno") rende la risposta sicura e naturale!' },
+                    { label: 'Sì, ieri ho mangiato la pasta.', ok: false, msg: 'Rileggi la domanda: chiede a che ora rientri stasera!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1100,
+        unit: 15,
+        unitName: 'Esposizione Orale & Conversazione B1',
+        title: 'RIFORMULAZIONE E CONNETTIVI PER ESPORRE UN DISCORSO',
+        headerTitle: 'Riformulazione e Connettivi per Esporre un Discorso',
+        label: 'Riformulazione e Connettivi per Esporre un Discorso',
+        accent: '#6d28d9',
+        subheadline: 'Per parlare e scrivere bene al livello B1 impara a collegare le idee con i connettivi giusti e a riformulare con parole tue:',
+        infoBoxes: [
+            {
+                title: '🔗 I Connettivi Logici del Livello B1',
+                color: '#6d28d9',
+                lines: [
+                    { text: 'AGGIUNGERE: INOLTRE · ANCHE ("Studio storia; inoltre preparo una mappa concettuale.")', speak: 'Studio storia; inoltre preparo una mappa concettuale.' },
+                    { text: 'CAUSA & CONSEGUENZA: PERCHÉ · POICHÉ · QUINDI · PERCIÒ ("Pioveva forte, quindi siamo rimasti a casa.")', speak: 'Pioveva forte, quindi siamo rimasti a casa.' },
+                    { text: 'CONTRASTO: MA · PERÒ · TUTTAVIA · INVECE ("Il testo era lungo, tuttavia l\'ho capito benissimo!")', speak: 'Il testo era lungo, tuttavia l\'ho capito benissimo!' },
+                    { text: 'SPIEGAZIONE: INFATTI · CIOÈ ("Il lavoro di gruppo aiuta; infatti impariamo l\'uno dall\'altro.")', speak: 'Il lavoro di gruppo aiuta; infatti impariamo l\'uno dall\'altro.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Scegli il connettivo di CONSEGUENZA giusto: "Ho studiato con costanza tutta la settimana, ___ ho preso un ottimo voto!"',
+                emoji: '🎯',
+                options: [
+                    { label: 'QUINDI (o PERCIÒ)', ok: true, msg: 'Esatto! QUINDI introduce la conseguenza logica di ciò che hai fatto!' },
+                    { label: 'TUTTAVIA', ok: false, msg: 'TUTTAVIA indica un contrasto, qui invece c\'è una conseguenza positiva!' }
+                ]
+            },
+            {
+                prompt: 'Scegli il connettivo di CONTRASTO: "All\'inizio la geografia mi sembrava difficile, ___ ora è la mia materia preferita!"',
+                emoji: '🔄',
+                options: [
+                    { label: 'INVECE (o TUTTAVIA)', ok: true, msg: 'Bravissimo! INVECE e TUTTAVIA collegano due idee in contrasto!' },
+                    { label: 'INFATTI', ok: false, msg: 'INFATTI conferma o spiega, non crea contrasto!' }
+                ]
+            },
+            {
+                prompt: 'Quale frase RIFORMULA correttamente "La biblioteca chiude alle 18:00" mantenendo lo stesso significato?',
+                emoji: '📚',
+                options: [
+                    { label: 'È possibile restare in biblioteca fino alle sei del pomeriggio.', ok: true, msg: 'Perfetto! Riformulare significa dire lo stesso concetto con parole e struttura diverse!' },
+                    { label: 'La biblioteca apre alle sei di mattina.', ok: false, msg: 'Qui hai cambiato completamente il significato originale!' }
+                ]
+            },
+            {
+                prompt: 'Quale connettivo introduce una SPIEGAZIONE o conferma: "L\'acqua è preziosa: ___ senza acqua non esiste vita sulla Terra"?',
+                emoji: '💧',
+                options: [
+                    { label: 'INFATTI', ok: true, msg: 'Esatto! INFATTI spiega e conferma l\'affermazione precedente!' },
+                    { label: 'OPPURE', ok: false, msg: 'OPPURE presenta un\'alternativa, non una spiegazione!' }
+                ]
+            },
+            {
+                prompt: 'Quale connettivo usi per AGGIUNGERE un secondo argomento durante la tua esposizione orale?',
+                emoji: '➕',
+                options: [
+                    { label: 'INOLTRE ("In primo luogo..., inoltre...")', ok: true, msg: 'Ottimo! "In primo luogo... inoltre... infine..." rende ogni discorso ordinato e chiaro!' },
+                    { label: 'ALTRIMENTI', ok: false, msg: 'ALTRIMENTI significa "in caso contrario", non serve per aggiungere un punto!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1101,
+        unit: 15,
+        unitName: 'Esposizione Orale & Conversazione B1',
+        title: 'CONFRONTO INTERCULTURALE E RIELABORAZIONE',
+        headerTitle: 'Confronto Interculturale e Rielaborazione',
+        label: 'Confronto Interculturale e Rielaborazione',
+        accent: '#6d28d9',
+        subheadline: 'Spiega "come funziona nel mio Paese" confrontando scuola, gesti, saluti e tradizioni in modo aperto e rispettoso:',
+        infoBoxes: [
+            {
+                title: '🌍 Espressioni Utili per Confrontare Due Culture',
+                color: '#6d28d9',
+                lines: [
+                    { text: 'Confrontare: "In Italia si usa..., MENTRE nel mio Paese d\'origine..." · "Anche da noi..., proprio come qui!"', speak: 'In Italia si usa così, mentre nel mio Paese d\'origine si fa in un altro modo.' },
+                    { text: 'Tradurre e spiegare: "Nella mia lingua \'Vorrei un caffè\' si dice..." · "La nostra festa più importante si chiama..."', speak: 'Nella mia lingua si dice così. La nostra festa più importante è molto allegra.' },
+                    { text: 'Comunicazione non verbale: anche i gesti, il tono di voce e la distanza tra chi parla (prossemica) cambiano tra culture diverse!', speak: 'Anche i gesti e il tono di voce cambiano tra culture diverse: conoscerli aiuta a capirsi meglio.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Vuoi spiegare una differenza tra la scuola italiana e la scuola del tuo Paese d\'origine. Quale frase è più chiara?',
+                emoji: '🏫',
+                options: [
+                    { label: 'In Italia si va a scuola anche di sabato in alcuni istituti, mentre nel mio Paese si va dal lunedì al venerdì.', ok: true, msg: 'Esatto! Usare "mentre" rende il confronto chiaro, preciso e rispettoso!' },
+                    { label: 'La scuola è solo uguale ovunque e non si può parlare di differenze.', ok: false, msg: 'Confrontare le differenze culturali arricchisce tutta la classe!' }
+                ]
+            },
+            {
+                prompt: 'In Italia parlare con un tono di voce vivace e usare molti gesti con le mani di solito significa:',
+                emoji: '👐',
+                options: [
+                    { label: 'Partecipazione, calore ed espressività culturale (non necessariamente rabbia!)', ok: true, msg: 'Bravissimo! Conoscere i gesti e il tono tipici italiani evita molti malintesi!' },
+                    { label: 'Che tutti stanno sempre litigando', ok: false, msg: 'La gestualità italiana è parte naturale dell\'espressività quotidiana!' }
+                ]
+            },
+            {
+                prompt: 'Che cosa significa avere uno sguardo di "rispetto interculturale" in classe?',
+                emoji: '🤝',
+                options: [
+                    { label: 'Capire che culture diverse hanno abitudini diverse, tutte degne di ascolto e curiosità', ok: true, msg: 'Perfetto! Il confronto aperto trasforma le differenze in un ponte di amicizia!' },
+                    { label: 'Pensare che esista un solo modo giusto di fare colazione o salutarsi', ok: false, msg: 'Ogni cultura ha tradizioni preziose da conoscere e condividere!' }
+                ]
+            },
+            {
+                prompt: 'Quale formula usi per segnalare una SOMIGLIANZA tra una tradizione italiana e quella della tua famiglia?',
+                emoji: '✨',
+                options: [
+                    { label: 'Anche nella mia cultura si festeggia stando insieme a tavola, proprio come in Italia!', ok: true, msg: 'Esatto! "Anche..., proprio come..." esprime perfettamente una somiglianza!' },
+                    { label: 'Nessuno ha mai festeggiato niente.', ok: false, msg: 'Usare "Anche... proprio come..." valorizza ciò che ci unisce!' }
+                ]
+            },
+            {
+                prompt: 'Un compagno ti chiede: "Come si dice \'Grazie mille\' nella tua lingua?". Qual è il valore di questo scambio?',
+                emoji: '💬',
+                options: [
+                    { label: 'Valorizza il plurilinguismo e rafforza l\'amicizia e la curiosità reciproca in classe', ok: true, msg: 'Ottimo! Conoscere più lingue è una vera super-risorsa per il futuro!' },
+                    { label: 'Fa dimenticare l\'italiano', ok: false, msg: 'Al contrario: confrontare le lingue aiuta a imparare ancora meglio l\'italiano!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1102,
+        unit: 16,
+        unitName: 'Verifica Finale B1',
+        title: 'VERIFICA FINALE B1 · PARTE 1 (GRAMMATICA & DISCORSO)',
+        headerTitle: 'Verifica Finale B1 · Parte 1 (Grammatica & Discorso)',
+        label: 'Verifica Finale B1 · Parte 1 (Grammatica & Discorso)',
+        accent: '#6d28d9',
+        subheadline: 'Prima parte della verifica finale del Quaderno 3: dimostra la tua padronanza della grammatica e del discorso B1!',
+        infoBoxes: [
+            {
+                title: '📝 Verifica Finale Livello B1 · Parte 1',
+                color: '#6d28d9',
+                lines: [
+                    { text: '5 quesiti trasversali su: congiuntivo presente, congiuntivo imperfetto/ipotesi, connettivi logici, domande 3° tipo e riformulazione.', speak: 'Prima parte della verifica finale B1: grammatica, congiuntivo e organizzazione del discorso.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Congiuntivo presente: "Penso che conoscere due lingue ___ una grande ricchezza e spero che tutti ___ curiosità."',
+                emoji: '💜',
+                options: [
+                    { label: 'SIA · ABBIANO', ok: true, msg: 'Esatto! ESSERE (3ª sing.) → SIA; AVERE (3ª plur.) → ABBIANO!' },
+                    { label: 'È · HANNO', ok: false, msg: 'Dopo "penso che" e "spero che" al livello B1 usiamo il congiuntivo: SIA / ABBIANO!' }
+                ]
+            },
+            {
+                prompt: 'Periodo ipotetico: "Se io ___ il sindaco della città, ___ tante piste ciclabili e parchi verdi!"',
+                emoji: '🌳',
+                options: [
+                    { label: 'FOSSI · CREEREI', ok: true, msg: 'Bravissimo! SE + congiuntivo imperfetto (fossi) → condizionale presente (creerei)!' },
+                    { label: 'SAREI · CREASSI', ok: false, msg: 'Dopo SE non si mette mai il condizionale: ci vuole FOSSI → CREEREI!' }
+                ]
+            },
+            {
+                prompt: 'Connettivi logici: "La ricerca di storia era impegnativa; ___, lavorando insieme siamo riusciti a finirla benissimo!"',
+                emoji: '🔗',
+                options: [
+                    { label: 'TUTTAVIA', ok: true, msg: 'Perfetto! TUTTAVIA esprime il contrasto tra la difficoltà iniziale e il successo finale!' },
+                    { label: 'PERCHÉ', ok: false, msg: 'Qui c\'è un contrasto, non una causa: ci vuole TUTTAVIA!' }
+                ]
+            },
+            {
+                prompt: 'Costruzione domanda (3° tipo): Trasforma "Lei / sapere / dove / trovare / biblioteca / comunale":',
+                emoji: '❓',
+                options: [
+                    { label: 'Sa dirmi dove si trova la biblioteca comunale?', ok: true, msg: 'Esatto! Domanda formale naturale, chiara e grammaticalmente perfetta!' },
+                    { label: 'Lei sapere dove trovare biblioteca?', ok: false, msg: 'Bisogna coniugare i verbi e inserire l\'articolo!' }
+                ]
+            },
+            {
+                prompt: 'Metodo di studio: Quale strumento grafico collega i concetti chiave con frecce e parole-legame?',
+                emoji: '🗺️',
+                options: [
+                    { label: 'LA MAPPA CONCETTUALE', ok: true, msg: 'Ottimo! La mappa concettuale aiuta a studiare, ricordare ed esporre qualsiasi materia!' },
+                    { label: 'Lo scontrino fiscale', ok: false, msg: 'Lo strumento di studio con nodi e frecce è la mappa concettuale!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1103,
+        unit: 16,
+        unitName: 'Verifica Finale B1',
+        title: 'VERIFICA FINALE B1 · PARTE 2 (CITTADINANZA, STORIA & INTERCULTURA)',
+        headerTitle: 'Verifica Finale B1 · Parte 2 (Cittadinanza, Storia & Intercultura)',
+        label: 'Verifica Finale B1 · Parte 2 (Cittadinanza, Storia & Intercultura)',
+        accent: '#6d28d9',
+        subheadline: 'Seconda e ultima parte della verifica B1: unisci conoscenze di cittadinanza, storia, geografia e dialogo tra culture!',
+        infoBoxes: [
+            {
+                title: '🏆 Verifica Finale Livello B1 · Parte 2',
+                color: '#059669',
+                lines: [
+                    { text: '5 sfide conclusive su: ordinamento della Repubblica, feste civili, fonti storiche, geografia e cittadinanza attiva!', speak: 'Seconda parte della verifica finale B1: cittadinanza, storia, geografia e dialogo interculturale.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Separazione dei poteri: Quale abbinamento dell\'ordinamento della Repubblica Italiana è ESATTO?',
+                emoji: '🏛️',
+                options: [
+                    { label: 'Parlamento = leggi · Governo = esecutivo · Magistratura = giustizia', ok: true, msg: 'Esatto! Hai chiari tutti e tre i pilastri dello Stato democratico!' },
+                    { label: 'Parlamento = sport · Governo = solo scuole · Magistratura = trasporti', ok: false, msg: 'Rivedi i tre poteri: legislativo (Parlamento), esecutivo (Governo), giudiziario (Magistratura)!' }
+                ]
+            },
+            {
+                prompt: 'Feste civili: Quale coppia data–significato è corretta nella storia italiana?',
+                emoji: '🇮🇹',
+                options: [
+                    { label: '25 aprile = Liberazione · 1° maggio = Lavoratori · 2 giugno = Repubblica', ok: true, msg: 'Bravissimo! Tre date pilastro della storia democratica italiana!' },
+                    { label: '25 aprile = Capodanno · 1° maggio = Ferragosto · 2 giugno = Natale', ok: false, msg: 'Ricorda: 25 aprile Liberazione, 1° maggio Lavoratori, 2 giugno Repubblica!' }
+                ]
+            },
+            {
+                prompt: 'Storia: Quali sono le 4 grandi categorie di fonti storiche usate dallo storico per ricostruire il passato?',
+                emoji: '🏺',
+                options: [
+                    { label: 'Fonti materiali, scritte, visive (iconografiche) e orali', ok: true, msg: 'Perfetto! Tutte e quattro le fonti insieme ricostruiscono la memoria storica!' },
+                    { label: 'Solo i romanzi di fantascienza', ok: false, msg: 'Gli storici incrociano fonti materiali, scritte, visive e orali!' }
+                ]
+            },
+            {
+                prompt: 'Cittadinanza attiva: Che cosa significa essere un cittadino digitale e civile responsabile?',
+                emoji: '🤝',
+                options: [
+                    { label: 'Rispettare le leggi e gli altri online e offline, verificare le notizie e partecipare al bene comune', ok: true, msg: 'Esatto! Diritti e doveri camminano sempre insieme nella vita reale e digitale!' },
+                    { label: 'Diffondere notizie false e ignorare le regole', ok: false, msg: 'Un cittadino responsabile verifica le fonti e rispetta la dignità di tutti!' }
+                ]
+            },
+            {
+                prompt: 'Dialogo interculturale: Qual è il valore più grande di una classe in cui convivono lingue e culture diverse?',
+                emoji: '🌈',
+                options: [
+                    { label: 'Ogni persona porta un ponte di conoscenze, storie ed esperienze che arricchisce tutti', ok: true, msg: 'COMPLIMENTI! Hai superato con successo la Verifica Finale B1 di tutto il percorso Parla con me!' },
+                    { label: 'Nessuno può imparare nulla dagli altri', ok: false, msg: 'Il dialogo tra culture rende la classe più ricca, curiosa e solidale!' }
+                ]
+            }
+        ]
+    });
+
+    // Registro degli innesti nel percorso di Quaderno 3 (B1)
+    window.PARLA_EXTRA_INSERTS.q3 = [
+        { after: 239, ids: [1094, 1095] },                   // Tappa 1 · Congiuntivo Presente & Imperfetto/Ipotesi
+        { after: 311, ids: [1096, 1097] },                   // Tappa 13 · Ordinamento Repubblica & Feste Civili
+        { after: 323, ids: [1098, 1099, 1100, 1101] },       // Tappa 15 · Conversazione 3°/4° tipo, Riformulazione & Intercultura
+        { after: 329, ids: [1102, 1103] }                    // Tappa 16 · Verifica Finale B1 (prima di 330 Gran Traguardo Q3)
+    ];
+
     // Registro degli innesti nel percorso di Quaderno 2 (A2)
     window.PARLA_EXTRA_INSERTS.q2 = [
         { after: 140, ids: [1047, 1048] },                   // Unità 1 · Consolidamento & Ortografia

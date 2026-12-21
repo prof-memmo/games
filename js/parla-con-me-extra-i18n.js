@@ -30702,5 +30702,2749 @@ window.PARLA_EXTRA_I18N = {
     "ar": "خصم للطلاب والشباب",
     "uk": "Знижка для учнів і молоді",
     "zh": "学生/青少年折扣"
+  },
+  "106 Schede · 16 Tappe": {
+    "en": "106 Sheets · 16 Stages",
+    "fr": "106 Fiches · 16 Étapes",
+    "es": "106 Fichas · 16 Etapas",
+    "ar": "106 بطاقات · 16 مرحلة",
+    "uk": "106 карток · 16 етапів",
+    "zh": "106张学习卡 · 16个阶段"
+  },
+  "CONGIUNTIVO PRESENTE BASE: OPINIONI, DUBBI E SPERANZE": {
+    "en": "BASIC PRESENT SUBJUNCTIVE: OPINIONS, DOUBTS & HOPES",
+    "fr": "SUBJONCTIF PRÉSENT DE BASE : OPINIONS, DOUTES ET ESPOIRS",
+    "es": "SUBJUNTIVO PRESENTE BÁSICO: OPINIONES, DUDAS Y ESPERANZAS",
+    "ar": "صيغة المضارع المنصوب الأساسية: الآراء والشكوك والآمال",
+    "uk": "БАЗОВИЙ ТЕПЕРІШНІЙ КОН'ЮНКТИВ: ДУМКИ, СУМНІВИ Й НАДІЇ",
+    "zh": "基础现在虚拟式：观点、怀疑与希望"
+  },
+  "Che io sia, che tu sia, che lui sia, che noi siamo, che voi siate, che loro siano.": {
+    "en": "That I be, you be, he be, we be, you (pl.) be, they be (essere).",
+    "fr": "Que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient.",
+    "es": "Que yo sea, que tú seas, que él sea, que nosotros seamos, que vosotros seáis, que ellos sean.",
+    "ar": "أن أكون، أن تكون، أن يكون، أن نكون، أن تكونوا، أن يكونوا.",
+    "uk": "Щоб я був, ти був, він був, ми були, ви були, вони були (essere).",
+    "zh": "虚拟式 essere：我、你、他、我们、你们、他们是。"
+  },
+  "Che io abbia, che tu abbia, che lui abbia, che noi abbiamo, che voi abbiate, che loro abbiano.": {
+    "en": "That I have, you have, he have, we have, you (pl.) have, they have (avere).",
+    "fr": "Que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient.",
+    "es": "Que yo tenga, que tú tengas, que él tenga, que nosotros tengamos, que vosotros tengáis, que ellos tengan.",
+    "ar": "أن أملك، أن تملك، أن يملك، أن نملك، أن تملكوا، أن يملكوا.",
+    "uk": "Щоб я мав, ти мав, він мав, ми мали, ви мали, вони мали (avere).",
+    "zh": "虚拟式 avere：我、你、他、我们、你们、他们有。"
+  },
+  "Penso che sia giusto. Spero che tu abbia tempo. È importante che tutti studino.": {
+    "en": "I think it is right. I hope you have time. It is important that everyone study.",
+    "fr": "Je pense que c'est juste. J'espère que tu aies du temps. Il est important que tous étudient.",
+    "es": "Creo que es justo. Espero que tengas tiempo. Es importante que todos estudien.",
+    "ar": "أعتقد أنه صواب. آمل أن يكون لديك وقت. من المهم أن يدرس الجميع.",
+    "uk": "Я думаю, що це правильно. Сподіваюся, ти маєш час. Важливо, щоб усі вчилися.",
+    "zh": "我认为这是对的。我希望你有时间。重要的是大家都学习。"
+  },
+  "Credo che Marco parli bene italiano. Spero che Chiara parta presto.": {
+    "en": "I believe Marco speaks Italian well. I hope Chiara leaves soon.",
+    "fr": "Je crois que Marco parle bien italien. J'espère que Chiara partira bientôt.",
+    "es": "Creo que Marco habla bien italiano. Espero que Chiara salga pronto.",
+    "ar": "أظن أن ماركو يتحدث الإيطالية جيداً. آمل أن تغادر كيارا قريباً.",
+    "uk": "Я вважаю, що Марко добре говорить італійською. Сподіваюся, К'яра скоро вирушить.",
+    "zh": "我相信马可意大利语说得很好。我希望基娅拉早点出发。"
+  },
+  "Esatto! Dopo \"penso che\" usiamo il congiuntivo presente: SIA!": {
+    "en": "Correct! After \"penso che\" we use the present subjunctive: SIA!",
+    "fr": "Exact ! Après « penso che » on utilise le subjonctif présent : SIA !",
+    "es": "¡Exacto! ¡Después de \"penso che\" usamos el presente de subjuntivo: SIA!",
+    "ar": "صحيح! بعد «penso che» نستخدم المضارع المنصوب: SIA!",
+    "uk": "Правильно! Після «penso che» вживаємо теперішній кон'юнктив: SIA!",
+    "zh": "正确！在“penso che”后面使用现在虚拟式：SIA！"
+  },
+  "SONO è indicativo (1ª persona), qui serve il congiuntivo di ESSERE: SIA!": {
+    "en": "SONO is indicative (1st person); here we need the subjunctive of ESSERE: SIA!",
+    "fr": "SONO est à l'indicatif (1re personne) ; ici il faut le subjonctif d'ESSERE : SIA !",
+    "es": "SONO es indicativo (1.ª persona); aquí se necesita el subjuntivo de ESSERE: ¡SIA!",
+    "ar": "SONO صيغة خبرية (المتكلم)، وهنا نحتاج المضارع المنصوب من ESSERE: SIA!",
+    "uk": "SONO — це дійсний спосіб (1-ша особа), а тут потрібен кон'юнктив ESSERE: SIA!",
+    "zh": "SONO 是陈述式第一人称，这里需要 ESSERE 的虚拟式：SIA！"
+  },
+  "ERA è imperfetto indicativo, dopo \"penso che\" ci vuole il congiuntivo SIA!": {
+    "en": "ERA is imperfect indicative; after \"penso che\" we need the subjunctive SIA!",
+    "fr": "ERA est à l'imparfait de l'indicatif ; après « penso che » il faut le subjonctif SIA !",
+    "es": "ERA es imperfecto de indicativo; tras \"penso che\" hace falta el subjuntivo ¡SIA!",
+    "ar": "ERA ماضٍ ناقص خبري، وبعد «penso che» نحتاج الصيغة المنصوبة SIA!",
+    "uk": "ERA — це минулий дійсний спосіб, після «penso che» потрібен кон'юнктив SIA!",
+    "zh": "ERA 是陈述式未完成过去时，在“penso che”后面需要虚拟式 SIA！"
+  },
+  "Bravissimo! Con \"spero che tu...\" usiamo ABBIA (congiuntivo di AVERE)!": {
+    "en": "Well done! With \"spero che tu...\" we use ABBIA (subjunctive of AVERE)!",
+    "fr": "Bravo ! Avec « spero che tu... » on utilise ABBIA (subjonctif d'AVERE) !",
+    "es": "¡Muy bien! ¡Con \"spero che tu...\" usamos ABBIA (subjuntivo de AVERE)!",
+    "ar": "أحسنت! مع «spero che tu...» نستخدم ABBIA (المنصوب من AVERE)!",
+    "uk": "Молодець! З «spero che tu...» вживаємо ABBIA (кон'юнктив AVERE)!",
+    "zh": "太棒了！在“spero che tu...”后使用 AVERE 的虚拟式 ABBIA！"
+  },
+  "AVRAI è futuro indicativo, dopo \"spero che\" usiamo il congiuntivo ABBIA!": {
+    "en": "AVRAI is future indicative; after \"spero che\" we use the subjunctive ABBIA!",
+    "fr": "AVRAI est au futur de l'indicatif ; après « spero che » on utilise le subjonctif ABBIA !",
+    "es": "AVRAI es futuro de indicativo; tras \"spero che\" usamos el subjuntivo ¡ABBIA!",
+    "ar": "AVRAI مستقبل خبري، وبعد «spero che» نستخدم المنصوب ABBIA!",
+    "uk": "AVRAI — це майбутній дійсний спосіб, після «spero che» вживаємо кон'юнктив ABBIA!",
+    "zh": "AVRAI 是陈述式将来时，在“spero che”后面要用虚拟式 ABBIA！"
+  },
+  "Perfetto! \"Tutti gli studenti\" (loro) → che loro SIANO!": {
+    "en": "Perfect! \"All the students\" (they) → che loro SIANO!",
+    "fr": "Parfait ! « Tous les élèves » (ils) → che loro SIANO !",
+    "es": "¡Perfecto! \"Todos los estudiantes\" (ellos) → ¡che loro SIANO!",
+    "ar": "ممتاز! «جميع الطلاب» (هم) → che loro SIANO!",
+    "uk": "Чудово! «Усі учні» (вони) → che loro SIANO!",
+    "zh": "完美！“所有学生”（他们）→ che loro SIANO！"
+  },
+  "SIAMO è per \"noi\"; per \"loro\" (tutti gli studenti) si usa SIANO!": {
+    "en": "SIAMO is for \"we\"; for \"they\" (all the students) we use SIANO!",
+    "fr": "SIAMO est pour « nous » ; pour « ils » (tous les élèves) on utilise SIANO !",
+    "es": "SIAMO es para \"nosotros\"; para \"ellos\" (todos los estudiantes) se usa ¡SIANO!",
+    "ar": "SIAMO للضمير «نحن»؛ أما لـ«هم» (جميع الطلاب) فنستخدم SIANO!",
+    "uk": "SIAMO — для «ми»; для «вони» (усі учні) вживається SIANO!",
+    "zh": "SIAMO 用于“我们”；用于“他们”（所有学生）要用 SIANO！"
+  },
+  "Esatto! Al congiuntivo presente i verbi in -ARE prendono la desinenza -I: PARLI!": {
+    "en": "Correct! In the present subjunctive, -ARE verbs take the ending -I: PARLI!",
+    "fr": "Exact ! Au subjonctif présent, les verbes en -ARE prennent la terminaison -I : PARLI !",
+    "es": "¡Exacto! ¡En presente de subjuntivo los verbos en -ARE terminan en -I: PARLI!",
+    "ar": "صحيح! في المضارع المنصوب تأخذ الأفعال المنتهية بـ -ARE النهاية -I: PARLI!",
+    "uk": "Правильно! У теперішньому кон'юнктиві дієслова на -ARE мають закінчення -I: PARLI!",
+    "zh": "正确！在现在虚拟式中，-ARE 动词词尾变为 -I：PARLI！"
+  },
+  "PARLA è indicativo; al congiuntivo i verbi in -ARE terminano in -I: PARLI!": {
+    "en": "PARLA is indicative; in the subjunctive -ARE verbs end in -I: PARLI!",
+    "fr": "PARLA est à l'indicatif ; au subjonctif les verbes en -ARE finissent en -I : PARLI !",
+    "es": "PARLA es indicativo; en subjuntivo los verbos en -ARE terminan en -I: ¡PARLI!",
+    "ar": "PARLA صيغة خبرية؛ وفي المنصوب تنتهي أفعال -ARE بـ -I: PARLI!",
+    "uk": "PARLA — дійсний спосіб; у кон'юнктиві дієслова на -ARE закінчуються на -I: PARLI!",
+    "zh": "PARLA 是陈述式；在虚拟式中 -ARE 动词以 -I 结尾：PARLI！"
+  },
+  "Ottimo! I verbi in -ERE al congiuntivo presente singolare terminano in -A: SCRIVA!": {
+    "en": "Great! Singular -ERE verbs in the present subjunctive end in -A: SCRIVA!",
+    "fr": "Très bien ! Les verbes en -ERE au subjonctif présent singulier finissent en -A : SCRIVA !",
+    "es": "¡Genial! ¡Los verbos en -ERE en singular del presente de subjuntivo acaban en -A: SCRIVA!",
+    "ar": "رائع! الأفعال المنتهية بـ -ERE في المفرد المنصوب تنتهي بـ -A: SCRIVA!",
+    "uk": "Чудово! Дієслова на -ERE в однині теперішнього кон'юнктиву закінчуються на -A: SCRIVA!",
+    "zh": "很棒！-ERE 动词单数现在虚拟式以 -A 结尾：SCRIVA！"
+  },
+  "SCRIVE è indicativo; al congiuntivo diventa SCRIVA!": {
+    "en": "SCRIVE is indicative; in the subjunctive it becomes SCRIVA!",
+    "fr": "SCRIVE est à l'indicatif ; au subjonctif il devient SCRIVA !",
+    "es": "SCRIVE es indicativo; en subjuntivo pasa a ¡SCRIVA!",
+    "ar": "SCRIVE صيغة خبرية؛ وفي المنصوب تصبح SCRIVA!",
+    "uk": "SCRIVE — дійсний спосіб; у кон'юнктиві стає SCRIVA!",
+    "zh": "SCRIVE 是陈述式；在虚拟式中变为 SCRIVA！"
+  },
+  "Nel livello B1 usiamo il congiuntivo presente dopo verbi di opinione, speranza, dubbio o necessità (penso che, spero che, bisogna che):": {
+    "en": "At level B1 we use the present subjunctive after verbs of opinion, hope, doubt, or necessity (penso che, spero che, bisogna che):",
+    "fr": "Au niveau B1 on utilise le subjonctif présent après les verbes d'opinion, d'espoir, de doute ou de nécessité (penso che, spero che, bisogna che) :",
+    "es": "En el nivel B1 usamos el presente de subjuntivo tras verbos de opinión, esperanza, duda o necesidad (penso che, spero che, bisogna che):",
+    "ar": "في المستوى B1 نستخدم المضارع المنصوب بعد أفعال الرأي والأمل والشك والضرورة (penso che, spero che, bisogna che):",
+    "uk": "На рівні B1 ми вживаємо теперішній кон'юнктив після дієслів думки, надії, сумніву або необхідності (penso che, spero che, bisogna che):",
+    "zh": "在B1级别，我们在表示观点、希望、怀疑或必要的动词（penso che, spero che, bisogna che）后面使用现在虚拟式："
+  },
+  "AVERE: che io ABBIA · che tu ABBIA · che lui/lei ABBIA · che noi ABBIAMO · che voi ABBIATE · che loro ABBIANO.": {
+    "en": "AVERE: che io ABBIA · che tu ABBIA · che lui/lei ABBIA · che noi ABBIAMO · che voi ABBIATE · che loro ABBIANO.",
+    "fr": "AVERE : che io ABBIA · che tu ABBIA · che lui/lei ABBIA · che noi ABBIAMO · che voi ABBIATE · che loro ABBIANO.",
+    "es": "AVERE: che io ABBIA · che tu ABBIA · che lui/lei ABBIA · che noi ABBIAMO · che voi ABBIATE · che loro ABBIANO.",
+    "ar": "الفعل AVERE (يملك): io ABBIA · tu ABBIA · lui/lei ABBIA · noi ABBIAMO · voi ABBIATE · loro ABBIANO.",
+    "uk": "AVERE (мати): che io ABBIA · tu ABBIA · lui/lei ABBIA · noi ABBIAMO · voi ABBIATE · loro ABBIANO.",
+    "zh": "AVERE（有）：io ABBIA · tu ABBIA · lui/lei ABBIA · noi ABBIAMO · voi ABBIATE · loro ABBIANO。"
+  },
+  "Regolari al singolare: -ARE → -I (che lui parli) · -ERE / -IRE → -A (che lui scriva, che lei parta).": {
+    "en": "Regular singular endings: -ARE → -I (che lui parli) · -ERE / -IRE → -A (che lui scriva, che lei parta).",
+    "fr": "Réguliers au singulier : -ARE → -I (che lui parli) · -ERE / -IRE → -A (che lui scriva, che lei parta).",
+    "es": "Regulares en singular: -ARE → -I (che lui parli) · -ERE / -IRE → -A (che lui scriva, che lei parta).",
+    "ar": "الأفعال القياسية بالمفرد: -ARE → -I (parli) · -ERE / -IRE → -A (scriva, parta).",
+    "uk": "Правильні в однині: -ARE → -I (parli) · -ERE / -IRE → -A (scriva, parta).",
+    "zh": "规则动词单数变化：-ARE → -I (parli) · -ERE / -IRE → -A (scriva, parta)。"
+  },
+  "AVRAI": {
+    "en": "AVRAI (you will have)",
+    "fr": "AVRAI (tu auras)",
+    "es": "AVRAI (tendrás)",
+    "ar": "AVRAI (ستملك)",
+    "uk": "AVRAI (матимеш)",
+    "zh": "AVRAI（你将有）"
+  },
+  "PARLA": {
+    "en": "PARLA (speaks)",
+    "fr": "PARLA (parle - indicatif)",
+    "es": "PARLA (habla)",
+    "ar": "PARLA (يتحدث)",
+    "uk": "PARLA (говорить)",
+    "zh": "PARLA（说）"
+  },
+  "SCRIVE": {
+    "en": "SCRIVE (writes)",
+    "fr": "SCRIVE (écrit)",
+    "es": "SCRIVE (escribe)",
+    "ar": "SCRIVE (يكتب)",
+    "uk": "SCRIVE (пише)",
+    "zh": "SCRIVE（写）"
+  },
+  "💜 ESSERE e AVERE al Congiuntivo Presente": {
+    "en": "💜 ESSERE & AVERE in the Present Subjunctive",
+    "fr": "💜 ESSERE et AVERE au subjonctif présent",
+    "es": "💜 ESSERE y AVERE en presente de subjuntivo",
+    "ar": "💜 الفعلان ESSERE و AVERE في المضارع المنصوب",
+    "uk": "💜 ESSERE і AVERE у теперішньому кон'юнктиві",
+    "zh": "💜 ESSERE 和 AVERE 的现在虚拟式"
+  },
+  "ESSERE: che io SIA · che tu SIA · che lui/lei SIA · che noi SIAMO · che voi SIATE · che loro SIANO.": {
+    "en": "ESSERE: che io SIA · che tu SIA · che lui/lei SIA · che noi SIAMO · che voi SIATE · che loro SIANO.",
+    "fr": "ESSERE : che io SIA · che tu SIA · che lui/lei SIA · che noi SIAMO · che voi SIATE · che loro SIANO.",
+    "es": "ESSERE: che io SIA · che tu SIA · che lui/lei SIA · che noi SIAMO · che voi SIATE · che loro SIANO.",
+    "ar": "الفعل ESSERE (يكون): io SIA · tu SIA · lui/lei SIA · noi SIAMO · voi SIATE · loro SIANO.",
+    "uk": "ESSERE (бути): che io SIA · tu SIA · lui/lei SIA · noi SIAMO · voi SIATE · loro SIANO.",
+    "zh": "ESSERE（是）：io SIA · tu SIA · lui/lei SIA · noi SIAMO · voi SIATE · loro SIANO。"
+  },
+  "📌 Quando si usa? + Verbi Regolari": {
+    "en": "📌 When to use it? + Regular Verbs",
+    "fr": "📌 Quand l'utiliser ? + Verbes réguliers",
+    "es": "📌 ¿Cuándo se usa? + Verbos regulares",
+    "ar": "📌 متى يُستخدم؟ + الأفعال القياسية",
+    "uk": "📌 Коли вживається? + Правильні дієслова",
+    "zh": "📌 何时使用？+ 规则动词"
+  },
+  "Dopo: PENSO CHE · CREDO CHE · SPERO CHE · MI SEMBRA CHE · È IMPORTANTE CHE · BISOGNA CHE.": {
+    "en": "After: I think that · I believe that · I hope that · It seems to me that · It is important that · It is necessary that.",
+    "fr": "Après : je pense que · je crois que · j'espère que · il me semble que · il est important que · il faut que.",
+    "es": "Después de: creo que · pienso que · espero que · me parece que · es importante que · hace falta que.",
+    "ar": "بعد: أعتقد أن · أظن أن · آمل أن · يبدو لي أن · من المهم أن · يجب أن.",
+    "uk": "Після: я думаю, що · я вважаю, що · я сподіваюся, що · мені здається, що · важливо, щоб · потрібно, щоб.",
+    "zh": "用于以下表达之后：我认为 · 我相信 · 我希望 · 在我看来 · 重要的是 · 必须。"
+  },
+  "1. Completa con il congiuntivo presente di ESSERE: \"Penso che questa idea ___ davvero ottima!\"": {
+    "en": "1. Complete with the present subjunctive of ESSERE: \"I think this idea ___ truly great!\"",
+    "fr": "1. Complète avec le subjonctif présent d'ESSERE : « Je pense que cette idée ___ vraiment excellente ! »",
+    "es": "1. Completa con el presente de subjuntivo de ESSERE: \"¡Creo que esta idea ___ realmente excelente!\"",
+    "ar": "1. أكمل بالمضارع المنصوب من ESSERE: «أعتقد أن هذه الفكرة ___ ممتازة حقاً!»",
+    "uk": "1. Доповни теперішнім кон'юнктивом ESSERE: «Я думаю, що ця ідея ___ справді чудовою!»",
+    "zh": "1. 用 ESSERE 的现在虚拟式填空：“我认为这个主意___非常棒！”"
+  },
+  "SIA": {
+    "en": "SIA (be - subjunctive)",
+    "fr": "SIA (soit)",
+    "es": "SIA (sea)",
+    "ar": "SIA (تكون / يكون)",
+    "uk": "SIA (був/була)",
+    "zh": "SIA（是·虚拟式）"
+  },
+  "2. Completa con AVERE al congiuntivo presente: \"Spero che tu ___ capito tutta la lezione di storia!\"": {
+    "en": "2. Complete with AVERE in the present subjunctive: \"I hope you ___ understood the whole history lesson!\"",
+    "fr": "2. Complète avec AVERE au subjonctif présent : « J'espère que tu ___ compris toute la leçon d'histoire ! »",
+    "es": "2. Completa con AVERE en presente de subjuntivo: \"¡Espero que ___ entendido toda la lección de historia!\"",
+    "ar": "2. أكمل بـ AVERE في المضارع المنصوب: «آمل أن ___ فهمتَ كل درس التاريخ!»",
+    "uk": "2. Доповни AVERE у теперішньому кон'юнктиві: «Сподіваюся, ти ___ зрозумів увесь урок історії!»",
+    "zh": "2. 用 AVERE 的现在虚拟式填空：“我希望你___听懂了整节历史课！”"
+  },
+  "ABBIA": {
+    "en": "ABBIA (have - subjunctive)",
+    "fr": "ABBIA (aies)",
+    "es": "ABBIA (hayas / tengas)",
+    "ar": "ABBIA (تكون قد / تملك)",
+    "uk": "ABBIA (мав/мала)",
+    "zh": "ABBIA（有·虚拟式）"
+  },
+  "3. Completa con il congiuntivo di ESSERE al plurale: \"È importante che tutti gli studenti ___ puntuali.\"": {
+    "en": "3. Complete with plural subjunctive of ESSERE: \"It is important that all students ___ punctual.\"",
+    "fr": "3. Complète avec le subjonctif pluriel d'ESSERE : « Il est important que tous les élèves ___ ponctuels. »",
+    "es": "3. Completa con el subjuntivo plural de ESSERE: \"Es importante que todos los estudiantes ___ puntuales.\"",
+    "ar": "3. أكمل بالمنصوب الجمع من ESSERE: «من المهم أن ___ جميع الطلاب ملتزمين بالوقت.»",
+    "uk": "3. Доповни кон'юнктивом ESSERE у множині: «Важливо, щоб усі учні ___ пунктуальними.»",
+    "zh": "3. 用 ESSERE 的复数虚拟式填空：“重要的是所有学生都___准时。”"
+  },
+  "SIANO": {
+    "en": "SIANO (be - plural)",
+    "fr": "SIANO (soient)",
+    "es": "SIANO (sean)",
+    "ar": "SIANO (يكونوا)",
+    "uk": "SIANO (були)",
+    "zh": "SIANO（是·复数）"
+  },
+  "4. Completa con il congiuntivo di PARLARE (-ARE): \"Credo che il nuovo compagno ___ già bene l'italiano.\"": {
+    "en": "4. Complete with the subjunctive of PARLARE (-ARE): \"I believe the new classmate already ___ Italian well.\"",
+    "fr": "4. Complète avec le subjonctif de PARLARE (-ARE) : « Je crois que le nouveau camarade ___ déjà bien italien. »",
+    "es": "4. Completa con el subjuntivo de PARLARE (-ARE): \"Creo que el nuevo compañero ya ___ bien italiano.\"",
+    "ar": "4. أكمل بالمنصوب من PARLARE: «أظن أن الزميل الجديد ___ الإيطالية جيداً بالفعل.»",
+    "uk": "4. Доповни кон'юнктивом PARLARE: «Я вважаю, що новий однокласник уже добре ___ італійською.»",
+    "zh": "4. 用 PARLARE 的虚拟式填空：“我相信新同学已经___一口流利的意大利语了。”"
+  },
+  "5. Completa con il congiuntivo di SCRIVERE (-ERE): \"Il professore vuole che Sara ___ un riassunto chiaro.\"": {
+    "en": "5. Complete with the subjunctive of SCRIVERE (-ERE): \"The teacher wants Sara to ___ a clear summary.\"",
+    "fr": "5. Complète avec le subjonctif de SCRIVERE (-ERE) : « Le professeur veut que Sara ___ un résumé clair. »",
+    "es": "5. Completa con el subjuntivo de SCRIVERE (-ERE): \"El profesor quiere que Sara ___ un resumen claro.\"",
+    "ar": "5. أكمل بالمنصوب من SCRIVERE: «يريد الأستاذ أن ___ سارة ملخصاً واضحاً.»",
+    "uk": "5. Доповни кон'юнктивом SCRIVERE: «Учитель хоче, щоб Сара ___ чіткий переказ.»",
+    "zh": "5. 用 SCRIVERE 的虚拟式填空：“老师希望萨拉___一份清晰的摘要。”"
+  },
+  "SCRIVA": {
+    "en": "SCRIVA (write - subjunctive)",
+    "fr": "SCRIVA (écrive)",
+    "es": "SCRIVA (escriba)",
+    "ar": "SCRIVA (تكتب)",
+    "uk": "SCRIVA (написала)",
+    "zh": "SCRIVA（写·虚拟式）"
+  },
+  "CONGIUNTIVO IMPERFETTO E IPOTESI (\"SE FOSSI...\")": {
+    "en": "IMPERFECT SUBJUNCTIVE & HYPOTHESES (\"IF I WERE...\")",
+    "fr": "SUBJONCTIF IMPARFAIT ET HYPOTHÈSES (« SI J'ÉTAIS... »)",
+    "es": "IMPERFECTO DE SUBJUNTIVO E HIPÓTESIS (\"SI FUERA...\")",
+    "ar": "الماضي المنصوب والافتراضات («لو كنتُ...»)",
+    "uk": "МИНУЛИЙ КОН'ЮНКТИВ І ГІПОТЕЗИ («ЯКБИ Я БУВ...»)",
+    "zh": "未完成过去虚拟式与假设（“如果我是……”）"
+  },
+  "Se io fossi, se tu fossi, se lui fosse, se noi fossimo, se voi foste, se loro fossero.": {
+    "en": "If I were, you were, he were, we were, you (pl.) were, they were.",
+    "fr": "Si j'étais, si tu étais, s'il était, si nous étions, si vous étiez, s'ils étaient.",
+    "es": "Si yo fuera, si tú fueras, si él fuera, si nosotros fuéramos, si vosotros fuerais, si ellos fueran.",
+    "ar": "لو كنتُ، لو كنتَ، لو كان، لو كنا، لو كنتم، لو كانوا.",
+    "uk": "Якби я був, ти був, він був, ми були, ви були, вони були.",
+    "zh": "如果我是、你是、他是、我们是、你们是、他们是。"
+  },
+  "Se io avessi, se tu avessi, se lui avesse, se noi avessimo.": {
+    "en": "If I had, you had, he had, we had.",
+    "fr": "Si j'avais, si tu avais, s'il avait, si nous avions.",
+    "es": "Si yo tuviera, si tú tuvieras, si él tuviera, si nosotros tuviéramos.",
+    "ar": "لو كان لديّ، لو كان لديك، لو كان لديه، لو كان لدينا.",
+    "uk": "Якби я мав, ти мав, він мав, ми мали.",
+    "zh": "如果我有、你有、他有、我们有。"
+  },
+  "Se potessi, se facessi, se andassi.": {
+    "en": "If I could, if I did, if I went.",
+    "fr": "Si je pouvais, si je faisais, si j'allais.",
+    "es": "Si pudiera, si hiciera, si fuera.",
+    "ar": "لو استطعتُ، لو فعلتُ، لو ذهبتُ.",
+    "uk": "Якби я міг, якби я робив, якби я пішов.",
+    "zh": "如果我能、如果我做、如果我去。"
+  },
+  "Se avessi più tempo, viaggerei in tutta Italia!": {
+    "en": "If I had more time, I would travel all over Italy!",
+    "fr": "Si j'avais plus de temps, je voyagerais dans toute l'Italie !",
+    "es": "¡Si tuviera más tiempo, viajaría por toda Italia!",
+    "ar": "لو كان لديّ وقت أكثر، لسافرتُ في جميع أنحاء إيطاليا!",
+    "uk": "Якби я мав більше часу, я б подорожував усією Італією!",
+    "zh": "如果我有更多时间，我就会游遍全意大利！"
+  },
+  "Se fossi in te, studierei di più!": {
+    "en": "If I were you, I would study more!",
+    "fr": "Si j'étais à ta place, j'étudierais davantage !",
+    "es": "¡Si yo fuera tú, estudiaría más!",
+    "ar": "لو كنتُ مكانك، لدرستُ أكثر!",
+    "uk": "На твоєму місці я б більше вчився!",
+    "zh": "如果我是你，我会更加努力学习！"
+  },
+  "Esatto! Dopo SE nell'ipotesi si usa sempre il congiuntivo imperfetto: AVESSI!": {
+    "en": "Correct! After IF (SE) in hypotheses we always use the imperfect subjunctive: AVESSI!",
+    "fr": "Exact ! Après SE dans une hypothèse on utilise toujours le subjonctif imparfait : AVESSI !",
+    "es": "¡Exacto! ¡Después de SE en una hipótesis siempre se usa el imperfecto de subjuntivo: AVESSI!",
+    "ar": "صحيح! بعد SE في الافتراض نستخدم دائماً الماضي المنصوب: AVESSI!",
+    "uk": "Правильно! Після SE у гіпотезі завжди вживаємо минулий кон'юнктив: AVESSI!",
+    "zh": "正确！在假设句的 SE 后面始终使用未完成过去虚拟式：AVESSI！"
+  },
+  "Attenzione: dopo SE non si mette mai il condizionale (\"se avrei\"), ma il congiuntivo AVESSI!": {
+    "en": "Careful: after SE never use the conditional (\"se avrei\"), use the subjunctive AVESSI!",
+    "fr": "Attention : après SE on ne met jamais le conditionnel (« se avrei »), mais le subjonctif AVESSI !",
+    "es": "¡Atención: tras SE nunca se pone el condicional (\"se avrei\"), sino el subjuntivo AVESSI!",
+    "ar": "انتبه: بعد SE لا نضع الشرطي أبداً، بل المنصوب AVESSI!",
+    "uk": "Увага: після SE ніколи не ставимо умовний спосіб, лише кон'юнктив AVESSI!",
+    "zh": "注意：在 SE 后面绝不能用条件式，而要用虚拟式 AVESSI！"
+  },
+  "Bravissimo! \"Se fossi in te, + condizionale\" è un'espressione B1 impeccabile!": {
+    "en": "Well done! \"Se fossi in te + conditional\" is a spotless B1 expression!",
+    "fr": "Bravo ! « Se fossi in te + conditionnel » est une expression B1 impeccable !",
+    "es": "¡Muy bien! \"Se fossi in te + condicional\" es una expresión B1 impecable!",
+    "ar": "أحسنت! «Se fossi in te + الشرطي» تعبير رائع من مستوى B1!",
+    "uk": "Молодець! «Se fossi in te + умовний спосіб» — бездоганний вислів рівня B1!",
+    "zh": "太棒了！“Se fossi in te + 条件式”是完美的B1级表达！"
+  },
+  "Ricorda la regola d'oro: dopo SE ci vuole FOSSI (congiuntivo), mai SAREI!": {
+    "en": "Remember the golden rule: after SE you need FOSSI (subjunctive), never SAREI!",
+    "fr": "Retiens la règle d'or : après SE il faut FOSSI (subjonctif), jamais SAREI !",
+    "es": "¡Recuerda la regla de oro: tras SE hace falta FOSSI (subjuntivo), nunca SAREI!",
+    "ar": "تذكّر القاعدة الذهبية: بعد SE نستخدم FOSSI (المنصوب)، وليس SAREI!",
+    "uk": "Пам'ятай золоте правило: після SE потрібен FOSSI (кон'юнктив), а не SAREI!",
+    "zh": "记住黄金法则：SE 后面要用虚拟式 FOSSI，绝不用 SAREI！"
+  },
+  "Perfetto! \"Se noi POTESSIMO... andremmo\": accordo perfetto alla 1ª persona plurale!": {
+    "en": "Perfect! \"Se noi POTESSIMO... andremmo\": spotless 1st-person plural agreement!",
+    "fr": "Parfait ! « Se noi POTESSIMO... andremmo » : accord parfait à la 1re personne du pluriel !",
+    "es": "¡Perfecto! \"Se noi POTESSIMO... andremmo\": concordancia perfecta en 1.ª persona del plural!",
+    "ar": "ممتاز! «Se noi POTESSIMO... andremmo»: تطابق مثالي مع ضمير المتكلم الجمع!",
+    "uk": "Чудово! «Se noi POTESSIMO... andremmo»: ідеальне узгодження у 1-й особі множини!",
+    "zh": "完美！“Se noi POTESSIMO... andremmo”：第一人称复数搭配完全正确！"
+  },
+  "Dopo SE usiamo il congiuntivo imperfetto POTESSIMO, non il condizionale!": {
+    "en": "After SE we use the imperfect subjunctive POTESSIMO, not the conditional!",
+    "fr": "Après SE on utilise le subjonctif imparfait POTESSIMO, pas le conditionnel !",
+    "es": "¡Tras SE usamos el imperfecto de subjuntivo POTESSIMO, no el condicional!",
+    "ar": "بعد SE نستخدم الماضي المنصوب POTESSIMO وليس الشرطي!",
+    "uk": "Після SE вживаємо минулий кон'юнктив POTESSIMO, а не умовний спосіб!",
+    "zh": "SE 后面用未完成过去虚拟式 POTESSIMO，不用条件式！"
+  },
+  "Esatto! Dopo \"magari\" (desiderio) si usa il congiuntivo imperfetto: FOSSE!": {
+    "en": "Correct! After \"magari\" (if only / wish) we use the imperfect subjunctive: FOSSE!",
+    "fr": "Exact ! Après « magari » (si seulement) on utilise le subjonctif imparfait : FOSSE !",
+    "es": "¡Exacto! ¡Después de \"magari\" (ojalá) se usa el imperfecto de subjuntivo: FOSSE!",
+    "ar": "صحيح! بعد «magari» (ليت) نستخدم الماضي المنصوب: FOSSE!",
+    "uk": "Правильно! Після «magari» (хоч би) вживаємо минулий кон'юнктив: FOSSE!",
+    "zh": "正确！在表示愿望的“magari”后面使用未完成过去虚拟式：FOSSE！"
+  },
+  "Con \"magari\" per esprimere un desiderio usiamo il congiuntivo imperfetto: FOSSE!": {
+    "en": "With \"magari\" to express a wish we use the imperfect subjunctive: FOSSE!",
+    "fr": "Avec « magari » pour exprimer un souhait on utilise le subjonctif imparfait : FOSSE !",
+    "es": "¡Con \"magari\" para expresar un deseo usamos el imperfecto de subjuntivo: FOSSE!",
+    "ar": "مع «magari» للتعبير عن أمنية نستخدم الماضي المنصوب: FOSSE!",
+    "uk": "З «magari» для висловлення бажання вживаємо минулий кон'юнктив: FOSSE!",
+    "zh": "用“magari”表达愿望时使用未完成过去虚拟式：FOSSE！"
+  },
+  "Ottimo! SE + congiuntivo imperfetto (leggessi) → condizionale presente (troveresti)!": {
+    "en": "Great! SE + imperfect subjunctive (leggessi) → present conditional (troveresti)!",
+    "fr": "Très bien ! SE + subjonctif imparfait (leggessi) → conditionnel présent (troveresti) !",
+    "es": "¡Genial! ¡SE + imperfecto de subjuntivo (leggessi) → condicional presente (troveresti)!",
+    "ar": "رائع! SE + الماضي المنصوب (leggessi) → الشرطي المضارع (troveresti)!",
+    "uk": "Чудово! SE + минулий кон'юнктив (leggessi) → теперішній умовний (troveresti)!",
+    "zh": "很棒！SE + 未完成过去虚拟式（leggessi）→ 现在条件式（troveresti）！"
+  },
+  "L'ordine è invertito: il congiuntivo va subito dopo SE, il condizionale nella frase principale!": {
+    "en": "The order is reversed: subjunctive goes right after SE, conditional in the main clause!",
+    "fr": "L'ordre est inversé : le subjonctif va juste après SE, le conditionnel dans la principale !",
+    "es": "¡El orden está invertido: el subjuntivo va justo tras SE y el condicional en la principal!",
+    "ar": "الترتيب معكوس: المنصوب يأتي مباشرة بعد SE والشرطي في الجملة الرئيسية!",
+    "uk": "Порядок переплутано: кон'юнктив іде одразу після SE, а умовний спосіб — у головній частині!",
+    "zh": "顺序反了：虚拟式紧跟在 SE 后面，条件式放在主句里！"
+  },
+  "Impara a immaginare ipotesi e desideri con \"SE + congiuntivo imperfetto → condizionale\":": {
+    "en": "Learn to imagine hypotheses and wishes with \"IF + imperfect subjunctive → conditional\":",
+    "fr": "Apprends à imaginer des hypothèses et des souhaits avec « SE + subjonctif imparfait → conditionnel » :",
+    "es": "Aprende a imaginar hipótesis y deseos con \"SE + imperfecto de subjuntivo → condicional\":",
+    "ar": "تعلّم تخيّل الافتراضات والأمنيات باستخدام «SE + الماضي المنصوب → الشرطي»:",
+    "uk": "Навчися уявляти гіпотези й бажання за формулою «SE + минулий кон'юнктив → умовний спосіб»:",
+    "zh": "学习用“SE + 未完成过去虚拟式 → 条件式”来表达假设和愿望："
+  },
+  "AVERE: se io AVESSI · se tu AVESSI · se lui AVESSE · se noi AVESSIMO · se voi AVESTE · se loro AVESSERO.": {
+    "en": "AVERE: se io AVESSI · se tu AVESSI · se lui AVESSE · se noi AVESSIMO · se voi AVESTE · se loro AVESSERO.",
+    "fr": "AVERE : se io AVESSI · se tu AVESSI · se lui AVESSE · se noi AVESSIMO · se voi AVESTE · se loro AVESSERO.",
+    "es": "AVERE: se io AVESSI · se tu AVESSI · se lui AVESSE · se noi AVESSIMO · se voi AVESTE · se loro AVESSERO.",
+    "ar": "الفعل AVERE: se io AVESSI · tu AVESSI · lui AVESSE · noi AVESSIMO · voi AVESTE · loro AVESSERO.",
+    "uk": "AVERE: se io AVESSI · tu AVESSI · lui AVESSE · noi AVESSIMO · voi AVESTE · loro AVESSERO.",
+    "zh": "AVERE：se io AVESSI · tu AVESSI · lui AVESSE · noi AVESSIMO · voi AVESTE · loro AVESSERO。"
+  },
+  "Altri verbi: parlare → parlassi · potere → potessi · fare → facessi · andare → andassi.": {
+    "en": "Other verbs: parlare → parlassi · potere → potessi · fare → facessi · andare → andassi.",
+    "fr": "Autres verbes : parlare → parlassi · potere → potessi · fare → facessi · andare → andassi.",
+    "es": "Otros verbos: parlare → parlassi · potere → potessi · fare → facessi · andare → andassi.",
+    "ar": "أفعال أخرى: parlare → parlassi · potere → potessi · fare → facessi · andare → andassi.",
+    "uk": "Інші дієслова: parlare → parlassi · potere → potessi · fare → facessi · andare → andassi.",
+    "zh": "其他动词：parlare → parlassi · potere → potessi · fare → facessi · andare → andassi。"
+  },
+  "Mai usare due condizionali insieme: si dice \"Se FOSSI in te, studierei\", NON \"Se sarei in te\"!": {
+    "en": "Never use two conditionals together: say \"Se FOSSI in te, studierei\", NOT \"Se sarei in te\"!",
+    "fr": "Ne jamais mettre deux conditionnels ensemble : on dit « Se FOSSI in te, studierei », PAS « Se sarei in te » !",
+    "es": "Nunca uses dos condicionales juntos: se dice \"Se FOSSI in te, studierei\", NO \"Se sarei in te\"!",
+    "ar": "لا تستخدم شرطيين معاً أبداً: نقول «Se FOSSI in te, studierei» وليس «Se sarei in te»!",
+    "uk": "Ніколи не вживай два умовні способи разом: правильно «Se FOSSI in te, studierei», а не «Se sarei in te»!",
+    "zh": "绝不要把两个条件式连用：要说“Se FOSSI in te, studierei”，不能说“Se sarei in te”！"
+  },
+  "AVREI": {
+    "en": "AVREI (I would have)",
+    "fr": "AVREI (j'aurais)",
+    "es": "AVREI (tendría)",
+    "ar": "AVREI (لكان لديّ)",
+    "uk": "AVREI (я б мав)",
+    "zh": "AVREI（我会有）"
+  },
+  "Se SAREI in te, chiederei aiuto al professore.": {
+    "en": "If SAREI in your place, I would ask the teacher for help.",
+    "fr": "Si SAREI à ta place, je demanderais de l'aide au professeur.",
+    "es": "Si SAREI en tu lugar, pediría ayuda al profesor.",
+    "ar": "لو SAREI مكانك، لطلبتُ المساعدة من الأستاذ.",
+    "uk": "Якби SAREI на твоєму місці, я б попросив допомоги в учителя.",
+    "zh": "如果 SAREI 是你，我会向老师求助。"
+  },
+  "POTREMMO": {
+    "en": "POTREMMO (we could)",
+    "fr": "POTREMMO (nous pourrions)",
+    "es": "POTREMMO (podríamos)",
+    "ar": "POTREMMO (يمكننا)",
+    "uk": "POTREMMO (ми б могли)",
+    "zh": "POTREMMO（我们会能够）"
+  },
+  "LEGGERESTI · TROVASSI": {
+    "en": "LEGGERESTI · TROVASSI",
+    "fr": "LEGGERESTI · TROVASSI",
+    "es": "LEGGERESTI · TROVASSI",
+    "ar": "LEGGERESTI (تقرأ) · TROVASSI (تجد)",
+    "uk": "LEGGERESTI (читав би) · TROVASSI (знайшов би)",
+    "zh": "LEGGERESTI · TROVASSI"
+  },
+  "🌟 Congiuntivo Imperfetto (Desinenza -SS-)": {
+    "en": "🌟 Imperfect Subjunctive (-SS- Ending)",
+    "fr": "🌟 Subjonctif imparfait (terminaison -SS-)",
+    "es": "🌟 Imperfecto de subjuntivo (terminación -SS-)",
+    "ar": "🌟 الماضي المنصوب (النهاية -SS-)",
+    "uk": "🌟 Минулий кон'юнктив (суфікс -SS-)",
+    "zh": "🌟 未完成过去虚拟式（-SS- 词尾）"
+  },
+  "ESSERE: se io FOSSI · se tu FOSSI · se lui/lei FOSSE · se noi FOSSIMO · se voi FOSTE · se loro FOSSERO.": {
+    "en": "ESSERE: se io FOSSI · se tu FOSSI · se lui/lei FOSSE · se noi FOSSIMO · se voi FOSTE · se loro FOSSERO.",
+    "fr": "ESSERE : se io FOSSI · se tu FOSSI · se lui/lei FOSSE · se noi FOSSIMO · se voi FOSTE · se loro FOSSERO.",
+    "es": "ESSERE: se io FOSSI · se tu FOSSI · se lui/lei FOSSE · se noi FOSSIMO · se voi FOSTE · se loro FOSSERO.",
+    "ar": "الفعل ESSERE: se io FOSSI · tu FOSSI · lui/lei FOSSE · noi FOSSIMO · voi FOSTE · loro FOSSERO.",
+    "uk": "ESSERE: se io FOSSI · tu FOSSI · lui/lei FOSSE · noi FOSSIMO · voi FOSTE · loro FOSSERO.",
+    "zh": "ESSERE：se io FOSSI · tu FOSSI · lui/lei FOSSE · noi FOSSIMO · voi FOSTE · loro FOSSERO。"
+  },
+  "💭 Formula d'Oro dell'Ipotesi": {
+    "en": "💭 Golden Formula for Hypotheses",
+    "fr": "💭 Formule d'or de l'hypothèse",
+    "es": "💭 Fórmula de oro de la hipótesis",
+    "ar": "💭 القاعدة الذهبية للافتراض",
+    "uk": "💭 Золота формула гіпотези",
+    "zh": "💭 假设句黄金公式"
+  },
+  "SE + Congiuntivo Imperfetto → Condizionale Presente! Es.: \"Se AVESSI più tempo, VIAGGEREI in tutta Italia!\"": {
+    "en": "IF + Imperfect Subjunctive → Present Conditional! Ex.: \"If I had more time, I would travel all over Italy!\"",
+    "fr": "SE + subjonctif imparfait → conditionnel présent ! Ex. : « Si j'avais plus de temps, je voyagerais dans toute l'Italie ! »",
+    "es": "SE + imperfecto de subjuntivo → condicional presente. Ej.: \"¡Si tuviera más tiempo, viajaría por toda Italia!\"",
+    "ar": "SE + الماضي المنصوب → الشرطي المضارع! مثال: «لو كان لديّ وقت أكثر، لسافرتُ في كل إيطاليا!»",
+    "uk": "SE + минулий кон'юнктив → теперішній умовний! Приклад: «Якби я мав більше часу, я б подорожував усією Італією!»",
+    "zh": "SE + 未完成过去虚拟式 → 现在条件式！例：“如果我有更多时间，我就会游遍全意大利！”"
+  },
+  "1. Completa correttamente la frase ipotetica: \"Se ___ più tempo libero, imparerei a suonare il violino.\"": {
+    "en": "1. Complete the hypothetical sentence: \"If I ___ more free time, I would learn to play the violin.\"",
+    "fr": "1. Complète la phrase hypothétique : « Si j'___ plus de temps libre, j'apprendrais à jouer du violon. »",
+    "es": "1. Completa la frase hipotética: \"Si ___ más tiempo libre, aprendería a tocar el violín.\"",
+    "ar": "1. أكمل الجملة الافتراضية: «لو ___ وقت فراغ أكثر، لتعلمتُ العزف على الكمان.»",
+    "uk": "1. Доповни умовне речення: «Якби я ___ більше вільного часу, я б навчився грати на скрипці.»",
+    "zh": "1. 完成假设句：“如果我___更多空闲时间，我就会学拉小提琴。”"
+  },
+  "AVESSI": {
+    "en": "AVESSI (I had - subjunctive)",
+    "fr": "AVESSI (j'avais - subjonctif)",
+    "es": "AVESSI (tuviera)",
+    "ar": "AVESSI (كان لديّ)",
+    "uk": "AVESSI (я б мав - кон'юнктив)",
+    "zh": "AVESSI（我有·虚拟式）"
+  },
+  "2. Quale frase usa correttamente la formula del consiglio \"al tuo posto\"?": {
+    "en": "2. Which sentence correctly uses the \"in your shoes\" advice formula?",
+    "fr": "2. Quelle phrase utilise correctement la formule de conseil « à ta place » ?",
+    "es": "2. ¿Qué frase usa correctamente la fórmula de consejo \"en tu lugar\"?",
+    "ar": "2. أي جملة تستخدم صيغة النصيحة «لو كنتُ مكانك» بشكل صحيح؟",
+    "uk": "2. Яке речення правильно використовує формулу поради «на твоєму місці»?",
+    "zh": "2. 哪句话正确使用了“如果我是你”的建议句型？"
+  },
+  "Se FOSSI in te, chiederei aiuto al professore.": {
+    "en": "If I were you (FOSSI), I would ask the teacher for help.",
+    "fr": "Si j'étais à ta place (FOSSI), je demanderais de l'aide au professeur.",
+    "es": "Si estuviera en tu lugar (FOSSI), pediría ayuda al profesor.",
+    "ar": "لو كنتُ مكانك (FOSSI)، لطلبتُ المساعدة من الأستاذ.",
+    "uk": "Якби я був на твоєму місці (FOSSI), я б попросив допомоги в учителя.",
+    "zh": "如果我是你（FOSSI），我会向老师求助。"
+  },
+  "3. Completa con POTERE al congiuntivo imperfetto: \"Se noi ___ scegliere la meta della gita, andremmo a Venezia!\"": {
+    "en": "3. Complete with POTERE in the imperfect subjunctive: \"If we ___ choose the trip destination, we'd go to Venice!\"",
+    "fr": "3. Complète avec POTERE au subjonctif imparfait : « Si nous ___ choisir la destination du voyage, nous irions à Venise ! »",
+    "es": "3. Completa con POTERE en imperfecto de subjuntivo: \"¡Si nosotros ___ elegir el destino de la excursión, iríamos a Venecia!\"",
+    "ar": "3. أكمل بـ POTERE في الماضي المنصوب: «لو ___ اختيار وجهة الرحلة، لذهبنا إلى البندقية!»",
+    "uk": "3. Доповни POTERE у минулому кон'юнктиві: «Якби ми ___ обрати місце екскурсії, ми б поїхали до Венеції!»",
+    "zh": "3. 用 POTERE 的未完成过去虚拟式填空：“如果我们___选择郊游目的地，我们就去威尼斯！”"
+  },
+  "POTESSIMO": {
+    "en": "POTESSIMO (we could - subjunctive)",
+    "fr": "POTESSIMO (nous puissions / pouvions)",
+    "es": "POTESSIMO (pudiéramos)",
+    "ar": "POTESSIMO (استطعنا)",
+    "uk": "POTESSIMO (ми могли б)",
+    "zh": "POTESSIMO（我们能·虚拟式）"
+  },
+  "4. Completa il desiderio: \"Magari domani ___ una bella giornata di sole!\" (essere)": {
+    "en": "4. Complete the wish: \"If only tomorrow ___ a lovely sunny day!\" (essere)",
+    "fr": "4. Complète le souhait : « Si seulement demain ___ une belle journée ensoleillée ! » (essere)",
+    "es": "4. Completa el deseo: \"¡Ojalá mañana ___ un bonito día de sol!\" (essere)",
+    "ar": "4. أكمل الأمنية: «ليت غداً ___ يوماً مشمساً جميلاً!» (essere)",
+    "uk": "4. Доповни бажання: «Хоч би завтра ___ чудовий сонячний день!» (essere)",
+    "zh": "4. 补全愿望：“但愿明天___一个晴朗的好天气！”（essere）"
+  },
+  "FOSSE": {
+    "en": "FOSSE (it were)",
+    "fr": "FOSSE (fût / était)",
+    "es": "FOSSE (fuera)",
+    "ar": "FOSSE (يكون)",
+    "uk": "FOSSE (був би)",
+    "zh": "FOSSE（是·虚拟式）"
+  },
+  "5. Quale di queste coppie completa la frase: \"Se tu ___ attentamente, ___ subito la risposta!\"?": {
+    "en": "5. Which pair completes: \"If you ___ carefully, you ___ the answer right away!\"?",
+    "fr": "5. Quelle paire complète la phrase : « Si tu ___ attentivement, tu ___ aussitôt la réponse ! » ?",
+    "es": "5. ¿Qué par completa la frase: \"¡Si ___ atentamente, ___ enseguida la respuesta!\"?",
+    "ar": "5. أي زوج يكمل الجملة: «لو ___ بانتباه، ___ الإجابة فوراً!»؟",
+    "uk": "5. Яка пара доповнює речення: «Якби ти ___ уважно, ти ___ одразу відповідь!»?",
+    "zh": "5. 哪一组词可以补全句子：“如果你仔细___，你就会立刻___答案！”？"
+  },
+  "LEGGESSI · TROVERESTI": {
+    "en": "LEGGESSI (read) · TROVERESTI (would find)",
+    "fr": "LEGGESSI (lisais) · TROVERESTI (trouverais)",
+    "es": "LEGGESSI (leyeras) · TROVERESTI (encontrarías)",
+    "ar": "LEGGESSI (قرأتَ) · TROVERESTI (لوجدتَ)",
+    "uk": "LEGGESSI (читав) · TROVERESTI (знайшов би)",
+    "zh": "LEGGESSI（读）· TROVERESTI（会找到）"
+  },
+  "L'ORDINAMENTO DELLA REPUBBLICA ITALIANA": {
+    "en": "THE STRUCTURE OF THE ITALIAN REPUBLIC",
+    "fr": "L'ORGANISATION DE LA RÉPUBLIQUE ITALIENNE",
+    "es": "EL ORDENAMIENTO DE LA REPÚBLICA ITALIANA",
+    "ar": "نظام الجمهورية الإيطالية",
+    "uk": "УСТРІЙ ІТАЛІЙСЬКОЇ РЕСПУБЛІКИ",
+    "zh": "意大利共和国的国家体制"
+  },
+  "Il Parlamento ha il potere legislativo e si divide in Camera dei Deputati e Senato della Repubblica.": {
+    "en": "Parliament holds legislative power and is divided into the Chamber of Deputies and the Senate of the Republic.",
+    "fr": "Le Parlement a le pouvoir législatif et se divise en Chambre des députés et Sénat de la République.",
+    "es": "El Parlamento tiene el poder legislativo y se divide en Cámara de Diputados y Senado de la República.",
+    "ar": "للبرلمان السلطة التشريعية وينقسم إلى مجلس النواب ومجلس شيوخ الجمهورية.",
+    "uk": "Парламент має законодавчу владу й поділяється на Палату депутатів і Сенат Республіки.",
+    "zh": "议会拥有立法权，分为众议院和共和国参议院。"
+  },
+  "Il Governo ha il potere esecutivo ed è formato dal Presidente del Consiglio e dai Ministri.": {
+    "en": "The Government holds executive power and consists of the Prime Minister and the Ministers.",
+    "fr": "Le Gouvernement a le pouvoir exécutif et est formé du Président du Conseil et des Ministres.",
+    "es": "El Gobierno tiene el poder ejecutivo y está formado por el Presidente del Consejo y los Ministros.",
+    "ar": "للحكومة السلطة التنفيذية وتتكون من رئيس مجلس الوزراء والوزراء.",
+    "uk": "Уряд має виконавчу владу і складається з Прем'єр-міністра та міністрів.",
+    "zh": "政府拥有行政权，由总理（部长会议主席）和各部部长组成。"
+  },
+  "La Magistratura esercita il potere giudiziario in modo indipendente.": {
+    "en": "The Judiciary exercises judicial power independently.",
+    "fr": "La Magistrature exerce le pouvoir judiciaire de manière indépendante.",
+    "es": "La Magistratura ejerce el poder judicial de manera independiente.",
+    "ar": "تمارس السلطة القضائية القضاء بشكل مستقل.",
+    "uk": "Судова влада здійснює правосуддя незалежно.",
+    "zh": "司法机构独立行使司法权。"
+  },
+  "Il Presidente della Repubblica è il Capo dello Stato e rappresenta l'unità nazionale.": {
+    "en": "The President of the Republic is the Head of State and represents national unity.",
+    "fr": "Le Président de la République est le Chef de l'État et représente l'unité nationale.",
+    "es": "El Presidente de la República es el Jefe del Estado y representa la unidad nacional.",
+    "ar": "رئيس الجمهورية هو رئيس الدولة ويمثل الوحدة الوطنية.",
+    "uk": "Президент Республіки є главою держави й символом національної єдності.",
+    "zh": "共和国总统是国家元首，代表国家统一。"
+  },
+  "La Corte Costituzionale vigila sul rispetto della Costituzione.": {
+    "en": "The Constitutional Court watches over compliance with the Constitution.",
+    "fr": "La Cour constitutionnelle veille au respect de la Constitution.",
+    "es": "El Tribunal Constitucional vela por el respeto de la Constitución.",
+    "ar": "المحكمة الدستورية تراقب احترام الدستور.",
+    "uk": "Конституційний суд стежить за дотриманням Конституції.",
+    "zh": "宪法法院监督宪法的遵守情况。"
+  },
+  "Esatto! Il Parlamento eletto dai cittadini esercita il potere legislativo!": {
+    "en": "Correct! Parliament, elected by citizens, exercises legislative power!",
+    "fr": "Exact ! Le Parlement élu par les citoyens exerce le pouvoir législatif !",
+    "es": "¡Exacto! ¡El Parlamento elegido por los ciudadanos ejerce el poder legislativo!",
+    "ar": "صحيح! البرلمان المنتخب من المواطنين يمارس السلطة التشريعية!",
+    "uk": "Правильно! Обраний громадянами Парламент здійснює законодавчу владу!",
+    "zh": "正确！由公民选举产生的议会行使立法权！"
+  },
+  "La Magistratura applica la giustizia nei tribunali (potere giudiziario)!": {
+    "en": "The Judiciary administers justice in courts (judicial power)!",
+    "fr": "La Magistrature rend la justice dans les tribunaux (pouvoir judiciaire) !",
+    "es": "¡La Magistratura aplica la justicia en los tribunales (poder judicial)!",
+    "ar": "السلطة القضائية تطبق العدالة في المحاكم (السلطة القضائية)!",
+    "uk": "Судова влада вершить правосуддя в судах!",
+    "zh": "司法机构在法院行使司法权！"
+  },
+  "Bravissimo! Il Presidente del Consiglio e i Ministri formano il Governo!": {
+    "en": "Well done! The Prime Minister and Ministers form the Government!",
+    "fr": "Bravo ! Le Président du Conseil et les Ministres forment le Gouvernement !",
+    "es": "¡Muy bien! ¡El Presidente del Consejo y los Ministros forman el Gobierno!",
+    "ar": "أحسنت! رئيس مجلس الوزراء والوزراء يشكّلون الحكومة!",
+    "uk": "Молодець! Прем'єр-міністр і міністри утворюють Уряд!",
+    "zh": "太棒了！总理和部长们组成政府！"
+  },
+  "Il sindaco governa il singolo Comune; lo Stato è governato dal Presidente del Consiglio e dai Ministri!": {
+    "en": "The mayor leads a single Municipality; the State is governed by the Prime Minister and Ministers!",
+    "fr": "Le maire dirige une seule commune ; l'État est gouverné par le Président du Conseil et les Ministres !",
+    "es": "El alcalde gobierna un solo municipio; el Estado lo gobiernan el Presidente del Consejo y los Ministros.",
+    "ar": "العمدة يدير البلدية الواحدة؛ أما الدولة فيحكمها رئيس الوزراء والوزراء!",
+    "uk": "Мер очолює окреме місто; державою керують Прем'єр-міністр і міністри!",
+    "zh": "市长管理单个城市；国家由总理和各部部长治理！"
+  },
+  "Perfetto! Il Presidente della Repubblica è eletto dal Parlamento in seduta comune!": {
+    "en": "Perfect! The President of the Republic is elected by Parliament in joint session!",
+    "fr": "Parfait ! Le Président de la République est élu par le Parlement en séance commune !",
+    "es": "¡Perfecto! ¡El Presidente de la República es elegido por el Parlamento en sesión conjunta!",
+    "ar": "ممتاز! يُنتخب رئيس الجمهورية من قِبل البرلمان في جلسة مشتركة!",
+    "uk": "Чудово! Президента Республіки обирає Парламент на спільному засіданні!",
+    "zh": "完美！共和国总统由议会联席会议选举产生！"
+  },
+  "In una democrazia le leggi sono votate dal Parlamento eletto dal popolo!": {
+    "en": "In a democracy, laws are voted on by the Parliament elected by the people!",
+    "fr": "Dans une démocratie, les lois sont votées par le Parlement élu par le peuple !",
+    "es": "¡En una democracia las leyes son votadas por el Parlamento elegido por el pueblo!",
+    "ar": "في الديمقراطية تُقرّ القوانين بتصويت البرلمان المنتخب من الشعب!",
+    "uk": "У демократії закони ухвалює Парламент, обраний народом!",
+    "zh": "在民主国家，法律由人民选举的议会表决通过！"
+  },
+  "Esatto! L'indipendenza dei giudici tutela i diritti di ogni cittadino!": {
+    "en": "Correct! Judicial independence protects the rights of every citizen!",
+    "fr": "Exact ! L'indépendance des juges protège les droits de chaque citoyen !",
+    "es": "¡Exacto! ¡La independencia de los jueces protege los derechos de cada ciudadano!",
+    "ar": "صحيح! استقلال القضاة يحمي حقوق كل مواطن!",
+    "uk": "Правильно! Незалежність суддів захищає права кожного громадянина!",
+    "zh": "正确！法官的独立性保障每位公民的权利！"
+  },
+  "La Magistratura amministra la giustizia in nome del popolo!": {
+    "en": "The Judiciary administers justice in the name of the people!",
+    "fr": "La Magistrature rend la justice au nom du peuple !",
+    "es": "¡La Magistratura administra la justicia en nombre del pueblo!",
+    "ar": "السلطة القضائية تقيم العدل باسم الشعب!",
+    "uk": "Судова влада здійснює правосуддя іменем народу!",
+    "zh": "司法机构以人民的名义行使司法权！"
+  },
+  "Ottimo! La Corte Costituzionale è la custode della nostra Costituzione!": {
+    "en": "Great! The Constitutional Court is the guardian of our Constitution!",
+    "fr": "Très bien ! La Cour constitutionnelle est la gardienne de notre Constitution !",
+    "es": "¡Genial! ¡El Tribunal Constitucional es el guardián de nuestra Constitución!",
+    "ar": "رائع! المحكمة الدستورية هي حارسة دستورنا!",
+    "uk": "Чудово! Конституційний суд є охоронцем нашої Конституції!",
+    "zh": "很棒！宪法法院是我们宪法的守护者！"
+  },
+  "La Questura si occupa di pubblica sicurezza e documenti, non della costituzionalità delle leggi!": {
+    "en": "The Questura handles public safety and documents, not the constitutionality of laws!",
+    "fr": "La Questura s'occupe de sécurité publique et de documents, pas de la constitutionnalité des lois !",
+    "es": "La Questura se ocupa de seguridad pública y documentos, no de la constitucionalidad de las leyes.",
+    "ar": "الكويستورا تهتم بالأمن العام والوثائق، لا بدستورية القوانين!",
+    "uk": "Квестура займається громадською безпекою і документами, а не конституційністю законів!",
+    "zh": "警察局负责公共安全和证件，不负责审查法律是否合宪！"
+  },
+  "Scopri come è organizzato lo Stato italiano secondo la Costituzione e la separazione dei tre poteri:": {
+    "en": "Discover how the Italian State is organized under the Constitution and the separation of three powers:",
+    "fr": "Découvre comment l'État italien est organisé selon la Constitution et la séparation des trois pouvoirs :",
+    "es": "Descubre cómo se organiza el Estado italiano según la Constitución y la separación de poderes:",
+    "ar": "اكتشف كيف تُنظَّم الدولة الإيطالية وفق الدستور ومبدأ فصل السلطات الثلاث:",
+    "uk": "Дізнайся, як організована італійська держава за Конституцією та поділом трьох гілок влади:",
+    "zh": "了解意大利国家如何按照宪法和三权分立原则运作："
+  },
+  "POTERE ESECUTIVO (applica le leggi e governa) → IL GOVERNO, guidato dal Presidente del Consiglio e dai Ministri.": {
+    "en": "EXECUTIVE POWER (enforces laws & governs) → THE GOVERNMENT, led by the Prime Minister and Ministers.",
+    "fr": "POUVOIR EXÉCUTIF (applique les lois et gouverne) → LE GOUVERNEMENT, dirigé par le Président du Conseil et les Ministres.",
+    "es": "PODER EJECUTIVO (aplica las leyes y gobierna) → EL GOBIERNO, dirigido por el Presidente del Consejo y los Ministros.",
+    "ar": "السلطة التنفيذية (تطبق القوانين وتحكم) → الحكومة، بقيادة رئيس الوزراء والوزراء.",
+    "uk": "ВИКОНАВЧА ВЛАДА (виконує закони й керує) → УРЯД на чолі з Прем'єр-міністром і міністрами.",
+    "zh": "行政权（执行法律并执政）→ 政府，由总理和各部部长领导。"
+  },
+  "POTERE GIUDIZIARIO (fa rispettare le leggi e giudica) → LA MAGISTRATURA, autonoma e indipendente.": {
+    "en": "JUDICIAL POWER (upholds laws & judges) → THE JUDICIARY, autonomous and independent.",
+    "fr": "POUVOIR JUDICIAIRE (fait respecter les lois et juge) → LA MAGISTRATURE, autonome et indépendante.",
+    "es": "PODER JUDICIAL (hace cumplir las leyes y juzga) → LA MAGISTRATURA, autónoma e independiente.",
+    "ar": "السلطة القضائية (تفرض احترام القوانين وتحكم) → القضاء، المستقل والذاتي.",
+    "uk": "СУДОВА ВЛАДА (забезпечує дотримання законів і судить) → СУДИ, автономні й незалежні.",
+    "zh": "司法权（维护法律并裁决）→ 司法机构，自主且独立。"
+  },
+  "LA CORTE COSTITUZIONALE: controlla che tutte le leggi rispettino sempre la Costituzione italiana!": {
+    "en": "THE CONSTITUTIONAL COURT: checks that all laws always respect the Italian Constitution!",
+    "fr": "LA COUR CONSTITUTIONNELLE : vérifie que toutes les lois respectent toujours la Constitution italienne !",
+    "es": "EL TRIBUNAL CONSTITUCIONAL: controla que todas las leyes respeten siempre la Constitución italiana.",
+    "ar": "المحكمة الدستورية: تتحقق من أن جميع القوانين تحترم دائماً الدستور الإيطالي!",
+    "uk": "КОНСТИТУЦІЙНИЙ СУД: контролює, щоб усі закони завжди відповідали Конституції Італії!",
+    "zh": "宪法法院：审查所有法律是否始终遵守意大利宪法！"
+  },
+  "LA MAGISTRATURA": {
+    "en": "THE JUDICIARY",
+    "fr": "LA MAGISTRATURE",
+    "es": "LA MAGISTRATURA",
+    "ar": "السلطة القضائية",
+    "uk": "СУДОВА ВЛАДА",
+    "zh": "司法机构"
+  },
+  "Il sindaco di una singola città": {
+    "en": "The mayor of a single city",
+    "fr": "Le maire d'une seule ville",
+    "es": "El alcalde de una sola ciudad",
+    "ar": "عمدة مدينة واحدة",
+    "uk": "Мер одного міста",
+    "zh": "单个城市的市长"
+  },
+  "Scrive da solo tutte le leggi senza votazioni": {
+    "en": "Writes all laws alone without votes",
+    "fr": "Écrit seul toutes les lois sans vote",
+    "es": "Escribe solo todas las leyes sin votaciones",
+    "ar": "يكتب وحده جميع القوانين دون تصويت",
+    "uk": "Сам пише всі закони без голосування",
+    "zh": "不经表决独自起草所有法律"
+  },
+  "Perché deve organizzare le elezioni sportive": {
+    "en": "Because it has to organize sports elections",
+    "fr": "Parce qu'elle doit organiser les élections sportives",
+    "es": "Porque debe organizar las elecciones deportivas",
+    "ar": "لأنه يجب أن تنظم الانتخابات الرياضية",
+    "uk": "Бо має організовувати спортивні вибори",
+    "zh": "因为要组织体育选举"
+  },
+  "🏛️ I Tre Poteri dello Stato Democratico": {
+    "en": "🏛️ The Three Powers of a Democratic State",
+    "fr": "🏛️ Les trois pouvoirs de l'État démocratique",
+    "es": "🏛️ Los tres poderes del Estado democrático",
+    "ar": "🏛️ السلطات الثلاث في الدولة الديمقراطية",
+    "uk": "🏛️ Три гілки влади демократичної держави",
+    "zh": "🏛️ 民主国家的三权"
+  },
+  "POTERE LEGISLATIVO (fa le leggi) → IL PARLAMENTO, diviso in due Camere elette dai cittadini: Camera dei Deputati e Senato della Repubblica.": {
+    "en": "LEGISLATIVE POWER (makes laws) → PARLIAMENT, split into two citizen-elected Chambers: Chamber of Deputies and Senate of the Republic.",
+    "fr": "POUVOIR LÉGISLATIF (fait les lois) → LE PARLEMENT, divisé en deux Chambres élues : Chambre des députés et Sénat de la République.",
+    "es": "PODER LEGISLATIVO (hace las leyes) → EL PARLAMENTO, dividido en dos Cámaras elegidas: Cámara de Diputados y Senado de la República.",
+    "ar": "السلطة التشريعية (تسن القوانين) → البرلمان، المنقسم إلى غرفتين منتخبتين: مجلس النواب ومجلس الشيوخ.",
+    "uk": "ЗАКОНОДАВЧА ВЛАДА (ухвалює закони) → ПАРЛАМЕНТ із двох обраних палат: Палати депутатів і Сенату Республіки.",
+    "zh": "立法权（制定法律）→ 议会，分为由公民选举产生的两院：众议院和共和国参议院。"
+  },
+  "🇮🇹 I Garanti della Costituzione": {
+    "en": "🇮🇹 Guardians of the Constitution",
+    "fr": "🇮🇹 Les garants de la Constitution",
+    "es": "🇮🇹 Los garantes de la Constitución",
+    "ar": "🇮🇹 ضامنو الدستور",
+    "uk": "🇮🇹 Гаранти Конституції",
+    "zh": "🇮🇹 宪法的守护者"
+  },
+  "IL PRESIDENTE DELLA REPUBBLICA: è il Capo dello Stato, rappresenta l'unità nazionale, vive al Quirinale e resta in carica 7 anni.": {
+    "en": "THE PRESIDENT OF THE REPUBLIC: Head of State, represents national unity, resides at the Quirinale Palace, and serves a 7-year term.",
+    "fr": "LE PRÉSIDENT DE LA RÉPUBLIQUE : Chef de l'État, représente l'unité nationale, réside au Quirinal et reste en fonction 7 ans.",
+    "es": "EL PRESIDENTE DE LA REPÚBLICA: Jefe del Estado, representa la unidad nacional, vive en el Quirinal y dura 7 años.",
+    "ar": "رئيس الجمهورية: رئيس الدولة، يمثل الوحدة الوطنية، يقيم في قصر الكويرينالي وتدوم ولايته 7 سنوات.",
+    "uk": "ПРЕЗИДЕНТ РЕСПУБЛІКИ: глава держави, символ національної єдності, працює в Квіриналі й обирається на 7 років.",
+    "zh": "共和国总统：国家元首，代表国家统一，居住在奎里纳莱宫，任期7年。"
+  },
+  "1. Quale organo della Repubblica Italiana ha il compito di discutere e approvare le LEGGI (potere legislativo)?": {
+    "en": "1. Which body of the Italian Republic debates and passes LAWS (legislative power)?",
+    "fr": "1. Quel organe de la République italienne discute et vote les LOIS (pouvoir législatif) ?",
+    "es": "1. ¿Qué órgano de la República Italiana debate y aprueba las LEYES (poder legislativo)?",
+    "ar": "1. ما الهيئة في الجمهورية الإيطالية المكلفة بمناقشة القوانين وإقرارها (السلطة التشريعية)؟",
+    "uk": "1. Який орган Італійської Республіки обговорює й ухвалює ЗАКОНИ (законодавча влада)?",
+    "zh": "1. 意大利共和国的哪个机构负责讨论并通过法律（立法权）？"
+  },
+  "IL PARLAMENTO (Camera dei Deputati e Senato)": {
+    "en": "PARLIAMENT (Chamber of Deputies and Senate)",
+    "fr": "LE PARLEMENT (Chambre des députés et Sénat)",
+    "es": "EL PARLAMENTO (Cámara de Diputados y Senado)",
+    "ar": "البرلمان (مجلس النواب ومجلس الشيوخ)",
+    "uk": "ПАРЛАМЕНТ (Палата депутатів і Сенат)",
+    "zh": "议会（众议院和参议院）"
+  },
+  "2. Chi guida il GOVERNO italiano (potere esecutivo) insieme ai Ministri?": {
+    "en": "2. Who leads the Italian GOVERNMENT (executive power) together with the Ministers?",
+    "fr": "2. Qui dirige le GOUVERNEMENT italien (pouvoir exécutif) avec les Ministres ?",
+    "es": "2. ¿Quién dirige el GOBIERNO italiano (poder ejecutivo) junto con los Ministros?",
+    "ar": "2. من يقود الحكومة الإيطالية (السلطة التنفيذية) مع الوزراء؟",
+    "uk": "2. Хто очолює італійський УРЯД (виконавчу владу) разом із міністрами?",
+    "zh": "2. 谁与各部部长一起领导意大利政府（行政权）？"
+  },
+  "IL PRESIDENTE DEL CONSIGLIO DEI MINISTRI": {
+    "en": "THE PRIME MINISTER (President of the Council of Ministers)",
+    "fr": "LE PRÉSIDENT DU CONSEIL DES MINISTRES",
+    "es": "EL PRESIDENTE DEL CONSEJO DE MINISTROS",
+    "ar": "رئيس مجلس الوزراء",
+    "uk": "ПРЕМ'ЄР-МІНІСТР (Голова Ради Міністрів)",
+    "zh": "部长会议主席（总理）"
+  },
+  "3. Qual è il ruolo del PRESIDENTE DELLA REPUBBLICA secondo la Costituzione?": {
+    "en": "3. What is the role of the PRESIDENT OF THE REPUBLIC under the Constitution?",
+    "fr": "3. Quel est le rôle du PRÉSIDENT DE LA RÉPUBLIQUE selon la Constitution ?",
+    "es": "3. ¿Cuál es el papel del PRESIDENTE DE LA REPÚBLICA según la Constitución?",
+    "ar": "3. ما دور رئيس الجمهورية وفق الدستور؟",
+    "uk": "3. Яка роль ПРЕЗИДЕНТА РЕСПУБЛІКИ за Конституцією?",
+    "zh": "3. 根据宪法，共和国总统的职责是什么？"
+  },
+  "È il Capo dello Stato, garante della Costituzione e simbolo dell'unità nazionale (in carica 7 anni)": {
+    "en": "Head of State, guarantor of the Constitution, and symbol of national unity (7-year term)",
+    "fr": "Chef de l'État, garant de la Constitution et symbole de l'unité nationale (mandat de 7 ans)",
+    "es": "Es el Jefe del Estado, garante de la Constitución y símbolo de la unidad nacional (7 años)",
+    "ar": "هو رئيس الدولة وضامن الدستور ورمز الوحدة الوطنية (ولاية 7 سنوات)",
+    "uk": "Глава держави, гарант Конституції та символ національної єдності (термін 7 років)",
+    "zh": "国家元首、宪法保障者与国家统一的象征（任期7年）"
+  },
+  "4. Perché la MAGISTRATURA deve essere autonoma e indipendente dagli altri poteri?": {
+    "en": "4. Why must the JUDICIARY be autonomous and independent from the other powers?",
+    "fr": "4. Pourquoi la MAGISTRATURE doit-elle être autonome et indépendante des autres pouvoirs ?",
+    "es": "4. ¿Por qué debe ser autónoma e independiente la MAGISTRATURA de los demás poderes?",
+    "ar": "4. لماذا يجب أن تكون السلطة القضائية مستقلة عن السلطات الأخرى؟",
+    "uk": "4. Чому СУДОВА ВЛАДА має бути автономною й незалежною від інших гілок влади?",
+    "zh": "4. 为什么司法机构必须自主并独立于其他权力机构？"
+  },
+  "Perché i giudici devono applicare la legge in modo imparziale e uguale per tutti": {
+    "en": "Because judges must apply the law impartially and equally for everyone",
+    "fr": "Parce que les juges doivent appliquer la loi de manière impartiale et égale pour tous",
+    "es": "Porque los jueces deben aplicar la ley de forma imparcial e igual para todos",
+    "ar": "لأن القضاة يجب أن يطبقوا القانون بنزاهة ومساواة للجميع",
+    "uk": "Тому що судді повинні застосовувати закон неупереджено й однаково для всіх",
+    "zh": "因为法官必须公正且平等地对所有人适用法律"
+  },
+  "5. Quale organo speciale controlla che una nuova legge non violi i principi della Costituzione?": {
+    "en": "5. Which special body checks that a new law does not violate the Constitution's principles?",
+    "fr": "5. Quel organe spécial vérifie qu'une nouvelle loi ne viole pas les principes de la Constitution ?",
+    "es": "5. ¿Qué órgano especial controla que una nueva ley no viole los principios de la Constitución?",
+    "ar": "5. ما الهيئة الخاصة التي تتحقق من أن أي قانون جديد لا يخالف مبادئ الدستور؟",
+    "uk": "5. Який спеціальний орган перевіряє, щоб новий закон не порушував принципи Конституції?",
+    "zh": "5. 哪个专门机构审查新法律是否违反宪法原则？"
+  },
+  "LA CORTE COSTITUZIONALE": {
+    "en": "THE CONSTITUTIONAL COURT",
+    "fr": "LA COUR CONSTITUTIONNELLE",
+    "es": "EL TRIBUNAL CONSTITUCIONAL",
+    "ar": "المحكمة الدستورية",
+    "uk": "КОНСТИТУЦІЙНИЙ СУД",
+    "zh": "宪法法院"
+  },
+  "LE FESTE CIVILI E LA MEMORIA DELLA REPUBBLICA": {
+    "en": "CIVIC HOLIDAYS & MEMORY OF THE REPUBLIC",
+    "fr": "LES FÊTES CIVILES ET LA MÉMOIRE DE LA RÉPUBLIQUE",
+    "es": "LAS FIESTAS CIVILES Y LA MEMORIA DE LA REPÚBLICA",
+    "ar": "الأعياد الوطنية وذاكرة الجمهورية",
+    "uk": "ГРОМАДЯНСЬКІ СВЯТА І ПАМ'ЯТЬ РЕСПУБЛІКИ",
+    "zh": "公民节日与共和国记忆"
+  },
+  "Ventisette gennaio: Giorno della Memoria.": {
+    "en": "January 27: Holocaust Remembrance Day.",
+    "fr": "27 janvier : Journée de la Mémoire.",
+    "es": "27 de enero: Día de la Memoria.",
+    "ar": "27 يناير: يوم الذكرى.",
+    "uk": "27 січня: День пам'яті.",
+    "zh": "1月27日：大屠杀纪念日。"
+  },
+  "Venticinque aprile: Festa della Liberazione.": {
+    "en": "April 25: Liberation Day.",
+    "fr": "25 avril : Fête de la Libération.",
+    "es": "25 de abril: Día de la Liberación.",
+    "ar": "25 أبريل: عيد التحرير.",
+    "uk": "25 квітня: День Визволення.",
+    "zh": "4月25日：解放日。"
+  },
+  "Primo maggio: Festa dei Lavoratori.": {
+    "en": "May 1: Workers' Day (Labor Day).",
+    "fr": "1er mai : Fête des Travailleurs.",
+    "es": "1 de mayo: Día de los Trabajadores.",
+    "ar": "1 مايو: عيد العمال.",
+    "uk": "1 травня: День праці.",
+    "zh": "5月1日：国际劳动节。"
+  },
+  "Due giugno: Festa della Repubblica.": {
+    "en": "June 2: Republic Day.",
+    "fr": "2 juin : Fête de la République.",
+    "es": "2 de junio: Fiesta de la República.",
+    "ar": "2 يونيو: عيد الجمهورية.",
+    "uk": "2 червня: День Республіки.",
+    "zh": "6月2日：共和国日。"
+  },
+  "Esatto! Il 2 giugno 1946 nacque la Repubblica Italiana con il voto di uomini e donne!": {
+    "en": "Correct! On June 2, 1946 the Italian Republic was born with the vote of both men and women!",
+    "fr": "Exact ! Le 2 juin 1946 naissait la République italienne par le vote des hommes et des femmes !",
+    "es": "¡Exacto! ¡El 2 de junio de 1946 nació la República Italiana con el voto de hombres y mujeres!",
+    "ar": "صحيح! في 2 يونيو 1946 وُلدت الجمهورية الإيطالية بتصويت الرجال والنساء!",
+    "uk": "Правильно! 2 червня 1946 року голосуванням чоловіків і жінок народилася Італійська Республіка!",
+    "zh": "正确！1946年6月2日，意大利共和国在男女公民共同投票中诞生！"
+  },
+  "Il 2 giugno è la Festa Nazionale della Repubblica Italiana!": {
+    "en": "June 2 is the National Day of the Italian Republic!",
+    "fr": "Le 2 juin est la fête nationale de la République italienne !",
+    "es": "¡El 2 de junio es la Fiesta Nacional de la República Italiana!",
+    "ar": "2 يونيو هو العيد الوطني للجمهورية الإيطالية!",
+    "uk": "2 червня — національне свято Італійської Республіки!",
+    "zh": "6月2日是意大利共和国的国庆日！"
+  },
+  "Bravissimo! Fu una conquista storica fondamentale per l'uguaglianza e la democrazia!": {
+    "en": "Well done! It was a historic milestone for equality and democracy!",
+    "fr": "Bravo ! Ce fut une conquête historique essentielle pour l'égalité et la démocratie !",
+    "es": "¡Muy bien! ¡Fue una conquista histórica fundamental para la igualdad y la democracia!",
+    "ar": "أحسنت! كان إنجازاً تاريخياً أساسياً للمساواة والديمقراطية!",
+    "uk": "Молодець! Це було історичне досягнення для рівності й демократії!",
+    "zh": "太棒了！那是平等与民主的历史性里程碑！"
+  },
+  "Nel 1946 si votò finalmente a suffragio universale, includendo tutte le donne!": {
+    "en": "In 1946 Italy finally voted by universal suffrage, including all women!",
+    "fr": "En 1946 on vota enfin au suffrage universel, incluant toutes les femmes !",
+    "es": "¡En 1946 se votó por fin por sufragio universal, incluyendo a todas las mujeres!",
+    "ar": "في عام 1946 جرى التصويت أخيراً بالاقتراع العام شاملاً جميع النساء!",
+    "uk": "У 1946 році нарешті відбулося загальне голосування за участю всіх жінок!",
+    "zh": "1946年意大利终于实现了普选，所有女性都参与了投票！"
+  },
+  "Perfetto! Il 25 aprile celebra la liberazione dalla dittatura e il ritorno della libertà!": {
+    "en": "Perfect! April 25 celebrates liberation from dictatorship and the return of freedom!",
+    "fr": "Parfait ! Le 25 avril célèbre la libération de la dictature et le retour de la liberté !",
+    "es": "¡Perfecto! ¡El 25 de abril celebra la liberación de la dictadura y el regreso de la libertad!",
+    "ar": "ممتاز! يحتفل 25 أبريل بالتحرر من الديكتاتورية وعودة الحرية!",
+    "uk": "Чудово! 25 квітня відзначають визволення від диктатури й повернення свободи!",
+    "zh": "完美！4月25日庆祝摆脱独裁、重获自由！"
+  },
+  "La Festa dei Lavoratori si celebra il 1° maggio!": {
+    "en": "Workers' Day is celebrated on May 1!",
+    "fr": "La Fête des Travailleurs se célèbre le 1er mai !",
+    "es": "¡El Día de los Trabajadores se celebra el 1 de mayo!",
+    "ar": "يُحتفل بعيد العمال في 1 مايو!",
+    "uk": "День праці відзначають 1 травня!",
+    "zh": "劳动节在5月1日庆祝！"
+  },
+  "Esatto! Anche l'articolo 1 della Costituzione dice: \"L'Italia è una Repubblica democratica, fondata sul lavoro\"!": {
+    "en": "Correct! Article 1 of the Constitution states: \"Italy is a democratic Republic, founded on labor\"!",
+    "fr": "Exact ! L'article 1 de la Constitution dit : « L'Italie est une République démocratique, fondée sur le travail » !",
+    "es": "¡Exacto! El artículo 1 de la Constitución dice: \"Italia es una República democrática, fundada en el trabajo\"!",
+    "ar": "صحيح! المادة الأولى من الدستور تقول: «إيطاليا جمهورية ديمقراطية تقوم على العمل»!",
+    "uk": "Правильно! Стаття 1 Конституції проголошує: «Італія — демократична Республіка, заснована на праці»!",
+    "zh": "正确！宪法第一条写着：“意大利是建立在劳动基础上的民主共和国”！"
+  },
+  "Il 1° maggio è la Festa Internazionale dei Lavoratori!": {
+    "en": "May 1 is International Workers' Day!",
+    "fr": "Le 1er mai est la Journée internationale des travailleurs !",
+    "es": "¡El 1 de mayo es el Día Internacional de los Trabajadores!",
+    "ar": "الأول من مايو هو اليوم العالمي للعمال!",
+    "uk": "1 травня — Міжнародний день праці!",
+    "zh": "5月1日是国际劳动节！"
+  },
+  "Ottimo! Ricordare la storia aiuta a costruire un presente di pace e rispetto!": {
+    "en": "Great! Remembering history helps build a present of peace and respect!",
+    "fr": "Très bien ! Se souvenir de l'histoire aide à construire un présent de paix et de respect !",
+    "es": "¡Genial! ¡Recordar la historia ayuda a construir un presente de paz y respeto!",
+    "ar": "رائع! تذكّر التاريخ يساعد في بناء حاضر من السلام والاحترام!",
+    "uk": "Чудово! Пам'ять про історію допомагає будувати сьогодення миру й поваги!",
+    "zh": "很棒！铭记历史有助于建设和平与尊重的今天！"
+  },
+  "Il 27 gennaio è dedicato alla memoria storica della Shoah e contro ogni discriminazione!": {
+    "en": "January 27 is dedicated to Holocaust remembrance and standing against all discrimination!",
+    "fr": "Le 27 janvier est consacré à la mémoire de la Shoah et contre toute discrimination !",
+    "es": "¡El 27 de enero está dedicado a la memoria de la Shoah y contra toda discriminación!",
+    "ar": "27 يناير مخصص لإحياء ذكرى الهولوكوست ومناهضة كل تمييز!",
+    "uk": "27 січня присвячене пам'яті про Голокост і боротьбі проти будь-якої дискримінації!",
+    "zh": "1月27日致力于铭记大屠杀历史并反对一切歧视！"
+  },
+  "Conosci le date civili più importanti del calendario italiano che ricordano libertà, lavoro e democrazia:": {
+    "en": "Learn the key civic dates on the Italian calendar honoring freedom, labor, and democracy:",
+    "fr": "Découvre les dates civiles les plus importantes du calendrier italien célébrant liberté, travail et démocratie :",
+    "es": "Conoce las fechas civiles más importantes del calendario italiano que recuerdan libertad, trabajo y democracia:",
+    "ar": "تعرّف على أهم التواريخ الوطنية في التقويم الإيطالي التي تستحضر الحرية والعمل والديمقراطية:",
+    "uk": "Дізнайся найважливіші громадянські дати італійського календаря, присвячені свободі, праці й демократії:",
+    "zh": "了解意大利日历中纪念自由、劳动与民主的重要公民日期："
+  },
+  "🕊️ 25 APRILE — Festa della Liberazione: celebra la fine della dittatura e della guerra nel 1945 e il ritorno alla libertà.": {
+    "en": "🕊️ APRIL 25 — Liberation Day: celebrates the end of dictatorship and war in 1945 and the return of freedom.",
+    "fr": "🕊️ 25 AVRIL — Fête de la Libération : célèbre la fin de la dictature et de la guerre en 1945 et le retour à la liberté.",
+    "es": "🕊️ 25 DE ABRIL — Día de la Liberación: celebra el fin de la dictadura y la guerra en 1945 y la vuelta de la libertad.",
+    "ar": "🕊️ 25 أبريل — عيد التحرير: يحتفل بنهاية الديكتاتورية والحرب عام 1945 وعودة الحرية.",
+    "uk": "🕊️ 25 КВІТНЯ — День Визволення: вшановує кінець диктатури й війни у 1945 році та повернення свободи.",
+    "zh": "🕊️ 4月25日 — 解放日：纪念1945年结束独裁与战争、重获自由。"
+  },
+  "🛠️ 1° MAGGIO — Festa dei Lavoratori: dedicata ai diritti, alla dignità e alla sicurezza di chi lavora.": {
+    "en": "🛠️ MAY 1 — Workers' Day: dedicated to the rights, dignity, and safety of working people.",
+    "fr": "🛠️ 1er MAI — Fête des Travailleurs : dédiée aux droits, à la dignité et à la sécurité de ceux qui travaillent.",
+    "es": "🛠️ 1 DE MAYO — Día de los Trabajadores: dedicado a los derechos, la dignidad y la seguridad de quienes trabajan.",
+    "ar": "🛠️ 1 مايو — عيد العمال: مخصص لحقوق وكرامة وسلامة العاملين.",
+    "uk": "🛠️ 1 ТРАВНЯ — День праці: присвячений правам, гідності та безпеці працівників.",
+    "zh": "🛠️ 5月1日 — 劳动节：致力于维护劳动者的权利、尊严与安全。"
+  },
+  "🇮🇹 2 GIUGNO — Festa della Repubblica: ricorda il referendum del 2 giugno 1946 in cui gli italiani (per la prima volta anche le donne!) scelsero la Repubblica.": {
+    "en": "🇮🇹 JUNE 2 — Republic Day: commemorates the June 2, 1946 referendum in which Italians (including women for the first time!) chose the Republic.",
+    "fr": "🇮🇹 2 JUIN — Fête de la République : commémore le référendum du 2 juin 1946 où les Italiens (et pour la première fois les femmes !) choisirent la République.",
+    "es": "🇮🇹 2 DE JUNIO — Fiesta de la República: recuerda el referéndum del 2 de junio de 1946 en el que los italianos (¡por primera vez también las mujeres!) eligieron la República.",
+    "ar": "🇮🇹 2 يونيو — عيد الجمهورية: يحيي استفتاء 2 يونيو 1946 الذي اختار فيه الإيطاليون (ولأول مرة النساء أيضاً!) النظام الجمهوري.",
+    "uk": "🇮🇹 2 ЧЕРВНЯ — День Республіки: нагадує про референдум 2 червня 1946 року, на якому італійці (вперше разом із жінками!) обрали Республіку.",
+    "zh": "🇮🇹 6月2日 — 共和国日：纪念1946年6月2日全民公投，意大利人（女性首次参与投票！）选择了共和制。"
+  },
+  "La festa dell'inizio dell'autunno": {
+    "en": "The start-of-autumn festival",
+    "fr": "La fête du début de l'automne",
+    "es": "La fiesta del inicio del otoño",
+    "ar": "عيد بداية الخريف",
+    "uk": "Свято початку осені",
+    "zh": "初秋节"
+  },
+  "Votarono solo i cittadini con più di 60 anni": {
+    "en": "Only citizens over 60 voted",
+    "fr": "Seuls les citoyens de plus de 60 ans ont voté",
+    "es": "Solo votaron los ciudadanos mayores de 60 años",
+    "ar": "صوّت فقط المواطنون فوق 60 عاماً",
+    "uk": "Голосували лише громадяни віком понад 60 років",
+    "zh": "只有60岁以上的公民投了票"
+  },
+  "La Festa dei Lavoratori": {
+    "en": "Workers' Day",
+    "fr": "La Fête des Travailleurs",
+    "es": "El Día de los Trabajadores",
+    "ar": "عيد العمال",
+    "uk": "День праці",
+    "zh": "劳动节"
+  },
+  "All'apertura delle spiagge estive": {
+    "en": "To the opening of summer beaches",
+    "fr": "À l'ouverture des plages d'été",
+    "es": "A la apertura de las playas de verano",
+    "ar": "لافتتاح الشواطئ الصيفية",
+    "uk": "Відкриттю літніх пляжів",
+    "zh": "夏季海滩开放"
+  },
+  "Per festeggiare la fine dell'inverno": {
+    "en": "To celebrate the end of winter",
+    "fr": "Pour fêter la fin de l'hiver",
+    "es": "Para celebrar el fin del invierno",
+    "ar": "للاحتفال بنهاية الشتاء",
+    "uk": "Щоб відсвяткувати кінець зими",
+    "zh": "为了庆祝冬天结束"
+  },
+  "📅 Le Date Fondamentali della Repubblica Italiana": {
+    "en": "📅 Key Dates of the Italian Republic",
+    "fr": "📅 Les dates clés de la République italienne",
+    "es": "📅 Fechas fundamentales de la República Italiana",
+    "ar": "📅 التواريخ الأساسية للجمهورية الإيطالية",
+    "uk": "📅 Основні дати Італійської Республіки",
+    "zh": "📅 意大利共和国的关键日期"
+  },
+  "🕯️ 27 GENNAIO — Giorno della Memoria: si ricordano le vittime della Shoah e delle persecuzioni per difendere i diritti umani.": {
+    "en": "🕯️ JANUARY 27 — Remembrance Day: honors victims of the Holocaust and persecution to defend human rights.",
+    "fr": "🕯️ 27 JANVIER — Journée de la Mémoire : on commémore les victimes de la Shoah et des persécutions pour défendre les droits humains.",
+    "es": "🕯️ 27 DE ENERO — Día de la Memoria: se recuerda a las víctimas de la Shoah y las persecuciones para defender los derechos humanos.",
+    "ar": "🕯️ 27 يناير — يوم الذكرى: تُستذكر ضحايا الهولوكوست والاضطهاد للدفاع عن حقوق الإنسان.",
+    "uk": "🕯️ 27 СІЧНЯ — День пам'яті: вшановують жертв Голокосту та переслідувань на захист прав людини.",
+    "zh": "🕯️ 1月27日 — 大屠杀纪念日：悼念大屠杀与迫害的受害者，捍卫人权。"
+  },
+  "1. Che cosa si celebra in Italia il 2 GIUGNO di ogni anno?": {
+    "en": "1. What is celebrated in Italy on JUNE 2 every year?",
+    "fr": "1. Que célèbre-t-on en Italie le 2 JUIN chaque année ?",
+    "es": "1. ¿Qué se celebra en Italia el 2 DE JUNIO cada año?",
+    "ar": "1. بماذا يُحتفل في إيطاليا في 2 يونيو من كل عام؟",
+    "uk": "1. Що відзначають в Італії 2 ЧЕРВНЯ щороку?",
+    "zh": "1. 意大利每年6月2日庆祝什么节日？"
+  },
+  "LA FESTA DELLA REPUBBLICA (referendum del 1946)": {
+    "en": "REPUBLIC DAY (1946 referendum)",
+    "fr": "LA FÊTE DE LA RÉPUBLIQUE (référendum de 1946)",
+    "es": "LA FIESTA DE LA REPÚBLICA (referéndum de 1946)",
+    "ar": "عيد الجمهورية (استفتاء 1946)",
+    "uk": "ДЕНЬ РЕСПУБЛІКИ (референдум 1946 року)",
+    "zh": "共和国日（1946年公投）"
+  },
+  "2. Quale grande novità storica avvenne nelle votazioni del 2 giugno 1946 in Italia?": {
+    "en": "2. What historic milestone happened in the June 2, 1946 vote in Italy?",
+    "fr": "2. Quelle grande nouveauté historique eut lieu lors du vote du 2 juin 1946 en Italie ?",
+    "es": "2. ¿Qué gran novedad histórica ocurrió en las votaciones del 2 de junio de 1946 en Italia?",
+    "ar": "2. ما الحدث التاريخي الكبير الذي وقع في تصويت 2 يونيو 1946 في إيطاليا؟",
+    "uk": "2. Яка велика історична подія відбулася на голосуванні 2 червня 1946 року в Італії?",
+    "zh": "2. 1946年6月2日意大利投票中发生了什么重大历史突破？"
+  },
+  "Per la prima volta nella storia nazionale votarono anche tutte le DONNE (suffragio universale)": {
+    "en": "For the first time in national history all WOMEN also voted (universal suffrage)",
+    "fr": "Pour la première fois dans l'histoire nationale toutes les FEMMES ont aussi voté (suffrage universel)",
+    "es": "Por primera vez en la historia nacional votaron también todas las MUJERES (sufragio universal)",
+    "ar": "لأول مرة في التاريخ الوطني صوّتت جميع النساء أيضاً (الاقتراع العام)",
+    "uk": "Уперше в національній історії проголосували й усі ЖІНКИ (загальне виборче право)",
+    "zh": "全国历史上所有女性首次参加投票（普选权）"
+  },
+  "3. Quale ricorrenza si celebra il 25 APRILE in tutta Italia?": {
+    "en": "3. Which observance is celebrated on APRIL 25 across Italy?",
+    "fr": "3. Quelle célébration a lieu le 25 AVRIL dans toute l'Italie ?",
+    "es": "3. ¿Qué festividad se celebra el 25 DE ABRIL en toda Italia?",
+    "ar": "3. ما المناسبة التي يُحتفل بها في 25 أبريل في كل إيطاليا؟",
+    "uk": "3. Яке свято відзначають 25 КВІТНЯ по всій Італії?",
+    "zh": "3. 4月25日全意大利庆祝什么纪念日？"
+  },
+  "LA FESTA DELLA LIBERAZIONE (1945)": {
+    "en": "LIBERATION DAY (1945)",
+    "fr": "LA FÊTE DE LA LIBÉRATION (1945)",
+    "es": "EL DÍA DE LA LIBERACIÓN (1945)",
+    "ar": "عيد التحرير (1945)",
+    "uk": "ДЕНЬ ВИЗВОЛЕННЯ (1945)",
+    "zh": "解放日（1945年）"
+  },
+  "4. A che cosa è dedicato il 1° MAGGIO in Italia e in molti Paesi del mondo?": {
+    "en": "4. What is MAY 1 dedicated to in Italy and many countries worldwide?",
+    "fr": "4. À quoi le 1er MAI est-il dédié en Italie et dans de nombreux pays ?",
+    "es": "4. ¿A qué está dedicado el 1 DE MAYO en Italia y en muchos países del mundo?",
+    "ar": "4. لماذا يُخصص الأول من مايو في إيطاليا وكثير من دول العالم؟",
+    "uk": "4. Чому присвячене 1 ТРАВНЯ в Італії та багатьох країнах світу?",
+    "zh": "4. 在意大利和世界许多国家，5月1日是献给什么的？"
+  },
+  "Ai diritti, alla dignità e alla sicurezza delle lavoratrici e dei lavoratori": {
+    "en": "To the rights, dignity, and safety of all working women and men",
+    "fr": "Aux droits, à la dignité et à la sécurité des travailleuses et des travailleurs",
+    "es": "A los derechos, la dignidad y la seguridad de las trabajadoras y los trabajadores",
+    "ar": "لحقوق وكرامة وسلامة العاملات والعمال",
+    "uk": "Правам, гідності та безпеці працівниць і працівників",
+    "zh": "献给全体男女劳动者的权利、尊严与安全"
+  },
+  "5. Perché il 27 GENNAIO si celebra il Giorno della Memoria nelle scuole e nelle piazze?": {
+    "en": "5. Why is Remembrance Day observed on JANUARY 27 in schools and public squares?",
+    "fr": "5. Pourquoi célèbre-t-on la Journée de la Mémoire le 27 JANVIER dans les écoles et sur les places ?",
+    "es": "5. ¿Por qué se celebra el 27 DE ENERO el Día de la Memoria en escuelas y plazas?",
+    "ar": "5. لماذا يُحتفل في 27 يناير بيوم الذكرى في المدارس والساحات؟",
+    "uk": "5. Чому 27 СІЧНЯ у школах і на площах відзначають День пам'яті?",
+    "zh": "5. 为什么1月27日在学校和广场纪念大屠杀纪念日？"
+  },
+  "Per ricordare le vittime della Shoah e difendere ogni giorno il rispetto e i diritti umani": {
+    "en": "To remember the victims of the Holocaust and defend respect and human rights every day",
+    "fr": "Pour se souvenir des victimes de la Shoah et défendre chaque jour le respect et les droits humains",
+    "es": "Para recordar a las víctimas de la Shoah y defender cada día el respeto y los derechos humanos",
+    "ar": "لتذكّر ضحايا الهولوكوست والدفاع كل يوم عن الاحترام وحقوق الإنسان",
+    "uk": "Щоб пам'ятати жертв Голокосту й щодня захищати повагу та права людини",
+    "zh": "为了铭记大屠杀受害者，每天捍卫尊重与人权"
+  },
+  "CONVERSAZIONE 3° TIPO: COSTRUIRE DOMANDE CON LO SLASH (/)": {
+    "en": "TYPE-3 CONVERSATION: BUILDING QUESTIONS WITH SLASHES (/)",
+    "fr": "CONVERSATION TYPE 3 : CONSTRUIRE DES QUESTIONS AVEC DES SLASHS (/)",
+    "es": "CONVERSACIÓN TIPO 3: CONSTRUIR PREGUNTAS CON BARRAS (/)",
+    "ar": "محادثة النوع الثالث: بناء الأسئلة باستخدام الشرطة المائلة (/)",
+    "uk": "РОЗМОВА 3-ГО ТИПУ: ПОБУДОВА ЗАПИТАНЬ ІЗ РИСКОЮ (/)",
+    "zh": "第3类对话：用斜杠（/）词条构建问句"
+  },
+  "Vai a scuola?": {
+    "en": "Are you going to school?",
+    "fr": "Tu vas à l'école ?",
+    "es": "¿Vas a la escuela?",
+    "ar": "هل تذهب إلى المدرسة؟",
+    "uk": "Ти йдеш до школи?",
+    "zh": "你去上学吗？"
+  },
+  "Quando parte il treno per Roma?": {
+    "en": "When does the train to Rome leave?",
+    "fr": "Quand part le train pour Rome ?",
+    "es": "¿Cuándo sale el tren para Roma?",
+    "ar": "متى ينطلق القطار إلى روما؟",
+    "uk": "Коли відправляється поїзд до Рима?",
+    "zh": "去罗马的火车什么时候出发？"
+  },
+  "Hai già preparato il discorso per domani?": {
+    "en": "Have you already prepared the presentation for tomorrow?",
+    "fr": "As-tu déjà préparé l'exposé pour demain ?",
+    "es": "¿Ya has preparado el discurso para mañana?",
+    "ar": "هل أعددتَ الخطاب لغد بالفعل؟",
+    "uk": "Ти вже підготував виступ на завтра?",
+    "zh": "你已经准备好明天的演讲了吗？"
+  },
+  "Esatto! Hai coniugato \"abitare\" (abiti) e aggiunto la preposizione articolata \"alla\"!": {
+    "en": "Correct! You conjugated \"abitare\" (abiti) and added the articulated preposition \"alla\"!",
+    "fr": "Exact ! Tu as conjugué « abitare » (abiti) et ajouté la préposition articulée « alla » !",
+    "es": "¡Exacto! ¡Has conjugado \"abitare\" (abiti) y añadido la preposición articulada \"alla\"!",
+    "ar": "صحيح! صرّفتَ الفعل «abitare» (abiti) وأضفتَ حرف الجر المعرّف «alla»!",
+    "uk": "Правильно! Ти провідміняв «abitare» (abiti) і додав злитий прийменник «alla»!",
+    "zh": "正确！你变位了“abitare”（abiti）并加上了缩合前置词“alla”！"
+  },
+  "Bisogna coniugare il verbo (abiti) e inserire la preposizione articolata (alla)!": {
+    "en": "You must conjugate the verb (abiti) and include the articulated preposition (alla)!",
+    "fr": "Il faut conjuguer le verbe (abiti) et insérer la préposition articulée (alla) !",
+    "es": "¡Hay que conjugar el verbo (abiti) e incluir la preposición articulada (alla)!",
+    "ar": "يجب تصريف الفعل (abiti) وإدراج حرف الجر المعرّف (alla)!",
+    "uk": "Потрібно провідміняти дієслово (abiti) і вставити злитий прийменник (alla)!",
+    "zh": "必须把动词变位（abiti）并加上缩合前置词（alla）！"
+  },
+  "Bravissimo! Tempo passato prossimo corretto, avverbio \"già\" al posto giusto e preposizione \"di\"!": {
+    "en": "Well done! Correct past tense, adverb \"già\" in the right spot, and preposition \"di\"!",
+    "fr": "Bravo ! Passé composé correct, adverbe « già » à la bonne place et préposition « di » !",
+    "es": "¡Muy bien! ¡Pasado perfecto correcto, adverbio \"già\" en su lugar y preposición \"di\"!",
+    "ar": "أحسنت! ماضٍ قريب صحيح، والظرف «già» في مكانه الصحيح وحرف الجر «di»!",
+    "uk": "Молодець! Правильний минулий час, прислівник «già» на своєму місці й прийменник «di»!",
+    "zh": "太棒了！近过去时正确，副词“già”位置准确，前置词“di”也用对了！"
+  },
+  "VISITARE usa AVERE (avete visitato) e servono articolo e preposizione!": {
+    "en": "VISITARE uses AVERE (avete visitato), and you need the article and preposition!",
+    "fr": "VISITARE utilise AVERE (avete visitato), et il faut l'article et la préposition !",
+    "es": "¡VISITARE usa AVERE (avete visitato) y hacen falta el artículo y la preposición!",
+    "ar": "الفعل VISITARE يأخذ AVERE (avete visitato) ونحتاج الأداة وحرف الجر!",
+    "uk": "VISITARE вживається з AVERE (avete visitato), а також потрібні артикль і прийменник!",
+    "zh": "VISITARE 搭配助动词 AVERE（avete visitato），而且还需要冠词和前置词！"
+  },
+  "Perfetto! Registro formale impeccabile per una lezione o un ufficio!": {
+    "en": "Perfect! Impeccable formal register for a class or an office!",
+    "fr": "Parfait ! Registre formel impeccable pour un cours ou un bureau !",
+    "es": "¡Perfecto! ¡Registro formal impecable para una clase o una oficina!",
+    "ar": "ممتاز! أسلوب رسمي مثالي لحصة دراسية أو مكتب!",
+    "uk": "Чудово! Бездоганний офіційний стиль для уроку чи установи!",
+    "zh": "完美！适用于课堂或办事处的地道敬语！"
+  },
+  "Con \"Lei\" e cortesia usiamo POTREBBE + articolo LA!": {
+    "en": "With polite \"Lei\" we use POTREBBE + the article LA!",
+    "fr": "Avec le « Lei » de politesse on utilise POTREBBE + l'article LA !",
+    "es": "¡Con el \"Lei\" de cortesía usamos POTREBBE + el artículo LA!",
+    "ar": "مع صيغة الاحترام «Lei» نستخدم POTREBBE + أداة التعريف LA!",
+    "uk": "Із ввічливим «Lei» вживаємо POTREBBE + артикль LA!",
+    "zh": "用敬称“Lei”和礼貌语气时要用 POTREBBE + 冠词 LA！"
+  },
+  "Esatto! Futuro semplice (comincerà) + articolo LA + preposizione DI!": {
+    "en": "Correct! Simple future (comincerà) + article LA + preposition DI!",
+    "fr": "Exact ! Futur simple (comincerà) + article LA + préposition DI !",
+    "es": "¡Exacto! ¡Futuro simple (comincerà) + artículo LA + preposición DI!",
+    "ar": "صحيح! المستقبل البسيط (comincerà) + أداة التعريف LA + حرف الجر DI!",
+    "uk": "Правильно! Простий майбутній час (comincerà) + артикль LA + прийменник DI!",
+    "zh": "正确！简单将来时（comincerà）+ 冠词 LA + 前置词 DI！"
+  },
+  "Con \"domani\" serve il futuro (comincerà), non il passato!": {
+    "en": "With \"domani\" (tomorrow) you need the future (comincerà), not the past!",
+    "fr": "Avec « domani » (demain) il faut le futur (comincerà), pas le passé !",
+    "es": "¡Con \"domani\" (mañana) hace falta el futuro (comincerà), no el pasado!",
+    "ar": "مع «domani» (غداً) نحتاج المستقبل (comincerà) وليس الماضي!",
+    "uk": "Із «domani» (завтра) потрібен майбутній час (comincerà), а не минулий!",
+    "zh": "搭配“domani”（明天）要用将来时（comincerà），不用过去时！"
+  },
+  "Ottimo! Per chiedere una durata ancora in corso in italiano si inizia con \"DA quanto tempo...?\"!": {
+    "en": "Great! To ask about an ongoing duration in Italian, start with \"DA quanto tempo...?\"!",
+    "fr": "Très bien ! Pour demander une durée en cours en italien on commence par « DA quanto tempo...? » !",
+    "es": "¡Genial! ¡Para preguntar por una duración en curso en italiano se empieza con \"DA quanto tempo...?\"!",
+    "ar": "رائع! للسؤال عن مدة لا تزال مستمرة بالإيطالية نبدأ بـ «DA quanto tempo...?»!",
+    "uk": "Чудово! Щоб запитати про тривалість, яка ще триває, італійською починаємо з «DA quanto tempo...?»!",
+    "zh": "很棒！意大利语询问仍在持续的时长，要以“DA quanto tempo...?”开头！"
+  },
+  "La formula corretta per la durata è \"DA quanto tempo studi...?\"!": {
+    "en": "The right formula for duration is \"DA quanto tempo studi...?\"!",
+    "fr": "La bonne formule pour la durée est « DA quanto tempo studi...? » !",
+    "es": "¡La fórmula correcta para la duración es \"DA quanto tempo studi...?\"!",
+    "ar": "الصيغة الصحيحة للمدة هي «DA quanto tempo studi...?»!",
+    "uk": "Правильна формула для тривалості — «DA quanto tempo studi...?»!",
+    "zh": "询问时长的正确句型是“DA quanto tempo studi...?”！"
+  },
+  "Allenati con il metodo del 3° tipo: trasforma le parole separate da \"/\" in domande italiane naturali e con la giusta intonazione!": {
+    "en": "Practice with the Type-3 method: turn words separated by \"/\" into natural Italian questions with proper intonation!",
+    "fr": "Entraîne-toi avec la méthode de type 3 : transforme les mots séparés par « / » en questions italiennes naturelles avec la bonne intonation !",
+    "es": "¡Entrena con el método de tipo 3: transforma las palabras separadas por \"/\" en preguntas italianas naturales con la entonación adecuada!",
+    "ar": "تدرّب بأسلوب النوع الثالث: حوّل الكلمات المفصولة بـ «/» إلى أسئلة إيطالية طبيعية بالنبرة الصحيحة!",
+    "uk": "Тренуйся за методом 3-го типу: перетвори слова, розділені «/», на природні італійські запитання з правильною інтонацією!",
+    "zh": "用第3类方法练习：把用“/”分隔的词组转化为自然且语调准确的意大利语问句！"
+  },
+  "2. Aggiungi preposizioni e articoli mancanti (\"quando / partire / treno / Roma\" → \"Quando parte il treno per Roma?\").": {
+    "en": "2. Add missing prepositions and articles (\"quando / partire / treno / Roma\" → \"Quando parte il treno per Roma?\").",
+    "fr": "2. Ajoute les prépositions et articles manquants (« quando / partire / treno / Roma » → « Quando parte il treno per Roma? »).",
+    "es": "2. Añade las preposiciones y artículos que faltan (\"quando / partire / treno / Roma\" → \"Quando parte il treno per Roma?\").",
+    "ar": "2. أضف حروف الجر وأدوات التعريف الناقصة («quando / partire / treno / Roma» → «Quando parte il treno per Roma?»).",
+    "uk": "2. Додай відсутні прийменники й артиклі («quando / partire / treno / Roma» → «Quando parte il treno per Roma?»).",
+    "zh": "2. 补全缺少的前置词和冠词（“quando / partire / treno / Roma” → “Quando parte il treno per Roma?”）。"
+  },
+  "3. Usa l'intonazione crescente alla fine della domanda: in italiano basta il tono della voce per fare una domanda!": {
+    "en": "3. Use rising intonation at the end: in Italian, your voice tone alone turns a sentence into a question!",
+    "fr": "3. Utilise une intonation montante en fin de phrase : en italien, le ton de la voix suffit pour poser une question !",
+    "es": "3. Usa entonación ascendente al final: en italiano basta el tono de voz para hacer una pregunta.",
+    "ar": "3. استخدم نبرة صاعدة في نهاية السؤال: في الإيطالية تكفي نبرة الصوت لتحويل الجملة إلى سؤال!",
+    "uk": "3. Використовуй висхідну інтонацію в кінці: в італійській достатньо тону голосу, щоб поставити запитання!",
+    "zh": "3. 句尾用升调：在意大利语中，光靠语调就能构成问句！"
+  },
+  "Tu abitare vicino stazione?": {
+    "en": "You live near station? (Tu abitare vicino stazione?)",
+    "fr": "Toi habiter près gare ? (Tu abitare vicino stazione?)",
+    "es": "¿Tú vivir cerca estación? (Tu abitare vicino stazione?)",
+    "ar": "Tu abitare vicino stazione? (أنت تسكن قرب محطة؟)",
+    "uk": "Tu abitare vicino stazione? (Ти жити біля станція?)",
+    "zh": "Tu abitare vicino stazione?（你住车站附近？）"
+  },
+  "Siete visitare museo storia?": {
+    "en": "Siete visitare museo storia? (visit history museum?)",
+    "fr": "Siete visitare museo storia? (visiter musée histoire ?)",
+    "es": "Siete visitare museo storia? (¿visitar museo historia?)",
+    "ar": "Siete visitare museo storia? (زيارة متحف التاريخ؟)",
+    "uk": "Siete visitare museo storia? (відвідати музей історії?)",
+    "zh": "Siete visitare museo storia?（参观历史博物馆？）"
+  },
+  "Puoi ripetere domanda?": {
+    "en": "Can you repeat question? (Puoi ripetere domanda?)",
+    "fr": "Peux-tu répéter question ? (Puoi ripetere domanda?)",
+    "es": "¿Puedes repetir pregunta? (Puoi ripetere domanda?)",
+    "ar": "Puoi ripetere domanda? (هل تستطيع تكرار سؤال؟)",
+    "uk": "Puoi ripetere domanda? (Можеш повторити питання?)",
+    "zh": "Puoi ripetere domanda?（你能重复问题吗？）"
+  },
+  "A che ora cominciavo la lezione?": {
+    "en": "What time was I starting the lesson? (A che ora cominciavo la lezione?)",
+    "fr": "À quelle heure commençais-je la leçon ?",
+    "es": "¿A qué hora empezaba yo la clase?",
+    "ar": "في أي ساعة كنتُ أبدأ الحصة؟",
+    "uk": "О котрій годині я починав урок?",
+    "zh": "我几点开始上课来着？"
+  },
+  "Con quanto tempo studiare italiano?": {
+    "en": "With how much time study Italian? (Con quanto tempo studiare italiano?)",
+    "fr": "Avec combien de temps étudier italien ?",
+    "es": "¿Con cuánto tiempo estudiar italiano?",
+    "ar": "Con quanto tempo studiare italiano? (بكم من الوقت دراسة الإيطالية؟)",
+    "uk": "Con quanto tempo studiare italiano? (Зі скільки часу вивчати італійську?)",
+    "zh": "Con quanto tempo studiare italiano?（用多长时间学意大利语？）"
+  },
+  "❓ Come Trasformare una Traccia \"/\" in una Domanda Perfetta": {
+    "en": "❓ How to Turn a \"/\" Prompt into a Perfect Question",
+    "fr": "❓ Comment transformer une piste « / » en question parfaite",
+    "es": "❓ Cómo transformar una pista \"/\" en una pregunta perfecta",
+    "ar": "❓ كيف تحوّل كلمات «/» إلى سؤال مثالي",
+    "uk": "❓ Як перетворити підказку з «/» на бездоганне запитання",
+    "zh": "❓ 如何把“/”词条变成完美问句"
+  },
+  "1. Coniuga il verbo alla persona e al tempo giusti (\"tu / andare / scuola\" → \"Vai a scuola?\").": {
+    "en": "1. Conjugate the verb in the right person and tense (\"tu / andare / scuola\" → \"Vai a scuola?\").",
+    "fr": "1. Conjugue le verbe à la bonne personne et au bon temps (« tu / andare / scuola » → « Vai a scuola? »).",
+    "es": "1. Conjuga el verbo en la persona y el tiempo adecuados (\"tu / andare / scuola\" → \"Vai a scuola?\").",
+    "ar": "1. صرّف الفعل بالضمير والزمن الصحيحين («tu / andare / scuola» → «Vai a scuola?»).",
+    "uk": "1. Провідміняй дієслово в потрібній особі та часі («tu / andare / scuola» → «Vai a scuola?»).",
+    "zh": "1. 按正确的人称和时态变位动词（“tu / andare / scuola” → “Vai a scuola?”）。"
+  },
+  "1. Trasforma in domanda corretta (tu, presente): \"tu / abitare / vicino / stazione\"": {
+    "en": "1. Turn into a correct question (you, present): \"tu / abitare / vicino / stazione\"",
+    "fr": "1. Transforme en question correcte (tu, présent) : « tu / abitare / vicino / stazione »",
+    "es": "1. Transforma en pregunta correcta (tú, presente): \"tu / abitare / vicino / stazione\"",
+    "ar": "1. حوّل إلى سؤال صحيح (أنت، مضارع): «tu / abitare / vicino / stazione»",
+    "uk": "1. Перетвори на правильне запитання (ти, теперішній час): «tu / abitare / vicino / stazione»",
+    "zh": "1. 改写成正确的问句（你，现在时）：“tu / abitare / vicino / stazione”"
+  },
+  "Abiti vicino alla stazione?": {
+    "en": "Do you live near the station?",
+    "fr": "Habites-tu près de la gare ?",
+    "es": "¿Vives cerca de la estación?",
+    "ar": "هل تسكن بالقرب من المحطة؟",
+    "uk": "Ти живеш біля станції?",
+    "zh": "你住在车站附近吗？"
+  },
+  "2. Trasforma in domanda corretta (passato prossimo): \"voi / visitare / già / museo / storia\"": {
+    "en": "2. Turn into a correct question (past tense): \"voi / visitare / già / museo / storia\"",
+    "fr": "2. Transforme en question correcte (passé composé) : « voi / visitare / già / museo / storia »",
+    "es": "2. Transforma en pregunta correcta (pasado): \"voi / visitare / già / museo / storia\"",
+    "ar": "2. حوّل إلى سؤال صحيح (ماضٍ قريب): «voi / visitare / già / museo / storia»",
+    "uk": "2. Перетвори на правильне запитання (минулий час): «voi / visitare / già / museo / storia»",
+    "zh": "2. 改写成正确的问句（近过去时）：“voi / visitare / già / museo / storia”"
+  },
+  "Avete già visitato il museo di storia?": {
+    "en": "Have you already visited the history museum?",
+    "fr": "Avez-vous déjà visité le musée d'histoire ?",
+    "es": "¿Ya habéis visitado el museo de historia?",
+    "ar": "هل زرتم متحف التاريخ بالفعل؟",
+    "uk": "Ви вже відвідали історичний музей?",
+    "zh": "你们已经参观过历史博物馆了吗？"
+  },
+  "3. Trasforma in domanda formale (Lei, condizionale di cortesia): \"Lei / potere / ripetere / domanda / per favore\"": {
+    "en": "3. Turn into a formal polite question (Lei, conditional): \"Lei / potere / ripetere / domanda / per favore\"",
+    "fr": "3. Transforme en question formelle (Lei, conditionnel de politesse) : « Lei / potere / ripetere / domanda / per favore »",
+    "es": "3. Transforma en pregunta formal (Lei, condicional de cortesía): \"Lei / potere / ripetere / domanda / per favore\"",
+    "ar": "3. حوّل إلى سؤال رسمي مهذّب (Lei، الشرطي): «Lei / potere / ripetere / domanda / per favore»",
+    "uk": "3. Перетвори на ввічливе офіційне запитання (Lei): «Lei / potere / ripetere / domanda / per favore»",
+    "zh": "3. 改写成礼貌敬语问句（Lei，条件式）：“Lei / potere / ripetere / domanda / per favore”"
+  },
+  "Potrebbe ripetere la domanda, per favore?": {
+    "en": "Could you repeat the question, please?",
+    "fr": "Pourriez-vous répéter la question, s'il vous plaît ?",
+    "es": "¿Podría repetir la pregunta, por favor?",
+    "ar": "هل يمكنك تكرار السؤال، من فضلك؟",
+    "uk": "Чи могли б Ви повторити запитання, будь ласка?",
+    "zh": "请问您能把问题再重复一遍吗？"
+  },
+  "4. Trasforma in domanda al futuro: \"a che ora / cominciare / domani / lezione / geografia\"": {
+    "en": "4. Turn into a future-tense question: \"a che ora / cominciare / domani / lezione / geografia\"",
+    "fr": "4. Transforme en question au futur : « a che ora / cominciare / domani / lezione / geografia »",
+    "es": "4. Transforma en pregunta en futuro: \"a che ora / cominciare / domani / lezione / geografia\"",
+    "ar": "4. حوّل إلى سؤال في المستقبل: «a che ora / cominciare / domani / lezione / geografia»",
+    "uk": "4. Перетвори на запитання в майбутньому часі: «a che ora / cominciare / domani / lezione / geografia»",
+    "zh": "4. 改写成将来时问句：“a che ora / cominciare / domani / lezione / geografia”"
+  },
+  "A che ora comincerà domani la lezione di geografia?": {
+    "en": "What time will the geography lesson start tomorrow?",
+    "fr": "À quelle heure commencera le cours de géographie demain ?",
+    "es": "¿A qué hora empezará mañana la clase de geografía?",
+    "ar": "في أي ساعة ستبدأ حصة الجغرافيا غداً؟",
+    "uk": "О котрій годині завтра почнеться урок географії?",
+    "zh": "明天的地理课几点开始？"
+  },
+  "5. Trasforma in domanda corretta: \"quanto tempo / studiare / tu / italiano\"": {
+    "en": "5. Turn into a correct question: \"quanto tempo / studiare / tu / italiano\"",
+    "fr": "5. Transforme en question correcte : « quanto tempo / studiare / tu / italiano »",
+    "es": "5. Transforma en pregunta correcta: \"quanto tempo / studiare / tu / italiano\"",
+    "ar": "5. حوّل إلى سؤال صحيح: «quanto tempo / studiare / tu / italiano»",
+    "uk": "5. Перетвори на правильне запитання: «quanto tempo / studiare / tu / italiano»",
+    "zh": "5. 改写成正确的问句：“quanto tempo / studiare / tu / italiano”"
+  },
+  "Da quanto tempo studi italiano?": {
+    "en": "How long have you been studying Italian?",
+    "fr": "Depuis combien de temps étudies-tu l'italien ?",
+    "es": "¿Desde hace cuánto tiempo estudias italiano?",
+    "ar": "منذ متى وأنت تدرس الإيطالية؟",
+    "uk": "Скільки часу ти вивчаєш італійську?",
+    "zh": "你学意大利语多长时间了？"
+  },
+  "ASCOLTO, APPUNTO E AZIONE: RICHIESTE CORTESI E RISPOSTE": {
+    "en": "LISTEN, NOTE & ACT: POLITE REQUESTS & RESPONSES",
+    "fr": "ÉCOUTE, NOTE ET ACTION : DEMANDES POLIES ET RÉPONSES",
+    "es": "ESCUCHA, APUNTA Y ACTÚA: PETICIONES CORTESES Y RESPUESTAS",
+    "ar": "استماع وتدوين وعمل: الطلبات المهذبة والردود",
+    "uk": "СЛУХАННЯ, НОТАТКИ І ДІЯ: ВВІЧЛИВІ ПРОХАННЯ Й ВІДПОВІДІ",
+    "zh": "听、记、行：礼貌请求与回应"
+  },
+  "Posso sapere come ti chiami? Posso sapere quando sei nato? Posso sapere se fai sport?": {
+    "en": "May I know your name? May I know when you were born? May I know if you play sports?",
+    "fr": "Puis-je savoir comment tu t'appelles ? Puis-je savoir quand tu es né ? Puis-je savoir si tu fais du sport ?",
+    "es": "¿Puedo saber cómo te llamas? ¿Puedo saber cuándo naciste? ¿Puedo saber si haces deporte?",
+    "ar": "هل يمكنني معرفة اسمك؟ هل يمكنني معرفة متى وُلدت؟ هل يمكنني معرفة إن كنت تمارس الرياضة؟",
+    "uk": "Можна дізнатися, як тебе звати? Коли ти народився? Чи займаєшся ти спортом?",
+    "zh": "请问你叫什么名字？请问你什么时候出生？请问你做运动吗？"
+  },
+  "Puoi aprire la finestra, per favore? Puoi spegnere la luce? Puoi spostarti un attimo?": {
+    "en": "Can you open the window, please? Can you turn off the light? Can you move aside for a moment?",
+    "fr": "Peux-tu ouvrir la fenêtre, s'il te plaît ? Peux-tu éteindre la lumière ? Peux-tu te décaler un instant ?",
+    "es": "¿Puedes abrir la ventana, por favor? ¿Puedes apagar la luz? ¿Puedes apartarte un momento?",
+    "ar": "هل يمكنك فتح النافذة، من فضلك؟ هل يمكنك إطفاء النور؟ هل يمكنك التنحي لحظة؟",
+    "uk": "Можеш відчинити вікно, будь ласка? Можеш вимкнути світло? Можеш відійти на хвилинку?",
+    "zh": "请问你能打开窗户吗？你能关一下灯吗？你能让一下吗？"
+  },
+  "Sì, certo, lo faccio subito! Mi dispiace, adesso non posso.": {
+    "en": "Yes, of course, I'll do it right away! I'm sorry, I can't right now.",
+    "fr": "Oui, bien sûr, je le fais tout de suite ! Désolé, je ne peux pas maintenant.",
+    "es": "¡Sí, claro, lo hago enseguida! Lo siento, ahora no puedo.",
+    "ar": "نعم، بالتأكيد، سأفعل ذلك فوراً! آسف، لا أستطيع الآن.",
+    "uk": "Так, звісно, зроблю це зараз! Вибач, зараз я не можу.",
+    "zh": "好的，当然，我马上做！对不起，我现在不行。"
+  },
+  "Esatto! Hai capito la richiesta, usato il pronome diretto LA e svolto l'azione!": {
+    "en": "Correct! You understood the request, used the direct pronoun LA, and performed the action!",
+    "fr": "Exact ! Tu as compris la demande, utilisé le pronom direct LA et accompli l'action !",
+    "es": "¡Exacto! ¡Entendiste la petición, usaste el pronombre directo LA y realizaste la acción!",
+    "ar": "صحيح! فهمتَ الطلب واستخدمتَ الضمير المباشر LA ونفّذتَ العمل!",
+    "uk": "Правильно! Ти зрозумів прохання, використав прямий займенник LA і виконав дію!",
+    "zh": "正确！你听懂了请求，用对了直接宾语代词 LA，并完成了动作！"
+  },
+  "Ascolta bene la domanda: riguarda aprire la finestra!": {
+    "en": "Listen carefully to the question: it is about opening the window!",
+    "fr": "Écoute bien la question : il s'agit d'ouvrir la fenêtre !",
+    "es": "¡Escucha bien la pregunta: se trata de abrir la ventana!",
+    "ar": "استمع جيداً للسؤال: الأمر يتعلق بفتح النافذة!",
+    "uk": "Уважно послухай запитання: йдеться про відчинення вікна!",
+    "zh": "仔细听问题：问的是打开窗户！"
+  },
+  "Bravissimo! Risposta completa, chiara e coerente con la domanda!": {
+    "en": "Well done! A complete, clear answer that matches the question!",
+    "fr": "Bravo ! Une réponse complète, claire et cohérente avec la question !",
+    "es": "¡Muy bien! ¡Respuesta completa, clara y coherente con la pregunta!",
+    "ar": "أحسنت! إجابة كاملة وواضحة ومتوافقة مع السؤال!",
+    "uk": "Молодець! Повна, чітка й логічна відповідь на запитання!",
+    "zh": "太棒了！回答完整、清晰且切题！"
+  },
+  "La domanda chiedeva informazioni sullo sport, non sull'indirizzo!": {
+    "en": "The question asked about sports, not your address!",
+    "fr": "La question portait sur le sport, pas sur ton adresse !",
+    "es": "¡La pregunta era sobre deportes, no sobre la dirección!",
+    "ar": "السؤال كان عن الرياضة وليس عن العنوان!",
+    "uk": "Запитання стосувалося спорту, а не адреси!",
+    "zh": "问题问的是运动，不是住址！"
+  },
+  "Perfetto! \"La luce\" (femminile singolare) → pronome diretto LA!": {
+    "en": "Perfect! \"La luce\" (feminine singular) → direct pronoun LA!",
+    "fr": "Parfait ! « La luce » (féminin singulier) → pronom direct LA !",
+    "es": "¡Perfecto! \"La luce\" (femenino singular) → ¡pronombre directo LA!",
+    "ar": "ممتاز! «La luce» (مفرد مؤنث) → الضمير المباشر LA!",
+    "uk": "Чудово! «La luce» (жіночий рід однини) → прямий займенник LA!",
+    "zh": "完美！“La luce”（阴性单数）→ 直接宾语代词 LA！"
+  },
+  "\"Luce\" è femminile (la luce), quindi il pronome è LA, non LO!": {
+    "en": "\"Luce\" is feminine (la luce), so the pronoun is LA, not LO!",
+    "fr": "« Luce » est féminin (la luce), donc le pronom est LA, pas LO !",
+    "es": "\"Luce\" es femenino (la luce), así que el pronombre es LA, ¡no LO!",
+    "ar": "كلمة «luce» مؤنثة (la luce)، لذا الضمير هو LA وليس LO!",
+    "uk": "«Luce» — жіночого роду (la luce), тому займенник LA, а не LO!",
+    "zh": "“luce”是阴性名词（la luce），所以代词是 LA，不是 LO！"
+  },
+  "Esatto! \"Posso avere..., per favore?\" è la formula cortese perfetta!": {
+    "en": "Correct! \"Posso avere..., per favore?\" is the perfect polite phrase!",
+    "fr": "Exact ! « Posso avere..., per favore? » est la formule polie parfaite !",
+    "es": "¡Exacto! \"Posso avere..., per favore?\" es la fórmula cortés perfecta.",
+    "ar": "صحيح! «Posso avere..., per favore?» هي الصيغة المهذبة المثالية!",
+    "uk": "Правильно! «Posso avere..., per favore?» — ідеальна ввічлива формула!",
+    "zh": "正确！“Posso avere..., per favore?”是最完美的礼貌表达！"
+  },
+  "Con un insegnante o un compagno usiamo sempre \"Posso avere..., per favore?\"!": {
+    "en": "With a teacher or classmate we always use \"Posso avere..., per favore?\"!",
+    "fr": "Avec un professeur ou un camarade on utilise toujours « Posso avere..., per favore? » !",
+    "es": "¡Con un profesor o compañero usamos siempre \"Posso avere..., per favore?\"!",
+    "ar": "مع المعلم أو الزميل نستخدم دائماً «Posso avere..., per favore?»!",
+    "uk": "Із учителем чи однокласником завжди кажемо «Posso avere..., per favore?»!",
+    "zh": "对老师或同学我们总是说“Posso avere..., per favore?”！"
+  },
+  "Ottimo! Riprendere il verbo della domanda (\"torno\") rende la risposta sicura e naturale!": {
+    "en": "Great! Echoing the question's verb (\"torno\") makes your reply confident and natural!",
+    "fr": "Très bien ! Reprendre le verbe de la question (« torno ») rend la réponse sûre et naturelle !",
+    "es": "¡Genial! ¡Retomar el verbo de la pregunta (\"torno\") hace la respuesta segura y natural!",
+    "ar": "رائع! تكرار فعل السؤال («torno») يجعل الإجابة واثقة وطبيعية!",
+    "uk": "Чудово! Повторення дієслова із запитання («torno») робить відповідь впевненою і природною!",
+    "zh": "很棒！复用问句中的动词（“torno”）让回答既自信又自然！"
+  },
+  "Rileggi la domanda: chiede a che ora rientri stasera!": {
+    "en": "Reread the question: it asks what time you are getting back tonight!",
+    "fr": "Relis la question : elle demande à quelle heure tu rentres ce soir !",
+    "es": "¡Vuelve a leer la pregunta: pregunta a qué hora vuelves esta noche!",
+    "ar": "أعد قراءة السؤال: يسأل في أي ساعة تعود هذا المساء!",
+    "uk": "Перечитай запитання: воно питає, о котрій ти повертаєшся сьогодні ввечері!",
+    "zh": "重读问题：它问的是你今晚几点回来！"
+  },
+  "Ascolta le richieste e i comandi cortesi in classe e scegli la risposta o l'azione più appropriata:": {
+    "en": "Listen to polite requests and classroom instructions and pick the best response or action:",
+    "fr": "Écoute les demandes et consignes polies en classe et choisis la réponse ou l'action la plus adaptée :",
+    "es": "Escucha las peticiones y órdenes corteses en clase y elige la respuesta o acción más adecuada:",
+    "ar": "استمع إلى الطلبات والأوامر المهذبة في الصف واختر الرد أو التصرف الأنسب:",
+    "uk": "Послухай ввічливі прохання в класі та обери найвідповіднішу відповідь або дію:",
+    "zh": "听课堂上的礼貌请求和指令，选择最恰当的回答或动作："
+  },
+  "Richieste di azioni in classe: \"Puoi aprire la finestra, per favore?\" · \"Puoi spegnere la luce?\" · \"Puoi spostarti un attimo?\"": {
+    "en": "Classroom action requests: \"Can you open the window, please?\" · \"Can you turn off the light?\" · \"Can you step aside a moment?\"",
+    "fr": "Demandes d'actions en classe : « Peux-tu ouvrir la fenêtre, s'il te plaît ? » · « Peux-tu éteindre la lumière ? » · « Peux-tu te décaler un instant ? »",
+    "es": "Peticiones de acción en clase: \"¿Puedes abrir la ventana, por favor?\" · \"¿Puedes apagar la luz?\" · \"¿Puedes apartarte un momento?\"",
+    "ar": "طلبات أفعال في الصف: «هل يمكنك فتح النافذة، من فضلك؟» · «هل يمكنك إطفاء النور؟» · «هل يمكنك التنحي لحظة؟»",
+    "uk": "Прохання про дії в класі: «Можеш відчинити вікно?» · «Можеш вимкнути світло?» · «Можеш відійти на хвилинку?»",
+    "zh": "课堂动作请求：“请问你能打开窗户吗？”·“你能关灯吗？”·“你能让一下吗？”"
+  },
+  "Risposte naturali: \"Sì, certo, lo faccio subito!\" · \"Volentieri!\" · \"Mi dispiace, adesso non posso perché...\"": {
+    "en": "Natural replies: \"Yes, of course, I'll do it right away!\" · \"Gladly!\" · \"I'm sorry, I can't right now because...\"",
+    "fr": "Réponses naturelles : « Oui, bien sûr, je le fais tout de suite ! » · « Volontiers ! » · « Désolé, je ne peux pas maintenant car... »",
+    "es": "Respuestas naturales: \"¡Sí, claro, lo hago enseguida!\" · \"¡Con mucho gusto!\" · \"Lo siento, ahora no puedo porque...\"",
+    "ar": "ردود طبيعية: «نعم، بالتأكيد، سأفعله فوراً!» · «بكل سرور!» · «آسف، لا أستطيع الآن لأن...»",
+    "uk": "Природні відповіді: «Так, звісно, зараз зроблю!» · «Із задоволенням!» · «Вибач, зараз не можу, бо...»",
+    "zh": "自然回应：“好的，当然，我马上做！”·“乐意效劳！”·“对不起，我现在不行，因为……”"
+  },
+  "Rispondi \"No, ho dieci anni\" e chiudi il quaderno": {
+    "en": "Reply \"No, I'm ten years old\" and close your notebook",
+    "fr": "Réponds « Non, j'ai dix ans » et ferme ton cahier",
+    "es": "Responde \"No, tengo diez años\" y cierra el cuaderno",
+    "ar": "تردّ «لا، عمري عشر سنوات» وتغلق الدفتر",
+    "uk": "Відповідаєш «Ні, мені десять років» і закриваєш зошит",
+    "zh": "回答“不，我十岁了”并合上笔记本"
+  },
+  "Abito al secondo piano con ascensore.": {
+    "en": "I live on the second floor with an elevator.",
+    "fr": "J'habite au deuxième étage avec ascenseur.",
+    "es": "Vivo en el segundo piso con ascensor.",
+    "ar": "أسكن في الطابق الثاني مع مصعد.",
+    "uk": "Я живу на другому поверсі з ліфтом.",
+    "zh": "我住在带电梯的三楼（意大利二楼）。"
+  },
+  "Sì, prof, LO spengo subito!": {
+    "en": "Yes, teacher, I'll turn it (LO) off right away!",
+    "fr": "Oui, prof, je l'éteins (LO) tout de suite !",
+    "es": "¡Sí, profe, LO apago enseguida!",
+    "ar": "نعم يا أستاذ، سأطفئه (LO) فوراً!",
+    "uk": "Так, учителю, я вимкну його (LO) зараз!",
+    "zh": "好的老师，我马上关掉它（LO）！"
+  },
+  "Dammi un foglio adesso!": {
+    "en": "Give me a sheet of paper now!",
+    "fr": "Donne-moi une feuille tout de suite !",
+    "es": "¡Dame una hoja ahora!",
+    "ar": "أعطني ورقة الآن!",
+    "uk": "Дай мені аркуш зараз же!",
+    "zh": "现在给我一张纸！"
+  },
+  "Sì, ieri ho mangiato la pasta.": {
+    "en": "Yes, yesterday I ate pasta.",
+    "fr": "Oui, hier j'ai mangé des pâtes.",
+    "es": "Sí, ayer comí pasta.",
+    "ar": "نعم، أكلتُ المعكرونة أمس.",
+    "uk": "Так, учора я їв пасту.",
+    "zh": "是的，我昨天吃了意大利面。"
+  },
+  "🎧 Laboratorio: Ascolta, Prendi Appunti e Metti in Pratica": {
+    "en": "🎧 Lab: Listen, Take Notes & Put into Practice",
+    "fr": "🎧 Atelier : Écoute, prends des notes et mets en pratique",
+    "es": "🎧 Taller: Escucha, toma apuntes y pon en práctica",
+    "ar": "🎧 مختبر: استمع، دوّن الملاحظات وطبّق",
+    "uk": "🎧 Практикум: Слухай, занотовуй і застосовуй",
+    "zh": "🎧 实践坊：听、记笔记并付诸行动"
+  },
+  "Richieste gentili di informazioni: \"Posso sapere come ti chiami?\" · \"Posso sapere quando sei nato?\" · \"Posso sapere se fai sport?\"": {
+    "en": "Polite info requests: \"May I know your name?\" · \"May I know when you were born?\" · \"May I know if you do sports?\"",
+    "fr": "Demandes polies d'infos : « Puis-je savoir comment tu t'appelles ? » · « Puis-je savoir quand tu es né ? » · « Puis-je savoir si tu fais du sport ? »",
+    "es": "Peticiones corteses de datos: \"¿Puedo saber cómo te llamas?\" · \"¿Puedo saber cuándo naciste?\" · \"¿Puedo saber si haces deporte?\"",
+    "ar": "طلبات مهذبة للمعلومات: «هل يمكنني معرفة اسمك؟» · «متى وُلدت؟» · «هل تمارس الرياضة؟»",
+    "uk": "Ввічливі запитання: «Можна дізнатися, як тебе звати?» · «Коли ти народився?» · «Чи займаєшся ти спортом?»",
+    "zh": "礼貌询问信息：“请问你叫什么名字？”·“请问你何时出生？”·“请问你做运动吗？”"
+  },
+  "1. L'insegnante ti chiede in classe: \"Puoi aprire un po' la finestra, per favore?\". Come rispondi e agisci?": {
+    "en": "1. The teacher asks in class: \"Can you open the window a bit, please?\". How do you reply and act?",
+    "fr": "1. Le professeur te demande en classe : « Peux-tu ouvrir un peu la fenêtre, s'il te plaît ? ». Comment réponds-tu et agis-tu ?",
+    "es": "1. El docente te pregunta en clase: \"¿Puedes abrir un poco la ventana, por favor?\". ¿Cómo respondes y actúas?",
+    "ar": "1. يسألك المعلم في الصف: «هل يمكنك فتح النافذة قليلاً، من فضلك؟». كيف ترد وتتصرف؟",
+    "uk": "1. Учитель просить у класі: «Можеш трохи відчинити вікно, будь ласка?». Як ти відповідаєш і дієш?",
+    "zh": "1. 老师在教室里问你：“请问你能把窗户开一点吗？”你该如何回答并行动？"
+  },
+  "Rispondi \"Sì, certo, la apro subito!\" e ti alzi ad aprire la finestra": {
+    "en": "Reply \"Yes, of course, I'll open it right away!\" and get up to open the window",
+    "fr": "Réponds « Oui, bien sûr, je l'ouvre tout de suite ! » et lève-toi pour ouvrir la fenêtre",
+    "es": "Respondes \"¡Sí, claro, la abro enseguida!\" y te levantas a abrir la ventana",
+    "ar": "تردّ «نعم، بالتأكيد، سأفتحها فوراً!» وتنهض لفتح النافذة",
+    "uk": "Відповідаєш «Так, звісно, зараз відчиню!» і встаєш відчинити вікно",
+    "zh": "回答“好的，当然，我马上打开！”并起身去开窗"
+  },
+  "2. Un nuovo compagno ti domanda: \"Posso sapere se fai qualche sport nel tempo libero?\". Qual è la risposta coerente?": {
+    "en": "2. A new classmate asks: \"May I know if you do any sport in your free time?\". Which reply makes sense?",
+    "fr": "2. Un nouveau camarade te demande : « Puis-je savoir si tu fais un sport pendant ton temps libre ? ». Quelle réponse est cohérente ?",
+    "es": "2. Un nuevo compañero te pregunta: \"¿Puedo saber si haces algún deporte en tu tiempo libre?\". ¿Cuál es la respuesta coherente?",
+    "ar": "2. يسألك زميل جديد: «هل يمكنني معرفة إن كنت تمارس رياضة في وقت فراغك؟». ما الرد المناسب؟",
+    "uk": "2. Новий однокласник питає: «Можна дізнатися, чи займаєшся ти спортом у вільний час?». Яка відповідь логічна?",
+    "zh": "2. 一位新同学问你：“请问你空闲时间做什么运动吗？”哪句回答合乎逻辑？"
+  },
+  "Sì, gioco a pallavolo due volte a settimana (oppure: No, ma mi piace nuotare).": {
+    "en": "Yes, I play volleyball twice a week (or: No, but I like swimming).",
+    "fr": "Oui, je joue au volley deux fois par semaine (ou : Non, mais j'aime nager).",
+    "es": "Sí, juego al voleibol dos veces por semana (o: No, pero me gusta nadar).",
+    "ar": "نعم، ألعب الكرة الطائرة مرتين في الأسبوع (أو: لا، لكنني أحب السباحة).",
+    "uk": "Так, я граю у волейбол двічі на тиждень (або: Ні, але я люблю плавати).",
+    "zh": "是的，我每周打两次排球（或者：不做，但我喜欢游泳）。"
+  },
+  "3. Durante una proiezione alla LIM, il professore chiede: \"Puoi spegnere la luce, per favore?\". Quale risposta usa il pronome corretto?": {
+    "en": "3. During an interactive whiteboard presentation, the teacher asks: \"Can you turn off the light, please?\". Which reply uses the right pronoun?",
+    "fr": "3. Pendant une projection au tableau numérique, le professeur demande : « Peux-tu éteindre la lumière, s'il te plaît ? ». Quelle réponse utilise le bon pronom ?",
+    "es": "3. Durante una proyección en la pizarra digital, el profesor pide: \"¿Puedes apagar la luz, por favor?\". ¿Qué respuesta usa el pronombre correcto?",
+    "ar": "3. أثناء عرض على السبورة الذكية، يطلب الأستاذ: «هل يمكنك إطفاء النور، من فضلك؟». أي رد يستخدم الضمير الصحيح؟",
+    "uk": "3. Під час показу на інтерактивній дошці вчитель просить: «Можеш вимкнути світло, будь ласка?». Яка відповідь містить правильний займенник?",
+    "zh": "3. 电子白板放映时，老师问：“请问你能把灯关一下吗？”哪句回答用了正确的代词？"
+  },
+  "Sì, prof, LA spengo subito!": {
+    "en": "Yes, teacher, I'll turn it (LA) off right away!",
+    "fr": "Oui, prof, je l'éteins (LA) tout de suite !",
+    "es": "¡Sí, profe, LA apago enseguida!",
+    "ar": "نعم يا أستاذ، سأطفئه (LA) فوراً!",
+    "uk": "Так, учителю, я вимкну його (LA) зараз!",
+    "zh": "好的老师，我马上关掉它（LA）！"
+  },
+  "4. In mensa o a scuola ti manca un foglio per prendere appunti. Qual è la richiesta più educata?": {
+    "en": "4. At school you need a sheet of paper for notes. What is the most polite request?",
+    "fr": "4. À l'école il te manque une feuille pour prendre des notes. Quelle est la demande la plus polie ?",
+    "es": "4. En la escuela te falta una hoja para tomar apuntes. ¿Cuál es la petición más educada?",
+    "ar": "4. في المدرسة تنقصك ورقة لتدوين الملاحظات. ما الطلب الأكثر تهذيباً؟",
+    "uk": "4. У школі тобі бракує аркуша для нотаток. Яке прохання найввічливіше?",
+    "zh": "4. 在学校你缺一张记笔记的纸。哪种请求最礼貌？"
+  },
+  "Professore, posso avere un foglio, per favore?": {
+    "en": "Teacher, may I have a sheet of paper, please?",
+    "fr": "Professeur, puis-je avoir une feuille, s'il vous plaît ?",
+    "es": "Profesor, ¿puedo tener una hoja, por favor?",
+    "ar": "أستاذ، هل يمكنني الحصول على ورقة، من فضلك؟",
+    "uk": "Учителю, чи можна мені аркуш, будь ласка?",
+    "zh": "老师，请问能给我一张纸吗？"
+  },
+  "5. Qualcuno ti chiede \"Torni presto stasera o torni tardi?\". Come rispondi in modo completo?": {
+    "en": "5. Someone asks \"Are you coming back early tonight or late?\". How do you give a complete reply?",
+    "fr": "5. Quelqu'un te demande « Tu rentres tôt ce soir ou tard ? ». Comment réponds-tu de façon complète ?",
+    "es": "5. Alguien te pregunta \"¿Vuelves pronto esta noche o tarde?\". ¿Cómo respondes de forma completa?",
+    "ar": "5. يسألك أحدهم «هل تعود مبكراً الليلة أم متأخراً؟». كيف تردّ بشكل كامل؟",
+    "uk": "5. Хтось питає: «Ти повернешся сьогодні рано чи пізно?». Як відповісти повно?",
+    "zh": "5. 有人问你“你今晚早回还是晚回？”如何完整回答？"
+  },
+  "Stasera torno presto, prima delle otto per cena!": {
+    "en": "Tonight I'm coming back early, before eight for dinner!",
+    "fr": "Ce soir je rentre tôt, avant vingt heures pour le dîner !",
+    "es": "¡Esta noche vuelvo pronto, antes de las ocho para cenar!",
+    "ar": "الليلة سأعود مبكراً، قبل الثامنة للعشاء!",
+    "uk": "Сьогодні я повернуся рано, до восьмої на вечерю!",
+    "zh": "今晚我早点回来，八点前回来吃晚饭！"
+  },
+  "RIFORMULAZIONE E CONNETTIVI PER ESPORRE UN DISCORSO": {
+    "en": "PARAPHRASING & CONNECTORS FOR PRESENTATIONS",
+    "fr": "REFORMULATION ET CONNECTEURS POUR UN EXPOSÉ",
+    "es": "REFORMULACIÓN Y CONECTORES PARA EXPONER UN DISCURSO",
+    "ar": "إعادة الصياغة وأدوات الربط لتقديم عرض شفهي",
+    "uk": "ПЕРЕФРАЗУВАННЯ ТА СПОЛУЧНИКИ ДЛЯ ВИСТУПУ",
+    "zh": "用于演讲的转述与逻辑连接词"
+  },
+  "Studio storia; inoltre preparo una mappa concettuale.": {
+    "en": "I study history; moreover, I prepare a concept map.",
+    "fr": "J'étudie l'histoire ; de plus, je prépare une carte mentale.",
+    "es": "Estudio historia; además preparo un mapa conceptual.",
+    "ar": "أدرس التاريخ؛ علاوة على ذلك أُعدّ خريطة مفاهيم.",
+    "uk": "Я вчу історію; крім того, готую інтелект-карту.",
+    "zh": "我学习历史；此外，我还准备一张思维导图。"
+  },
+  "Pioveva forte, quindi siamo rimasti a casa.": {
+    "en": "It was raining hard, so we stayed home.",
+    "fr": "Il pleuvait fort, donc nous sommes restés à la maison.",
+    "es": "Llovía fuerte, así que nos quedamos en casa.",
+    "ar": "كانت تمطر بغزارة، لذلك بقينا في المنزل.",
+    "uk": "Ішов сильний дощ, тому ми залишилися вдома.",
+    "zh": "雨下得很大，所以我们待在家里。"
+  },
+  "Il testo era lungo, tuttavia l'ho capito benissimo!": {
+    "en": "The text was long; however, I understood it very well!",
+    "fr": "Le texte était long, toutefois je l'ai très bien compris !",
+    "es": "¡El texto era largo; sin embargo, lo entendí muy bien!",
+    "ar": "كان النص طويلاً، ومع ذلك فهمتُه جيداً جداً!",
+    "uk": "Текст був довгим, проте я його чудово зрозумів!",
+    "zh": "文章很长，但是我完全看懂了！"
+  },
+  "Il lavoro di gruppo aiuta; infatti impariamo l'uno dall'altro.": {
+    "en": "Group work helps; in fact, we learn from each other.",
+    "fr": "Le travail de groupe aide ; en effet, nous apprenons les uns des autres.",
+    "es": "El trabajo en grupo ayuda; de hecho, aprendemos unos de otros.",
+    "ar": "العمل الجماعي مفيد؛ في الواقع نتعلم من بعضنا البعض.",
+    "uk": "Робота в групі допомагає; справді, ми вчимося одне в одного.",
+    "zh": "小组合作很有帮助；事实上，我们互相学习。"
+  },
+  "Esatto! QUINDI introduce la conseguenza logica di ciò che hai fatto!": {
+    "en": "Correct! QUINDI (therefore/so) introduces the logical consequence of what you did!",
+    "fr": "Exact ! QUINDI (donc) introduit la conséquence logique de ce que tu as fait !",
+    "es": "¡Exacto! ¡QUINDI (por eso/así que) introduce la consecuencia lógica de lo que hiciste!",
+    "ar": "صحيح! QUINDI (لذلك) يقدّم النتيجة المنطقية لما فعلته!",
+    "uk": "Правильно! QUINDI (тому) вводить логічний наслідок твоїх дій!",
+    "zh": "正确！QUINDI（因此/所以）引出你所做事情的逻辑结果！"
+  },
+  "TUTTAVIA indica un contrasto, qui invece c'è una conseguenza positiva!": {
+    "en": "TUTTAVIA (however) signals contrast, whereas here there is a positive consequence!",
+    "fr": "TUTTAVIA (toutefois) indique un contraste, alors qu'ici il y a une conséquence positive !",
+    "es": "TUTTAVIA (sin embargo) indica contraste, ¡aquí en cambio hay una consecuencia positiva!",
+    "ar": "TUTTAVIA (مع ذلك) يدل على التضاد، بينما هنا توجد نتيجة إيجابية!",
+    "uk": "TUTTAVIA (проте) показує протиставлення, а тут є позитивний наслідок!",
+    "zh": "TUTTAVIA（然而）表示转折，而这里是一个积极的结果！"
+  },
+  "Bravissimo! INVECE e TUTTAVIA collegano due idee in contrasto!": {
+    "en": "Well done! INVECE and TUTTAVIA connect two contrasting ideas!",
+    "fr": "Bravo ! INVECE et TUTTAVIA relient deux idées en contraste !",
+    "es": "¡Muy bien! ¡INVECE y TUTTAVIA conectan dos ideas en contraste!",
+    "ar": "أحسنت! INVECE و TUTTAVIA يربطان بين فكرتين متقابلتين!",
+    "uk": "Молодець! INVECE і TUTTAVIA поєднують дві протиставні ідеї!",
+    "zh": "太棒了！INVECE 和 TUTTAVIA 连接两个对比转折的观点！"
+  },
+  "INFATTI conferma o spiega, non crea contrasto!": {
+    "en": "INFATTI (in fact) confirms or explains; it does not express contrast!",
+    "fr": "INFATTI (en effet) confirme ou explique, il ne crée pas de contraste !",
+    "es": "¡INFATTI (de hecho) confirma o explica, no crea contraste!",
+    "ar": "INFATTI (في الواقع) يؤكد أو يشرح، ولا يعبّر عن التضاد!",
+    "uk": "INFATTI (справді) підтверджує або пояснює, а не протиставляє!",
+    "zh": "INFATTI（事实上）用来证实或解释，不表示转折！"
+  },
+  "Perfetto! Riformulare significa dire lo stesso concetto con parole e struttura diverse!": {
+    "en": "Perfect! Paraphrasing means expressing the same idea with different words and structure!",
+    "fr": "Parfait ! Reformuler signifie dire la même idée avec des mots et une structure différents !",
+    "es": "¡Perfecto! ¡Reformular significa decir la misma idea con palabras y estructura diferentes!",
+    "ar": "ممتاز! إعادة الصياغة تعني التعبير عن الفكرة نفسها بكلمات وبنية مختلفة!",
+    "uk": "Чудово! Перефразувати означає передати ту саму думку іншими словами й структурою!",
+    "zh": "完美！转述就是用不同的词语和句式表达同一个意思！"
+  },
+  "Qui hai cambiato completamente il significato originale!": {
+    "en": "Here you completely changed the original meaning!",
+    "fr": "Ici tu as complètement changé le sens d'origine !",
+    "es": "¡Aquí has cambiado por completo el significado original!",
+    "ar": "هنا غيّرتَ المعنى الأصلي بالكامل!",
+    "uk": "Тут ти повністю змінив початкове значення!",
+    "zh": "这里你把原意完全改掉了！"
+  },
+  "Esatto! INFATTI spiega e conferma l'affermazione precedente!": {
+    "en": "Correct! INFATTI explains and confirms the previous statement!",
+    "fr": "Exact ! INFATTI explique et confirme l'affirmation précédente !",
+    "es": "¡Exacto! ¡INFATTI explica y confirma la afirmación anterior!",
+    "ar": "صحيح! INFATTI يشرح ويؤكد العبارة السابقة!",
+    "uk": "Правильно! INFATTI пояснює та підтверджує попереднє твердження!",
+    "zh": "正确！INFATTI 用来解释并印证前面的说法！"
+  },
+  "OPPURE presenta un'alternativa, non una spiegazione!": {
+    "en": "OPPURE (or) presents an alternative, not an explanation!",
+    "fr": "OPPURE (ou bien) présente une alternative, pas une explication !",
+    "es": "¡OPPURE (o bien) presenta una alternativa, no una explicación!",
+    "ar": "OPPURE (أو) يقدّم خياراً بديلاً وليس تفسيراً!",
+    "uk": "OPPURE (або) пропонує альтернативу, а не пояснення!",
+    "zh": "OPPURE（或者）表示选择，不是解释！"
+  },
+  "Ottimo! \"In primo luogo... inoltre... infine...\" rende ogni discorso ordinato e chiaro!": {
+    "en": "Great! \"First... moreover... finally...\" makes every speech clear and well-structured!",
+    "fr": "Très bien ! « D'abord... de plus... enfin... » rend chaque exposé ordonné et clair !",
+    "es": "¡Genial! \"En primer lugar... además... por último...\" hace cada discurso ordenado y claro.",
+    "ar": "رائع! «أولاً... علاوة على ذلك... أخيراً...» يجعل كل عرض منظماً وواضحاً!",
+    "uk": "Чудово! «По-перше... крім того... нарешті...» робить будь-який виступ чітким і впорядкованим!",
+    "zh": "很棒！“首先……此外……最后……”让每次演讲都条理清晰！"
+  },
+  "ALTRIMENTI significa \"in caso contrario\", non serve per aggiungere un punto!": {
+    "en": "ALTRIMENTI means \"otherwise\"; it is not used to add a point!",
+    "fr": "ALTRIMENTI signifie « sinon », il ne sert pas à ajouter un point !",
+    "es": "ALTRIMENTI significa \"si no / de lo contrario\", ¡no sirve para añadir un punto!",
+    "ar": "ALTRIMENTI يعني «وإلا»، ولا يُستخدم لإضافة نقطة جديدة!",
+    "uk": "ALTRIMENTI означає «інакше», а не для додавання нового пункту!",
+    "zh": "ALTRIMENTI 意思是“否则”，不是用来补充论点的！"
+  },
+  "Per parlare e scrivere bene al livello B1 impara a collegare le idee con i connettivi giusti e a riformulare con parole tue:": {
+    "en": "To speak and write well at level B1, learn to link ideas with the right connectors and paraphrase in your own words:",
+    "fr": "Pour bien parler et écrire au niveau B1, apprends à relier les idées avec les bons connecteurs et à reformuler avec tes propres mots :",
+    "es": "Para hablar y escribir bien en nivel B1, aprende a enlazar ideas con los conectores adecuados y a reformular con tus palabras:",
+    "ar": "للتحدث والكتابة جيداً في مستوى B1، تعلّم ربط الأفكار بأدوات الربط المناسبة وإعادة الصياغة بكلماتك:",
+    "uk": "Щоб гарно говорити й писати на рівні B1, навчися поєднувати думки потрібними сполучниками й перефразовувати власними словами:",
+    "zh": "要在B1级别说写流利，学会用恰当的连接词衔接观点，并用自己的话进行转述："
+  },
+  "CAUSA & CONSEGUENZA: PERCHÉ · POICHÉ · QUINDI · PERCIÒ (\"Pioveva forte, quindi siamo rimasti a casa.\")": {
+    "en": "CAUSE & EFFECT: because · since · so · therefore (\"It rained hard, so we stayed home.\")",
+    "fr": "CAUSE ET CONSÉQUENCE : parce que · puisque · donc · par conséquent (« Il pleuvait fort, donc nous sommes restés à la maison. »)",
+    "es": "CAUSA Y CONSECUENCIA: porque · ya que · así que · por eso (\"Llovía fuerte, así que nos quedamos en casa.\")",
+    "ar": "السبب والنتيجة: لأن · بما أن · لذلك · وبناءً عليه («كانت تمطر بقوة، لذلك بقينا في المنزل.»)",
+    "uk": "ПРИЧИНА Й НАСЛІДОК: бо · оскільки · тому · отже («Ішов сильний дощ, тому ми залишилися вдома.»)",
+    "zh": "因果关系：因为 · 既然 · 所以 · 因此（“雨下得很大，所以我们待在家里。”）"
+  },
+  "CONTRASTO: MA · PERÒ · TUTTAVIA · INVECE (\"Il testo era lungo, tuttavia l'ho capito benissimo!\")": {
+    "en": "CONTRAST: but · yet · however · instead (\"The text was long; however, I understood it very well!\")",
+    "fr": "CONTRASTE : mais · pourtant · toutefois · en revanche (« Le texte était long, toutefois je l'ai très bien compris ! »)",
+    "es": "CONTRASTE: pero · sin embargo · no obstante · en cambio (\"¡El texto era largo; sin embargo, lo entendí muy bien!\")",
+    "ar": "التضاد: لكن · إلا أن · ومع ذلك · في المقابل («كان النص طويلاً، ومع ذلك فهمته جيداً!»)",
+    "uk": "ПРОТИСТАВЛЕННЯ: але · однак · проте · натомість («Текст був довгим, проте я його чудово зрозумів!»)",
+    "zh": "转折对比：但是 · 可是 · 然而 · 相反（“文章很长，但是我完全看懂了！”）"
+  },
+  "SPIEGAZIONE: INFATTI · CIOÈ (\"Il lavoro di gruppo aiuta; infatti impariamo l'uno dall'altro.\")": {
+    "en": "EXPLANATION: in fact · that is (\"Group work helps; in fact, we learn from one another.\")",
+    "fr": "EXPLICATION : en effet · c'est-à-dire (« Le travail de groupe aide ; en effet, on apprend les uns des autres. »)",
+    "es": "EXPLICACIÓN: de hecho · es decir (\"El trabajo en grupo ayuda; de hecho, aprendemos unos de otros.\")",
+    "ar": "التوضيح: في الواقع · أي أن («العمل الجماعي يساعد؛ في الواقع نتعلم من بعضنا.»)",
+    "uk": "ПОЯСНЕННЯ: справді · тобто («Робота в групі допомагає; справді, ми вчимося одне в одного.»)",
+    "zh": "解释说明：事实上 · 也就是说（“小组合作有帮助；事实上，我们互相学习。”）"
+  },
+  "TUTTAVIA": {
+    "en": "HOWEVER (TUTTAVIA)",
+    "fr": "TOUTEFOIS (TUTTAVIA)",
+    "es": "SIN EMBARGO (TUTTAVIA)",
+    "ar": "ومع ذلك (TUTTAVIA)",
+    "uk": "ПРОТЕ (TUTTAVIA)",
+    "zh": "然而（TUTTAVIA）"
+  },
+  "INFATTI": {
+    "en": "IN FACT (INFATTI)",
+    "fr": "EN EFFET (INFATTI)",
+    "es": "DE HECHO (INFATTI)",
+    "ar": "في الواقع (INFATTI)",
+    "uk": "СПРАВДІ (INFATTI)",
+    "zh": "事实上（INFATTI）"
+  },
+  "La biblioteca apre alle sei di mattina.": {
+    "en": "The library opens at six in the morning.",
+    "fr": "La bibliothèque ouvre à six heures du matin.",
+    "es": "La biblioteca abre a las seis de la mañana.",
+    "ar": "تفتح المكتبة في السادسة صباحاً.",
+    "uk": "Бібліотека відчиняється о шостій ранку.",
+    "zh": "图书馆早上六点开门。"
+  },
+  "OPPURE": {
+    "en": "OR (OPPURE)",
+    "fr": "OU BIEN (OPPURE)",
+    "es": "O BIEN (OPPURE)",
+    "ar": "أو (OPPURE)",
+    "uk": "АБО (OPPURE)",
+    "zh": "或者（OPPURE）"
+  },
+  "ALTRIMENTI": {
+    "en": "OTHERWISE (ALTRIMENTI)",
+    "fr": "SINON (ALTRIMENTI)",
+    "es": "DE LO CONTRARIO (ALTRIMENTI)",
+    "ar": "وإلا (ALTRIMENTI)",
+    "uk": "ІНАКШЕ (ALTRIMENTI)",
+    "zh": "否则（ALTRIMENTI）"
+  },
+  "🔗 I Connettivi Logici del Livello B1": {
+    "en": "🔗 B1 Logical Connectors",
+    "fr": "🔗 Les connecteurs logiques du niveau B1",
+    "es": "🔗 Los conectores lógicos del nivel B1",
+    "ar": "🔗 أدوات الربط المنطقية لمستوى B1",
+    "uk": "🔗 Логічні сполучники рівня B1",
+    "zh": "🔗 B1级逻辑连接词"
+  },
+  "AGGIUNGERE: INOLTRE · ANCHE (\"Studio storia; inoltre preparo una mappa concettuale.\")": {
+    "en": "ADDING: moreover · also (\"I study history; moreover, I prepare a concept map.\")",
+    "fr": "AJOUTER : de plus · aussi (« J'étudie l'histoire ; de plus, je prépare une carte mentale. »)",
+    "es": "AÑADIR: además · también (\"Estudio historia; además preparo un mapa conceptual.\")",
+    "ar": "الإضافة: علاوة على ذلك · أيضاً («أدرس التاريخ؛ علاوة على ذلك أعدّ خريطة مفاهيم.»)",
+    "uk": "ДОДАВАННЯ: крім того · також («Я вчу історію; крім того, готую інтелект-карту.»)",
+    "zh": "补充递进：此外 · 也（“我学习历史；此外，我还准备一张思维导图。”）"
+  },
+  "1. Scegli il connettivo di CONSEGUENZA giusto: \"Ho studiato con costanza tutta la settimana, ___ ho preso un ottimo voto!\"": {
+    "en": "1. Choose the right CONSEQUENCE connector: \"I studied steadily all week, ___ I got a great grade!\"",
+    "fr": "1. Choisis le bon connecteur de CONSÉQUENCE : « J'ai étudié régulièrement toute la semaine, ___ j'ai eu une excellente note ! »",
+    "es": "1. Elige el conector de CONSECUENCIA correcto: \"He estudiado con constancia toda la semana, ___ he sacado una nota excelente!\"",
+    "ar": "1. اختر أداة ربط النتيجة الصحيحة: «درستُ بانتظام طوال الأسبوع، ___ حصلتُ على درجة ممتازة!»",
+    "uk": "1. Обери правильний сполучник НАСЛІДКУ: «Я старанно вчився весь тиждень, ___ отримав чудову оцінку!»",
+    "zh": "1. 选择正确的表示结果的连接词：“我整周都坚持学习，___拿到了很好的成绩！”"
+  },
+  "QUINDI (o PERCIÒ)": {
+    "en": "THEREFORE / SO (QUINDI / PERCIÒ)",
+    "fr": "DONC / PAR CONSÉQUENT (QUINDI / PERCIÒ)",
+    "es": "ASÍ QUE / POR ESO (QUINDI / PERCIÒ)",
+    "ar": "لذلك / وبالتالي (QUINDI / PERCIÒ)",
+    "uk": "ТОМУ / ОТЖЕ (QUINDI / PERCIÒ)",
+    "zh": "所以 / 因此（QUINDI / PERCIÒ）"
+  },
+  "2. Scegli il connettivo di CONTRASTO: \"All'inizio la geografia mi sembrava difficile, ___ ora è la mia materia preferita!\"": {
+    "en": "2. Choose the CONTRAST connector: \"At first geography seemed hard to me, ___ now it's my favorite subject!\"",
+    "fr": "2. Choisis le connecteur de CONTRASTE : « Au début la géographie me semblait difficile, ___ maintenant c'est ma matière préférée ! »",
+    "es": "2. Elige el conector de CONTRASTE: \"Al principio la geografía me parecía difícil, ___ ahora es mi asignatura favorita!\"",
+    "ar": "2. اختر أداة التضاد: «في البداية بدت الجغرافيا صعبة، ___ الآن هي مادتي المفضلة!»",
+    "uk": "2. Обери сполучник ПРОТИСТАВЛЕННЯ: «Спочатку географія здавалася мені складною, ___ тепер це мій улюблений предмет!»",
+    "zh": "2. 选择表示转折的连接词：“一开始我觉得地理很难，___现在它是我最喜欢的科目！”"
+  },
+  "INVECE (o TUTTAVIA)": {
+    "en": "INSTEAD / HOWEVER (INVECE / TUTTAVIA)",
+    "fr": "EN REVANCHE / TOUTEFOIS (INVECE / TUTTAVIA)",
+    "es": "EN CAMBIO / SIN EMBARGO (INVECE / TUTTAVIA)",
+    "ar": "في المقابل / مع ذلك (INVECE / TUTTAVIA)",
+    "uk": "НАТОМІСТЬ / ПРОТЕ (INVECE / TUTTAVIA)",
+    "zh": "相反 / 然而（INVECE / TUTTAVIA）"
+  },
+  "3. Quale frase RIFORMULA correttamente \"La biblioteca chiude alle 18:00\" mantenendo lo stesso significato?": {
+    "en": "3. Which sentence correctly PARAPHRASES \"The library closes at 6:00 PM\" keeping the same meaning?",
+    "fr": "3. Quelle phrase REFORMULE correctement « La bibliothèque ferme à 18h00 » en gardant le même sens ?",
+    "es": "3. ¿Qué frase REFORMULA correctamente \"La biblioteca cierra a las 18:00\" manteniendo el mismo sentido?",
+    "ar": "3. أي جملة تعيد صياغة «تغلق المكتبة الساعة 18:00» مع الحفاظ على المعنى نفسه؟",
+    "uk": "3. Яке речення правильно ПЕРЕФРАЗОВУЄ «Бібліотека зачиняється о 18:00», зберігаючи зміст?",
+    "zh": "3. 哪句话正确转述了“图书馆18:00关门”且意思不变？"
+  },
+  "È possibile restare in biblioteca fino alle sei del pomeriggio.": {
+    "en": "You can stay in the library until six in the afternoon.",
+    "fr": "Il est possible de rester à la bibliothèque jusqu'à dix-huit heures.",
+    "es": "Es posible quedarse en la biblioteca hasta las seis de la tarde.",
+    "ar": "يمكن البقاء في المكتبة حتى السادسة مساءً.",
+    "uk": "У бібліотеці можна залишатися до шостої години вечора.",
+    "zh": "可以在图书馆待到下午六点。"
+  },
+  "4. Quale connettivo introduce una SPIEGAZIONE o conferma: \"L'acqua è preziosa: ___ senza acqua non esiste vita sulla Terra\"?": {
+    "en": "4. Which connector introduces an EXPLANATION or confirmation: \"Water is precious: ___ without water there is no life on Earth\"?",
+    "fr": "4. Quel connecteur introduit une EXPLICATION ou confirmation : « L'eau est précieuse : ___ sans eau il n'y a pas de vie sur Terre » ?",
+    "es": "4. ¿Qué conector introduce una EXPLICACIÓN o confirmación: \"El agua es valiosa: ___ sin agua no existe vida en la Tierra\"?",
+    "ar": "4. أي أداة ربط تقدم تفسيراً أو تأكيداً: «الماء ثمين: ___ بدون ماء لا توجد حياة على الأرض»؟",
+    "uk": "4. Який сполучник вводить ПОЯСНЕННЯ або підтвердження: «Вода цінна: ___ без води на Землі немає життя»?",
+    "zh": "4. 哪个连接词用于引出解释或印证：“水非常宝贵：___没有水地球上就没有生命”？"
+  },
+  "5. Quale connettivo usi per AGGIUNGERE un secondo argomento durante la tua esposizione orale?": {
+    "en": "5. Which connector do you use to ADD a second point during your oral presentation?",
+    "fr": "5. Quel connecteur utilises-tu pour AJOUTER un deuxième argument lors de ton exposé oral ?",
+    "es": "5. ¿Qué conector usas para AÑADIR un segundo argumento durante tu exposición oral?",
+    "ar": "5. أي أداة ربط تستخدم لإضافة نقطة ثانية أثناء عرضك الشفهي؟",
+    "uk": "5. Який сполучник ти використаєш, щоб ДОДАТИ другий аргумент під час усного виступу?",
+    "zh": "5. 口头演讲中，用哪个连接词来补充第二个论点？"
+  },
+  "INOLTRE (\"In primo luogo..., inoltre...\")": {
+    "en": "MOREOVER (\"First..., moreover...\")",
+    "fr": "DE PLUS (« D'abord..., de plus... »)",
+    "es": "ADEMÁS (\"En primer lugar..., además...\")",
+    "ar": "علاوة على ذلك («أولاً...، علاوة على ذلك...»)",
+    "uk": "КРІМ ТОГО («По-перше..., крім того...»)",
+    "zh": "此外（“首先……，此外……”）"
+  },
+  "CONFRONTO INTERCULTURALE E RIELABORAZIONE": {
+    "en": "INTERCULTURAL COMPARISON & REFLECTION",
+    "fr": "COMPARAISON INTERCULTURELLE ET RÉÉLABORATION",
+    "es": "COMPARACIÓN INTERCULTURAL Y REELABORACIÓN",
+    "ar": "المقارنة بين الثقافات وإعادة الصياغة",
+    "uk": "МІЖКУЛЬТУРНЕ ПОРІВНЯННЯ ТА ОСМИСЛЕННЯ",
+    "zh": "跨文化比较与再加工"
+  },
+  "In Italia si usa così, mentre nel mio Paese d'origine si fa in un altro modo.": {
+    "en": "In Italy people do it this way, whereas in my home country it's done another way.",
+    "fr": "En Italie on fait ainsi, tandis que dans mon pays d'origine on fait autrement.",
+    "es": "En Italia se hace así, mientras que en mi país de origen se hace de otra manera.",
+    "ar": "في إيطاليا يُفعل هكذا، بينما في بلدي الأصلي يُفعل بطريقة أخرى.",
+    "uk": "В Італії заведено так, тоді як у моїй рідній країні роблять інакше.",
+    "zh": "在意大利是这样做的，而在我的家乡则是另一种方式。"
+  },
+  "Nella mia lingua si dice così. La nostra festa più importante è molto allegra.": {
+    "en": "In my language we say it like this. Our most important holiday is very joyful.",
+    "fr": "Dans ma langue on dit ainsi. Notre fête la plus importante est très joyeuse.",
+    "es": "En mi idioma se dice así. Nuestra fiesta más importante es muy alegre.",
+    "ar": "في لغتي نقول هكذا. أهم عيد لدينا مبهج جداً.",
+    "uk": "Моєю мовою кажуть так. Наше найважливіше свято дуже веселе.",
+    "zh": "在我的语言里是这样说的。我们最重要的节日非常欢乐。"
+  },
+  "Anche i gesti e il tono di voce cambiano tra culture diverse: conoscerli aiuta a capirsi meglio.": {
+    "en": "Gestures and tone of voice also vary across cultures: knowing them helps us understand each other better.",
+    "fr": "Les gestes et le ton de la voix changent aussi selon les cultures : les connaître aide à mieux se comprendre.",
+    "es": "Los gestos y el tono de voz también cambian entre culturas: conocerlos ayuda a entenderse mejor.",
+    "ar": "حتى الإيماءات ونبرة الصوت تختلف بين الثقافات: معرفتها تساعد على فهم بعضنا بشكل أفضل.",
+    "uk": "Жести й тон голосу також різняться в різних культурах: їх знання допомагає краще розуміти одне одного.",
+    "zh": "手势和语调在不同文化间也有差异：了解它们有助于更好地理解彼此。"
+  },
+  "Esatto! Usare \"mentre\" rende il confronto chiaro, preciso e rispettoso!": {
+    "en": "Correct! Using \"whereas\" (mentre) makes the comparison clear, accurate, and respectful!",
+    "fr": "Exact ! Utiliser « tandis que » (mentre) rend la comparaison claire, précise et respectueuse !",
+    "es": "¡Exacto! ¡Usar \"mientras que\" (mentre) hace la comparación clara, precisa y respetuosa!",
+    "ar": "صحيح! استخدام «بينما» (mentre) يجعل المقارنة واضحة ودقيقة ومحترمة!",
+    "uk": "Правильно! Використання «тоді як» (mentre) робить порівняння чітким, точним і поважним!",
+    "zh": "正确！使用“mentre”（而）让比较清晰、准确且充满尊重！"
+  },
+  "Confrontare le differenze culturali arricchisce tutta la classe!": {
+    "en": "Comparing cultural differences enriches the whole class!",
+    "fr": "Comparer les différences culturelles enrichit toute la classe !",
+    "es": "¡Comparar las diferencias culturales enriquece a toda la clase!",
+    "ar": "مقارنة الاختلافات الثقافية تُثري الصف كله!",
+    "uk": "Порівняння культурних відмінностей збагачує весь клас!",
+    "zh": "比较文化差异能让全班受益！"
+  },
+  "Bravissimo! Conoscere i gesti e il tono tipici italiani evita molti malintesi!": {
+    "en": "Well done! Knowing typical Italian gestures and tone avoids many misunderstandings!",
+    "fr": "Bravo ! Connaître les gestes et le ton typiquement italiens évite bien des malentendus !",
+    "es": "¡Muy bien! ¡Conocer los gestos y el tono típicos italianos evita muchos malentendidos!",
+    "ar": "أحسنت! معرفة الإيماءات والنبرة الإيطالية النموذجية تجنّب كثيراً من سوء الفهم!",
+    "uk": "Молодець! Знання типових італійських жестів і тону допомагає уникнути багатьох непорозумінь!",
+    "zh": "太棒了！了解典型的意大利手势和语调可以避免许多误解！"
+  },
+  "La gestualità italiana è parte naturale dell'espressività quotidiana!": {
+    "en": "Italian gesturing is a natural part of everyday expressiveness!",
+    "fr": "La gestuelle italienne fait naturellement partie de l'expressivité quotidienne !",
+    "es": "¡La gestualidad italiana es parte natural de la expresividad cotidiana!",
+    "ar": "الإيماءات الإيطالية جزء طبيعي من التعبير اليومي!",
+    "uk": "Італійська жестикуляція — природна частина щоденної виразності!",
+    "zh": "意大利手势是日常表达中自然的一部分！"
+  },
+  "Perfetto! Il confronto aperto trasforma le differenze in un ponte di amicizia!": {
+    "en": "Perfect! Open dialogue turns differences into a bridge of friendship!",
+    "fr": "Parfait ! L'échange ouvert transforme les différences en pont d'amitié !",
+    "es": "¡Perfecto! ¡El diálogo abierto transforma las diferencias en un puente de amistad!",
+    "ar": "ممتاز! الحوار المنفتح يحوّل الاختلافات إلى جسر للصداقة!",
+    "uk": "Чудово! Відкрите спілкування перетворює відмінності на міст дружби!",
+    "zh": "完美！开放的交流把差异化作友谊的桥梁！"
+  },
+  "Ogni cultura ha tradizioni preziose da conoscere e condividere!": {
+    "en": "Every culture has precious traditions worth knowing and sharing!",
+    "fr": "Chaque culture possède des traditions précieuses à connaître et partager !",
+    "es": "¡Cada cultura tiene tradiciones valiosas para conocer y compartir!",
+    "ar": "لكل ثقافة تقاليد ثمينة تستحق المعرفة والمشاركة!",
+    "uk": "Кожна культура має цінні традиції, які варто пізнавати й ділитися ними!",
+    "zh": "每种文化都有值得了解和分享的珍贵传统！"
+  },
+  "Esatto! \"Anche..., proprio come...\" esprime perfettamente una somiglianza!": {
+    "en": "Correct! \"Also..., just like...\" expresses a similarity perfectly!",
+    "fr": "Exact ! « Aussi..., tout comme... » exprime parfaitement une ressemblance !",
+    "es": "¡Exacto! \"También..., igual que...\" expresa perfectamente una similitud.",
+    "ar": "صحيح! «أيضاً... تماماً مثل...» تعبّر بشكل مثالي عن التشابه!",
+    "uk": "Правильно! «Також..., так само як...» чудово передає подібність!",
+    "zh": "正确！“也……，就像……一样”完美表达了相似点！"
+  },
+  "Usare \"Anche... proprio come...\" valorizza ciò che ci unisce!": {
+    "en": "Using \"Also... just like...\" highlights what unites us!",
+    "fr": "Utiliser « Aussi... tout comme... » met en valeur ce qui nous unit !",
+    "es": "¡Usar \"También... igual que...\" valora lo que nos une!",
+    "ar": "استخدام «أيضاً... تماماً مثل...» يُبرز ما يجمعنا!",
+    "uk": "Вираз «Також... так само як...» підкреслює те, що нас об'єднує!",
+    "zh": "使用“也……就像……一样”突出了连接我们的共同点！"
+  },
+  "Ottimo! Conoscere più lingue è una vera super-risorsa per il futuro!": {
+    "en": "Great! Knowing multiple languages is a true superpower for the future!",
+    "fr": "Très bien ! Connaître plusieurs langues est un vrai super-atout pour l'avenir !",
+    "es": "¡Genial! ¡Conocer varias lenguas es un verdadero superrecurso para el futuro!",
+    "ar": "رائع! معرفة عدة لغات هي قوة حقيقية للمستقبل!",
+    "uk": "Чудово! Знання кількох мов — справжня суперсила для майбутнього!",
+    "zh": "很棒！掌握多种语言是面向未来的真正超能力！"
+  },
+  "Al contrario: confrontare le lingue aiuta a imparare ancora meglio l'italiano!": {
+    "en": "On the contrary: comparing languages helps you learn Italian even better!",
+    "fr": "Au contraire : comparer les langues aide à apprendre encore mieux l'italien !",
+    "es": "¡Al contrario: comparar lenguas ayuda a aprender todavía mejor el italiano!",
+    "ar": "على العكس: مقارنة اللغات تساعدك على تعلم الإيطالية بشكل أفضل!",
+    "uk": "Навпаки: порівняння мов допомагає ще краще вивчати італійську!",
+    "zh": "恰恰相反：对比不同语言能帮助你把意大利语学得更好！"
+  },
+  "Spiega \"come funziona nel mio Paese\" confrontando scuola, gesti, saluti e tradizioni in modo aperto e rispettoso:": {
+    "en": "Explain \"how it works in my country\" by comparing school, gestures, greetings, and traditions openly and respectfully:",
+    "fr": "Explique « comment ça se passe dans mon pays » en comparant école, gestes, salutations et traditions de façon ouverte et respectueuse :",
+    "es": "Explica \"cómo funciona en mi país\" comparando escuela, gestos, saludos y tradiciones de forma abierta y respetuosa:",
+    "ar": "اشرح «كيف تسير الأمور في بلدي» بمقارنة المدرسة والإيماءات والتحيات والتقاليد بانفتاح واحترام:",
+    "uk": "Поясни, «як це працює в моїй країні», відкрито й шанобливо порівнюючи школу, жести, вітання і традиції:",
+    "zh": "以开放和尊重的态度，通过比较学校、手势、问候和传统，介绍“在我的国家是怎样的”："
+  },
+  "Tradurre e spiegare: \"Nella mia lingua 'Vorrei un caffè' si dice...\" · \"La nostra festa più importante si chiama...\"": {
+    "en": "Translate and explain: \"In my language 'I would like a coffee' is...\" · \"Our most important holiday is called...\"",
+    "fr": "Traduire et expliquer : « Dans ma langue 'Je voudrais un café' se dit... » · « Notre fête la plus importante s'appelle... »",
+    "es": "Traducir y explicar: \"En mi idioma 'Quisiera un café' se dice...\" · \"Nuestra fiesta más importante se llama...\"",
+    "ar": "الترجمة والشرح: «في لغتي نقول 'أودّ قهوة' هكذا...» · «أهم عيد لدينا يُسمى...»",
+    "uk": "Перекласти й пояснити: «Моєю мовою 'Я хотів би каву' звучить...» · «Наше головне свято називається...»",
+    "zh": "翻译并解释：“在我的语言里，‘我想来一杯咖啡’说成……”·“我们最重要的节日叫……”"
+  },
+  "Comunicazione non verbale: anche i gesti, il tono di voce e la distanza tra chi parla (prossemica) cambiano tra culture diverse!": {
+    "en": "Non-verbal communication: gestures, voice tone, and speaking distance (proxemics) also differ across cultures!",
+    "fr": "Communication non verbale : gestes, ton de voix et distance entre interlocuteurs (proxémique) varient aussi selon les cultures !",
+    "es": "Comunicación no verbal: los gestos, el tono de voz y la distancia al hablar (proxémica) también cambian entre culturas.",
+    "ar": "التواصل غير اللفظي: الإيماءات ونبرة الصوت والمسافة بين المتحدثين تختلف أيضاً بين الثقافات!",
+    "uk": "Невербальна комунікація: жести, тон голосу та дистанція спілкування (проксеміка) теж різняться в різних культурах!",
+    "zh": "非语言交际：手势、语调和交谈距离（空间关系学）在不同文化间也各不相同！"
+  },
+  "La scuola è solo uguale ovunque e non si può parlare di differenze.": {
+    "en": "School is only identical everywhere and we can't talk about differences.",
+    "fr": "L'école est exactement pareille partout et on ne peut pas parler de différences.",
+    "es": "La escuela es igual en todas partes y no se puede hablar de diferencias.",
+    "ar": "المدرسة متطابقة تماماً في كل مكان ولا يمكن الحديث عن الاختلافات.",
+    "uk": "Школа скрізь абсолютно однакова, і про відмінності говорити не можна.",
+    "zh": "世界各地的学校完全一样，不能谈论差异。"
+  },
+  "Che tutti stanno sempre litigando": {
+    "en": "That everyone is always arguing",
+    "fr": "Que tout le monde se dispute tout le temps",
+    "es": "Que todo el mundo está siempre discutiendo",
+    "ar": "أن الجميع يتشاجرون دائماً",
+    "uk": "Що всі постійно сваряться",
+    "zh": "大家一直在吵架"
+  },
+  "Pensare che esista un solo modo giusto di fare colazione o salutarsi": {
+    "en": "Thinking there is only one right way to have breakfast or greet each other",
+    "fr": "Penser qu'il n'existe qu'une seule bonne façon de déjeuner ou de se saluer",
+    "es": "Pensar que solo existe una forma correcta de desayunar o saludarse",
+    "ar": "الاعتقاد بوجود طريقة واحدة فقط صحيحة للفطور أو التحية",
+    "uk": "Вважати, що існує лише один правильний спосіб снідати чи вітатися",
+    "zh": "认为吃早餐或打招呼只有唯一一种正确方式"
+  },
+  "Nessuno ha mai festeggiato niente.": {
+    "en": "Nobody has ever celebrated anything.",
+    "fr": "Personne n'a jamais rien fêté.",
+    "es": "Nadie ha celebrado nunca nada.",
+    "ar": "لم يحتفل أحد بأي شيء أبداً.",
+    "uk": "Ніхто ніколи нічого не святкував.",
+    "zh": "从来没有人庆祝过任何事。"
+  },
+  "Fa dimenticare l'italiano": {
+    "en": "It makes you forget Italian",
+    "fr": "Cela fait oublier l'italien",
+    "es": "Hace olvidar el italiano",
+    "ar": "يجعلك تنسى الإيطالية",
+    "uk": "Змушує забути італійську",
+    "zh": "会让人忘记意大利语"
+  },
+  "🌍 Espressioni Utili per Confrontare Due Culture": {
+    "en": "🌍 Useful Phrases to Compare Two Cultures",
+    "fr": "🌍 Expressions utiles pour comparer deux cultures",
+    "es": "🌍 Expresiones útiles para comparar dos culturas",
+    "ar": "🌍 عبارات مفيدة لمقارنة ثقافتين",
+    "uk": "🌍 Корисні вирази для порівняння двох культур",
+    "zh": "🌍 比较两种文化的实用表达"
+  },
+  "Confrontare: \"In Italia si usa..., MENTRE nel mio Paese d'origine...\" · \"Anche da noi..., proprio come qui!\"": {
+    "en": "Compare: \"In Italy it is customary to..., WHEREAS in my home country...\" · \"Back home too..., just like here!\"",
+    "fr": "Comparer : « En Italie on a l'habitude de..., TANDIS QUE dans mon pays d'origine... » · « Chez nous aussi..., tout comme ici ! »",
+    "es": "Comparar: \"En Italia se acostumbra..., MIENTRAS QUE en mi país de origen...\" · \"¡Allí también..., igual que aquí!\"",
+    "ar": "للمقارنة: «في إيطاليا يُعتاد على... بينما في بلدي الأصلي...» · «لدينا أيضاً... تماماً مثل هنا!»",
+    "uk": "Порівняти: «В Італії заведено..., ТОДІ ЯК у моїй рідній країні...» · «У нас також..., як і тут!»",
+    "zh": "进行比较：“在意大利习惯……，而在我的家乡……”·“在我们那里也……，就像这里一样！”"
+  },
+  "1. Vuoi spiegare una differenza tra la scuola italiana e la scuola del tuo Paese d'origine. Quale frase è più chiara?": {
+    "en": "1. You want to explain a difference between Italian school and school in your home country. Which sentence is clearest?",
+    "fr": "1. Tu veux expliquer une différence entre l'école italienne et l'école de ton pays d'origine. Quelle phrase est la plus claire ?",
+    "es": "1. Quieres explicar una diferencia entre la escuela italiana y la de tu país de origen. ¿Qué frase es más clara?",
+    "ar": "1. تريد شرح فرق بين المدرسة الإيطالية والمدرسة في بلدك الأصلي. أي جملة أوضح؟",
+    "uk": "1. Ти хочеш пояснити різницю між італійською школою і школою у своїй країні. Яке речення найзрозуміліше?",
+    "zh": "1. 你想解释意大利学校和你家乡学校的一个区别。哪句话最清楚？"
+  },
+  "In Italia si va a scuola anche di sabato in alcuni istituti, mentre nel mio Paese si va dal lunedì al venerdì.": {
+    "en": "In Italy some schools also have classes on Saturdays, whereas in my country we go Monday to Friday.",
+    "fr": "En Italie certains établissements ont cours le samedi aussi, tandis que dans mon pays on y va du lundi au vendredi.",
+    "es": "En Italia algunos centros también tienen clase los sábados, mientras que en mi país se va de lunes a viernes.",
+    "ar": "في إيطاليا يُداوم الطلاب يوم السبت أيضاً في بعض المدارس، بينما في بلدي من الإثنين إلى الجمعة.",
+    "uk": "В Італії в деяких школах навчаються і в суботу, тоді як у моїй країні — з понеділка по п'ятницю.",
+    "zh": "在意大利有些学校周六也上课，而在我的国家是从周一上到周五。"
+  },
+  "2. In Italia parlare con un tono di voce vivace e usare molti gesti con le mani di solito significa:": {
+    "en": "2. In Italy, speaking in a lively tone and using lots of hand gestures usually means:",
+    "fr": "2. En Italie, parler d'un ton animé et faire beaucoup de gestes avec les mains signifie généralement :",
+    "es": "2. En Italia, hablar con tono vivo y hacer muchos gestos con las manos suele significar:",
+    "ar": "2. في إيطاليا، التحدث بنبرة حيوية واستخدام الكثير من إيماءات اليدين يعني عادةً:",
+    "uk": "2. В Італії жвавий тон голосу та активна жестикуляція руками зазвичай означають:",
+    "zh": "2. 在意大利，说话语调活泼且手势丰富通常意味着："
+  },
+  "Partecipazione, calore ed espressività culturale (non necessariamente rabbia!)": {
+    "en": "Engagement, warmth, and cultural expressiveness (not necessarily anger!)",
+    "fr": "Implication, chaleur et expressivité culturelle (pas forcément de la colère !)",
+    "es": "Participación, calidez y expresividad cultural (¡no necesariamente enfado!)",
+    "ar": "تفاعل ودفء وتعبير ثقافي (وليس غضباً بالضرورة!)",
+    "uk": "Залученість, теплоту й культурну виразність (не обов'язково злість!)",
+    "zh": "投入、热情和文化表现力（不一定是在生气！）"
+  },
+  "3. Che cosa significa avere uno sguardo di \"rispetto interculturale\" in classe?": {
+    "en": "3. What does it mean to have an attitude of \"intercultural respect\" in class?",
+    "fr": "3. Que signifie avoir un regard de « respect interculturel » en classe ?",
+    "es": "3. ¿Qué significa tener una actitud de \"respeto intercultural\" en clase?",
+    "ar": "3. ماذا يعني امتلاك نظرة «احترام بين الثقافات» في الصف؟",
+    "uk": "3. Що означає мати ставлення «міжкультурної поваги» в класі?",
+    "zh": "3. 在课堂上拥有“跨文化尊重”的态度意味着什么？"
+  },
+  "Capire che culture diverse hanno abitudini diverse, tutte degne di ascolto e curiosità": {
+    "en": "Understanding that different cultures have different customs, all worthy of listening and curiosity",
+    "fr": "Comprendre que des cultures différentes ont des habitudes différentes, toutes dignes d'écoute et de curiosité",
+    "es": "Comprender que culturas distintas tienen costumbres distintas, todas dignas de escucha y curiosidad",
+    "ar": "فهم أن الثقافات المختلفة لها عادات مختلفة، كلها جديرة بالاستماع والاهتمام",
+    "uk": "Розуміти, що різні культури мають різні звички, і всі вони гідні поваги та інтересу",
+    "zh": "理解不同文化有不同习惯，都值得倾听和好奇"
+  },
+  "4. Quale formula usi per segnalare una SOMIGLIANZA tra una tradizione italiana e quella della tua famiglia?": {
+    "en": "4. Which phrase do you use to point out a SIMILARITY between an Italian tradition and your family's?",
+    "fr": "4. Quelle formule utilises-tu pour signaler une RESSEMBLANCE entre une tradition italienne et celle de ta famille ?",
+    "es": "4. ¿Qué fórmula usas para señalar una SIMILITUD entre una tradición italiana y la de tu familia?",
+    "ar": "4. أي عبارة تستخدمها للإشارة إلى تشابه بين تقليد إيطالي وتقليد عائلتك؟",
+    "uk": "4. Який вислів використаєш, щоб підкреслити ПОДІБНІСТЬ між італійською і родинною традицією?",
+    "zh": "4. 你用哪句话来指出意大利传统与你家庭传统之间的相似之处？"
+  },
+  "Anche nella mia cultura si festeggia stando insieme a tavola, proprio come in Italia!": {
+    "en": "In my culture too people celebrate together around the table, just like in Italy!",
+    "fr": "Dans ma culture aussi on célèbre ensemble autour de la table, tout comme en Italie !",
+    "es": "¡En mi cultura también se celebra reunidos en la mesa, igual que en Italia!",
+    "ar": "في ثقافتي أيضاً نحتفل مجتمعين حول المائدة، تماماً كما في إيطاليا!",
+    "uk": "У моїй культурі теж святкують разом за столом, як і в Італії!",
+    "zh": "在我的文化里大家也欢聚餐桌庆祝，就像在意大利一样！"
+  },
+  "5. Un compagno ti chiede: \"Come si dice 'Grazie mille' nella tua lingua?\". Qual è il valore di questo scambio?": {
+    "en": "5. A classmate asks: \"How do you say 'Thank you so much' in your language?\". What is the value of this exchange?",
+    "fr": "5. Un camarade te demande : « Comment dit-on 'Merci beaucoup' dans ta langue ? ». Quelle est la valeur de cet échange ?",
+    "es": "5. Un compañero te pregunta: \"¿Cómo se dice 'Muchas gracias' en tu idioma?\". ¿Cuál es el valor de este intercambio?",
+    "ar": "5. يسألك زميل: «كيف نقول 'شكراً جزيلاً' بلغتك؟». ما قيمة هذا التبادل؟",
+    "uk": "5. Однокласник питає: «Як сказати 'Дуже дякую' твоєю мовою?». У чому цінність цього обміну?",
+    "zh": "5. 同学问你：“‘非常感谢’用你的语言怎么说？”这种交流有什么价值？"
+  },
+  "Valorizza il plurilinguismo e rafforza l'amicizia e la curiosità reciproca in classe": {
+    "en": "It celebrates multilingualism and strengthens friendship and mutual curiosity in class",
+    "fr": "Cela valorise le plurilinguisme et renforce l'amitié et la curiosité mutuelle en classe",
+    "es": "Valora el plurilingüismo y refuerza la amistad y la curiosidad mutua en clase",
+    "ar": "يعزّز التعدد اللغوي ويقوّي الصداقة والفضول المتبادل في الصف",
+    "uk": "Це цінує багатомовність і зміцнює дружбу та взаємну цікавість у класі",
+    "zh": "肯定多语能力，增进班级里的友谊与相互好奇"
+  },
+  "VERIFICA FINALE B1 · PARTE 1 (GRAMMATICA & DISCORSO)": {
+    "en": "FINAL B1 TEST · PART 1 (GRAMMAR & DISCOURSE)",
+    "fr": "ÉVALUATION FINALE B1 · PARTIE 1 (GRAMMAIRE ET DISCOURS)",
+    "es": "PRUEBA FINAL B1 · PARTE 1 (GRAMÁTICA Y DISCURSO)",
+    "ar": "الاختبار النهائي B1 · الجزء الأول (القواعد والخطاب)",
+    "uk": "ПІДСУМКОВИЙ ТЕСТ B1 · ЧАСТИНА 1 (ГРАМАТИКА Й МОВЛЕННЯ)",
+    "zh": "B1综合测验 · 第一部分（语法与表达）"
+  },
+  "Prima parte della verifica finale B1: grammatica, congiuntivo e organizzazione del discorso.": {
+    "en": "First part of the final B1 test: grammar, subjunctive, and discourse organization.",
+    "fr": "Première partie du bilan final B1 : grammaire, subjonctif et organisation du discours.",
+    "es": "Primera parte de la prueba final B1: gramática, subjuntivo y organización del discurso.",
+    "ar": "الجزء الأول من الاختبار النهائي B1: القواعد والصيغة المنصوبة وتنظيم الخطاب.",
+    "uk": "Перша частина підсумкового тесту B1: граматика, кон'юнктив і побудова виступу.",
+    "zh": "B1综合测验第一部分：语法、虚拟式与语篇组织。"
+  },
+  "Esatto! ESSERE (3ª sing.) → SIA; AVERE (3ª plur.) → ABBIANO!": {
+    "en": "Correct! ESSERE (3rd sing.) → SIA; AVERE (3rd plur.) → ABBIANO!",
+    "fr": "Exact ! ESSERE (3e pers. sing.) → SIA ; AVERE (3e pers. plur.) → ABBIANO !",
+    "es": "¡Exacto! ESSERE (3.ª sing.) → SIA; AVERE (3.ª plur.) → ¡ABBIANO!",
+    "ar": "صحيح! ESSERE (مفرد غائب) → SIA؛ و AVERE (جمع غائب) → ABBIANO!",
+    "uk": "Правильно! ESSERE (3-тя ос. одн.) → SIA; AVERE (3-тя ос. мн.) → ABBIANO!",
+    "zh": "正确！ESSERE（第三人称单数）→ SIA；AVERE（第三人称复数）→ ABBIANO！"
+  },
+  "Dopo \"penso che\" e \"spero che\" al livello B1 usiamo il congiuntivo: SIA / ABBIANO!": {
+    "en": "After \"penso che\" and \"spero che\" at level B1 we use the subjunctive: SIA / ABBIANO!",
+    "fr": "Après « penso che » et « spero che » au niveau B1 on utilise le subjonctif : SIA / ABBIANO !",
+    "es": "¡Tras \"penso che\" y \"spero che\" en nivel B1 usamos subjuntivo: SIA / ABBIANO!",
+    "ar": "بعد «penso che» و«spero che» في مستوى B1 نستخدم المنصوب: SIA / ABBIANO!",
+    "uk": "Після «penso che» та «spero che» на рівні B1 вживаємо кон'юнктив: SIA / ABBIANO!",
+    "zh": "在B1级别的“penso che”和“spero che”后面使用虚拟式：SIA / ABBIANO！"
+  },
+  "Bravissimo! SE + congiuntivo imperfetto (fossi) → condizionale presente (creerei)!": {
+    "en": "Well done! SE + imperfect subjunctive (fossi) → present conditional (creerei)!",
+    "fr": "Bravo ! SE + subjonctif imparfait (fossi) → conditionnel présent (creerei) !",
+    "es": "¡Muy bien! ¡SE + imperfecto de subjuntivo (fossi) → condicional presente (creerei)!",
+    "ar": "أحسنت! SE + الماضي المنصوب (fossi) → الشرطي المضارع (creerei)!",
+    "uk": "Молодець! SE + минулий кон'юнктив (fossi) → теперішній умовний (creerei)!",
+    "zh": "太棒了！SE + 未完成过去虚拟式（fossi）→ 现在条件式（creerei）！"
+  },
+  "Dopo SE non si mette mai il condizionale: ci vuole FOSSI → CREEREI!": {
+    "en": "Never put the conditional after SE: use FOSSI → CREEREI!",
+    "fr": "On ne met jamais le conditionnel après SE : il faut FOSSI → CREEREI !",
+    "es": "Nunca se pone condicional tras SE: ¡hace falta FOSSI → CREEREI!",
+    "ar": "لا يُوضع الشرطي بعد SE أبداً: نحتاج FOSSI → CREEREI!",
+    "uk": "Після SE ніколи не ставлять умовний спосіб: потрібно FOSSI → CREEREI!",
+    "zh": "SE 后面不能用条件式：要用 FOSSI → CREEREI！"
+  },
+  "Perfetto! TUTTAVIA esprime il contrasto tra la difficoltà iniziale e il successo finale!": {
+    "en": "Perfect! TUTTAVIA (however) expresses the contrast between initial difficulty and final success!",
+    "fr": "Parfait ! TUTTAVIA (toutefois) exprime le contraste entre la difficulté initiale et la réussite finale !",
+    "es": "¡Perfecto! ¡TUTTAVIA (sin embargo) expresa el contraste entre la dificultad inicial y el éxito final!",
+    "ar": "ممتاز! TUTTAVIA (مع ذلك) يعبّر عن التباين بين الصعوبة الأولية والنجاح النهائي!",
+    "uk": "Чудово! TUTTAVIA (проте) передає контраст між початковою складністю та фінальним успіхом!",
+    "zh": "完美！TUTTAVIA（然而）表达了最初困难与最终成功之间的转折！"
+  },
+  "Qui c'è un contrasto, non una causa: ci vuole TUTTAVIA!": {
+    "en": "There is a contrast here, not a cause: you need TUTTAVIA!",
+    "fr": "Il y a un contraste ici, pas une cause : il faut TUTTAVIA !",
+    "es": "Aquí hay un contraste, no una causa: ¡hace falta TUTTAVIA!",
+    "ar": "هنا يوجد تضاد وليس سبباً: نحتاج TUTTAVIA!",
+    "uk": "Тут протиставлення, а не причина: потрібне TUTTAVIA!",
+    "zh": "这里是转折而非原因：需要用 TUTTAVIA！"
+  },
+  "Esatto! Domanda formale naturale, chiara e grammaticalmente perfetta!": {
+    "en": "Correct! A natural, clear, and grammatically spotless formal question!",
+    "fr": "Exact ! Une question formelle naturelle, claire et grammaticalement parfaite !",
+    "es": "¡Exacto! ¡Pregunta formal natural, clara y gramaticalmente perfecta!",
+    "ar": "صحيح! سؤال رسمي طبيعي وواضح وصحيح نحوياً تماماً!",
+    "uk": "Правильно! Природне, чітке та граматично бездоганне ввічливе запитання!",
+    "zh": "正确！自然、清晰且语法完美的敬语问句！"
+  },
+  "Bisogna coniugare i verbi e inserire l'articolo!": {
+    "en": "You must conjugate the verbs and include the article!",
+    "fr": "Il faut conjuguer les verbes et ajouter l'article !",
+    "es": "¡Hay que conjugar los verbos e incluir el artículo!",
+    "ar": "يجب تصريف الأفعال وإضافة أداة التعريف!",
+    "uk": "Потрібно провідміняти дієслова та додати артикль!",
+    "zh": "必须把动词变位并加上冠词！"
+  },
+  "Ottimo! La mappa concettuale aiuta a studiare, ricordare ed esporre qualsiasi materia!": {
+    "en": "Great! A concept map helps you study, remember, and present any subject!",
+    "fr": "Très bien ! La carte mentale aide à étudier, retenir et présenter n'importe quelle matière !",
+    "es": "¡Genial! ¡El mapa conceptual ayuda a estudiar, recordar y exponer cualquier materia!",
+    "ar": "رائع! الخريطة المفاهيمية تساعد على دراسة وتذكّر وعرض أي مادة!",
+    "uk": "Чудово! Інтелект-карта допомагає вивчати, запам'ятовувати й презентувати будь-який предмет!",
+    "zh": "很棒！思维导图有助于学习、记忆并展示任何学科！"
+  },
+  "Lo strumento di studio con nodi e frecce è la mappa concettuale!": {
+    "en": "The study tool with nodes and arrows is the concept map!",
+    "fr": "L'outil d'étude avec des nœuds et des flèches est la carte mentale !",
+    "es": "¡La herramienta de estudio con nodos y flechas es el mapa conceptual!",
+    "ar": "أداة الدراسة ذات العُقد والأسهم هي الخريطة المفاهيمية!",
+    "uk": "Навчальний інструмент із вузлами та стрілками — це інтелект-карта!",
+    "zh": "由节点和箭头组成的学习工具是思维导图！"
+  },
+  "Prima parte della verifica finale del Quaderno 3: dimostra la tua padronanza della grammatica e del discorso B1!": {
+    "en": "First part of the Workbook 3 final test: show your command of B1 grammar and discourse!",
+    "fr": "Première partie du bilan final du Cahier 3 : montre ta maîtrise de la grammaire et du discours B1 !",
+    "es": "Primera parte de la prueba final del Cuaderno 3: ¡demuestra tu dominio de la gramática y el discurso B1!",
+    "ar": "الجزء الأول من الاختبار النهائي للدفتر 3: أظهر إتقانك لقواعد وخطاب مستوى B1!",
+    "uk": "Перша частина фінального тесту Зошита 3: покажи своє володіння граматикою та мовленням B1!",
+    "zh": "第3册综合测验第一部分：展示你对B1语法和表达的掌握！"
+  },
+  "È · HANNO": {
+    "en": "È · HANNO (is · have)",
+    "fr": "È · HANNO (est · ont)",
+    "es": "È · HANNO (es · tienen)",
+    "ar": "È (هي) · HANNO (لديهم)",
+    "uk": "È (є) · HANNO (мають)",
+    "zh": "È · HANNO（是·有）"
+  },
+  "SAREI · CREASSI": {
+    "en": "SAREI · CREASSI",
+    "fr": "SAREI · CREASSI",
+    "es": "SAREI · CREASSI",
+    "ar": "SAREI (سأكون) · CREASSI (أُنشئ)",
+    "uk": "SAREI (я б був) · CREASSI (створив би)",
+    "zh": "SAREI · CREASSI"
+  },
+  "Lei sapere dove trovare biblioteca?": {
+    "en": "Lei sapere dove trovare biblioteca?",
+    "fr": "Lei sapere dove trovare biblioteca? (Vous savoir où trouver bibliothèque ?)",
+    "es": "Lei sapere dove trovare biblioteca? (¿Usted saber dónde encontrar biblioteca?)",
+    "ar": "Lei sapere dove trovare biblioteca? (حضرتك تعرف أين تجد مكتبة؟)",
+    "uk": "Lei sapere dove trovare biblioteca? (Ви знати де знайти бібліотека?)",
+    "zh": "Lei sapere dove trovare biblioteca?（您知道哪里找图书馆？）"
+  },
+  "Lo scontrino fiscale": {
+    "en": "The sales receipt",
+    "fr": "Le ticket de caisse",
+    "es": "El recibo de compra",
+    "ar": "الإيصال الضريبي",
+    "uk": "Касовий чек",
+    "zh": "购物小票"
+  },
+  "📝 Verifica Finale Livello B1 · Parte 1": {
+    "en": "📝 Final Level B1 Test · Part 1",
+    "fr": "📝 Bilan final niveau B1 · Partie 1",
+    "es": "📝 Prueba final nivel B1 · Parte 1",
+    "ar": "📝 الاختبار النهائي لمستوى B1 · الجزء 1",
+    "uk": "📝 Фінальний тест рівня B1 · Частина 1",
+    "zh": "📝 B1级别综合测验 · 第一部分"
+  },
+  "5 quesiti trasversali su: congiuntivo presente, congiuntivo imperfetto/ipotesi, connettivi logici, domande 3° tipo e riformulazione.": {
+    "en": "5 cross-topic questions on: present subjunctive, imperfect subjunctive/hypotheses, logical connectors, Type-3 questions, and paraphrasing.",
+    "fr": "5 questions transversales sur : subjonctif présent, subjonctif imparfait/hypothèses, connecteurs logiques, questions type 3 et reformulation.",
+    "es": "5 preguntas transversales sobre: presente de subjuntivo, imperfecto de subjuntivo/hipótesis, conectores lógicos, preguntas tipo 3 y reformulación.",
+    "ar": "5 أسئلة شاملة حول: المضارع المنصوب، الماضي المنصوب والافتراضات، أدوات الربط، أسئلة النوع الثالث، وإعادة الصياغة.",
+    "uk": "5 комплексних запитань: теперішній і минулий кон'юнктив, гіпотези, логічні сполучники, побудова запитань і перефразування.",
+    "zh": "5道综合题，涵盖：现在虚拟式、未完成过去虚拟式/假设、逻辑连接词、第3类问句与转述。"
+  },
+  "1. Congiuntivo presente: \"Penso che conoscere due lingue ___ una grande ricchezza e spero che tutti ___ curiosità.\"": {
+    "en": "1. Present subjunctive: \"I think knowing two languages ___ a great treasure and I hope everyone ___ curiosity.\"",
+    "fr": "1. Subjonctif présent : « Je pense que connaître deux langues ___ une grande richesse et j'espère que tous ___ de la curiosité. »",
+    "es": "1. Presente de subjuntivo: \"Creo que conocer dos lenguas ___ una gran riqueza y espero que todos ___ curiosidad.\"",
+    "ar": "1. المضارع المنصوب: «أعتقد أن معرفة لغتين ___ ثروة عظيمة وآمل أن ___ الجميع فضولاً.»",
+    "uk": "1. Теперішній кон'юнктив: «Я думаю, що знання двох мов ___ великим багатством, і сподіваюся, що всі ___ допитливість.»",
+    "zh": "1. 现在虚拟式：“我认为懂两门语言___巨大的财富，我希望每个人都有___好奇心。”"
+  },
+  "SIA · ABBIANO": {
+    "en": "SIA · ABBIANO (be · have)",
+    "fr": "SIA · ABBIANO (soit · aient)",
+    "es": "SIA · ABBIANO (sea · tengan)",
+    "ar": "SIA (تكون) · ABBIANO (يمتلكون)",
+    "uk": "SIA (було б) · ABBIANO (мали б)",
+    "zh": "SIA · ABBIANO（是·有）"
+  },
+  "2. Periodo ipotetico: \"Se io ___ il sindaco della città, ___ tante piste ciclabili e parchi verdi!\"": {
+    "en": "2. Conditional sentence: \"If I ___ the mayor of the city, I ___ many bike lanes and green parks!\"",
+    "fr": "2. Phrase hypothétique : « Si j'___ le maire de la ville, je ___ beaucoup de pistes cyclables et de parcs verts ! »",
+    "es": "2. Oración hipotética: \"¡Si yo ___ el alcalde de la ciudad, ___ muchos carriles bici y parques verdes!\"",
+    "ar": "2. الجملة الافتراضية: «لو ___ عمدة المدينة، ___ الكثير من مسارات الدراجات والحدائق الخضراء!»",
+    "uk": "2. Умовне речення: «Якби я ___ мером міста, я б ___ багато велодоріжок і зелених парків!»",
+    "zh": "2. 假设句：“如果我___这座城市的市长，我就会___许多自行车道和绿地公园！”"
+  },
+  "FOSSI · CREEREI": {
+    "en": "FOSSI (were) · CREEREI (would create)",
+    "fr": "FOSSI (étais) · CREEREI (créerais)",
+    "es": "FOSSI (fuera) · CREEREI (crearía)",
+    "ar": "FOSSI (كنتُ) · CREEREI (لأنشأتُ)",
+    "uk": "FOSSI (був) · CREEREI (створив би)",
+    "zh": "FOSSI（是）· CREEREI（会创建）"
+  },
+  "3. Connettivi logici: \"La ricerca di storia era impegnativa; ___, lavorando insieme siamo riusciti a finirla benissimo!\"": {
+    "en": "3. Logical connectors: \"The history project was demanding; ___, by working together we finished it wonderfully!\"",
+    "fr": "3. Connecteurs logiques : « La recherche d'histoire était exigeante ; ___, en travaillant ensemble nous l'avons très bien réussie ! »",
+    "es": "3. Conectores lógicos: \"La investigación de historia era exigente; ___, trabajando juntos logramos terminarla muy bien!\"",
+    "ar": "3. أدوات الربط: «كان بحث التاريخ صعباً؛ ___، بالعمل معاً نجحنا في إنهائه بامتياز!»",
+    "uk": "3. Логічні сполучники: «Дослідження з історії було складним; ___, працюючи разом, ми чудово його завершили!»",
+    "zh": "3. 逻辑连接词：“历史研究任务很重；___，通过合作我们出色地完成了它！”"
+  },
+  "4. Costruzione domanda (3° tipo): Trasforma \"Lei / sapere / dove / trovare / biblioteca / comunale\":": {
+    "en": "4. Question building (Type 3): Turn \"Lei / sapere / dove / trovare / biblioteca / comunale\" into a question:",
+    "fr": "4. Construction de question (type 3) : Transforme « Lei / sapere / dove / trovare / biblioteca / comunale » :",
+    "es": "4. Construcción de pregunta (tipo 3): Transforma \"Lei / sapere / dove / trovare / biblioteca / comunale\":",
+    "ar": "4. بناء سؤال (النوع الثالث): حوّل «Lei / sapere / dove / trovare / biblioteca / comunale»:",
+    "uk": "4. Побудова запитання (3-й тип): Перетвори «Lei / sapere / dove / trovare / biblioteca / comunale»:",
+    "zh": "4. 构建问句（第3类）：改写“Lei / sapere / dove / trovare / biblioteca / comunale”："
+  },
+  "Sa dirmi dove si trova la biblioteca comunale?": {
+    "en": "Can you tell me where the public library is?",
+    "fr": "Pouvez-vous me dire où se trouve la bibliothèque municipale ?",
+    "es": "¿Puede decirme dónde está la biblioteca municipal?",
+    "ar": "هل يمكنك إخباري أين تقع المكتبة البلدية؟",
+    "uk": "Чи не підкажете, де знаходиться міська бібліотека?",
+    "zh": "请问您能告诉我市立图书馆在哪里吗？"
+  },
+  "5. Metodo di studio: Quale strumento grafico collega i concetti chiave con frecce e parole-legame?": {
+    "en": "5. Study method: Which visual tool connects key concepts with arrows and linking words?",
+    "fr": "5. Méthode d'étude : Quel outil graphique relie les concepts clés avec des flèches et des mots de liaison ?",
+    "es": "5. Método de estudio: ¿Qué herramienta gráfica une los conceptos clave con flechas y palabras enlace?",
+    "ar": "5. أسلوب الدراسة: ما الأداة البصرية التي تربط المفاهيم الرئيسية بالأسهم وكلمات الربط؟",
+    "uk": "5. Метод навчання: Який графічний інструмент поєднує ключові поняття стрілками й словами-зв'язками?",
+    "zh": "5. 学习方法：哪种图示工具用箭头和连接词把核心概念串联起来？"
+  },
+  "LA MAPPA CONCETTUALE": {
+    "en": "THE CONCEPT MAP",
+    "fr": "LA CARTE MENTALE / CONCEPTUELLE",
+    "es": "EL MAPA CONCEPTUAL",
+    "ar": "الخريطة المفاهيمية",
+    "uk": "ІНТЕЛЕКТ-КАРТА (КОНЦЕПТУАЛЬНА КАРТА)",
+    "zh": "概念图 / 思维导图"
+  },
+  "VERIFICA FINALE B1 · PARTE 2 (CITTADINANZA, STORIA & INTERCULTURA)": {
+    "en": "FINAL B1 TEST · PART 2 (CITIZENSHIP, HISTORY & INTERCULTURAL DIALOGUE)",
+    "fr": "ÉVALUATION FINALE B1 · PARTIE 2 (CITOYENNETÉ, HISTOIRE ET INTERCULTURE)",
+    "es": "PRUEBA FINAL B1 · PARTE 2 (CIUDADANÍA, HISTORIA E INTERCULTURA)",
+    "ar": "الاختبار النهائي B1 · الجزء الثاني (المواطنة والتاريخ والحوار الثقافي)",
+    "uk": "ПІДСУМКОВИЙ ТЕСТ B1 · ЧАСТИНА 2 (ГРОМАДЯНСТВО, ІСТОРІЯ ТА МІЖКУЛЬТУРА)",
+    "zh": "B1综合测验 · 第二部分（公民、历史与跨文化）"
+  },
+  "Seconda parte della verifica finale B1: cittadinanza, storia, geografia e dialogo interculturale.": {
+    "en": "Second part of the final B1 test: citizenship, history, geography, and intercultural dialogue.",
+    "fr": "Deuxième partie du bilan final B1 : citoyenneté, histoire, géographie et dialogue interculturel.",
+    "es": "Segunda parte de la prueba final B1: ciudadanía, historia, geografía y diálogo intercultural.",
+    "ar": "الجزء الثاني من الاختبار النهائي B1: المواطنة والتاريخ والجغرافيا والحوار بين الثقافات.",
+    "uk": "Друга частина фінального тесту B1: громадянство, історія, географія та міжкультурний діалог.",
+    "zh": "B1综合测验第二部分：公民素养、历史、地理与跨文化对话。"
+  },
+  "Esatto! Hai chiari tutti e tre i pilastri dello Stato democratico!": {
+    "en": "Correct! You know all three pillars of a democratic state clearly!",
+    "fr": "Exact ! Tu maîtrises parfaitement les trois piliers de l'État démocratique !",
+    "es": "¡Exacto! ¡Tienes muy claros los tres pilares del Estado democrático!",
+    "ar": "صحيح! لديك فهم واضح لجميع أركان الدولة الديمقراطية الثلاثة!",
+    "uk": "Правильно! Ти чудово знаєш усі три опори демократичної держави!",
+    "zh": "正确！你清楚掌握了民主国家的三大支柱！"
+  },
+  "Rivedi i tre poteri: legislativo (Parlamento), esecutivo (Governo), giudiziario (Magistratura)!": {
+    "en": "Review the three powers: legislative (Parliament), executive (Government), judicial (Judiciary)!",
+    "fr": "Revois les trois pouvoirs : législatif (Parlement), exécutif (Gouvernement), judiciaire (Magistrature) !",
+    "es": "¡Repasa los tres poderes: legislativo (Parlamento), ejecutivo (Gobierno), judicial (Magistratura)!",
+    "ar": "راجع السلطات الثلاث: التشريعية (البرلمان)، التنفيذية (الحكومة)، القضائية (القضاء)!",
+    "uk": "Повтори три гілки влади: законодавча (Парламент), виконавча (Уряд), судова (Суди)!",
+    "zh": "复习三权：立法（议会）、行政（政府）、司法（司法机构）！"
+  },
+  "Bravissimo! Tre date pilastro della storia democratica italiana!": {
+    "en": "Well done! Three cornerstone dates of Italian democratic history!",
+    "fr": "Bravo ! Trois dates piliers de l'histoire démocratique italienne !",
+    "es": "¡Muy bien! ¡Tres fechas clave de la historia democrática italiana!",
+    "ar": "أحسنت! ثلاثة تواريخ أساسية في تاريخ إيطاليا الديمقراطي!",
+    "uk": "Молодець! Три ключові дати демократичної історії Італії!",
+    "zh": "太棒了！意大利民主历史的三大支柱日期！"
+  },
+  "Ricorda: 25 aprile Liberazione, 1° maggio Lavoratori, 2 giugno Repubblica!": {
+    "en": "Remember: April 25 Liberation, May 1 Workers, June 2 Republic!",
+    "fr": "Retiens : 25 avril Libération, 1er mai Travailleurs, 2 juin République !",
+    "es": "¡Recuerda: 25 de abril Liberación, 1 de mayo Trabajadores, 2 de junio República!",
+    "ar": "تذكّر: 25 أبريل التحرير، 1 مايو العمال، 2 يونيو الجمهورية!",
+    "uk": "Пам'ятай: 25 квітня — Визволення, 1 травня — Праця, 2 червня — Республіка!",
+    "zh": "记住：4月25日解放日，5月1日劳动节，6月2日共和国日！"
+  },
+  "Perfetto! Tutte e quattro le fonti insieme ricostruiscono la memoria storica!": {
+    "en": "Perfect! All four sources together rebuild historical memory!",
+    "fr": "Parfait ! Toutes les quatre sources réunies reconstruisent la mémoire historique !",
+    "es": "¡Perfecto! ¡Las cuatro fuentes juntas reconstruyen la memoria histórica!",
+    "ar": "ممتاز! المصادر الأربعة معاً تعيد بناء الذاكرة التاريخية!",
+    "uk": "Чудово! Усі чотири джерела разом відтворюють історичну пам'ять!",
+    "zh": "完美！四大史料共同还原历史记忆！"
+  },
+  "Gli storici incrociano fonti materiali, scritte, visive e orali!": {
+    "en": "Historians cross-check material, written, visual, and oral sources!",
+    "fr": "Les historiens croisent les sources matérielles, écrites, visuelles et orales !",
+    "es": "¡Los historiadores cruzan fuentes materiales, escritas, visuales y orales!",
+    "ar": "يقاطع المؤرخون بين المصادر المادية والمكتوبة والبصرية والشفهية!",
+    "uk": "Історики поєднують речові, писемні, візуальні та усні джерела!",
+    "zh": "历史学家会综合运用实物、文献、图像和口述史料！"
+  },
+  "Esatto! Diritti e doveri camminano sempre insieme nella vita reale e digitale!": {
+    "en": "Correct! Rights and duties always go hand in hand in real and digital life!",
+    "fr": "Exact ! Droits et devoirs vont toujours ensemble dans la vie réelle et numérique !",
+    "es": "¡Exacto! ¡Derechos y deberes van siempre juntos en la vida real y digital!",
+    "ar": "صحيح! الحقوق والواجبات تسيران دائماً معاً في الحياة الواقعية والرقمية!",
+    "uk": "Правильно! Права й обов'язки завжди йдуть поруч у реальному та цифровому житті!",
+    "zh": "正确！在现实和数字生活中，权利和义务始终同行！"
+  },
+  "Un cittadino responsabile verifica le fonti e rispetta la dignità di tutti!": {
+    "en": "A responsible citizen verifies sources and respects everyone's dignity!",
+    "fr": "Un citoyen responsable vérifie les sources et respecte la dignité de tous !",
+    "es": "¡Un ciudadano responsable verifica las fuentes y respeta la dignidad de todos!",
+    "ar": "المواطن المسؤول يتحقق من المصادر ويحترم كرامة الجميع!",
+    "uk": "Відповідальний громадянин перевіряє джерела і поважає гідність кожного!",
+    "zh": "负责任的公民会核实信息来源并尊重每个人的尊严！"
+  },
+  "COMPLIMENTI! Hai superato con successo la Verifica Finale B1 di tutto il percorso Parla con me!": {
+    "en": "CONGRATULATIONS! You have successfully passed the Final B1 Test of the entire Parla con me course!",
+    "fr": "FÉLICITATIONS ! Tu as réussi l'évaluation finale B1 de tout le parcours Parla con me !",
+    "es": "¡ENHORABUENA! ¡Has superado con éxito la Prueba Final B1 de todo el recorrido Parla con me!",
+    "ar": "تهانينا! لقد اجتزتَ بنجاح الاختبار النهائي B1 لمسار Parla con me بالكامل!",
+    "uk": "ВІТАЄМО! Ти успішно склав фінальний тест B1 усього курсу Parla con me!",
+    "zh": "祝贺你！你已成功通过整个 Parla con me 课程的B1最终测验！"
+  },
+  "Il dialogo tra culture rende la classe più ricca, curiosa e solidale!": {
+    "en": "Dialogue between cultures makes the class richer, more curious, and more united!",
+    "fr": "Le dialogue entre les cultures rend la classe plus riche, curieuse et solidaire !",
+    "es": "¡El diálogo entre culturas hace a la clase más rica, curiosa y solidaria!",
+    "ar": "الحوار بين الثقافات يجعل الصف أكثر ثراءً وفضولاً وتضامناً!",
+    "uk": "Діалог між культурами робить клас багатшим, допитливішим і згуртованішим!",
+    "zh": "文化间的对话让班级更加丰富、充满好奇且团结友爱！"
+  },
+  "Seconda e ultima parte della verifica B1: unisci conoscenze di cittadinanza, storia, geografia e dialogo tra culture!": {
+    "en": "Second and final part of the B1 test: combine citizenship, history, geography, and intercultural dialogue!",
+    "fr": "Deuxième et dernière partie du bilan B1 : réunis citoyenneté, histoire, géographie et dialogue entre cultures !",
+    "es": "Segunda y última parte de la prueba B1: ¡une ciudadanía, historia, geografía y diálogo entre culturas!",
+    "ar": "الجزء الثاني والأخير من اختبار B1: اجمع بين المواطنة والتاريخ والجغرافيا والحوار بين الثقافات!",
+    "uk": "Друга й остання частина тесту B1: поєднай знання з громадянства, історії, географії та діалогу культур!",
+    "zh": "B1测验第二部分（最终部分）：融合公民、历史、地理与跨文化对话知识！"
+  },
+  "Parlamento = sport · Governo = solo scuole · Magistratura = trasporti": {
+    "en": "Parliament = sports · Government = schools only · Judiciary = transport",
+    "fr": "Parlement = sport · Gouvernement = écoles uniquement · Magistrature = transports",
+    "es": "Parlamento = deporte · Gobierno = solo escuelas · Magistratura = transportes",
+    "ar": "البرلمان = رياضة · الحكومة = مدارس فقط · القضاء = مواصلات",
+    "uk": "Парламент = спорт · Уряд = лише школи · Суди = транспорт",
+    "zh": "议会 = 体育 · 政府 = 仅管学校 · 司法 = 交通"
+  },
+  "25 aprile = Capodanno · 1° maggio = Ferragosto · 2 giugno = Natale": {
+    "en": "April 25 = New Year · May 1 = Ferragosto · June 2 = Christmas",
+    "fr": "25 avril = Nouvel An · 1er mai = Ferragosto · 2 juin = Noël",
+    "es": "25 de abril = Año Nuevo · 1 de mayo = Ferragosto · 2 de junio = Navidad",
+    "ar": "25 أبريل = رأس السنة · 1 مايو = فيراغوستو · 2 يونيو = الميلاد",
+    "uk": "25 квітня = Новий рік · 1 травня = Феррагосто · 2 червня = Різдво",
+    "zh": "4月25日 = 元旦 · 5月1日 = 圣母升天节 · 6月2日 = 圣诞节"
+  },
+  "Solo i romanzi di fantascienza": {
+    "en": "Only science-fiction novels",
+    "fr": "Seulement les romans de science-fiction",
+    "es": "Solo novelas de ciencia ficción",
+    "ar": "روايات الخيال العلمي فقط",
+    "uk": "Лише науково-фантастичні романи",
+    "zh": "只有科幻小说"
+  },
+  "Diffondere notizie false e ignorare le regole": {
+    "en": "Spreading fake news and ignoring rules",
+    "fr": "Diffuser de fausses nouvelles et ignorer les règles",
+    "es": "Difundir noticias falsas e ignorar las reglas",
+    "ar": "نشر الأخبار الكاذبة وتجاهل القواعد",
+    "uk": "Поширювати фейки та ігнорувати правила",
+    "zh": "传播假新闻并无视规则"
+  },
+  "Nessuno può imparare nulla dagli altri": {
+    "en": "No one can learn anything from others",
+    "fr": "Personne ne peut rien apprendre des autres",
+    "es": "Nadie puede aprender nada de los demás",
+    "ar": "لا يمكن لأحد أن يتعلم شيئاً من الآخرين",
+    "uk": "Ніхто нічому не може навчитися в інших",
+    "zh": "没有人能从别人身上学到任何东西"
+  },
+  "🏆 Verifica Finale Livello B1 · Parte 2": {
+    "en": "🏆 Final Level B1 Test · Part 2",
+    "fr": "🏆 Bilan final niveau B1 · Partie 2",
+    "es": "🏆 Prueba final nivel B1 · Parte 2",
+    "ar": "🏆 الاختبار النهائي لمستوى B1 · الجزء 2",
+    "uk": "🏆 Фінальний тест рівня B1 · Частина 2",
+    "zh": "🏆 B1级别综合测验 · 第二部分"
+  },
+  "5 sfide conclusive su: ordinamento della Repubblica, feste civili, fonti storiche, geografia e cittadinanza attiva!": {
+    "en": "5 final challenges on: structure of the Republic, civic holidays, historical sources, geography, and active citizenship!",
+    "fr": "5 défis finaux sur : organisation de la République, fêtes civiles, sources historiques, géographie et citoyenneté active !",
+    "es": "5 retos finales sobre: ordenamiento de la República, fiestas civiles, fuentes históricas, geografía y ciudadanía activa.",
+    "ar": "5 تحديات ختامية حول: نظام الجمهورية، الأعياد الوطنية، المصادر التاريخية، الجغرافيا والمواطنة الفاعلة!",
+    "uk": "5 фінальних завдань: устрій Республіки, громадянські свята, історичні джерела, географія та активне громадянство!",
+    "zh": "5道终极挑战题，涵盖：共和国体制、公民节日、历史史料、地理与积极公民素养！"
+  },
+  "1. Separazione dei poteri: Quale abbinamento dell'ordinamento della Repubblica Italiana è ESATTO?": {
+    "en": "1. Separation of powers: Which match for the Italian Republic's system is CORRECT?",
+    "fr": "1. Séparation des pouvoirs : Quelle association sur l'organisation de la République italienne est EXACTE ?",
+    "es": "1. Separación de poderes: ¿Qué emparejamiento del ordenamiento de la República Italiana es EXACTO?",
+    "ar": "1. فصل السلطات: أي تطابق حول نظام الجمهورية الإيطالية هو الصحيح؟",
+    "uk": "1. Поділ влади: Яка відповідність щодо устрою Італійської Республіки є ПРАВИЛЬНОЮ?",
+    "zh": "1. 三权分立：关于意大利共和国体制，哪一组对应是正确的？"
+  },
+  "Parlamento = leggi · Governo = esecutivo · Magistratura = giustizia": {
+    "en": "Parliament = laws · Government = executive · Judiciary = justice",
+    "fr": "Parlement = lois · Gouvernement = exécutif · Magistrature = justice",
+    "es": "Parlamento = leyes · Gobierno = ejecutivo · Magistratura = justicia",
+    "ar": "البرلمان = القوانين · الحكومة = التنفيذ · القضاء = العدالة",
+    "uk": "Парламент = закони · Уряд = виконавча влада · Суди = правосуддя",
+    "zh": "议会 = 立法 · 政府 = 行政 · 司法机构 = 司法"
+  },
+  "2. Feste civili: Quale coppia data–significato è corretta nella storia italiana?": {
+    "en": "2. Civic holidays: Which date–meaning set is correct in Italian history?",
+    "fr": "2. Fêtes civiles : Quelle association date–signification est correcte dans l'histoire italienne ?",
+    "es": "2. Fiestas civiles: ¿Qué correspondencia fecha–significado es correcta en la historia italiana?",
+    "ar": "2. الأعياد الوطنية: أي مجموعة تاريخ–معنى صحيحة في التاريخ الإيطالي؟",
+    "uk": "2. Громадянські свята: Яке поєднання дат і значень правильне в історії Італії?",
+    "zh": "2. 公民节日：意大利历史中哪一组日期与含义的对应是正确的？"
+  },
+  "25 aprile = Liberazione · 1° maggio = Lavoratori · 2 giugno = Repubblica": {
+    "en": "April 25 = Liberation · May 1 = Workers · June 2 = Republic",
+    "fr": "25 avril = Libération · 1er mai = Travailleurs · 2 juin = République",
+    "es": "25 de abril = Liberación · 1 de mayo = Trabajadores · 2 de junio = República",
+    "ar": "25 أبريل = التحرير · 1 مايو = العمال · 2 يونيو = الجمهورية",
+    "uk": "25 квітня = Визволення · 1 травня = Праця · 2 червня = Республіка",
+    "zh": "4月25日 = 解放日 · 5月1日 = 劳动节 · 6月2日 = 共和国日"
+  },
+  "3. Storia: Quali sono le 4 grandi categorie di fonti storiche usate dallo storico per ricostruire il passato?": {
+    "en": "3. History: What are the 4 main categories of historical sources used to reconstruct the past?",
+    "fr": "3. Histoire : Quelles sont les 4 grandes catégories de sources historiques utilisées pour reconstituer le passé ?",
+    "es": "3. Historia: ¿Cuáles son las 4 grandes categorías de fuentes históricas usadas para reconstruir el pasado?",
+    "ar": "3. التاريخ: ما الفئات الأربع الكبرى للمصادر التاريخية المستخدمة لإعادة بناء الماضي؟",
+    "uk": "3. Історія: Які 4 великі категорії історичних джерел використовує історик для відтворення минулого?",
+    "zh": "3. 历史：历史学家用来还原过去的四大类史料是什么？"
+  },
+  "Fonti materiali, scritte, visive (iconografiche) e orali": {
+    "en": "Material, written, visual (iconographic), and oral sources",
+    "fr": "Sources matérielles, écrites, visuelles (iconographiques) et orales",
+    "es": "Fuentes materiales, escritas, visuales (iconográficas) y orales",
+    "ar": "مصادر مادية ومكتوبة وبصرية (تصويرية) وشفهية",
+    "uk": "Речові, писемні, візуальні (іконографічні) та усні джерела",
+    "zh": "实物史料、文献史料、图像史料和口述史料"
+  },
+  "4. Cittadinanza attiva: Che cosa significa essere un cittadino digitale e civile responsabile?": {
+    "en": "4. Active citizenship: What does it mean to be a responsible civic and digital citizen?",
+    "fr": "4. Citoyenneté active : Que signifie être un citoyen numérique et civique responsable ?",
+    "es": "4. Ciudadanía activa: ¿Qué significa ser un ciudadano digital y cívico responsable?",
+    "ar": "4. المواطنة الفاعلة: ماذا يعني أن تكون مواطناً رقمياً ومدنياً مسؤولاً؟",
+    "uk": "4. Активне громадянство: Що означає бути відповідальним громадянином у житті та мережі?",
+    "zh": "4. 积极公民素养：成为一名负责任的数字公民和现代公民意味着什么？"
+  },
+  "Rispettare le leggi e gli altri online e offline, verificare le notizie e partecipare al bene comune": {
+    "en": "Respecting laws and others online and offline, fact-checking news, and contributing to the common good",
+    "fr": "Respecter les lois et les autres en ligne et hors ligne, vérifier les informations et participer au bien commun",
+    "es": "Respetar las leyes y a los demás en línea y fuera de ella, verificar las noticias y participar en el bien común",
+    "ar": "احترام القوانين والآخرين عبر الإنترنت وفي الواقع، والتحقق من الأخبار، والمشاركة في الصالح العام",
+    "uk": "Поважати закони й людей онлайн та офлайн, перевіряти новини й дбати про спільне благо",
+    "zh": "线上线下遵守法律并尊重他人、核实新闻真伪并为公共利益出力"
+  },
+  "5. Dialogo interculturale: Qual è il valore più grande di una classe in cui convivono lingue e culture diverse?": {
+    "en": "5. Intercultural dialogue: What is the greatest value of a classroom where different languages and cultures live together?",
+    "fr": "5. Dialogue interculturel : Quelle est la plus grande richesse d'une classe où cohabitent différentes langues et cultures ?",
+    "es": "5. Diálogo intercultural: ¿Cuál es el mayor valor de una clase donde conviven distintas lenguas y culturas?",
+    "ar": "5. الحوار بين الثقافات: ما أعظم قيمة لصف تتعايش فيه لغات وثقافات مختلفة؟",
+    "uk": "5. Міжкультурний діалог: У чому найбільша цінність класу, де співіснують різні мови та культури?",
+    "zh": "5. 跨文化对话：不同语言和文化共存的班级最大的价值是什么？"
+  },
+  "Ogni persona porta un ponte di conoscenze, storie ed esperienze che arricchisce tutti": {
+    "en": "Every person brings a bridge of knowledge, stories, and experiences that enriches everyone",
+    "fr": "Chaque personne apporte un pont de savoirs, d'histoires et d'expériences qui enrichit tout le monde",
+    "es": "Cada persona aporta un puente de conocimientos, historias y experiencias que enriquece a todos",
+    "ar": "كل شخص يحمل جسراً من المعارف والقصص والتجارب يُثري الجميع",
+    "uk": "Кожна людина приносить міст знань, історій і досвіду, що збагачує всіх",
+    "zh": "每个人都带来一座由知识、故事和经历筑成的桥梁，丰富每一个人"
   }
 };

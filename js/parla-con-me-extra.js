@@ -3147,6 +3147,1018 @@
         ]
     });
 
+    /* ======================================================================
+       BLOCCO 4 — QUADERNO 2 (A2) · UNITÀ 1–5 (ID 1047–1061)
+       ====================================================================== */
+
+    // --- UNITÀ 1 (Q2): CONSOLIDAMENTO & ORTOGRAFIA (innesto dopo scheda 140) ---
+
+    registerSheet({
+        id: 1047,
+        unit: 1,
+        unitName: 'Consolidamento & Ortografia',
+        title: 'GRAMMATICA: L\'ARTICOLO PARTITIVO',
+        headerTitle: 'Grammatica: L\'Articolo Partitivo',
+        label: 'Grammatica: L\'Articolo Partitivo',
+        accent: '#c2410c',
+        subheadline: 'Impara a usare l\'articolo partitivo (del, dello, della, dei, degli, delle) per indicare "un po\' di" o "alcuni":',
+        infoBoxes: [
+            {
+                title: '🍞 Singolare (= un po\' di...)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'DEL (masch. cons.): del pane · del riso · del formaggio · del sale', speak: 'Del pane, del riso, del formaggio, del sale.' },
+                    { text: 'DELLO (z, s+cons.) / DELL\' (vocale): dello zucchero · dell\'acqua · dell\'olio', speak: 'Dello zucchero, dell\'acqua, dell\'olio.' },
+                    { text: 'DELLA (femm. cons.): della pasta · della frutta · della verdura', speak: 'Della pasta, della frutta, della verdura.' }
+                ]
+            },
+            {
+                title: '🍎 Plurale (= alcuni / alcune)',
+                color: '#0d9488',
+                lines: [
+                    { text: 'DEI (masch. cons.): dei pomodori · dei biscotti · dei libri', speak: 'Dei pomodori, dei biscotti, dei libri.' },
+                    { text: 'DEGLI (voc., z, s+cons.): degli amici · degli spinaci · degli zaini', speak: 'Degli amici, degli spinaci, degli zaini.' },
+                    { text: 'DELLE (femm. pl.): delle mele · delle uova · delle matite', speak: 'Delle mele, delle uova, delle matite.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa con il partitivo corretto: "Vorrei ___ pane fresco, per favore."',
+                emoji: '🍞',
+                options: [
+                    { label: 'DEL', ok: true, msg: 'Esatto! Pane è maschile singolare → DEL pane!' },
+                    { label: 'DELLA', ok: false, msg: 'DELLA si usa con i nomi femminili.' },
+                    { label: 'DEGLI', ok: false, msg: 'DEGLI è plurale.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Nel tè metto ___ zucchero."',
+                emoji: '🍬',
+                options: [
+                    { label: 'DEL', ok: false, msg: 'Davanti a Z si usa DELLO!' },
+                    { label: 'DELLO', ok: true, msg: 'Bravissimo! Davanti a Z si usa DELLO zucchero!' },
+                    { label: 'DEI', ok: false, msg: 'Zucchero qui è singolare.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Ho comprato ___ mele rosse al mercato."',
+                emoji: '🍎',
+                options: [
+                    { label: 'DELLE', ok: true, msg: 'Perfetto! Mele è femminile plurale → DELLE mele!' },
+                    { label: 'DEI', ok: false, msg: 'DEI è maschile plurale.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "In tavola manca ___ acqua fresca."',
+                emoji: '💧',
+                options: [
+                    { label: 'DELL\'', ok: true, msg: 'Esatto! Davanti a vocale si usa l\'apostrofo: DELL\'acqua!' },
+                    { label: 'DELLO', ok: false, msg: 'Acqua è femminile e inizia con vocale.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Ho invitato ___ amici a studiare a casa mia."',
+                emoji: '🤝',
+                options: [
+                    { label: 'DEGLI', ok: true, msg: 'Ottimo! Amici inizia con vocale (maschile plurale) → DEGLI amici!' },
+                    { label: 'DEI', ok: false, msg: 'Davanti a vocale al plurale maschile si usa DEGLI!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1048,
+        unit: 1,
+        unitName: 'Consolidamento & Ortografia',
+        title: 'PALESTRA MISTA: ARTICOLI, NOMI E PLURALI',
+        headerTitle: 'Palestra Mista: Articoli, Nomi e Plurali',
+        label: 'Palestra Mista: Articoli, Nomi e Plurali',
+        accent: '#c2410c',
+        subheadline: 'Allenamento completo di consolidamento ortografico su articoli, apostrofo, genere e numero:',
+        questions: [
+            {
+                prompt: 'Scegli la sequenza con TUTTI gli articoli corretti:',
+                emoji: '✅',
+                options: [
+                    { label: 'lo psicologo · l\'isola · un\'ora · degli studenti', ok: true, msg: 'Bravissimo! Tutti e quattro gli articoli sono perfetti!' },
+                    { label: 'il psicologo · la isola · un ora · dei studenti', ok: false, msg: 'Attenzione a PS, alle vocali e a ST!' }
+                ]
+            },
+            {
+                prompt: 'Qual è il plurale corretto di "IL MAGO" e "IL AMICO"?',
+                emoji: '✨',
+                options: [
+                    { label: 'I MAGHI · GLI AMICI', ok: true, msg: 'Esatto! Mago → maghi (con la H), amico → gli amici!' },
+                    { label: 'I MAGI · I AMICI', ok: false, msg: 'Attenzione al suono duro di MAGHI e all\'articolo GLI!' }
+                ]
+            },
+            {
+                prompt: 'Completa con il partitivo: "A pranzo mangio ___ riso con ___ verdure."',
+                emoji: '🍚',
+                options: [
+                    { label: 'del / delle', ok: true, msg: 'Perfetto! Del riso (masch. sing.) e delle verdure (femm. pl.)!' },
+                    { label: 'della / dei', ok: false, msg: 'Riso è maschile e verdure è femminile!' }
+                ]
+            },
+            {
+                prompt: 'Quale parola ha la DOPPIA consonante scritta in modo esatto?',
+                emoji: '📝',
+                options: [
+                    { label: 'CAPPOTTO · FORCHETTA · CAPPELLO', ok: true, msg: 'Esatto! Tutte e tre hanno le doppie corrette!' },
+                    { label: 'CAPOTO · FORCHETA · CAPELO', ok: false, msg: 'Attenzione: capello con una P è quello sulla testa, cappello con due P si indossa!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "In frigo ci sono ___ formaggio e ___ uova."',
+                emoji: '🧀',
+                options: [
+                    { label: 'del / delle', ok: true, msg: 'Ottimo! Del formaggio e delle uova!' },
+                    { label: 'dei / dello', ok: false, msg: 'Formaggio è singolare e uova è femminile plurale!' }
+                ]
+            }
+        ]
+    });
+
+    // --- UNITÀ 2 (Q2): LA CASA & C'È / CI SONO (innesto dopo scheda 144) ---
+
+    registerSheet({
+        id: 1049,
+        unit: 2,
+        unitName: 'La Casa & C\'è / Ci sono',
+        title: 'CERCARE CASA: AFFITTO, SPESE E BOLLETTE',
+        headerTitle: 'Cercare Casa: Affitto, Spese e Bollette',
+        label: 'Cercare Casa: Affitto, Spese e Bollette',
+        accent: '#c2410c',
+        subheadline: 'Ascolta il lessico pratico della casa, dell\'affitto, del condominio e delle bollette:',
+        infoBoxes: [
+            {
+                title: '🏢 Tipi e Parti della Casa',
+                color: '#c2410c',
+                lines: [
+                    { text: 'APPARTAMENTO · CONDOMINIO · VILLETTA · ATTICO · INGRESSO', speak: 'Appartamento, condominio, villetta, attico, ingresso.' },
+                    { text: 'BALCONE · CITOFONO · SCALE · ASCENSORE · CANTINA · GARAGE', speak: 'Balcone, citofono, scale, ascensore, cantina, garage.' }
+                ]
+            },
+            {
+                title: '📄 Affitto e Spese di Casa',
+                color: '#0369a1',
+                lines: [
+                    { text: 'PROPRIETARIO (chi possiede la casa) · INQUILINO (chi paga l\'affitto)', speak: 'Proprietario, inquilino.' },
+                    { text: 'CONTRATTO D\'AFFITTO · BOLLETTA (luce, gas, acqua) · TRASLOCO', speak: 'Contratto d\'affitto, bolletta di luce, gas e acqua, trasloco.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Come si chiama la persona che vive in una casa pagando l\'affitto ogni mese?',
+                emoji: '🔑',
+                options: [
+                    { label: 'L\'INQUILINO', ok: true, msg: 'Esatto! Chi paga l\'affitto è l\'inquilino!' },
+                    { label: 'IL PEDIATRA', ok: false, msg: 'Il pediatra è il medico dei bambini.' }
+                ]
+            },
+            {
+                prompt: 'Cosa suoni fuori dal portone di un condominio per parlare con chi abita dentro?',
+                emoji: '🔔',
+                options: [
+                    { label: 'IL CITOFONO', ok: true, msg: 'Bravissimo! Si suona il citofono all\'ingresso!' },
+                    { label: 'IL CAMINO', ok: false, msg: 'Il camino serve per il fuoco sul tetto.' }
+                ]
+            },
+            {
+                prompt: 'Quale documento indica quanto devi pagare per luce, gas o acqua?',
+                emoji: '💡',
+                options: [
+                    { label: 'LA BOLLETTA', ok: true, msg: 'Perfetto! Le bollette servono per pagare luce, gas e acqua!' },
+                    { label: 'LA PAGELLA', ok: false, msg: 'La pagella è il documento dei voti scolastici.' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama il cambio di casa quando porti i mobili nel nuovo appartamento?',
+                emoji: '📦',
+                options: [
+                    { label: 'IL TRASLOCO', ok: true, msg: 'Esatto! Spostare mobili e valigie in una nuova casa è il trasloco!' },
+                    { label: 'IL CONTO', ok: false, msg: 'Il conto si paga al ristorante o in negozio.' }
+                ]
+            },
+            {
+                prompt: 'In quale stanza si dorme di solito?',
+                emoji: '🛏️',
+                options: [
+                    { label: 'IN CAMERA DA LETTO', ok: true, msg: 'Ottimo! In camera da letto c\'è il letto!' },
+                    { label: 'IN GARAGE', ok: false, msg: 'Nel garage si parcheggia l\'auto o la bicicletta.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1050,
+        unit: 2,
+        unitName: 'La Casa & C\'è / Ci sono',
+        title: 'GRAMMATICA: AGGETTIVI E PRONOMI INDEFINITI',
+        headerTitle: 'Grammatica: Aggettivi e Pronomi Indefiniti',
+        label: 'Grammatica: Aggettivi e Pronomi Indefiniti',
+        accent: '#c2410c',
+        subheadline: 'Impara a usare POCO, MOLTO, TANTO, TROPPO, QUALCHE, QUALCUNO, NESSUNO e TUTTI:',
+        infoBoxes: [
+            {
+                title: '📊 Quantità: Variabili e Invariabili',
+                color: '#c2410c',
+                lines: [
+                    { text: 'POCO/A/HI/HE · MOLTO/A/I/E · TANTO/A/I/E · TROPPO/A/I/E · TUTTO/A/I/E', speak: 'Poco, molto, tanto, troppo, tutto.' },
+                    { text: 'REGOLA SPECIALE: QUALCHE vuole sempre il SINGOLARE! (qualche stanza, qualche giorno)', speak: 'Qualche stanza, qualche giorno.' }
+                ]
+            },
+            {
+                title: '👥 Pronomi per Persone',
+                color: '#0d9488',
+                lines: [
+                    { text: 'QUALCUNO (= una persona): C\'è qualcuno in casa?', speak: 'C\'è qualcuno in casa?' },
+                    { text: 'NESSUNO (= zero persone): Non c\'è nessuno in soggiorno.', speak: 'Non c\'è nessuno in soggiorno.' },
+                    { text: 'ALCUNI / ALTRI / TUTTI: Alcuni studiano, altri riposano, tutti si aiutano.', speak: 'Alcuni studiano, altri riposano, tutti si aiutano.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Quale espressione con QUALCHE è grammaticalmente CORRETTA?',
+                emoji: '🏠',
+                options: [
+                    { label: 'QUALCHE STANZA (singolare)', ok: true, msg: 'Bravissimo! Anche se indica più di una cosa, QUALCHE vuole sempre il singolare!' },
+                    { label: 'QUALCHE STANZE (plurale)', ok: false, msg: 'Ricorda la regola: QUALCHE + nome singolare!' }
+                ]
+            },
+            {
+                prompt: 'Completa la domanda: "Scusi, c\'è ___ in casa?"',
+                emoji: '🚪',
+                options: [
+                    { label: 'QUALCUNO', ok: true, msg: 'Esatto! Per chiedere se c\'è almeno una persona si usa QUALCUNO!' },
+                    { label: 'TROPPE', ok: false, msg: 'TROPPE indica una quantità eccessiva femminile plurale.' }
+                ]
+            },
+            {
+                prompt: 'Completa la frase negativa: "In questa via la sera non c\'è ___."',
+                emoji: '🌙',
+                options: [
+                    { label: 'NESSUNO', ok: true, msg: 'Perfetto! NON + verbo + NESSUNO = zero persone!' },
+                    { label: 'QUALCUNO', ok: false, msg: 'Con il verbo negativo si usa NESSUNO!' }
+                ]
+            },
+            {
+                prompt: 'Completa con l\'accordo corretto: "Nel mio condominio abitano ___ famiglie."',
+                emoji: '🏢',
+                options: [
+                    { label: 'MOLTE', ok: true, msg: 'Esatto! Famiglie è femminile plurale → MOLTE famiglie!' },
+                    { label: 'MOLTO', ok: false, msg: 'Davanti a un nome MOLTO si accorda per genere e numero!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "___ gli studenti della classe partecipano alla gita!" (100%)',
+                emoji: '🎒',
+                options: [
+                    { label: 'TUTTI', ok: true, msg: 'Ottimo! TUTTI gli studenti (maschile plurale)!' },
+                    { label: 'POCHI', ok: false, msg: 'POCHI indica una piccola parte, non il 100%.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1051,
+        unit: 2,
+        unitName: 'La Casa & C\'è / Ci sono',
+        title: 'LOCUZIONI DI LUOGO E ANNUNCI DI CASA',
+        headerTitle: 'Locuzioni di Luogo e Annunci di Casa',
+        label: 'Locuzioni di Luogo e Annunci di Casa',
+        accent: '#c2410c',
+        subheadline: 'Leggi un annuncio di appartamento e impara le locuzioni di luogo (davanti a, di fronte a, in centro):',
+        infoBoxes: [
+            {
+                title: '📌 Annuncio Immobiliare',
+                color: '#c2410c',
+                lines: [
+                    { text: 'AFFITTASI appartamento luminoso al 2° piano con ascensore, in centro vicino alla scuola.', speak: 'Affittasi appartamento luminoso al secondo piano con ascensore, in centro vicino alla scuola.' },
+                    { text: 'Composto da: ingresso, cucina abitabile, soggiorno, due camere da letto, bagno e balcone.', speak: 'Composto da ingresso, cucina abitabile, soggiorno, due camere da letto, bagno e balcone.' },
+                    { text: 'Di fronte al palazzo c\'è la fermata dell\'autobus; accanto al portone c\'è una farmacia.', speak: 'Di fronte al palazzo c\'è la fermata dell\'autobus; accanto al portone c\'è una farmacia.' }
+                ]
+            }
+        ],
+        audioChips: [
+            { label: 'DAVANTI A', speak: 'Davanti a' },
+            { label: 'DI FRONTE A', speak: 'Di fronte a' },
+            { label: 'ACCANTO A', speak: 'Accanto a' },
+            { label: 'VICINO A', speak: 'Vicino a' },
+            { label: 'LONTANO DA', speak: 'Lontano da' },
+            { label: 'IN CENTRO / IN PERIFERIA', speak: 'In centro, in periferia' }
+        ],
+        questions: [
+            {
+                prompt: 'A quale piano si trova l\'appartamento dell\'annuncio?',
+                emoji: '🏢',
+                options: [
+                    { label: 'Al 2° piano con ascensore', ok: true, msg: 'Esatto! Secondo piano con ascensore!' },
+                    { label: 'Al 5° piano senza ascensore', ok: false, msg: 'Rileggi la prima riga dell\'annuncio!' }
+                ]
+            },
+            {
+                prompt: 'Cosa si trova DI FRONTE al palazzo?',
+                emoji: '🚌',
+                options: [
+                    { label: 'La fermata dell\'autobus', ok: true, msg: 'Bravissimo! Di fronte al palazzo c\'è la fermata dell\'autobus!' },
+                    { label: 'L\'aeroporto', ok: false, msg: 'Rileggi l\'ultima riga dell\'annuncio!' }
+                ]
+            },
+            {
+                prompt: 'Quale preposizione si usa con "centro" e "periferia"?',
+                emoji: '🏙️',
+                options: [
+                    { label: 'IN centro · IN periferia', ok: true, msg: 'Perfetto! Con centro e periferia si usa sempre la preposizione IN!' },
+                    { label: 'SU centro · DA periferia', ok: false, msg: 'La preposizione corretta è IN!' }
+                ]
+            },
+            {
+                prompt: 'Quale locuzione completa: "Abito lontano ___ stazione"?',
+                emoji: '🚉',
+                options: [
+                    { label: 'DALLA (lontano da)', ok: true, msg: 'Esatto! Si dice sempre "lontano DA" (dalla stazione)!' },
+                    { label: 'ALLA (lontano a)', ok: false, msg: 'Vicino vuole A, ma lontano vuole DA!' }
+                ]
+            },
+            {
+                prompt: 'Quante camere da letto ha l\'appartamento dell\'annuncio?',
+                emoji: '🛏️',
+                options: [
+                    { label: 'DUE camere da letto', ok: true, msg: 'Ottimo! Ha due camere da letto!' },
+                    { label: 'QUATTRO camere da letto', ok: false, msg: 'Rileggi la seconda riga!' }
+                ]
+            }
+        ]
+    });
+
+    // --- UNITÀ 3 (Q2): FARE LA SPESA & IL MERCATO (innesto dopo scheda 148) ---
+
+    registerSheet({
+        id: 1052,
+        unit: 3,
+        unitName: 'Fare la Spesa & Il Mercato',
+        title: 'NEGOZI SPECIALIZZATI, MISURE E PAGAMENTI',
+        headerTitle: 'Negozi Specializzati, Misure e Pagamenti',
+        label: 'Negozi Specializzati, Misure e Pagamenti',
+        accent: '#c2410c',
+        subheadline: 'Ascolta i nomi dei negozi, delle unità di misura e dei modi di pagare in Italia:',
+        audioChips: [
+            { label: 'DAL FRUTTIVENDOLO', sub: 'Frutta e verdura', icon: '🥦', speak: 'Dal fruttivendolo' },
+            { label: 'DAL SALUMIERE', sub: 'Formaggi e salumi', icon: '🧀', speak: 'Dal salumiere' },
+            { label: 'IN MERCERIA', sub: 'Fili e bottoni', icon: '🧵', speak: 'In merceria' },
+            { label: 'DAL FERRAMENTA', sub: 'Chiodi e attrezzi', icon: '🔧', speak: 'Dal ferramenta' },
+            { label: 'UN ETTO', sub: '100 grammi', icon: '⚖️', speak: 'Un etto, cento grammi' },
+            { label: 'MEZZO CHILO', sub: '500 grammi', icon: '⚖️', speak: 'Mezzo chilo, cinquecento grammi' },
+            { label: 'IN CONTANTI / BANCOMAT', sub: 'Pagamenti', icon: '💳', speak: 'Pagare in contanti o con il bancomat' },
+            { label: 'LO SCONTRINO', sub: 'Ricevuta di cassa', icon: '🧾', speak: 'Lo scontrino' }
+        ],
+        questions: [
+            {
+                prompt: 'A quanti grammi corrisponde UN ETTO (molto usato in Italia)?',
+                emoji: '⚖️',
+                options: [
+                    { label: '100 GRAMMI', ok: true, msg: 'Esatto! Un etto = 100 grammi (due etti = 200 g)!' },
+                    { label: '1000 GRAMMI', ok: false, msg: '1000 grammi sono un chilo!' }
+                ]
+            },
+            {
+                prompt: 'Dove vai se devi comprare un bottone, ago e filo per riparare una camicia?',
+                emoji: '🧵',
+                options: [
+                    { label: 'IN MERCERIA', ok: true, msg: 'Bravissimo! In merceria si vendono bottoni, fili e stoffe!' },
+                    { label: 'DAL SALUMIERE', ok: false, msg: 'Il salumiere vende formaggi e alimentari.' }
+                ]
+            },
+            {
+                prompt: 'Dove vai per comprare un martello, delle viti o una chiave?',
+                emoji: '🔧',
+                options: [
+                    { label: 'DAL FERRAMENTA', ok: true, msg: 'Perfetto! Dal ferramenta si comprano attrezzi e chiavi!' },
+                    { label: 'DAL FRUTTIVENDOLO', ok: false, msg: 'Il fruttivendolo vende frutta e verdura.' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama il foglietto stampato alla cassa quando paghi un acquisto?',
+                emoji: '🧾',
+                options: [
+                    { label: 'LO SCONTRINO', ok: true, msg: 'Esatto! Alla cassa ricevi sempre lo scontrino!' },
+                    { label: 'IL BIGLIETTO DEL TRENO', ok: false, msg: 'Il biglietto si usa per i viaggi!' }
+                ]
+            },
+            {
+                prompt: 'Mezzo chilo di mele corrisponde a:',
+                emoji: '🍎',
+                options: [
+                    { label: '500 GRAMMI', ok: true, msg: 'Ottimo! Un chilo è 1000 g, quindi mezzo chilo è 500 g!' },
+                    { label: '50 GRAMMI', ok: false, msg: 'Calcola la metà di 1000 grammi!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1053,
+        unit: 3,
+        unitName: 'Fare la Spesa & Il Mercato',
+        title: 'PALESTRA SPESA: QUANTITÀ E PREZZI',
+        headerTitle: 'Palestra Spesa: Quantità e Prezzi',
+        label: 'Palestra Spesa: Quantità e Prezzi',
+        accent: '#c2410c',
+        subheadline: 'Impara a chiedere il prezzo (quanto costa / quanto costano) e a usare gli avverbi di quantità:',
+        infoBoxes: [
+            {
+                title: '💰 Chiedere il Prezzo e la Quantità',
+                color: '#c2410c',
+                lines: [
+                    { text: 'SINGOLARE: Quanto COSTA questo formaggio? — Costa 4 euro.', speak: 'Quanto costa questo formaggio? Costa quattro euro.' },
+                    { text: 'PLURALE: Quanto COSTANO le arance? — Costano 2 euro al chilo.', speak: 'Quanto costano le arance? Costano due euro al chilo.' },
+                    { text: 'Avverbi utili: ABBASTANZA · TROPPO · PIÙ O MENO · SOLO · CIRCA', speak: 'Abbastanza, troppo, più o meno, solo, circa.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa correttamente la domanda al mercato: "Scusi, quanto ___ le pere al chilo?"',
+                emoji: '🍐',
+                options: [
+                    { label: 'COSTANO', ok: true, msg: 'Esatto! "Le pere" è plurale → Quanto COSTANO!' },
+                    { label: 'COSTA', ok: false, msg: 'COSTA si usa solo per il singolare!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Quanto ___ una bottiglia di olio d\'oliva?"',
+                emoji: '🫒',
+                options: [
+                    { label: 'COSTA', ok: true, msg: 'Bravissimo! "Una bottiglia" è singolare → Quanto COSTA!' },
+                    { label: 'COSTANO', ok: false, msg: 'COSTANO è plurale.' }
+                ]
+            },
+            {
+                prompt: 'Quale avverbio significa "circa, all\'incirca"?',
+                emoji: '⚖️',
+                options: [
+                    { label: 'PIÙ O MENO', ok: true, msg: 'Perfetto! "Più o meno mezzo chilo" significa circa 500 grammi!' },
+                    { label: 'MAI', ok: false, msg: 'MAI indica negazione di tempo.' }
+                ]
+            },
+            {
+                prompt: 'Hai già 3 mele e non te ne servono altre. Cosa dici?',
+                emoji: '🍎',
+                options: [
+                    { label: 'Grazie, così è ABBASTANZA!', ok: true, msg: 'Esatto! ABBASTANZA significa che la quantità è sufficiente!' },
+                    { label: 'Così è troppo poco, ne voglio venti!', ok: false, msg: 'Rileggi la consegna: non te ne servono altre!' }
+                ]
+            },
+            {
+                prompt: 'Le arance costano 2 euro al chilo. Ne compri 3 chili. Quanto paghi?',
+                emoji: '🍊',
+                options: [
+                    { label: '6 EURO', ok: true, msg: 'Ottimo! 2 × 3 = 6 euro!' },
+                    { label: '5 EURO', ok: false, msg: 'Moltiplica 2 euro per 3 chili!' }
+                ]
+            }
+        ]
+    });
+
+    // --- UNITÀ 4 (Q2): AL BAR, A MENSA & CORTESIA (innesto dopo scheda 152) ---
+
+    registerSheet({
+        id: 1054,
+        unit: 4,
+        unitName: 'Al Bar, a Mensa & Cortesia',
+        title: 'GRAMMATICA: CONDIZIONALE DI CORTESIA',
+        headerTitle: 'Grammatica: Condizionale di Cortesia',
+        label: 'Grammatica: Condizionale di Cortesia',
+        accent: '#c2410c',
+        subheadline: 'Per chiedere qualcosa in modo gentile in italiano usiamo il condizionale (VORREI, POTREI, DOVREI):',
+        infoBoxes: [
+            {
+                title: '⭐ VOLERE → VORREI (per desideri e ordini gentili)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'io vorrei · tu vorresti · lui/lei vorrebbe', speak: 'Io vorrei, tu vorresti, lui vorrebbe.' },
+                    { text: 'noi vorremmo · voi vorreste · loro vorrebbero', speak: 'Noi vorremmo, voi vorreste, loro vorrebbero.' },
+                    'Es.: Invece di "Voglio un\'aranciata!" → "Vorrei un\'aranciata, per favore."'
+                ]
+            },
+            {
+                title: '🤝 POTERE e DOVERE al Condizionale',
+                color: '#0369a1',
+                lines: [
+                    { text: 'POTERE: potrei · potresti · potrebbe · potremmo', speak: 'Potrei, potresti, potrebbe, potremmo.' },
+                    { text: 'DOVERE: dovrei · dovresti · dovrebbe · dovremmo', speak: 'Dovrei, dovresti, dovrebbe, dovremmo.' },
+                    { text: 'Es.: Scusi, potrebbe ripetere più piano? · Dovrei chiedere un\'informazione.', speak: 'Scusi, potrebbe ripetere più piano? Dovrei chiedere un\'informazione.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Completa in modo gentile: "Buongiorno, io ___ un cappuccino e un cornetto."',
+                emoji: '🥐',
+                options: [
+                    { label: 'VORREI', ok: true, msg: 'Esatto! Con IO al condizionale si dice VORREI!' },
+                    { label: 'VORREBBE', ok: false, msg: 'VORREBBE si usa con lui/lei.' },
+                    { label: 'VORRESTI', ok: false, msg: 'VORRESTI si usa con TU.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Noi ___ prenotare un tavolo per quattro persone."',
+                emoji: '🍽️',
+                options: [
+                    { label: 'VORREMMO', ok: true, msg: 'Bravissimo! Con NOI si dice VORREMMO!' },
+                    { label: 'VORRESTE', ok: false, msg: 'VORRESTE si usa con VOI.' }
+                ]
+            },
+            {
+                prompt: 'Completa la richiesta formale a un adulto: "Scusi, Lei ___ aiutarmi?"',
+                emoji: '🙋',
+                options: [
+                    { label: 'POTREBBE', ok: true, msg: 'Perfetto! Con il Lei di cortesia si usa POTREBBE!' },
+                    { label: 'POTRESTI', ok: false, msg: 'POTRESTI si usa con il TU informale.' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Antonio ___ andare in piscina con i suoi amici."',
+                emoji: '🏊',
+                options: [
+                    { label: 'VORREBBE', ok: true, msg: 'Esatto! Antonio (lui) → VORREBBE!' },
+                    { label: 'VORREI', ok: false, msg: 'VORREI si usa con IO.' }
+                ]
+            },
+            {
+                prompt: 'Quale frase è PIÙ educata e gentile al bar?',
+                emoji: '☕',
+                options: [
+                    { label: 'Vorrei un bicchiere d\'acqua, per favore.', ok: true, msg: 'Ottimo! Il condizionale VORREI è sempre la scelta più gentile!' },
+                    { label: 'Dammi subito dell\'acqua!', ok: false, msg: 'L\'imperativo secco è troppo brusco con chi lavora al bar.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1055,
+        unit: 4,
+        unitName: 'Al Bar, a Mensa & Cortesia',
+        title: 'REGISTRO FORMALE (LEI) E INFORMALE (TU)',
+        headerTitle: 'Registro Formale (Lei) e Informale (Tu)',
+        label: 'Registro Formale (Lei) e Informale (Tu)',
+        accent: '#c2410c',
+        subheadline: 'Impara quando dare del TU (amici e compagni) e quando dare del LEI (adulti, docenti, medici, uffici):',
+        infoBoxes: [
+            {
+                title: '👋 Informale: TU (amici, compagni, famiglia)',
+                color: '#0d9488',
+                lines: [
+                    { text: 'Ciao! Come stai? · Come ti chiami? · Scusa, puoi ripetere?', speak: 'Ciao! Come stai? Come ti chiami? Scusa, puoi ripetere?' }
+                ]
+            },
+            {
+                title: '🎩 Formale: LEI (insegnanti, medici, sconosciuti, uffici)',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Buongiorno! Come sta? · Come si chiama? · Scusi, può ripetere?', speak: 'Buongiorno! Come sta? Come si chiama? Scusi, può ripetere?' },
+                    'Regola: il LEI di cortesia usa la 3ª persona singolare (vale sia per uomini che per donne!).'
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Incontri il Dirigente Scolastico nel corridoio. Quale saluto è più adatto?',
+                emoji: '🏫',
+                options: [
+                    { label: 'Buongiorno Preside, come sta?', ok: true, msg: 'Esatto! Con il Dirigente si usa il registro formale (Lei)!' },
+                    { label: 'Ehi ciao, come ti va?', ok: false, msg: 'Questo saluto è informale (per gli amici).' }
+                ]
+            },
+            {
+                prompt: 'Qual è la forma FORMALE (Lei) di "Scusa, puoi aiutarmi?"',
+                emoji: '🎩',
+                options: [
+                    { label: 'Scusi, può aiutarmi?', ok: true, msg: 'Bravissimo! Scusa → Scusi, puoi → può!' },
+                    { label: 'Scusa, potete aiutarmi?', ok: false, msg: 'Al singolare formale si usa Scusi + può (3ª persona singolare)!' }
+                ]
+            },
+            {
+                prompt: 'Parli con il tuo migliore amico di 12 anni. Quale registro usi?',
+                emoji: '🧑‍🤝‍🧑',
+                options: [
+                    { label: 'Informale (TU)', ok: true, msg: 'Perfetto! Tra coetanei e amici si dà sempre del TU!' },
+                    { label: 'Formale (LEI)', ok: false, msg: 'Tra ragazzi e amici non si usa il Lei.' }
+                ]
+            },
+            {
+                prompt: 'Qual è la forma FORMALE (Lei) di "Come ti chiami?"',
+                emoji: '🪪',
+                options: [
+                    { label: 'Come si chiama?', ok: true, msg: 'Esatto! Ti chiami (tu) → Si chiama (Lei)!' },
+                    { label: 'Come mi chiamo?', ok: false, msg: 'Mi chiamo è la 1ª persona (io).' }
+                ]
+            },
+            {
+                prompt: 'Il "Lei" di cortesia si usa anche quando parli con un signore (uomo)?',
+                emoji: '👨',
+                options: [
+                    { label: 'SÌ, si usa sia per uomini sia per donne!', ok: true, msg: 'Ottimo! In italiano il Lei di cortesia vale per tutti!' },
+                    { label: 'NO, per gli uomini si dice "Lui"', ok: false, msg: 'No! Anche con un uomo si dà del Lei ("Buongiorno signore, come sta?").' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1056,
+        unit: 4,
+        unitName: 'Al Bar, a Mensa & Cortesia',
+        title: 'AL BAR E AL RISTORANTE IN ITALIA',
+        headerTitle: 'Al Bar e al Ristorante in Italia',
+        label: 'Al Bar e al Ristorante in Italia',
+        accent: '#c2410c',
+        subheadline: 'Scopri come funziona il bar italiano (Conversazione 2° tipo) e confrontalo con le tue abitudini:',
+        infoBoxes: [
+            {
+                title: '☕ Usi e Costumi al Bar in Italia',
+                color: '#c2410c',
+                lines: [
+                    { text: 'In Italia il bar è aperto dalla mattina alla sera: serve caffè, cappuccini, tè, succhi, cornetti e panini.', speak: 'In Italia il bar è aperto dalla mattina alla sera: serve caffè, cappuccini, tè, succhi, cornetti e panini.' },
+                    { text: 'L\'espresso si può bere al banco (più veloce ed economico) oppure seduti al tavolo.', speak: 'L\'espresso si può bere al banco oppure seduti al tavolo.' },
+                    { text: 'In tutti i locali al chiuso in Italia fumare è vietato per legge.', speak: 'In tutti i locali al chiuso in Italia fumare è vietato per legge.' },
+                    { text: 'Fare l\'aperitivo significa ritrovarsi in compagnia prima di cena bevendo e mangiando stuzzichini.', speak: 'Fare l\'aperitivo significa ritrovarsi in compagnia prima di cena bevendo e mangiando stuzzichini.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'In Italia, al bar si vendono solo bevande alcoliche?',
+                emoji: '🧃',
+                options: [
+                    { label: 'NO, si vendono caffè, succhi, tè, panini, gelati e molto altro!', ok: true, msg: 'Esatto! Il bar italiano è un luogo per tutta la giornata e per tutte le età!' },
+                    { label: 'SÌ, solo bevande alcoliche di notte', ok: false, msg: 'No! In Italia il bar serve colazioni, caffè e merende fin dal mattino!' }
+                ]
+            },
+            {
+                prompt: 'Fumare dentro un bar o un ristorante al chiuso in Italia è...',
+                emoji: '🚭',
+                options: [
+                    { label: 'VIETATO PER LEGGE', ok: true, msg: 'Bravissimo! Nei locali al chiuso in Italia è sempre vietato fumare!' },
+                    { label: 'SEMPRE PERMESSO', ok: false, msg: 'No, la legge protegge la salute nei luoghi chiusi.' }
+                ]
+            },
+            {
+                prompt: 'Dove si può consumare un caffè espresso al bar?',
+                emoji: '☕',
+                options: [
+                    { label: 'Sia al banco sia seduti al tavolo', ok: true, msg: 'Perfetto! Al banco costa spesso un po\' meno che al tavolo!' },
+                    { label: 'Solo fuori in strada', ok: false, msg: 'Si può bere comodamente al banco o al tavolo.' }
+                ]
+            },
+            {
+                prompt: 'Cosa significa l\'espressione italiana "fare l\'aperitivo"?',
+                emoji: '🥨',
+                options: [
+                    { label: 'Bere e mangiare piccoli stuzzichini in compagnia prima di cena', ok: true, msg: 'Ottimo! È una tradizione sociale molto diffusa in Italia!' },
+                    { label: 'Fare colazione alle 6 del mattino', ok: false, msg: 'L\'aperitivo si fa prima del pasto (soprattutto prima di cena).' }
+                ]
+            }
+        ]
+    });
+
+    // --- UNITÀ 5 (Q2): SALUTE, CORPO & DAL MEDICO (innesto dopo scheda 156) ---
+
+    registerSheet({
+        id: 1057,
+        unit: 5,
+        unitName: 'Salute, Corpo & Dal Medico',
+        title: 'SISTEMA SANITARIO, FARMACIA E MEDICINE',
+        headerTitle: 'Sistema Sanitario, Farmacia e Medicine',
+        label: 'Sistema Sanitario, Farmacia e Medicine',
+        accent: '#c2410c',
+        subheadline: 'Ascolta le parole fondamentali per orientarti in farmacia e nel sistema sanitario italiano:',
+        audioChips: [
+            { label: 'TESSERA SANITARIA', icon: '🪪', speak: 'La tessera sanitaria' },
+            { label: 'RICETTA MEDICA', icon: '📄', speak: 'La ricetta medica' },
+            { label: 'TERMOMETRO', icon: '🌡️', speak: 'Il termometro' },
+            { label: 'SCIROPPO', icon: '🧴', speak: 'Lo sciroppo' },
+            { label: 'COMPRESSE / PILLOLE', icon: '💊', speak: 'Le compresse e le pillole' },
+            { label: 'CEROTTI', icon: '🩹', speak: 'I cerotti' },
+            { label: 'DISINFETTANTE', icon: '🫧', speak: 'Il disinfettante' },
+            { label: 'FOGLIETTO ILLUSTRATIVO', icon: '📋', speak: 'Il foglietto illustrativo' }
+        ],
+        questions: [
+            {
+                prompt: 'Quale strumento usi per misurare se hai la febbre?',
+                emoji: '🌡️',
+                options: [
+                    { label: 'IL TERMOMETRO', ok: true, msg: 'Esatto! Il termometro misura la temperatura corporea!' },
+                    { label: 'LO SCONTRINO', ok: false, msg: 'Lo scontrino è la ricevuta del negozio.' }
+                ]
+            },
+            {
+                prompt: 'Cosa ti scrive il medico per poter comprare un antibiotico in farmacia?',
+                emoji: '📄',
+                options: [
+                    { label: 'LA RICETTA (PRESCRIZIONE MEDICA)', ok: true, msg: 'Bravissimo! Per gli antibiotici serve sempre la ricetta del medico!' },
+                    { label: 'LA LISTA DELLA SPESA', ok: false, msg: 'In farmacia per i farmaci importanti serve la ricetta medica.' }
+                ]
+            },
+            {
+                prompt: 'Ti sei fatto un piccolo taglio sul dito. Cosa usi per pulirlo e coprirlo?',
+                emoji: '🩹',
+                options: [
+                    { label: 'DISINFETTANTE E CEROTTO', ok: true, msg: 'Perfetto! Prima si disinfetta la ferita e poi si mette il cerotto!' },
+                    { label: 'SCIROPPO PER LA TOSSE', ok: false, msg: 'Lo sciroppo si beve per la tosse o il mal di gola.' }
+                ]
+            },
+            {
+                prompt: 'Dove leggi le istruzioni e le dosi di una medicina dentro la scatola?',
+                emoji: '📋',
+                options: [
+                    { label: 'SUL FOGLIETTO ILLUSTRATIVO', ok: true, msg: 'Esatto! Il foglietto illustrativo spiega dosi e avvertenze!' },
+                    { label: 'SUL CITOFONO', ok: false, msg: 'Il citofono è fuori casa.' }
+                ]
+            },
+            {
+                prompt: 'Quale tessera serve per accedere alle visite mediche pubbliche in Italia?',
+                emoji: '🪪',
+                options: [
+                    { label: 'LA TESSERA SANITARIA', ok: true, msg: 'Ottimo! La Tessera Sanitaria è indispensabile per medico e farmacia!' },
+                    { label: 'LA TESSERA DELLA BIBLIOTECA', ok: false, msg: 'Quella serve per prendere libri in prestito.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1058,
+        unit: 5,
+        unitName: 'Salute, Corpo & Dal Medico',
+        title: 'GLI SPECIALISTI DELLA SALUTE',
+        headerTitle: 'Gli Specialisti della Salute',
+        label: 'Gli Specialisti della Salute',
+        accent: '#c2410c',
+        subheadline: 'Ascolta il nome di ogni medico specialista e scopri quale parte del corpo cura:',
+        audioChips: [
+            { label: 'IL PEDIATRA', sub: 'Bambini e ragazzi', icon: '👶', speak: 'Il pediatra cura i bambini' },
+            { label: 'IL DENTISTA', sub: 'Denti e bocca', icon: '🦷', speak: 'Il dentista cura i denti' },
+            { label: 'L\'OCULISTA', sub: 'Occhi e vista', icon: '👁️', speak: 'L\'oculista controlla gli occhi e la vista' },
+            { label: 'IL CARDIOLOGO', sub: 'Cuore', icon: '❤️', speak: 'Il cardiologo cura il cuore' },
+            { label: 'IL DERMATOLOGO', sub: 'Pelle', icon: '🧴', speak: 'Il dermatologo cura la pelle' },
+            { label: 'L\'ORTOPEDICO', sub: 'Ossa e articolazioni', icon: '🦴', speak: 'L\'ortopedico cura le ossa' },
+            { label: 'L\'OTORINO', sub: 'Orecchie, naso, gola', icon: '👂', speak: 'L\'otorino cura orecchie, naso e gola' },
+            { label: 'MEDICO DI BASE', sub: 'Medico di famiglia', icon: '🩺', speak: 'Il medico di base' }
+        ],
+        questions: [
+            {
+                prompt: 'Il pediatra cura i bambini o gli anziani?',
+                emoji: '👶',
+                options: [
+                    { label: 'I BAMBINI E I RAGAZZI', ok: true, msg: 'Esatto! Il pediatra è il medico dei bambini e dei ragazzi fino a 14 anni!' },
+                    { label: 'SOLO GLI ANZIANI', ok: false, msg: 'No, il pediatra segue i più piccoli!' }
+                ]
+            },
+            {
+                prompt: 'Hai un forte mal di denti. Da quale specialista vai?',
+                emoji: '🦷',
+                options: [
+                    { label: 'DAL DENTISTA', ok: true, msg: 'Bravissimo! Il dentista cura i denti!' },
+                    { label: 'DAL DERMATOLOGO', ok: false, msg: 'Il dermatologo cura la pelle.' }
+                ]
+            },
+            {
+                prompt: 'Fai fatica a leggere la lavagna da lontano. Chi controlla la tua vista?',
+                emoji: '👓',
+                options: [
+                    { label: 'L\'OCULISTA', ok: true, msg: 'Perfetto! L\'oculista controlla gli occhi e prescrive gli occhiali!' },
+                    { label: 'IL CARDIOLOGO', ok: false, msg: 'Il cardiologo controlla il cuore.' }
+                ]
+            },
+            {
+                prompt: 'Ti sei rotto un osso del braccio giocando a pallone. Chi ti visita?',
+                emoji: '🦴',
+                options: [
+                    { label: 'L\'ORTOPEDICO', ok: true, msg: 'Esatto! L\'ortopedico cura ossa, fratture e articolazioni!' },
+                    { label: 'L\'OTORINO', ok: false, msg: 'L\'otorino cura orecchie, naso e gola.' }
+                ]
+            },
+            {
+                prompt: 'Quale medico controlla il battito del cuore?',
+                emoji: '❤️',
+                options: [
+                    { label: 'IL CARDIOLOGO', ok: true, msg: 'Ottimo! Il cardiologo è lo specialista del cuore!' },
+                    { label: 'IL DENTISTA', ok: false, msg: 'Il dentista si occupa dei denti.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1059,
+        unit: 5,
+        unitName: 'Salute, Corpo & Dal Medico',
+        title: 'EMERGENZE E PRONTO SOCCORSO (112 / 118)',
+        headerTitle: 'Emergenze e Pronto Soccorso (112 / 118)',
+        label: 'Emergenze e Pronto Soccorso (112 / 118)',
+        accent: '#c2410c',
+        subheadline: 'Impara come chiedere aiuto in caso di emergenza e le parole del Pronto Soccorso:',
+        infoBoxes: [
+            {
+                title: '🚑 Chiamare i Soccorsi in Italia',
+                color: '#dc2626',
+                lines: [
+                    { text: '112 = Numero Unico di Emergenza (gratuito in tutta Europa) · 118 = Emergenza Sanitaria.', speak: 'Centododici è il numero unico di emergenza gratuito. Centodiciotto è l\'emergenza sanitaria.' },
+                    { text: 'Cosa dire al telefono: 1) DOVE sei (indirizzo) · 2) COSA è successo · 3) COME sta la persona.', speak: 'Cosa dire al telefono: dove sei, cosa è successo, come sta la persona.' },
+                    { text: 'Es.: "Aiuto! C\'è stato un incidente in Via Roma 12. Un ragazzo è caduto, serve un\'ambulanza!"', speak: 'Aiuto! C\'è stato un incidente in Via Roma dodici. Un ragazzo è caduto, serve un\'ambulanza!' }
+                ]
+            },
+            {
+                title: '🏥 Parole del Pronto Soccorso',
+                color: '#c2410c',
+                lines: [
+                    { text: 'PRONTO SOCCORSO · AMBULANZA · PAZIENTE · FERITA · MEDICAZIONE', speak: 'Pronto soccorso, ambulanza, paziente, ferita, medicazione.' },
+                    { text: 'FRATTURA · RADIOGRAFIA (raggi X) · INGESSATURA (gesso)', speak: 'Frattura, radiografia, ingessatura.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Qual è il Numero Unico di Emergenza valido e gratuito in Italia e in Europa?',
+                emoji: '📞',
+                options: [
+                    { label: '112 (e 118 per emergenze sanitarie)', ok: true, msg: 'Esatto! Il 112 è il numero unico di emergenza gratuito!' },
+                    { label: '500', ok: false, msg: '500 non è un numero di emergenza!' }
+                ]
+            },
+            {
+                prompt: 'Qual è la PRIMA informazione fondamentale da dare quando chiami l\'ambulanza?',
+                emoji: '📍',
+                options: [
+                    { label: 'L\'indirizzo preciso di dove ti trovi', ok: true, msg: 'Bravissimo! Senza l\'indirizzo l\'ambulanza non può arrivare subito!' },
+                    { label: 'Il tuo colore preferito', ok: false, msg: 'In un\'emergenza servono subito indirizzo e situazione!' }
+                ]
+            },
+            {
+                prompt: 'Quale esame si fa in ospedale per vedere se un osso è rotto?',
+                emoji: '🩻',
+                options: [
+                    { label: 'LA RADIOGRAFIA', ok: true, msg: 'Perfetto! La radiografia mostra le ossa all\'interno!' },
+                    { label: 'LO SCONTRINO', ok: false, msg: 'Lo scontrino si riceve nei negozi.' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama il reparto dell\'ospedale aperto 24 ore su 24 per le urgenze?',
+                emoji: '🏥',
+                options: [
+                    { label: 'IL PRONTO SOCCORSO', ok: true, msg: 'Esatto! Il Pronto Soccorso accoglie le emergenze a qualsiasi ora!' },
+                    { label: 'LA SEGRETERIA SCOLASTICA', ok: false, msg: 'La segreteria è l\'ufficio della scuola.' }
+                ]
+            },
+            {
+                prompt: 'Come si chiama il mezzo con la sirena che trasporta i feriti in ospedale?',
+                emoji: '🚑',
+                options: [
+                    { label: 'L\'AMBULANZA', ok: true, msg: 'Ottimo! L\'ambulanza trasporta i pazienti in emergenza!' },
+                    { label: 'IL TRAM', ok: false, msg: 'Il tram è un mezzo pubblico cittadino.' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1060,
+        unit: 5,
+        unitName: 'Salute, Corpo & Dal Medico',
+        title: 'GRAMMATICA: PLURALI IRREGOLARI DEL CORPO',
+        headerTitle: 'Grammatica: Plurali Irregolari del Corpo',
+        label: 'Grammatica: Plurali Irregolari del Corpo',
+        accent: '#c2410c',
+        subheadline: 'Alcuni nomi maschili delle parti del corpo diventano FEMMINILI IN -A al plurale! Imparali subito:',
+        audioChips: [
+            { label: 'IL BRACCIO → LE BRACCIA', icon: '💪', speak: 'Il braccio, le braccia' },
+            { label: 'IL DITO → LE DITA', icon: '🖐️', speak: 'Il dito, le dita' },
+            { label: 'IL GINOCCHIO → LE GINOCCHIA', icon: '🦵', speak: 'Il ginocchio, le ginocchia' },
+            { label: 'IL LABBRO → LE LABBRA', icon: '👄', speak: 'Il labbro, le labbra' },
+            { label: 'L\'ORECCHIO → LE ORECCHIE', icon: '👂', speak: 'L\'orecchio, le orecchie' },
+            { label: 'LA MANO → LE MANI', icon: '🙌', speak: 'La mano, le mani' },
+            { label: 'L\'UOVO → LE UOVA', icon: '🥚', speak: 'L\'uovo, le uova' },
+            { label: 'IL PAIO → LE PAIA', icon: '👟', speak: 'Il paio, le paia' }
+        ],
+        questions: [
+            {
+                prompt: 'Qual è il plurale corretto di "IL BRACCIO"?',
+                emoji: '💪',
+                options: [
+                    { label: 'LE BRACCIA', ok: true, msg: 'Esatto! Il braccio (M) → LE BRACCIA (F)!' },
+                    { label: 'I BRACCI', ok: false, msg: 'Per il corpo umano si usa il plurale femminile LE BRACCIA!' }
+                ]
+            },
+            {
+                prompt: 'Qual è il plurale corretto di "IL DITO"?',
+                emoji: '🖐️',
+                options: [
+                    { label: 'LE DITA', ok: true, msg: 'Bravissimo! Abbiamo dieci DITA: il dito → LE DITA!' },
+                    { label: 'I DITI', ok: false, msg: 'Per le dita delle mani si dice LE DITA!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Dopo la partita di calcio mi fanno male ___!" (plurale di il ginocchio)',
+                emoji: '🦵',
+                options: [
+                    { label: 'LE GINOCCHIA', ok: true, msg: 'Perfetto! Il ginocchio → LE GINOCCHIA!' },
+                    { label: 'I GINOCCHI', ok: false, msg: 'La forma più corretta e usata è LE GINOCCHIA!' }
+                ]
+            },
+            {
+                prompt: 'Qual è il plurale corretto di "LA MANO"?',
+                emoji: '🙌',
+                options: [
+                    { label: 'LE MANI', ok: true, msg: 'Esatto! La mano (F) → LE MANI (F)!' },
+                    { label: 'LE MANE', ok: false, msg: 'Attenzione: mano fa il plurale in -I → LE MANI!' }
+                ]
+            },
+            {
+                prompt: 'Completa: "Ho comprato due ___ di scarpe nuove." (plurale di il paio)',
+                emoji: '👟',
+                options: [
+                    { label: 'PAIA', ok: true, msg: 'Ottimo! Un paio → due PAIA!' },
+                    { label: 'PAI', ok: false, msg: 'Il plurale irregolare di paio è PAIA!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1061,
+        unit: 5,
+        unitName: 'Salute, Corpo & Dal Medico',
+        title: 'ASCOLTO E DIALOGO: DAL MEDICO E VISITE',
+        headerTitle: 'Ascolto e Dialogo: Dal Medico e Visite',
+        label: 'Ascolto e Dialogo: Dal Medico e Visite',
+        accent: '#c2410c',
+        subheadline: 'Ascolta il dialogo reale nello studio medico e rispondi alle domande pratiche:',
+        infoBoxes: [
+            {
+                title: '🩺 Dialogo nello Studio del Medico',
+                color: '#c2410c',
+                lines: [
+                    { text: 'Paziente: "Buongiorno dottore! Ho mal di pancia, mal di gola e un po\' di febbre da ieri."', speak: 'Buongiorno dottore! Ho mal di pancia, mal di gola e un po\' di febbre da ieri.' },
+                    { text: 'Medico: "Si sieda pure, adesso La visito. Apra la bocca e faccia un respiro profondo."', speak: 'Si sieda pure, adesso la visito. Apra la bocca e faccia un respiro profondo.' },
+                    { text: 'Medico: "È solo un forte raffreddore. Le prescrivo uno sciroppo da prendere due volte al giorno dopo i pasti."', speak: 'È solo un forte raffreddore. Le prescrivo uno sciroppo da prendere due volte al giorno dopo i pasti.' },
+                    { text: 'Regola civica: Se prenoti una visita e non puoi andare, devi avvisare prima per disdire l\'appuntamento!', speak: 'Se prenoti una visita e non puoi andare, devi avvisare prima per disdire l\'appuntamento.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Quali sintomi ha il paziente del dialogo?',
+                emoji: '🤒',
+                options: [
+                    { label: 'Mal di pancia, mal di gola e febbre', ok: true, msg: 'Esatto! Hai capito perfettamente tutti i sintomi!' },
+                    { label: 'Un braccio rotto', ok: false, msg: 'Rileggi la prima battuta del dialogo!' }
+                ]
+            },
+            {
+                prompt: 'Quando deve prendere lo sciroppo il paziente?',
+                emoji: '🧴',
+                options: [
+                    { label: 'Due volte al giorno dopo i pasti', ok: true, msg: 'Bravissimo! Due volte al giorno dopo i pasti!' },
+                    { label: 'Una volta al mese', ok: false, msg: 'Rileggi le indicazioni del medico!' }
+                ]
+            },
+            {
+                prompt: 'Cosa devi fare se hai prenotato una visita medica ma non puoi più presentarti?',
+                emoji: '📅',
+                options: [
+                    { label: 'Avvisare prima per disdire e liberare il posto a un altro paziente', ok: true, msg: 'Perfetto! Disdire per tempo è un gesto di grande rispetto civico!' },
+                    { label: 'Non dire niente a nessuno', ok: false, msg: 'Non presentarsi senza avvisare fa perdere tempo e posti utili ad altri!' }
+                ]
+            },
+            {
+                prompt: 'Quale verbo usa il medico quando ordina una medicina con la ricetta?',
+                emoji: '✍️',
+                options: [
+                    { label: 'PRESCRIVERE ("Le prescrivo uno sciroppo")', ok: true, msg: 'Ottimo! Il medico visita il paziente e prescrive la cura!' },
+                    { label: 'IMBIANCARE', ok: false, msg: 'Imbiancare significa dipingere le pareti di casa!' }
+                ]
+            }
+        ]
+    });
+
+    // Registro degli innesti nel percorso di Quaderno 2 (A2)
+    window.PARLA_EXTRA_INSERTS.q2 = [
+        { after: 140, ids: [1047, 1048] },                   // Unità 1 · Consolidamento & Ortografia
+        { after: 144, ids: [1049, 1050, 1051] },             // Unità 2 · La Casa & C'è / Ci sono
+        { after: 148, ids: [1052, 1053] },                   // Unità 3 · Fare la Spesa & Il Mercato
+        { after: 152, ids: [1054, 1055, 1056] },             // Unità 4 · Al Bar, a Mensa & Cortesia
+        { after: 156, ids: [1057, 1058, 1059, 1060, 1061] }  // Unità 5 · Salute, Corpo & Dal Medico
+    ];
+
     // Registro degli innesti nel percorso di Quaderno 1 (A1)
     window.PARLA_EXTRA_INSERTS.q1 = [
         { after: 9,   ids: [1001, 1002, 1003] },             // Unità 1 · Accoglienza e Alfabeto

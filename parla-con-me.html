@@ -464,7 +464,7 @@
 
 @media (min-height: 650px) {
     .stage-content-fullscreen {
-        justify-content: center;
+        justify-content: flex-start;
     }
 }
 
@@ -489,6 +489,7 @@
             margin-bottom: 8px;
             width: 100%;
             flex-wrap: wrap;
+            flex-shrink: 0;
         }
 
         .sheet-title-group {
@@ -9507,7 +9508,7 @@ document.addEventListener('click', function(e) {
 
     var body = document.getElementById("sheet-body-content");
     if (!body) return;
-    body.style.justifyContent = '';
+    body.style.justifyContent = (currentPage === 1 || currentPage === 2) ? 'center' : 'flex-start';
 
     var savedName = (localStorage.getItem('l2_student_name') || '').toUpperCase();
     setTimeout(applyDynamicHelpTranslations, 10);

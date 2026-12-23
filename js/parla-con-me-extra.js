@@ -10,147 +10,35 @@
     window.PARLA_EXTRA_SHEETS = window.PARLA_EXTRA_SHEETS || {};
     window.PARLA_EXTRA_INSERTS = window.PARLA_EXTRA_INSERTS || {};
     window.PARLA_EXTRA_APPEND_TO_SHEET = window.PARLA_EXTRA_APPEND_TO_SHEET || {};
+    var _EXPANDED_SHEET_IDS = {};
 
     function ensureZeroScrollStyles() {
         if (typeof document === 'undefined' || document.getElementById('parla-extra-zeroscroll-css')) return;
         var st = document.createElement('style');
         st.id = 'parla-extra-zeroscroll-css';
         st.textContent = [
-            '.px-sheet{width:100%;max-width:980px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 2px 4px 2px;box-sizing:border-box;}',
-            '.px-sheet .page-subheadline{margin:0 auto 2px auto !important;font-size:0.9rem;line-height:1.3;}',
-            '.px-tabs-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;width:100%;margin:2px 0 4px 0;}',
-            '.px-tab-btn{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid #94a3b8;background:#f8fafc;color:#0f172a;font-size:0.88rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:background-color 0.15s,color 0.15s,border-color 0.15s,transform 0.12s;font-family:inherit;}',
-            '.px-tab-btn:hover{background:#e2e8f0;border-color:#64748b;}',
-            '.px-tab-btn:focus-visible{outline:3px solid #38bdf8;outline-offset:2px;}',
-            '.px-tab-btn.px-active{background:var(--px-accent,#0369a1);border-color:var(--px-accent,#0369a1);color:#ffffff;box-shadow:0 4px 12px rgba(15,23,42,0.16);}',
-            '.px-tab-badge{display:inline-flex;align-items:center;justify-content:center;padding:2px 8px;border-radius:999px;font-size:0.76rem;font-weight:800;background:rgba(15,23,42,0.1);color:inherit;}',
-            '.px-tab-btn.px-active .px-tab-badge{background:rgba(255,255,255,0.22);color:#ffffff;}',
-            '.px-tab-panel{display:none;width:100%;}',
-            '.px-tab-panel.px-active{display:flex;flex-direction:column;align-items:center;gap:8px;}',
-            '.px-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:8px;width:100%;}',
-            '.px-info-card{background:#f8fafc;border:1.5px solid #cbd5e1;border-left:4px solid var(--px-box-accent,#0369a1);border-radius:12px;padding:8px 12px;text-align:left;box-sizing:border-box;}',
-            '.px-info-title{margin:0 0 5px 0;font-size:0.88rem;font-weight:800;color:var(--px-box-accent,#0369a1);line-height:1.25;}',
-            '.px-info-line{margin:3px 0;padding:5px 8px;background:#ffffff;border:1px solid #e2e8f0;border-radius:8px;font-size:0.83rem;color:#0f172a;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:6px;line-height:1.3;transition:border-color 0.12s,background-color 0.12s;}',
+            '.px-sub{margin:0 auto 8px auto !important;font-size:0.9rem;line-height:1.3;flex-shrink:0;}',
+            '.px-body-inner{width:100%;max-width:960px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:8px;box-sizing:border-box;flex-shrink:0;}',
+            '.px-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:10px;width:100%;}',
+            '.px-info-card{background:#f8fafc;border:1.5px solid #cbd5e1;border-left:4px solid var(--px-box-accent,#0369a1);border-radius:12px;padding:9px 13px;text-align:left;box-sizing:border-box;}',
+            '.px-info-title{margin:0 0 6px 0;font-size:0.9rem;font-weight:800;color:var(--px-box-accent,#0369a1);line-height:1.25;}',
+            '.px-info-line{margin:3px 0;padding:5px 8px;background:#ffffff;border:1px solid #e2e8f0;border-radius:8px;font-size:0.84rem;color:#0f172a;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:6px;line-height:1.3;transition:border-color 0.12s,background-color 0.12s;}',
             '.px-info-line:hover{border-color:#94a3b8;background:#f1f5f9;}',
-            '.px-info-text{margin:2px 0;font-size:0.83rem;color:#1e293b;line-height:1.35;}',
-            '.px-chips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:7px;width:100%;}',
-            '.px-chip-btn{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:11px;padding:6px 8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:46px;text-align:center;transition:transform 0.12s,border-color 0.12s,background-color 0.12s;}',
+            '.px-info-text{margin:2px 0;font-size:0.84rem;color:#1e293b;line-height:1.35;}',
+            '.px-chips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;width:100%;}',
+            '.px-chip-btn{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:12px;padding:7px 9px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;text-align:center;transition:transform 0.12s,border-color 0.12s,background-color 0.12s;}',
             '.px-chip-btn:hover{border-color:var(--px-accent,#0369a1);background:#f0f9ff;transform:translateY(-1px);}',
-            '.px-cta-row{display:flex;justify-content:center;width:100%;margin-top:2px;}',
-            '.px-cta-btn{min-height:44px;padding:8px 20px;border-radius:999px;border:none;background:var(--px-accent,#0369a1);color:#ffffff;font-size:0.9rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 12px rgba(15,23,42,0.16);transition:transform 0.12s,opacity 0.15s;font-family:inherit;}',
-            '.px-cta-btn:hover{opacity:0.92;transform:translateY(-1px);}',
-            '.px-cta-btn:focus-visible{outline:3px solid #38bdf8;outline-offset:2px;}',
-            '.px-quiz-stepper{width:100%;max-width:860px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:8px;}',
-            '.px-stepper-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;width:100%;background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:12px;padding:6px 10px;box-sizing:border-box;}',
-            '.px-step-nav-btn{min-width:44px;min-height:44px;padding:6px 14px;border-radius:10px;border:1.5px solid #94a3b8;background:#ffffff;color:#0f172a;font-size:0.86rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:5px;transition:background-color 0.12s,border-color 0.12s;font-family:inherit;}',
-            '.px-step-nav-btn:hover:not(:disabled){background:#e2e8f0;border-color:#475569;}',
-            '.px-step-nav-btn:disabled{opacity:0.38;cursor:not-allowed;}',
-            '.px-step-nav-btn:focus-visible{outline:3px solid #38bdf8;outline-offset:2px;}',
-            '.px-step-dots{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;flex:1;}',
-            '.px-step-dot{min-width:38px;min-height:38px;padding:0 9px;border-radius:999px;border:1.5px solid #94a3b8;background:#ffffff;color:#1e293b;font-size:0.84rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:all 0.14s;font-family:inherit;}',
-            '.px-step-dot:hover{border-color:var(--px-accent,#0369a1);background:#f1f5f9;}',
-            '.px-step-dot.px-active{background:var(--px-accent,#0369a1);border-color:var(--px-accent,#0369a1);color:#ffffff;transform:scale(1.06);}',
-            '.px-step-dot.px-dot-done{background:#047857;border-color:#065f46;color:#ffffff;}',
-            '.px-step-dot.px-dot-done.px-active{box-shadow:0 0 0 3px rgba(4,120,87,0.28);}',
-            '.px-step-counter{font-size:0.8rem;font-weight:800;color:#334155;white-space:nowrap;padding:0 4px;}',
-            '.px-q-panel{display:none;width:100%;}',
-            '.px-q-panel.px-active{display:block;}',
-            '.px-q-panel .exercise-question-box{margin-top:0 !important;padding:10px 14px !important;}',
-            '.px-q-panel .exercise-prompt-pill{font-size:0.94rem !important;padding:7px 14px !important;margin-bottom:10px !important;}',
-            '.px-q-panel .exercise-grid{gap:10px !important;}',
-            '.px-q-panel .exercise-card{padding:10px 14px !important;min-height:48px !important;}',
-            '.px-ant-wrap{max-width:780px;width:100%;margin:4px auto 0 auto;display:flex;flex-direction:column;gap:6px;}',
-            '.px-ant-mission{margin-top:2px !important;}',
-            '@media (max-width:768px){.px-info-grid{grid-template-columns:1fr;}.px-chips-grid{grid-template-columns:repeat(auto-fit,minmax(125px,1fr));}.px-step-nav-btn{padding:6px 10px;font-size:0.8rem;}}'
+            '.px-quiz-list{display:flex;flex-direction:column;gap:10px;width:100%;max-width:860px;margin:0 auto;}',
+            '.px-quiz-list .exercise-question-box{margin-top:0 !important;padding:9px 13px !important;}',
+            '.px-quiz-list .exercise-prompt-pill{font-size:0.9rem !important;padding:6px 12px !important;margin-bottom:8px !important;}',
+            '.px-quiz-list .exercise-grid{gap:8px !important;}',
+            '.px-quiz-list .exercise-card{padding:8px 12px !important;min-height:46px !important;}',
+            '@media (max-width:768px){.px-info-grid{grid-template-columns:1fr;}.px-chips-grid{grid-template-columns:repeat(auto-fit,minmax(125px,1fr));}}'
         ].join('\n');
         document.head.appendChild(st);
     }
 
-    function ensureZeroScrollDelegation() {
-        if (typeof document === 'undefined' || window._pxDelegationReady) return;
-        window._pxDelegationReady = true;
-        document.addEventListener('click', function (ev) {
-            var card = ev.target && ev.target.closest ? ev.target.closest('.px-quiz-stepper .exercise-card') : null;
-            if (!card) return;
-            var panel = card.closest('.px-q-panel');
-            var stepper = card.closest('.px-quiz-stepper');
-            if (!panel || !stepper) return;
-            setTimeout(function () {
-                if (panel.querySelector('.exercise-card.correct')) {
-                    var idx = parseInt(panel.getAttribute('data-q-index'), 10);
-                    var dot = stepper.querySelector('.px-step-dot[data-q-index="' + idx + '"]');
-                    if (dot) {
-                        dot.classList.add('px-dot-done');
-                        dot.textContent = (idx + 1) + ' ✓';
-                    }
-                    var doneCount = stepper.querySelectorAll('.px-step-dot.px-dot-done').length;
-                    var totalCount = stepper.querySelectorAll('.px-step-dot').length;
-                    var sheet = stepper.closest('.px-sheet');
-                    if (sheet) {
-                        var badge = sheet.querySelector('.px-quiz-progress-badge');
-                        if (badge) {
-                            badge.textContent = doneCount + '/' + totalCount + (doneCount === totalCount ? ' ✓' : '');
-                        }
-                    }
-                }
-            }, 0);
-        });
-    }
-
-    window._pxSwitchTab = function (triggerEl, tabKey) {
-        if (!triggerEl) return;
-        var sheet = triggerEl.closest('.px-sheet');
-        if (!sheet) return;
-        var btns = sheet.querySelectorAll('.px-tab-btn');
-        for (var i = 0; i < btns.length; i++) {
-            var isTarget = btns[i].getAttribute('data-tab-key') === tabKey;
-            btns[i].classList.toggle('px-active', isTarget);
-            btns[i].setAttribute('aria-selected', isTarget ? 'true' : 'false');
-        }
-        var panels = sheet.querySelectorAll('.px-tab-panel');
-        for (var j = 0; j < panels.length; j++) {
-            panels[j].classList.toggle('px-active', panels[j].getAttribute('data-tab-key') === tabKey);
-        }
-        var stage = document.getElementById('sheet-body-content');
-        if (stage) stage.scrollTop = 0;
-    };
-
-    window._pxStepQuestion = function (triggerEl, targetIndex, isDelta) {
-        if (!triggerEl) return;
-        var stepper = triggerEl.closest('.px-quiz-stepper');
-        if (!stepper) return;
-        var panels = stepper.querySelectorAll('.px-q-panel');
-        if (!panels.length) return;
-        var cur = 0;
-        for (var i = 0; i < panels.length; i++) {
-            if (panels[i].classList.contains('px-active')) {
-                cur = i;
-                break;
-            }
-        }
-        var next = isDelta ? (cur + targetIndex) : targetIndex;
-        if (next < 0) next = 0;
-        if (next >= panels.length) next = panels.length - 1;
-        for (var k = 0; k < panels.length; k++) {
-            panels[k].classList.toggle('px-active', k === next);
-        }
-        var dots = stepper.querySelectorAll('.px-step-dot');
-        for (var d = 0; d < dots.length; d++) {
-            dots[d].classList.toggle('px-active', d === next);
-            dots[d].setAttribute('aria-current', d === next ? 'step' : 'false');
-        }
-        var prevBtn = stepper.querySelector('.px-step-prev');
-        var nextBtn = stepper.querySelector('.px-step-next');
-        if (prevBtn) prevBtn.disabled = (next === 0);
-        if (nextBtn) nextBtn.disabled = (next === panels.length - 1);
-        var counter = stepper.querySelector('.px-step-counter');
-        if (counter) counter.textContent = (next + 1) + ' / ' + panels.length;
-        var stage = document.getElementById('sheet-body-content');
-        if (stage) stage.scrollTop = 0;
-    };
-
     ensureZeroScrollStyles();
-    ensureZeroScrollDelegation();
 
     function hEsc(str) {
         return String(str == null ? '' : str)
@@ -174,7 +62,7 @@
         for (var i = 0; i < items.length; i++) {
             var it = items[i];
             var speak = it.speak || it.label;
-            var iconHtml = it.icon ? '<span style="font-size:1.25rem;line-height:1;">' + it.icon + '</span>' : '';
+            var iconHtml = it.icon ? '<span style="font-size:1.3rem;line-height:1;">' + it.icon + '</span>' : '';
             var subHtml = it.sub ? '<span style="font-size:0.74rem;color:#475569;font-weight:600;line-height:1.2;">' + hEsc(it.sub) + '</span>' : '';
             html += '<div class="px-chip-btn" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(speak) + '\', this)">' +
                 iconHtml +
@@ -214,33 +102,17 @@
         return html;
     }
 
-    function buildStepperBarHtml(total) {
-        var dots = '';
-        for (var i = 0; i < total; i++) {
-            dots += '<button type="button" class="px-step-dot' + (i === 0 ? ' px-active' : '') + '" data-q-index="' + i + '" data-l2-translated="1" aria-label="Domanda ' + (i + 1) + '" onclick="_pxStepQuestion(this, ' + i + ', false)">' + (i + 1) + '</button>';
-        }
-        return '<div class="px-stepper-bar" data-l2-translated="1">' +
-            '<button type="button" class="px-step-nav-btn px-step-prev" data-l2-translated="1" disabled onclick="_pxStepQuestion(this, -1, true)">← Prec</button>' +
-            '<div class="px-step-dots" data-l2-translated="1">' + dots + '</div>' +
-            '<span class="px-step-counter" data-l2-translated="1">1 / ' + total + '</span>' +
-            '<button type="button" class="px-step-nav-btn px-step-next" data-l2-translated="1"' + (total <= 1 ? ' disabled' : '') + ' onclick="_pxStepQuestion(this, 1, true)">Succ →</button>' +
-            '</div>';
-    }
-
-    function renderQuizList(questions, accent) {
+    function renderQuizList(questions, accent, startNumber) {
         accent = accent || '#0369a1';
+        startNumber = startNumber || 1;
         if (!questions || !questions.length) return '';
-        var html = '<div class="px-quiz-stepper" style="--px-accent:' + accent + ';">';
-        if (questions.length > 1) {
-            html += buildStepperBarHtml(questions.length);
-        }
+        var html = '<div class="exercise-container px-quiz-list">';
         for (var i = 0; i < questions.length; i++) {
             var q = questions[i];
-            html += '<div class="px-q-panel' + (i === 0 ? ' px-active' : '') + '" data-q-index="' + i + '">' +
-                '<div class="exercise-question-box">' +
+            html += '<div class="exercise-question-box">' +
                 '<div class="exercise-prompt-pill">' +
-                '<span>' + hEsc((i + 1) + '. ' + q.prompt) + '</span>' +
-                (q.emoji ? '<span style="font-size:1.4rem;margin-left:8px;">' + q.emoji + '</span>' : '') +
+                '<span>' + hEsc((startNumber + i) + '. ' + q.prompt) + '</span>' +
+                (q.emoji ? '<span style="font-size:1.35rem;margin-left:8px;">' + q.emoji + '</span>' : '') +
                 '</div>' +
                 '<div class="exercise-grid">';
             for (var j = 0; j < q.options.length; j++) {
@@ -250,87 +122,187 @@
                 var koMsg = opt.ok ? 'null' : ("'" + jsEsc(opt.msg || q.koMsg || 'Riprova! Leggi bene la consegna.') + "'");
                 html += '<div class="exercise-card" role="button" tabindex="0" onclick="checkExerciseAnswer(this, ' + okFlag + ', ' + okMsg + ', ' + koMsg + ')">' +
                     (opt.icon ? '<span style="font-size:1.25rem;display:block;margin-bottom:2px;">' + opt.icon + '</span>' : '') +
-                    '<span style="font-size:0.9rem;font-weight:800;color:' + accent + ';">' + hEsc(opt.label) + '</span>' +
+                    '<span style="font-size:0.88rem;font-weight:800;color:' + accent + ';">' + hEsc(opt.label) + '</span>' +
                     '</div>';
             }
-            html += '</div><div class="exercise-feedback-banner"></div></div></div>';
+            html += '</div><div class="exercise-feedback-banner"></div></div>';
         }
         html += '</div>';
         return html;
     }
 
-    function registerSheet(cfg) {
-        window.PARLA_EXTRA_SHEETS[cfg.id] = {
-            unit: cfg.unit,
-            unitName: cfg.unitName,
-            title: cfg.title,
-            label: cfg.label || cfg.title,
+    function registerSinglePage(pageId, meta, renderBodyFn) {
+        window.PARLA_EXTRA_SHEETS[pageId] = {
+            unit: meta.unit,
+            unitName: meta.unitName,
+            title: meta.title,
+            label: meta.label,
             render: function (ctx) {
                 ensureZeroScrollStyles();
-                ensureZeroScrollDelegation();
-                var accent = cfg.accent || '#0369a1';
-                var hasInfo = !!(cfg.infoBoxes && cfg.infoBoxes.length);
-                var chips = cfg.audioChips || cfg.wordCards;
-                var hasChips = !!(chips && chips.length);
-                var hasQuiz = !!(cfg.questions && cfg.questions.length);
-                var hasWrite = !!cfg.writingPrompt;
-
-                var tabs = [];
-                if (hasChips && hasInfo) {
-                    tabs.push({ key: 'chips', label: '🔊 Parole & Audio', html: renderAudioChips(chips, accent), nextKey: 'info', nextLabel: 'Vai alla Scheda →' });
-                    tabs.push({ key: 'info', label: '📖 Scheda', html: renderInfoBoxes(cfg.infoBoxes, accent), nextKey: hasQuiz ? 'quiz' : null, nextLabel: hasQuiz ? ('Vai agli Esercizi (' + cfg.questions.length + ') →') : null });
-                } else if (hasInfo) {
-                    tabs.push({ key: 'info', label: '📖 Scopri & Ascolta', html: renderInfoBoxes(cfg.infoBoxes, accent), nextKey: hasQuiz ? 'quiz' : null, nextLabel: hasQuiz ? ('Vai agli Esercizi (' + cfg.questions.length + ') →') : null });
-                } else if (hasChips) {
-                    tabs.push({ key: 'chips', label: '🔊 Ascolta & Scopri', html: renderAudioChips(chips, accent), nextKey: hasQuiz ? 'quiz' : null, nextLabel: hasQuiz ? ('Vai agli Esercizi (' + cfg.questions.length + ') →') : null });
+                var out = ctx.renderSheetHeader(meta.headerTitle, ctx.sectionPage);
+                if (meta.subheadline) {
+                    out += '<p class="page-subheadline px-sub">' + hEsc(meta.subheadline) + '</p>';
                 }
-
-                if (hasQuiz) {
-                    tabs.push({ key: 'quiz', label: '✏️ Esercizi', badge: '0/' + cfg.questions.length, isQuiz: true, html: renderQuizList(cfg.questions, accent) });
-                }
-
-                if (hasWrite) {
-                    var writeHtml = '<div class="writing-guideline" style="margin-top:4px;max-width:860px;width:100%;">' +
-                        '<div class="writing-guideline-prompt">' + hEsc(cfg.writingPrompt) + '</div>' +
-                        '<div class="writing-single-line">' + hEsc(cfg.writingModel || '') + '</div>' +
-                        '</div>';
-                    tabs.push({ key: 'write', label: '✍️ Scrivi', html: writeHtml });
-                }
-
-                var out = '<div class="px-sheet" style="--px-accent:' + accent + ';">';
-                out += ctx.renderSheetHeader(cfg.headerTitle || cfg.title, ctx.sectionPage);
-                if (cfg.subheadline) {
-                    out += '<p class="page-subheadline">' + hEsc(cfg.subheadline) + '</p>';
-                }
-
-                if (tabs.length > 1) {
-                    out += '<div class="px-tabs-bar" role="tablist" data-l2-translated="1">';
-                    for (var t = 0; t < tabs.length; t++) {
-                        var tb = tabs[t];
-                        out += '<button type="button" role="tab" class="px-tab-btn' + (t === 0 ? ' px-active' : '') + '" data-tab-key="' + tb.key + '" data-l2-translated="1" aria-selected="' + (t === 0 ? 'true' : 'false') + '" onclick="_pxSwitchTab(this, \'' + tb.key + '\')">' +
-                            '<span data-l2-translated="1">' + tb.label + '</span>' +
-                            (tb.badge ? '<span class="px-tab-badge' + (tb.isQuiz ? ' px-quiz-progress-badge' : '') + '" data-l2-translated="1">' + tb.badge + '</span>' : '') +
-                            '</button>';
-                    }
-                    out += '</div>';
-                }
-
-                for (var p = 0; p < tabs.length; p++) {
-                    var tp = tabs[p];
-                    out += '<div class="px-tab-panel' + (p === 0 ? ' px-active' : '') + '" data-tab-key="' + tp.key + '">';
-                    out += tp.html;
-                    if (tp.nextKey && tp.nextLabel) {
-                        out += '<div class="px-cta-row" data-l2-translated="1">' +
-                            '<button type="button" class="px-cta-btn" data-l2-translated="1" onclick="_pxSwitchTab(this, \'' + tp.nextKey + '\')">' + tp.nextLabel + '</button>' +
-                            '</div>';
-                    }
-                    out += '</div>';
-                }
-
-                out += '</div>';
+                out += '<div class="px-body-inner" style="--px-accent:' + (meta.accent || '#0369a1') + ';">' + renderBodyFn(ctx) + '</div>';
                 return out;
             }
         };
+    }
+
+    function registerSheet(cfg) {
+        var accent = cfg.accent || '#0369a1';
+        var baseId = cfg.id;
+        var baseHeader = cfg.headerTitle || cfg.title;
+        var baseLabel = cfg.label || baseHeader;
+        var baseTitle = cfg.title || baseHeader;
+        var hasInfo = !!(cfg.infoBoxes && cfg.infoBoxes.length);
+        var chips = cfg.audioChips || cfg.wordCards;
+        var hasChips = !!(chips && chips.length);
+        var questions = (cfg.questions && cfg.questions.length) ? cfg.questions : [];
+        var hasWrite = !!cfg.writingPrompt;
+
+        var pageIds = [];
+        var usedBaseId = false;
+        var nextSub = 1;
+        function allocId() {
+            if (!usedBaseId) {
+                usedBaseId = true;
+                return baseId;
+            }
+            var subId = baseId * 10 + nextSub;
+            nextSub++;
+            return subId;
+        }
+
+        // 1. Scheda/e di scoperta (Parole & Audio / Regole)
+        if (hasChips && hasInfo) {
+            var idChips = allocId();
+            pageIds.push(idChips);
+            registerSinglePage(idChips, {
+                unit: cfg.unit,
+                unitName: cfg.unitName,
+                title: baseTitle + ' · PAROLE E AUDIO',
+                headerTitle: baseHeader + ' · Parole e Audio',
+                label: baseLabel + ' (Parole e Audio)',
+                subheadline: cfg.subheadline || 'Ascolta e ripeti le parole chiave toccando ogni riquadro:',
+                accent: accent
+            }, function () {
+                return renderAudioChips(chips, accent);
+            });
+
+            var idInfo = allocId();
+            pageIds.push(idInfo);
+            registerSinglePage(idInfo, {
+                unit: cfg.unit,
+                unitName: cfg.unitName,
+                title: baseTitle + ' · SCHEDA',
+                headerTitle: baseHeader + ' · Scheda',
+                label: baseLabel + ' (Scheda)',
+                subheadline: 'Leggi e ascolta gli esempi principali prima di passare agli esercizi:',
+                accent: accent
+            }, function () {
+                return renderInfoBoxes(cfg.infoBoxes, accent);
+            });
+        } else if (hasInfo) {
+            var idOnlyInfo = allocId();
+            pageIds.push(idOnlyInfo);
+            registerSinglePage(idOnlyInfo, {
+                unit: cfg.unit,
+                unitName: cfg.unitName,
+                title: baseTitle,
+                headerTitle: baseHeader,
+                label: baseLabel,
+                subheadline: cfg.subheadline,
+                accent: accent
+            }, function () {
+                return renderInfoBoxes(cfg.infoBoxes, accent);
+            });
+        } else if (hasChips) {
+            var idOnlyChips = allocId();
+            pageIds.push(idOnlyChips);
+            registerSinglePage(idOnlyChips, {
+                unit: cfg.unit,
+                unitName: cfg.unitName,
+                title: baseTitle,
+                headerTitle: baseHeader,
+                label: baseLabel,
+                subheadline: cfg.subheadline,
+                accent: accent
+            }, function () {
+                return renderAudioChips(chips, accent);
+            });
+        }
+
+        // 2. Schede Esercizi (max 2 domande per scheda = Zero-Scroll garantito anche in Arabo RTL)
+        if (questions.length) {
+            var CHUNK = 2;
+            var totalChunks = Math.ceil(questions.length / CHUNK);
+            for (var c = 0; c < totalChunks; c++) {
+                (function (chunkIdx) {
+                    var slice = questions.slice(chunkIdx * CHUNK, (chunkIdx + 1) * CHUNK);
+                    var startNum = chunkIdx * CHUNK + 1;
+                    var idQ = allocId();
+                    pageIds.push(idQ);
+                    var partSuffix = totalChunks > 1 ? (' (' + (chunkIdx + 1) + '/' + totalChunks + ')') : '';
+                    var exSuffix = (hasInfo || hasChips) ? (' · Esercizi' + partSuffix) : (totalChunks > 1 ? (' · Parte ' + (chunkIdx + 1) + '/' + totalChunks) : '');
+                    var exSub = (hasInfo || hasChips)
+                        ? ('Metti alla prova quello che hai imparato (domande ' + startNum + (slice.length > 1 ? '–' + (startNum + slice.length - 1) : '') + ' di ' + questions.length + '):')
+                        : (cfg.subheadline || ('Scegli la risposta corretta (' + startNum + '–' + (startNum + slice.length - 1) + ' di ' + questions.length + '):'));
+                    registerSinglePage(idQ, {
+                        unit: cfg.unit,
+                        unitName: cfg.unitName,
+                        title: baseTitle + exSuffix.toUpperCase(),
+                        headerTitle: baseHeader + exSuffix,
+                        label: baseLabel + exSuffix,
+                        subheadline: exSub,
+                        accent: accent
+                    }, function () {
+                        return renderQuizList(slice, accent, startNum);
+                    });
+                })(c);
+            }
+        }
+
+        // 3. Scheda Scrittura (se presente)
+        if (hasWrite) {
+            var idW = allocId();
+            pageIds.push(idW);
+            registerSinglePage(idW, {
+                unit: cfg.unit,
+                unitName: cfg.unitName,
+                title: baseTitle + ' · SCRIVI',
+                headerTitle: baseHeader + ' · Scrivi sul Quaderno',
+                label: baseLabel + ' (Scrivi)',
+                subheadline: 'Completa e copia sul tuo quaderno seguendo il modello:',
+                accent: accent
+            }, function () {
+                return '<div class="writing-guideline" style="margin-top:4px;max-width:860px;width:100%;">' +
+                    '<div class="writing-guideline-prompt">' + hEsc(cfg.writingPrompt) + '</div>' +
+                    '<div class="writing-single-line">' + hEsc(cfg.writingModel || '') + '</div>' +
+                    '</div>';
+            });
+        }
+
+        _EXPANDED_SHEET_IDS[baseId] = pageIds;
+    }
+
+    function expandSectionInserts(secList) {
+        if (!secList || !secList.length) return secList;
+        var out = [];
+        for (var i = 0; i < secList.length; i++) {
+            var entry = secList[i];
+            var expanded = [];
+            for (var j = 0; j < entry.ids.length; j++) {
+                var origId = entry.ids[j];
+                if (_EXPANDED_SHEET_IDS[origId] && _EXPANDED_SHEET_IDS[origId].length) {
+                    expanded = expanded.concat(_EXPANDED_SHEET_IDS[origId]);
+                } else {
+                    expanded.push(origId);
+                }
+            }
+            out.push({ after: entry.after, ids: expanded });
+        }
+        return out;
     }
 
     // Expose helpers for future blocks (Blocchi 2-8)
@@ -340,8 +312,9 @@
         renderAudioChips: renderAudioChips,
         renderInfoBoxes: renderInfoBoxes,
         renderQuizList: renderQuizList,
-        buildStepperBarHtml: buildStepperBarHtml,
-        registerSheet: registerSheet
+        registerSinglePage: registerSinglePage,
+        registerSheet: registerSheet,
+        expandSectionInserts: expandSectionInserts
     };
 
     /* ======================================================================
@@ -6586,95 +6559,48 @@
     // =========================================================================
 
     function registerAntologiaAppend(pageId, accent, questions) {
-        window.PARLA_EXTRA_APPEND_TO_SHEET[pageId] = function (body) {
-            if (!body || !questions || !questions.length) return;
-            ensureZeroScrollStyles();
-            ensureZeroScrollDelegation();
+        if (!questions || !questions.length) return;
+        var sec = 'antologia_a1';
+        var rangeStart = 107;
+        var levelLbl = 'A1';
+        if (pageId >= 203 && pageId <= 234) {
+            sec = 'antologia_a2';
+            rangeStart = 203;
+            levelLbl = 'A2';
+        } else if (pageId >= 331 && pageId <= 362) {
+            sec = 'antologia_b1';
+            rangeStart = 331;
+            levelLbl = 'B1';
+        }
+        var epIdx = Math.floor((pageId - rangeStart) / 2) + 1;
+        var newId = 20000 + pageId;
+        var basePNum = pageId - rangeStart + 1;
 
-            var origBox = body.querySelector('.exercise-question-box');
-            if (!origBox) {
-                var fallbackWrap = document.createElement('div');
-                fallbackWrap.className = 'px-ant-wrap';
-                fallbackWrap.innerHTML = renderQuizList(questions, accent);
-                body.appendChild(fallbackWrap);
-                body.scrollTop = 0;
-                return;
+        window.PARLA_EXTRA_SHEETS[newId] = {
+            unit: epIdx,
+            unitName: 'Antologia ' + levelLbl + ' · Ep. ' + epIdx,
+            title: 'EPISODIO ' + epIdx + ' · COMPRENSIONE (PARTE 2)',
+            label: 'Episodio ' + epIdx + ': Comprensione (Parte 2)',
+            render: function (ctx) {
+                ensureZeroScrollStyles();
+                var headerTitle = 'Antologia ' + levelLbl + ' · Episodio ' + epIdx + ' - Comprensione (2/2)';
+                try {
+                    if (typeof _getBaseSectionPageMeta === 'function') {
+                        var bm = _getBaseSectionPageMeta(sec, basePNum);
+                        if (bm && bm.title) {
+                            headerTitle = bm.title + ' (Parte 2)';
+                        }
+                    }
+                } catch (e) {}
+                var out = ctx.renderSheetHeader(headerTitle, ctx.sectionPage);
+                out += '<p class="page-subheadline px-sub">Continua la verifica della comprensione del racconto:</p>';
+                out += '<div class="px-body-inner" style="--px-accent:' + accent + ';">' + renderQuizList(questions, accent, 2) + '</div>';
+                return out;
             }
-
-            // Preserve any bottom mission/reflection box outside the question box so it stays always visible
-            var missionNodes = [];
-            var origChildren = Array.prototype.slice.call(origBox.children);
-            for (var c = 0; c < origChildren.length; c++) {
-                var ch = origChildren[c];
-                if (!ch.classList.contains('exercise-prompt-pill') &&
-                    !ch.classList.contains('exercise-grid') &&
-                    !ch.classList.contains('exercise-feedback-banner') &&
-                    !ch.classList.contains('exercise-feedback')) {
-                    missionNodes.push(ch);
-                }
-            }
-            for (var m = 0; m < missionNodes.length; m++) {
-                missionNodes[m].classList.add('px-ant-mission');
-                origBox.removeChild(missionNodes[m]);
-            }
-            if (!origBox.querySelector('.exercise-feedback-banner, .exercise-feedback')) {
-                var fb = document.createElement('div');
-                fb.className = 'exercise-feedback-banner';
-                origBox.appendChild(fb);
-            }
-
-            var totalQ = 1 + questions.length;
-            var parentContainer = origBox.parentNode;
-            var outerWrap = document.createElement('div');
-            outerWrap.className = 'px-ant-wrap';
-
-            var stepper = document.createElement('div');
-            stepper.className = 'px-quiz-stepper';
-            stepper.style.setProperty('--px-accent', accent);
-            stepper.innerHTML = buildStepperBarHtml(totalQ);
-
-            // Panel 0: original base question intact (Art. 2 Zero Deletions)
-            var panel0 = document.createElement('div');
-            panel0.className = 'px-q-panel px-active';
-            panel0.setAttribute('data-q-index', '0');
-
-            parentContainer.insertBefore(outerWrap, origBox);
-            panel0.appendChild(origBox);
-            stepper.appendChild(panel0);
-
-            // Panels 1..N: additive extra questions
-            for (var i = 0; i < questions.length; i++) {
-                var q = questions[i];
-                var qNum = i + 2;
-                var panel = document.createElement('div');
-                panel.className = 'px-q-panel';
-                panel.setAttribute('data-q-index', String(i + 1));
-                var html = '<div class="exercise-question-box">' +
-                    '<div class="exercise-prompt-pill">' +
-                    '<span>' + hEsc(qNum + '. ' + q.prompt) + '</span>' +
-                    (q.emoji ? '<span style="font-size:1.35rem;margin-left:8px;">' + q.emoji + '</span>' : '') +
-                    '</div>' +
-                    '<div class="exercise-grid">';
-                for (var j = 0; j < q.options.length; j++) {
-                    var opt = q.options[j];
-                    var okFlag = opt.ok ? 'true' : 'false';
-                    var okMsg = opt.ok ? ("'" + jsEsc(opt.msg || 'Bravissimo! Risposta esatta!') + "'") : 'null';
-                    var koMsg = opt.ok ? 'null' : ("'" + jsEsc(opt.msg || 'Rileggi il brano e riprova!') + "'");
-                    html += '<div class="exercise-card" role="button" tabindex="0" onclick="checkExerciseAnswer(this, ' + okFlag + ', ' + okMsg + ', ' + koMsg + ')">' +
-                        '<span style="font-size:0.88rem;font-weight:800;color:' + accent + ';">' + hEsc(opt.label) + '</span>' +
-                        '</div>';
-                }
-                html += '</div><div class="exercise-feedback-banner"></div></div>';
-                panel.innerHTML = html;
-                stepper.appendChild(panel);
-            }
-
-            outerWrap.appendChild(stepper);
-            for (var mn = 0; mn < missionNodes.length; mn++) {
-                outerWrap.appendChild(missionNodes[mn]);
-            }
-            body.scrollTop = 0;
         };
+
+        window.PARLA_EXTRA_INSERTS[sec] = window.PARLA_EXTRA_INSERTS[sec] || [];
+        window.PARLA_EXTRA_INSERTS[sec].push({ after: pageId, ids: [newId] });
     }
 
     // --- ANTOLOGIA 1 · LIVELLO A1 (16 schede: 108..138, accento #047857) ---
@@ -8217,16 +8143,16 @@
         ]
     });
 
-    // Registro degli innesti nel percorso di Quaderno 3 (B1)
-    window.PARLA_EXTRA_INSERTS.q3 = [
+    // Registro degli innesti nel percorso di Quaderno 3 (B1) — espanso in schede reali Zero-Scroll
+    window.PARLA_EXTRA_INSERTS.q3 = expandSectionInserts([
         { after: 239, ids: [1094, 1095] },                   // Tappa 1 · Congiuntivo Presente & Imperfetto/Ipotesi
         { after: 311, ids: [1096, 1097] },                   // Tappa 13 · Ordinamento Repubblica & Feste Civili
         { after: 323, ids: [1098, 1099, 1100, 1101] },       // Tappa 15 · Conversazione 3°/4° tipo, Riformulazione & Intercultura
         { after: 329, ids: [1102, 1103] }                    // Tappa 16 · Verifica Finale B1 (prima di 330 Gran Traguardo Q3)
-    ];
+    ]);
 
-    // Registro degli innesti nel percorso di Quaderno 2 (A2)
-    window.PARLA_EXTRA_INSERTS.q2 = [
+    // Registro degli innesti nel percorso di Quaderno 2 (A2) — espanso in schede reali Zero-Scroll
+    window.PARLA_EXTRA_INSERTS.q2 = expandSectionInserts([
         { after: 140, ids: [1047, 1048] },                   // Unità 1 · Consolidamento & Ortografia
         { after: 144, ids: [1049, 1050, 1051] },             // Unità 2 · La Casa & C'è / Ci sono
         { after: 148, ids: [1052, 1053] },                   // Unità 3 · Fare la Spesa & Il Mercato
@@ -8244,10 +8170,10 @@
         { after: 196, ids: [1088, 1089] },                   // Unità 15 · Musica, Cinema, Sport & Feste
         { after: 200, ids: [1090, 1091] },                   // Unità 16 · L'Italia & Tavole Verbi A2
         { after: 201, ids: [1092, 1093] }                    // Unità 16 · Verifica Completa A2 (prima del Gran Traguardo 202)
-    ];
+    ]);
 
-    // Registro degli innesti nel percorso di Quaderno 1 (A1)
-    window.PARLA_EXTRA_INSERTS.q1 = [
+    // Registro degli innesti nel percorso di Quaderno 1 (A1) — espanso in schede reali Zero-Scroll
+    window.PARLA_EXTRA_INSERTS.q1 = expandSectionInserts([
         { after: 9,   ids: [1001, 1002, 1003] },             // Unità 1 · Accoglienza e Alfabeto
         { after: 22,  ids: [1004, 1005, 1006, 1007, 1008] }, // Unità 2 · Comunicare e Conoscere
         { after: 30,  ids: [1009, 1010, 1011, 1012, 1013] }, // Unità 3 · La Nostra Scuola
@@ -8261,5 +8187,5 @@
         { after: 95,  ids: [1039, 1040, 1041] },             // Unità 11 · Le Emozioni
         { after: 102, ids: [1042, 1043, 1044] },             // Unità 12 · Prime Frasi e Creatività
         { after: 105, ids: [1045, 1046] }                    // Unità 12 · Verifica Completa A1
-    ];
+    ]);
 })();

@@ -2241,7 +2241,7 @@ body.draw-toolbar-open .stage-content-fullscreen {
                 padding: 0.55rem 4.2rem 3.6rem 4.2rem !important;
             }
             body.draw-toolbar-open .stage-content-fullscreen {
-                padding-bottom: 5rem !important;
+                padding-bottom: 5.2rem !important;
             }
             .reader-page-dock {
                 bottom: 8px;
@@ -2250,6 +2250,11 @@ body.draw-toolbar-open .stage-content-fullscreen {
                 padding: 4px 9px;
                 gap: 6px;
                 border-radius: 999px;
+                transition: opacity 0.18s ease;
+            }
+            body.draw-toolbar-open .reader-page-dock {
+                opacity: 0;
+                pointer-events: none;
             }
             .dock-pagination {
                 flex-direction: row;
@@ -2275,6 +2280,15 @@ body.draw-toolbar-open .stage-content-fullscreen {
                 right: 8px;
                 padding: 4px;
                 gap: 3px;
+            }
+        }
+        @media (max-width: 600px) {
+            body.draw-toolbar-open .reader-page-dock {
+                opacity: 0;
+                pointer-events: none;
+            }
+            body.draw-toolbar-open .stage-content-fullscreen {
+                padding-bottom: 5.5rem !important;
             }
         }
 </style>

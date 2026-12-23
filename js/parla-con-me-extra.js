@@ -17,23 +17,28 @@
         var st = document.createElement('style');
         st.id = 'parla-extra-zeroscroll-css';
         st.textContent = [
-            '.px-sub{margin:0 auto 8px auto !important;font-size:0.9rem;line-height:1.3;flex-shrink:0;}',
-            '.px-body-inner{width:100%;max-width:960px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:8px;box-sizing:border-box;flex-shrink:0;}',
+            '.px-sub{margin:0 auto 6px auto !important;font-size:0.88rem;line-height:1.3;flex-shrink:0;}',
+            '.px-body-inner{width:100%;max-width:1040px;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;box-sizing:border-box;flex:1;min-height:0;}',
             '.px-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:10px;width:100%;}',
-            '.px-info-card{background:#f8fafc;border:1.5px solid #cbd5e1;border-left:4px solid var(--px-box-accent,#0369a1);border-radius:12px;padding:9px 13px;text-align:left;box-sizing:border-box;}',
-            '.px-info-title{margin:0 0 6px 0;font-size:0.9rem;font-weight:800;color:var(--px-box-accent,#0369a1);line-height:1.25;}',
-            '.px-info-line{margin:3px 0;padding:5px 8px;background:#ffffff;border:1px solid #e2e8f0;border-radius:8px;font-size:0.84rem;color:#0f172a;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:6px;line-height:1.3;transition:border-color 0.12s,background-color 0.12s;}',
+            '.px-info-card{background:#f8fafc;border:1.5px solid #cbd5e1;border-left:4px solid var(--px-box-accent,#0369a1);border-radius:12px;padding:8px 12px;text-align:left;box-sizing:border-box;}',
+            '.px-info-title{margin:0 0 5px 0;font-size:0.88rem;font-weight:800;color:var(--px-box-accent,#0369a1);line-height:1.25;}',
+            '.px-info-line{margin:3px 0;padding:4px 8px;background:#ffffff;border:1px solid #e2e8f0;border-radius:8px;font-size:0.83rem;color:#0f172a;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:6px;line-height:1.28;transition:border-color 0.12s,background-color 0.12s;}',
             '.px-info-line:hover{border-color:#94a3b8;background:#f1f5f9;}',
-            '.px-info-text{margin:2px 0;font-size:0.84rem;color:#1e293b;line-height:1.35;}',
+            '.px-info-text{margin:2px 0;font-size:0.83rem;color:#1e293b;line-height:1.32;}',
             '.px-chips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;width:100%;}',
             '.px-chip-btn{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:12px;padding:7px 9px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;text-align:center;transition:transform 0.12s,border-color 0.12s,background-color 0.12s;}',
             '.px-chip-btn:hover{border-color:var(--px-accent,#0369a1);background:#f0f9ff;transform:translateY(-1px);}',
-            '.px-quiz-list{display:flex;flex-direction:column;gap:10px;width:100%;max-width:860px;margin:0 auto;}',
-            '.px-quiz-list .exercise-question-box{margin-top:0 !important;padding:9px 13px !important;}',
-            '.px-quiz-list .exercise-prompt-pill{font-size:0.9rem !important;padding:6px 12px !important;margin-bottom:8px !important;}',
-            '.px-quiz-list .exercise-grid{gap:8px !important;}',
-            '.px-quiz-list .exercise-card{padding:8px 12px !important;min-height:46px !important;}',
-            '@media (max-width:768px){.px-info-grid{grid-template-columns:1fr;}.px-chips-grid{grid-template-columns:repeat(auto-fit,minmax(125px,1fr));}}'
+            '.px-quiz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:1040px;margin:0 auto;align-items:stretch;}',
+            '.px-quiz-grid.px-q-single{grid-template-columns:minmax(0,780px);justify-content:center;}',
+            '.px-quiz-grid .exercise-question-box{margin-top:0 !important;padding:8px 12px !important;display:flex;flex-direction:column;justify-content:space-between;height:100%;box-sizing:border-box;}',
+            '.px-quiz-grid.px-q-odd .exercise-question-box:last-child{grid-column:1 / -1;max-width:740px;width:100%;margin:0 auto !important;}',
+            '.px-quiz-grid .exercise-prompt-pill{font-size:0.88rem !important;padding:5px 10px !important;margin-bottom:6px !important;line-height:1.25;}',
+            '.px-quiz-grid .exercise-grid{gap:7px !important;}',
+            '.px-quiz-grid .exercise-card{padding:7px 10px !important;min-height:44px !important;}',
+            '.px-quiz-grid.px-q-dense .exercise-question-box{padding:6px 10px !important;}',
+            '.px-quiz-grid.px-q-dense .exercise-prompt-pill{font-size:0.84rem !important;padding:4px 9px !important;margin-bottom:5px !important;}',
+            '.px-quiz-grid.px-q-dense .exercise-card{padding:6px 9px !important;min-height:40px !important;}',
+            '@media (max-width:860px){.px-info-grid{grid-template-columns:1fr;}.px-quiz-grid{grid-template-columns:1fr;}.px-quiz-grid.px-q-odd .exercise-question-box:last-child{grid-column:auto;max-width:none;}.px-chips-grid{grid-template-columns:repeat(auto-fit,minmax(125px,1fr));}}'
         ].join('\n');
         document.head.appendChild(st);
     }
@@ -102,17 +107,21 @@
         return html;
     }
 
-    function renderQuizList(questions, accent, startNumber) {
+    function renderQuizList(questions, accent, startNumber, dense) {
         accent = accent || '#0369a1';
         startNumber = startNumber || 1;
         if (!questions || !questions.length) return '';
-        var html = '<div class="exercise-container px-quiz-list">';
+        var cls = 'px-quiz-grid';
+        if (questions.length === 1) cls += ' px-q-single';
+        else if (questions.length % 2 === 1) cls += ' px-q-odd';
+        if (dense || questions.length >= 3) cls += ' px-q-dense';
+        var html = '<div class="' + cls + '">';
         for (var i = 0; i < questions.length; i++) {
             var q = questions[i];
             html += '<div class="exercise-question-box">' +
                 '<div class="exercise-prompt-pill">' +
                 '<span>' + hEsc((startNumber + i) + '. ' + q.prompt) + '</span>' +
-                (q.emoji ? '<span style="font-size:1.35rem;margin-left:8px;">' + q.emoji + '</span>' : '') +
+                (q.emoji ? '<span style="font-size:1.3rem;margin-left:8px;">' + q.emoji + '</span>' : '') +
                 '</div>' +
                 '<div class="exercise-grid">';
             for (var j = 0; j < q.options.length; j++) {
@@ -121,14 +130,95 @@
                 var okMsg = opt.ok ? ("'" + jsEsc(opt.msg || q.okMsg || 'Bravissimo! Risposta esatta!') + "'") : 'null';
                 var koMsg = opt.ok ? 'null' : ("'" + jsEsc(opt.msg || q.koMsg || 'Riprova! Leggi bene la consegna.') + "'");
                 html += '<div class="exercise-card" role="button" tabindex="0" onclick="checkExerciseAnswer(this, ' + okFlag + ', ' + okMsg + ', ' + koMsg + ')">' +
-                    (opt.icon ? '<span style="font-size:1.25rem;display:block;margin-bottom:2px;">' + opt.icon + '</span>' : '') +
-                    '<span style="font-size:0.88rem;font-weight:800;color:' + accent + ';">' + hEsc(opt.label) + '</span>' +
+                    (opt.icon ? '<span style="font-size:1.2rem;display:block;margin-bottom:2px;">' + opt.icon + '</span>' : '') +
+                    '<span style="font-size:0.86rem;font-weight:800;color:' + accent + ';">' + hEsc(opt.label) + '</span>' +
                     '</div>';
             }
             html += '</div><div class="exercise-feedback-banner"></div></div>';
         }
         html += '</div>';
         return html;
+    }
+
+    function measureInfoWeight(boxes) {
+        if (!boxes || !boxes.length) return { maxLines: 0, maxChars: 0, totalLines: 0 };
+        var maxLines = 0, maxChars = 0, totalLines = 0;
+        for (var i = 0; i < boxes.length; i++) {
+            var lines = (boxes[i] && boxes[i].lines) ? boxes[i].lines : [];
+            totalLines += lines.length;
+            if (lines.length > maxLines) maxLines = lines.length;
+            var chars = (boxes[i].title || '').length;
+            for (var j = 0; j < lines.length; j++) {
+                var t = typeof lines[j] === 'string' ? lines[j] : (lines[j].text || '');
+                chars += t.length;
+            }
+            if (chars > maxChars) maxChars = chars;
+        }
+        return { maxLines: maxLines, maxChars: maxChars, totalLines: totalLines };
+    }
+
+    function isCompactQuestion(q) {
+        if (!q) return false;
+        var pLen = (q.prompt || '').length;
+        var opts = q.options || [];
+        var maxOpt = 0;
+        var totalOpt = 0;
+        for (var i = 0; i < opts.length; i++) {
+            var l = (opts[i].label || '').length;
+            if (l > maxOpt) maxOpt = l;
+            totalOpt += l;
+        }
+        return pLen <= 165 && opts.length <= 4 && maxOpt <= 85 && totalOpt <= 190;
+    }
+
+    function canPackIntroWithTwoQuestions(cfg, chips, questions) {
+        if (!questions || !questions.length) return false;
+        var qSlice = questions.slice(0, 2);
+        for (var i = 0; i < qSlice.length; i++) {
+            if (!isCompactQuestion(qSlice[i])) return false;
+        }
+        var hasInfo = !!(cfg.infoBoxes && cfg.infoBoxes.length);
+        var hasChips = !!(chips && chips.length);
+        if (hasInfo && hasChips) return false;
+        if (hasInfo) {
+            var w = measureInfoWeight(cfg.infoBoxes);
+            if (cfg.infoBoxes.length >= 2) {
+                return w.maxLines <= 3 && w.maxChars <= 270;
+            }
+            return w.maxLines <= 3 && w.maxChars <= 290;
+        }
+        if (hasChips) {
+            return chips.length <= 10;
+        }
+        return false;
+    }
+
+    function buildQuestionChunks(questions) {
+        var n = questions.length;
+        if (n === 0) return [];
+        if (n <= 2) return [questions];
+        var allCompact = true;
+        for (var i = 0; i < n; i++) {
+            if (!isCompactQuestion(questions[i])) {
+                allCompact = false;
+                break;
+            }
+        }
+        if (n === 3) {
+            return [questions];
+        }
+        if (n === 4) {
+            return allCompact ? [questions] : [questions.slice(0, 2), questions.slice(2, 4)];
+        }
+        if (n === 5) {
+            return [questions.slice(0, 3), questions.slice(3, 5)];
+        }
+        var chunks = [];
+        var step = allCompact ? 3 : 2;
+        for (var k = 0; k < n; k += step) {
+            chunks.push(questions.slice(k, k + step));
+        }
+        return chunks;
     }
 
     function registerSinglePage(pageId, meta, renderBodyFn) {
@@ -174,7 +264,10 @@
             return subId;
         }
 
-        // 1. Scheda/e di scoperta (Parole & Audio / Regole)
+        var remainingQuestions = questions;
+        var qStartOffset = 1;
+
+        // 1. Scheda/e di scoperta — accorpando le prime 2 domande quando lo spazio lo permette (Zero-Vuoti + Zero-Scroll)
         if (hasChips && hasInfo) {
             var idChips = allocId();
             pageIds.push(idChips);
@@ -203,10 +296,16 @@
             }, function () {
                 return renderInfoBoxes(cfg.infoBoxes, accent);
             });
-        } else if (hasInfo) {
-            var idOnlyInfo = allocId();
-            pageIds.push(idOnlyInfo);
-            registerSinglePage(idOnlyInfo, {
+        } else if (hasInfo || hasChips) {
+            var packIntro = canPackIntroWithTwoQuestions(cfg, chips, questions);
+            var packedQs = packIntro ? questions.slice(0, 2) : [];
+            if (packIntro) {
+                remainingQuestions = questions.slice(2);
+                qStartOffset = 3;
+            }
+            var idIntro = allocId();
+            pageIds.push(idIntro);
+            registerSinglePage(idIntro, {
                 unit: cfg.unit,
                 unitName: cfg.unitName,
                 title: baseTitle,
@@ -215,39 +314,29 @@
                 subheadline: cfg.subheadline,
                 accent: accent
             }, function () {
-                return renderInfoBoxes(cfg.infoBoxes, accent);
-            });
-        } else if (hasChips) {
-            var idOnlyChips = allocId();
-            pageIds.push(idOnlyChips);
-            registerSinglePage(idOnlyChips, {
-                unit: cfg.unit,
-                unitName: cfg.unitName,
-                title: baseTitle,
-                headerTitle: baseHeader,
-                label: baseLabel,
-                subheadline: cfg.subheadline,
-                accent: accent
-            }, function () {
-                return renderAudioChips(chips, accent);
+                var topHtml = hasInfo ? renderInfoBoxes(cfg.infoBoxes, accent) : renderAudioChips(chips, accent);
+                if (packedQs.length) {
+                    return topHtml + renderQuizList(packedQs, accent, 1, true);
+                }
+                return topHtml;
             });
         }
 
-        // 2. Schede Esercizi (max 2 domande per scheda = Zero-Scroll garantito anche in Arabo RTL)
-        if (questions.length) {
-            var CHUNK = 2;
-            var totalChunks = Math.ceil(questions.length / CHUNK);
+        // 2. Schede Esercizi (accorpamento intelligente in griglia 2x2 / 3 domande Zero-Scroll)
+        if (remainingQuestions.length) {
+            var chunks = buildQuestionChunks(remainingQuestions);
+            var totalChunks = chunks.length;
+            var runningStart = qStartOffset;
             for (var c = 0; c < totalChunks; c++) {
-                (function (chunkIdx) {
-                    var slice = questions.slice(chunkIdx * CHUNK, (chunkIdx + 1) * CHUNK);
-                    var startNum = chunkIdx * CHUNK + 1;
+                (function (chunkIdx, slice, startNum) {
                     var idQ = allocId();
                     pageIds.push(idQ);
                     var partSuffix = totalChunks > 1 ? (' (' + (chunkIdx + 1) + '/' + totalChunks + ')') : '';
                     var exSuffix = (hasInfo || hasChips) ? (' · Esercizi' + partSuffix) : (totalChunks > 1 ? (' · Parte ' + (chunkIdx + 1) + '/' + totalChunks) : '');
+                    var endNum = startNum + slice.length - 1;
                     var exSub = (hasInfo || hasChips)
-                        ? ('Metti alla prova quello che hai imparato (domande ' + startNum + (slice.length > 1 ? '–' + (startNum + slice.length - 1) : '') + ' di ' + questions.length + '):')
-                        : (cfg.subheadline || ('Scegli la risposta corretta (' + startNum + '–' + (startNum + slice.length - 1) + ' di ' + questions.length + '):'));
+                        ? ('Metti alla prova quello che hai imparato (domande ' + startNum + (slice.length > 1 ? '–' + endNum : '') + ' di ' + questions.length + '):')
+                        : (cfg.subheadline || ('Scegli la risposta corretta (' + startNum + (slice.length > 1 ? '–' + endNum : '') + ' di ' + questions.length + '):'));
                     registerSinglePage(idQ, {
                         unit: cfg.unit,
                         unitName: cfg.unitName,
@@ -257,9 +346,10 @@
                         subheadline: exSub,
                         accent: accent
                     }, function () {
-                        return renderQuizList(slice, accent, startNum);
+                        return renderQuizList(slice, accent, startNum, slice.length >= 3);
                     });
-                })(c);
+                })(c, chunks[c], runningStart);
+                runningStart += chunks[c].length;
             }
         }
 

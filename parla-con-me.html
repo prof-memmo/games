@@ -466,40 +466,6 @@ body.draw-toolbar-open .stage-content-fullscreen {
     padding-bottom: 4.9rem !important;
 }
 
-@media (min-width: 601px) and (max-width: 1150px) {
-    .stage-content-fullscreen {
-        padding: 0.55rem 3.8rem 3.4rem 3.4rem !important;
-    }
-    .reader-page-dock {
-        bottom: 8px;
-        left: 8px;
-        flex-direction: row;
-        padding: 4px 8px;
-        gap: 6px;
-        border-radius: 14px;
-    }
-    .dock-pagination {
-        flex-direction: row;
-        padding: 2px 6px;
-        gap: 6px;
-        border-radius: 10px;
-    }
-    .dock-page-box {
-        flex-direction: row;
-        gap: 5px;
-        align-items: center;
-    }
-    .dock-page-input {
-        width: 40px;
-        padding: 2px 0;
-        font-size: 0.82rem;
-    }
-    .reader-tools-dock {
-        bottom: 8px;
-        right: 8px;
-    }
-}
-
 @media (min-height: 650px) {
     .stage-content-fullscreen {
         justify-content: flex-start;
@@ -2268,6 +2234,48 @@ body.draw-toolbar-open .stage-content-fullscreen {
             text-transform: none;
             letter-spacing: normal;
             margin-top: 1px;
+        }
+        /* Safe-area & dock compatta su schermi medi/ridotti (fine cascata CSS) */
+        @media (min-width: 601px) and (max-width: 1150px) {
+            .stage-content-fullscreen {
+                padding: 0.55rem 4.2rem 3.6rem 4.2rem !important;
+            }
+            body.draw-toolbar-open .stage-content-fullscreen {
+                padding-bottom: 5rem !important;
+            }
+            .reader-page-dock {
+                bottom: 8px;
+                left: 8px;
+                flex-direction: row;
+                padding: 4px 9px;
+                gap: 6px;
+                border-radius: 999px;
+            }
+            .dock-pagination {
+                flex-direction: row;
+                padding: 2px 6px;
+                gap: 6px;
+                border-radius: 999px;
+            }
+            .dock-page-box {
+                flex-direction: row;
+                gap: 5px;
+                align-items: center;
+            }
+            .dock-page-box > span:first-child {
+                display: none;
+            }
+            .dock-page-input {
+                width: 42px;
+                padding: 2px 0;
+                font-size: 0.82rem;
+            }
+            .reader-tools-dock {
+                bottom: 8px;
+                right: 8px;
+                padding: 4px;
+                gap: 3px;
+            }
         }
 </style>
 </head>

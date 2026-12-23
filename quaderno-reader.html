@@ -30,6 +30,7 @@
         var isPrev = window.location.pathname.indexOf('/preview') !== -1;
         var cdnBase = isPrev ? 'https://prof-memmo.github.io/prof-memmo-gestione-siti/preview/shared/' : 'https://prof-memmo.github.io/prof-memmo-gestione-siti/shared/';
         document.write('<script src="' + cdnBase + 'hub-subscription-guard.js?v=20261203_quaderno_guard"><\/script>');
+        document.write('<script src="' + cdnBase + 'hub-salute.js?v=20261206_salute"><\/script>');
       })();
     </script>
 
@@ -767,6 +768,7 @@
             min-width: 0;
             position: relative;
             overflow: auto;
+            overscroll-behavior-x: none;
             display: flex;
             padding: 24px 75px;
             background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
@@ -952,6 +954,44 @@
 
         .hotspot-link:hover {
             background: rgba(124, 58, 237, 0.12);
+        }
+
+        /* Hotspot interattivi Vero / Falso su pagine esercizi */
+        .vf-hotspot-btn {
+            position: absolute;
+            transform: translate(-50%, -50%);
+            width: 4.4%;
+            aspect-ratio: 1 / 1;
+            border-radius: 50%;
+            border: 2px solid transparent;
+            background: transparent;
+            cursor: pointer;
+            padding: 0;
+            pointer-events: auto;
+            transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease, box-shadow 0.14s ease;
+        }
+
+        .vf-hotspot-btn:hover {
+            border-color: rgba(124, 58, 237, 0.55);
+            background: rgba(124, 58, 237, 0.12);
+            transform: translate(-50%, -50%) scale(1.12);
+        }
+
+        .vf-hotspot-btn:focus-visible {
+            outline: 2px solid #7c3aed;
+            outline-offset: 2px;
+        }
+
+        .vf-hotspot-btn.selected-v {
+            border: 2.5px solid #16a34a;
+            background: rgba(22, 163, 74, 0.18);
+            box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.22);
+        }
+
+        .vf-hotspot-btn.selected-f {
+            border: 2.5px solid #dc2626;
+            background: rgba(220, 38, 38, 0.18);
+            box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.22);
         }
 
         /* Spina centrale del libro */
@@ -1368,15 +1408,30 @@
         /* Inline Text Input Overlay on Page */
         .text-editor-box {
             position: absolute;
-            background: rgba(255, 255, 255, 0.95);
+            background: rgba(255, 255, 255, 0.96);
             border: 2px solid var(--reader-accent);
-            border-radius: 6px;
+            border-radius: 8px;
             padding: 6px 10px;
             z-index: 50;
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
             display: flex;
             flex-direction: column;
             gap: 6px;
+        }
+
+        .text-editor-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #7c3aed;
+            cursor: move;
+            user-select: none;
+            touch-action: none;
+            padding-bottom: 2px;
+            border-bottom: 1px dashed rgba(124, 58, 237, 0.25);
         }
 
         .text-editor-box textarea {
@@ -1683,17 +1738,18 @@
             .reader-tools-dock {
                 bottom: 12px;
                 right: 12px;
-                display: grid;
-                grid-template-columns: repeat(2, 34px);
-                gap: 5px;
-                padding: 5px;
-                border-radius: 16px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 4px;
+                padding: 5px 4px;
+                border-radius: 22px;
             }
 
             .dock-tool-btn {
-                width: 34px;
-                height: 34px;
-                font-size: 1.05rem;
+                width: 32px;
+                height: 32px;
+                font-size: 1rem;
             }
 
             .dock-tool-btn::after {
@@ -2402,6 +2458,32 @@
             ]
         };
 
+        // Mappatura esatta (coordinate % dal PDF Classe Prima) dei 96 esercizi Vero/Falso su 22 pagine: [vx, fx, y]
+        const VF_HOTSPOTS_MAP = {
+            13: [[81.41, 87.49, 40.84], [81.41, 87.49, 43.93], [81.41, 87.49, 47.02]],
+            25: [[81.41, 87.49, 47.02], [81.41, 87.49, 50.1], [81.41, 87.49, 53.19], [81.41, 87.49, 56.28], [81.41, 87.49, 59.37], [81.41, 87.49, 62.46]],
+            29: [[81.41, 87.49, 40.84], [81.41, 87.49, 43.93], [81.41, 87.49, 47.02], [81.41, 87.49, 52.0], [81.41, 87.49, 56.99]],
+            35: [[81.41, 87.49, 42.38], [81.41, 87.49, 45.47], [81.41, 87.49, 50.46], [81.41, 87.49, 55.45], [81.41, 87.49, 60.44]],
+            41: [[81.41, 87.49, 40.84], [81.41, 87.49, 45.83], [81.41, 87.49, 50.82], [81.41, 87.49, 55.81]],
+            45: [[81.41, 87.49, 44.64], [81.41, 87.49, 47.73], [81.41, 87.49, 52.72], [81.41, 87.49, 57.71]],
+            51: [[81.41, 87.49, 44.64], [81.41, 87.49, 49.63], [81.41, 87.49, 54.62], [81.41, 87.49, 57.71]],
+            57: [[81.41, 87.49, 42.74], [81.41, 87.49, 47.73], [81.41, 87.49, 52.72], [81.41, 87.49, 57.71]],
+            61: [[81.41, 87.49, 42.74], [81.41, 87.49, 45.83], [81.41, 87.49, 50.82], [81.41, 87.49, 55.81]],
+            67: [[81.41, 87.49, 48.92], [81.41, 87.49, 53.91], [81.41, 87.49, 56.99], [81.41, 87.49, 61.98]],
+            73: [[81.41, 87.49, 42.74], [81.41, 87.49, 47.73], [81.41, 87.49, 52.72], [81.41, 87.49, 57.71]],
+            77: [[81.41, 87.49, 42.74], [81.41, 87.49, 45.83], [81.41, 87.49, 48.92], [81.41, 87.49, 53.91], [81.41, 87.49, 56.99]],
+            83: [[81.41, 87.49, 42.74], [81.41, 87.49, 47.73], [81.41, 87.49, 52.72], [81.41, 87.49, 57.71], [81.41, 87.49, 60.79]],
+            89: [[81.41, 87.49, 46.54], [81.41, 87.49, 49.63], [81.41, 87.49, 52.72], [81.41, 87.49, 57.71]],
+            93: [[81.41, 87.49, 42.74], [81.41, 87.49, 45.83], [81.41, 87.49, 50.82], [81.41, 87.49, 55.81], [81.41, 87.49, 60.79]],
+            99: [[81.41, 87.49, 44.64], [81.41, 87.49, 49.63], [81.41, 87.49, 54.62], [81.41, 87.49, 59.61], [81.41, 87.49, 64.6]],
+            105: [[81.41, 87.49, 44.64], [81.41, 87.49, 49.63], [81.41, 87.49, 54.62], [81.41, 87.49, 61.51]],
+            109: [[81.41, 87.49, 46.18], [81.41, 87.49, 51.17], [81.41, 87.49, 56.16], [81.41, 87.49, 59.25]],
+            115: [[81.41, 87.49, 46.54], [81.41, 87.49, 51.53], [81.41, 87.49, 56.52], [81.41, 87.49, 61.51]],
+            121: [[81.41, 87.49, 47.02], [81.41, 87.49, 52.0], [81.41, 87.49, 55.09], [81.41, 87.49, 60.08], [81.41, 87.49, 65.07]],
+            125: [[81.41, 87.49, 40.84], [81.41, 87.49, 43.93], [81.41, 87.49, 47.02], [81.41, 87.49, 50.1]],
+            131: [[81.41, 87.49, 52.72], [81.41, 87.49, 57.71], [81.41, 87.49, 62.69], [81.41, 87.49, 65.78]]
+        };
+
         // --- STATO DEL LETTORE & ANNOTAZIONI ---
         const urlParams = new URLSearchParams(window.location.search);
         const EDITION_ID = urlParams.get('edition') || 'classe-1';
@@ -3101,6 +3183,54 @@
                     ctx.restore();
                 }
             });
+
+            if (typeof syncVfHotspotsUI === 'function') {
+                syncVfHotspotsUI(pageNum);
+            }
+        }
+
+        // Stati di trascinamento gomma e spostamento testo
+        let isErasing = false;
+        let eraserPushedUndo = false;
+        let draggingText = null;
+
+        // Calcola bounding box normalizzato [0..1] di un'annotazione di testo
+        function getTextAnnotationBounds(item, canvas) {
+            const w = canvas.width;
+            const h = canvas.height;
+            const ctx = canvas.getContext('2d');
+            const scaledSize = Math.max(12, (item.fontSize || 16) * (w / 800));
+            ctx.save();
+            ctx.font = `600 ${scaledSize}px 'Inter', sans-serif`;
+            const lines = (item.text || '').split('\n');
+            let maxLineW = 0;
+            lines.forEach(line => {
+                const mw = ctx.measureText(line).width;
+                if (mw > maxLineW) maxLineW = mw;
+            });
+            ctx.restore();
+
+            const lineHeight = scaledSize * 1.3;
+            const x1 = item.nx - 0.012;
+            const y1 = item.ny - (scaledSize / h) - 0.012;
+            const x2 = item.nx + Math.max(maxLineW / w, 0.05) + 0.015;
+            const y2 = item.ny + ((lines.length - 1) * lineHeight) / h + (scaledSize * 0.35) / h + 0.012;
+            return { x1, y1, x2, y2 };
+        }
+
+        function findTextAnnotationAt(pageNum, nx, ny, canvas) {
+            const items = annotationsStore[pageNum];
+            if (!items || items.length === 0) return -1;
+            for (let i = items.length - 1; i >= 0; i--) {
+                const item = items[i];
+                if (item.type === 'text') {
+                    const b = getTextAnnotationBounds(item, canvas);
+                    if (nx >= b.x1 && nx <= b.x2 && ny >= b.y1 && ny <= b.y2) {
+                        return i;
+                    }
+                }
+            }
+            return -1;
         }
 
         // Pointer Events per Canvas di Disegno
@@ -3124,19 +3254,81 @@
                     width: activeStrokeWidth,
                     points: [[nx, ny]]
                 };
+                try { canvas.setPointerCapture(e.pointerId); } catch (_) { }
             } else if (activeTool === 'text') {
-                promptTextInput(canvas, pageNum, x, y, nx, ny);
+                const hitIdx = findTextAnnotationAt(pageNum, nx, ny, canvas);
+                if (hitIdx !== -1) {
+                    const item = annotationsStore[pageNum][hitIdx];
+                    draggingText = {
+                        pageNum,
+                        index: hitIdx,
+                        offsetX: nx - item.nx,
+                        offsetY: ny - item.ny,
+                        startNx: item.nx,
+                        startNy: item.ny,
+                        moved: false,
+                        clickX: x,
+                        clickY: y
+                    };
+                    try { canvas.setPointerCapture(e.pointerId); } catch (_) { }
+                } else {
+                    promptTextInput(canvas, pageNum, x, y, nx, ny);
+                }
             } else if (activeTool === 'eraser') {
+                isErasing = true;
+                eraserPushedUndo = false;
+                currentDrawPage = pageNum;
                 eraseAtPoint(pageNum, nx, ny, canvas);
+                try { canvas.setPointerCapture(e.pointerId); } catch (_) { }
             }
         }
 
         function handlePointerMove(e, canvas) {
-            if (!isDrawing || !currentStroke) return;
-            e.preventDefault();
+            if (!isDrawMode) return;
             const rect = canvas.getBoundingClientRect();
             const nx = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
             const ny = Math.max(0, Math.min(1, (e.clientY - rect.top) / rect.height));
+
+            // Trascinamento casella di testo già inserita
+            if (draggingText) {
+                e.preventDefault();
+                const items = annotationsStore[draggingText.pageNum];
+                const item = items && items[draggingText.index];
+                if (!item) return;
+                const newNx = Math.max(0.01, Math.min(0.95, nx - draggingText.offsetX));
+                const newNy = Math.max(0.03, Math.min(0.98, ny - draggingText.offsetY));
+                if (!draggingText.moved && Math.hypot(newNx - draggingText.startNx, newNy - draggingText.startNy) > 0.005) {
+                    pushToUndo(draggingText.pageNum);
+                    draggingText.moved = true;
+                }
+                if (draggingText.moved) {
+                    item.nx = newNx;
+                    item.ny = newNy;
+                    redrawPageAnnotations(draggingText.pageNum, canvas);
+                }
+                return;
+            }
+
+            // Cancellazione continua a trascinamento con la gomma
+            if (isErasing && activeTool === 'eraser') {
+                e.preventDefault();
+                const pageNum = parseInt(canvas.dataset.pageNum, 10);
+                eraseAtPoint(pageNum, nx, ny, canvas);
+                return;
+            }
+
+            // Feedback visivo cursore "move" su testi esistenti quando lo strumento testo è attivo
+            if (!isDrawing && activeTool === 'text') {
+                const pageNum = parseInt(canvas.dataset.pageNum, 10);
+                const hitIdx = findTextAnnotationAt(pageNum, nx, ny, canvas);
+                canvas.style.cursor = hitIdx !== -1 ? 'move' : '';
+                return;
+            } else if (canvas.style.cursor) {
+                canvas.style.cursor = '';
+            }
+
+            if (!isDrawing || !currentStroke) return;
+            e.preventDefault();
             currentStroke.points.push([nx, ny]);
 
             // Disegna l'ultimo segmento in tempo reale
@@ -3163,6 +3355,28 @@
         }
 
         function handlePointerUp(e, canvas) {
+            if (draggingText) {
+                const dt = draggingText;
+                draggingText = null;
+                if (dt.moved) {
+                    saveAnnotationsToStorage();
+                } else {
+                    const items = annotationsStore[dt.pageNum];
+                    const item = items && items[dt.index];
+                    if (item) {
+                        promptTextInput(canvas, dt.pageNum, dt.clickX, dt.clickY, item.nx, item.ny, dt.index);
+                    }
+                }
+                return;
+            }
+
+            if (isErasing) {
+                isErasing = false;
+                eraserPushedUndo = false;
+                currentDrawPage = null;
+                return;
+            }
+
             if (!isDrawing || !currentStroke) return;
             isDrawing = false;
             const pageNum = currentDrawPage;
@@ -3176,29 +3390,72 @@
             saveAnnotationsToStorage();
         }
 
-        // Input Testo Fluttuante per Scrittura DSA
-        function promptTextInput(canvas, pageNum, px, py, nx, ny) {
+        // Input Testo Fluttuante per Scrittura DSA (trascinabile prima dell'inserimento e modificabile)
+        function promptTextInput(canvas, pageNum, px, py, nx, ny, editIndex = -1) {
             // Rimuovi eventuali box precedenti
             const existing = document.querySelector('.text-editor-box');
             if (existing) existing.remove();
 
+            const parentRect = canvas.parentElement.getBoundingClientRect();
+            const clampedX = Math.max(8, Math.min(Math.max(8, parentRect.width - 250), px));
+            const clampedY = Math.max(8, Math.min(Math.max(8, parentRect.height - 140), py));
+
             const box = document.createElement('div');
             box.className = 'text-editor-box';
-            box.style.left = `${px}px`;
-            box.style.top = `${py}px`;
+            box.style.left = `${clampedX}px`;
+            box.style.top = `${clampedY}px`;
+
+            const existingItem = (editIndex >= 0 && annotationsStore[pageNum]) ? annotationsStore[pageNum][editIndex] : null;
+            let currentNx = nx;
+            let currentNy = ny;
 
             box.innerHTML = `
-                <div style="font-size: 0.72rem; font-weight: 700; color: #7c3aed;">SCRIVI LA TUA RISPOSTA:</div>
+                <div class="text-editor-header" title="Trascina per spostare la casella">
+                    <span>SCRIVI LA TUA RISPOSTA:</span>
+                    <span style="font-size: 0.66rem; opacity: 0.85;">✥ Sposta</span>
+                </div>
                 <textarea placeholder="Digita qui il tuo testo…"></textarea>
                 <div class="text-editor-actions">
                     <button class="btn-text-action btn-text-cancel">Annulla</button>
-                    <button class="btn-text-action btn-text-confirm">Inserisci</button>
+                    <button class="btn-text-action btn-text-confirm">${existingItem ? 'Salva' : 'Inserisci'}</button>
                 </div>
             `;
 
             canvas.parentElement.appendChild(box);
             const textarea = box.querySelector('textarea');
+            if (existingItem) textarea.value = existingItem.text || '';
             textarea.focus();
+
+            // Trascinamento della casella di input prima dell'inserimento
+            const header = box.querySelector('.text-editor-header');
+            let boxDragging = false;
+            let boxOffsetX = 0;
+            let boxOffsetY = 0;
+
+            header.addEventListener('pointerdown', (ev) => {
+                ev.preventDefault();
+                boxDragging = true;
+                const bRect = box.getBoundingClientRect();
+                boxOffsetX = ev.clientX - bRect.left;
+                boxOffsetY = ev.clientY - bRect.top;
+                try { header.setPointerCapture(ev.pointerId); } catch (_) { }
+            });
+
+            header.addEventListener('pointermove', (ev) => {
+                if (!boxDragging) return;
+                ev.preventDefault();
+                const cRect = canvas.getBoundingClientRect();
+                const newLeft = Math.max(0, Math.min(cRect.width - box.offsetWidth, ev.clientX - cRect.left - boxOffsetX));
+                const newTop = Math.max(0, Math.min(cRect.height - box.offsetHeight, ev.clientY - cRect.top - boxOffsetY));
+                box.style.left = `${newLeft}px`;
+                box.style.top = `${newTop}px`;
+                currentNx = Math.max(0.01, Math.min(0.95, newLeft / cRect.width));
+                currentNy = Math.max(0.03, Math.min(0.98, (newTop + 20) / cRect.height));
+            });
+
+            const stopBoxDrag = () => { boxDragging = false; };
+            header.addEventListener('pointerup', stopBoxDrag);
+            header.addEventListener('pointercancel', stopBoxDrag);
 
             const closeBox = () => box.remove();
 
@@ -3208,14 +3465,25 @@
                 if (val) {
                     if (!annotationsStore[pageNum]) annotationsStore[pageNum] = [];
                     pushToUndo(pageNum);
-                    annotationsStore[pageNum].push({
-                        type: 'text',
-                        text: val,
-                        nx: nx,
-                        ny: ny,
-                        color: activeColor,
-                        fontSize: 16
-                    });
+                    if (existingItem) {
+                        existingItem.text = val;
+                        existingItem.nx = currentNx;
+                        existingItem.ny = currentNy;
+                    } else {
+                        annotationsStore[pageNum].push({
+                            type: 'text',
+                            text: val,
+                            nx: currentNx,
+                            ny: currentNy,
+                            color: activeColor,
+                            fontSize: 16
+                        });
+                    }
+                    redrawPageAnnotations(pageNum, canvas);
+                    saveAnnotationsToStorage();
+                } else if (existingItem) {
+                    pushToUndo(pageNum);
+                    annotationsStore[pageNum].splice(editIndex, 1);
                     redrawPageAnnotations(pageNum, canvas);
                     saveAnnotationsToStorage();
                 }
@@ -3223,18 +3491,19 @@
             });
         }
 
-        // Gomma per cancellazione selettiva
+        // Gomma per cancellazione selettiva (a click e a trascinamento, con bounding box reale per il testo)
         function eraseAtPoint(pageNum, nx, ny, canvas) {
             const items = annotationsStore[pageNum];
             if (!items || items.length === 0) return;
 
-            const threshold = 0.04; // Tolleranza raggio di click
+            const threshold = 0.035; // Tolleranza raggio gomma per tratti
             let foundIndex = -1;
 
             for (let i = items.length - 1; i >= 0; i--) {
                 const item = items[i];
                 if (item.type === 'text') {
-                    if (Math.abs(item.nx - nx) < threshold && Math.abs(item.ny - ny) < threshold) {
+                    const b = getTextAnnotationBounds(item, canvas);
+                    if (nx >= b.x1 && nx <= b.x2 && ny >= b.y1 && ny <= b.y2) {
                         foundIndex = i;
                         break;
                     }
@@ -3248,7 +3517,10 @@
             }
 
             if (foundIndex !== -1) {
-                pushToUndo(pageNum);
+                if (!isErasing || !eraserPushedUndo) {
+                    pushToUndo(pageNum);
+                    if (isErasing) eraserPushedUndo = true;
+                }
                 items.splice(foundIndex, 1);
                 redrawPageAnnotations(pageNum, canvas);
                 saveAnnotationsToStorage();
@@ -3321,33 +3593,109 @@
             c.addEventListener('pointercancel', (e) => handlePointerUp(e, c));
         });
 
-        // --- HOTSPOTS CLICCABILI SULL'INDICE CARTACEO (PAGINE 3, 4, 5) ---
+        // --- HOTSPOTS CLICCABILI SULL'INDICE CARTACEO (PAGINE 3, 4, 5) E VERO/FALSO ---
+        function getVfSelectionMap(pageNum) {
+            const map = {};
+            const items = annotationsStore[pageNum] || [];
+            items.forEach(it => {
+                if (it && it.type === 'vf' && typeof it.row === 'number') {
+                    map[it.row] = it.choice;
+                }
+            });
+            return map;
+        }
+
+        function toggleVfChoice(pageNum, rowIdx, choice) {
+            if (!annotationsStore[pageNum]) annotationsStore[pageNum] = [];
+            pushToUndo(pageNum);
+            const items = annotationsStore[pageNum];
+            const existingIdx = items.findIndex(it => it && it.type === 'vf' && it.row === rowIdx);
+            if (existingIdx !== -1) {
+                if (items[existingIdx].choice === choice) {
+                    items.splice(existingIdx, 1); // Deseleziona se ricliccato
+                } else {
+                    items[existingIdx].choice = choice; // Cambia V <-> F
+                }
+            } else {
+                items.push({ type: 'vf', row: rowIdx, choice });
+            }
+            syncVfHotspotsUI(pageNum);
+            saveAnnotationsToStorage();
+        }
+
+        function syncVfHotspotsUI(pageNum) {
+            const selMap = getVfSelectionMap(pageNum);
+            document.querySelectorAll(`.vf-hotspot-btn[data-page="${pageNum}"]`).forEach(btn => {
+                const rowIdx = parseInt(btn.dataset.row, 10);
+                const choice = btn.dataset.choice;
+                const activeChoice = selMap[rowIdx];
+                btn.classList.toggle('selected-v', activeChoice === 'V' && choice === 'V');
+                btn.classList.toggle('selected-f', activeChoice === 'F' && choice === 'F');
+                btn.setAttribute('aria-pressed', activeChoice === choice ? 'true' : 'false');
+            });
+        }
+
         function setupHotspots(container, pageNum) {
             clearHotspots(container);
             const hotspots = HOTSPOTS_MAP[pageNum];
-            if (!hotspots || hotspots.length === 0) {
+            const vfRows = (EDITION_ID === 'classe-1' && VF_HOTSPOTS_MAP[pageNum]) ? VF_HOTSPOTS_MAP[pageNum] : null;
+            if ((!hotspots || hotspots.length === 0) && (!vfRows || vfRows.length === 0)) {
                 container.style.display = 'none';
                 return;
             }
 
             container.style.display = 'block';
-            hotspots.forEach(spot => {
-                const link = document.createElement('div');
-                link.className = 'hotspot-link';
-                link.style.top = `${spot.top}%`;
-                link.style.height = `${spot.height}%`;
-                link.style.left = '8%';
-                link.style.width = '84%';
-                link.title = `Vai a: ${spot.title} (Pagina ${spot.targetPage})`;
-                // Nessuna scritta o badge sovrapposto: scansione cartacea pulita e hotspot trasparente
-                link.innerHTML = '';
+            container.style.pointerEvents = (hotspots && hotspots.length > 0) ? 'auto' : 'none';
 
-                link.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    goToPage(spot.targetPage);
+            if (hotspots && hotspots.length > 0) {
+                hotspots.forEach(spot => {
+                    const link = document.createElement('div');
+                    link.className = 'hotspot-link';
+                    link.style.top = `${spot.top}%`;
+                    link.style.height = `${spot.height}%`;
+                    link.style.left = '8%';
+                    link.style.width = '84%';
+                    link.title = `Vai a: ${spot.title} (Pagina ${spot.targetPage})`;
+                    // Nessuna scritta o badge sovrapposto: scansione cartacea pulita e hotspot trasparente
+                    link.innerHTML = '';
+
+                    link.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        goToPage(spot.targetPage);
+                    });
+                    container.appendChild(link);
                 });
-                container.appendChild(link);
-            });
+            }
+
+            if (vfRows && vfRows.length > 0) {
+                const selMap = getVfSelectionMap(pageNum);
+                vfRows.forEach((coords, rowIdx) => {
+                    const [vx, fx, y] = coords;
+                    [{ x: vx, choice: 'V', label: 'Vero' }, { x: fx, choice: 'F', label: 'Falso' }].forEach(opt => {
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        btn.className = 'vf-hotspot-btn';
+                        btn.dataset.page = String(pageNum);
+                        btn.dataset.row = String(rowIdx);
+                        btn.dataset.choice = opt.choice;
+                        btn.style.left = `${opt.x}%`;
+                        btn.style.top = `${y}%`;
+                        btn.title = `Seleziona ${opt.label} (Riga ${rowIdx + 1})`;
+                        btn.setAttribute('aria-label', `Riga ${rowIdx + 1}: ${opt.label}`);
+                        if (selMap[rowIdx] === opt.choice) {
+                            btn.classList.add(opt.choice === 'V' ? 'selected-v' : 'selected-f');
+                            btn.setAttribute('aria-pressed', 'true');
+                        } else {
+                            btn.setAttribute('aria-pressed', 'false');
+                        }
+                        btn.addEventListener('click', (e) => {
+                            e.stopPropagation();
+                            toggleVfChoice(pageNum, rowIdx, opt.choice);
+                        });
+                        container.appendChild(btn);
+                    });
+                });
+            }
         }
 
         function clearHotspots(container) {
@@ -3841,20 +4189,42 @@
             }, 150);
         });
 
-        // Touch Swipe
+        // Touch Swipe (protetto contro scroll diagonali, pinch-to-zoom e pan con pagina zoomata)
         let touchStartX = 0;
-        let touchEndX = 0;
+        let touchStartY = 0;
+        let touchStartTime = 0;
+        let touchIsMulti = false;
         stage.addEventListener('touchstart', (e) => {
-            if (isDrawMode) return; // In modalità disegno i tocchi disegnano
-            if (e.touches && e.touches[0]) touchStartX = e.touches[0].clientX;
+            if (isDrawMode || zoomLevel > 1.05) {
+                touchIsMulti = true;
+                return;
+            }
+            if (e.touches && e.touches.length > 1) {
+                touchIsMulti = true;
+                return;
+            }
+            touchIsMulti = false;
+            if (e.touches && e.touches[0]) {
+                touchStartX = e.touches[0].clientX;
+                touchStartY = e.touches[0].clientY;
+                touchStartTime = Date.now();
+            }
+        }, { passive: true });
+
+        stage.addEventListener('touchmove', (e) => {
+            if (e.touches && e.touches.length > 1) {
+                touchIsMulti = true;
+            }
         }, { passive: true });
 
         stage.addEventListener('touchend', (e) => {
-            if (isDrawMode) return;
+            if (isDrawMode || touchIsMulti || zoomLevel > 1.05) return;
             if (e.changedTouches && e.changedTouches[0]) {
-                touchEndX = e.changedTouches[0].clientX;
-                const diffX = touchEndX - touchStartX;
-                if (Math.abs(diffX) > 60) {
+                const diffX = e.changedTouches[0].clientX - touchStartX;
+                const diffY = e.changedTouches[0].clientY - touchStartY;
+                const elapsed = Date.now() - touchStartTime;
+                // Richiede uno swipe intenzionale: prevalentemente orizzontale, veloce e ampio
+                if (Math.abs(diffX) > 90 && Math.abs(diffY) < 45 && Math.abs(diffX) > Math.abs(diffY) * 2 && elapsed < 600) {
                     if (diffX < 0) goToNextPage();
                     else goToPrevPage();
                 }
@@ -3881,18 +4251,32 @@
             if (dd) dd.classList.add('hidden');
         };
 
-        window.logoutEcosistema = function () {
+        window.logoutEcosistema = async function () {
+            try {
+                [
+                    'hub_user_name', 'hub_user_role', 'hub_user_avatar', 'hub_user_id', 'hub_user_email',
+                    'hub_user_plan', 'hub_user_subscription', 'hub_user_class',
+                    'pm_student_class', 'pm_student_name', 'pm_student_id',
+                    'pm_user_name', 'pm_user_role', 'pm_user_avatar',
+                    'fanta_user_name', 'fanta_user_role', 'fanta_user_avatar', 'fanta_active_team_code'
+                ].forEach(function (k) {
+                    localStorage.removeItem(k);
+                });
+            } catch (e) { }
             try {
                 if (typeof firebase !== 'undefined' && firebase.auth) {
-                    firebase.auth().signOut();
+                    await firebase.auth().signOut();
                 }
             } catch (e) { }
-            localStorage.removeItem('hub_user_name');
-            localStorage.removeItem('hub_user_role');
-            localStorage.removeItem('hub_user_avatar');
-            localStorage.removeItem('hub_user_id');
-            localStorage.removeItem('hub_user_email');
-            window.location.reload();
+            try {
+                var cleanUrl = new URL(window.location.href);
+                cleanUrl.searchParams.delete('class');
+                cleanUrl.searchParams.delete('teamCode');
+                cleanUrl.searchParams.delete('code');
+                window.location.replace(cleanUrl.toString());
+            } catch (e) {
+                window.location.reload();
+            }
         };
 
         document.addEventListener('click', function (e) {

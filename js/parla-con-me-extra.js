@@ -42,11 +42,24 @@
             '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-info-card{padding:4px 8px;}',
             '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-info-title{font-size:0.82rem;margin-bottom:2px;}',
             '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-info-line{font-size:0.76rem;padding:2px 6px;margin:2px 0;line-height:1.15;}',
-            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-chip-btn{padding:3px 6px;min-height:38px;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-chips-grid{gap:4px;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-chip-btn{padding:2px 5px;min-height:32px;gap:1px;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-chip-btn strong{font-size:0.8rem !important;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-chip-btn span{font-size:0.68rem !important;}',
             '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .exercise-question-box{padding:4px 8px !important;}',
             '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .exercise-prompt-pill{font-size:0.78rem !important;padding:2px 7px !important;margin-bottom:3px !important;}',
             '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .exercise-card{padding:3px 7px !important;min-height:32px !important;}',
             '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .l2-word-trans-pill,.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .l2-block-trans{margin-top:1px !important;padding:1px 5px !important;font-size:0.68rem !important;line-height:1.15 !important;}',
+            '.px-intercultural-box{width:100%;max-width:1040px;background:#fffbeb;border:1.5px solid #d97706;border-left:5px solid #b45309;border-radius:12px;padding:8px 14px;text-align:left;box-sizing:border-box;display:flex;flex-direction:column;gap:5px;}',
+            '.px-intercultural-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;}',
+            '.px-intercultural-badge{background:#b45309;color:#ffffff;font-size:0.74rem;font-weight:800;letter-spacing:0.4px;padding:2px 9px;border-radius:999px;text-transform:uppercase;}',
+            '.px-intercultural-q{font-size:0.94rem;font-weight:700;color:#78350f;line-height:1.28;flex:1;min-width:220px;}',
+            '.px-intercultural-starters{display:flex;flex-wrap:wrap;gap:6px;}',
+            '.px-intercultural-chip{background:#ffffff;border:1px solid #f59e0b;border-radius:8px;padding:4px 10px;font-size:0.86rem;font-weight:600;color:#1e293b;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background-color 0.12s,border-color 0.12s;}',
+            '.px-intercultural-chip:hover{background:#fef3c7;border-color:#b45309;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-intercultural-box{padding:5px 10px;gap:3px;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-intercultural-q{font-size:0.78rem;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-intercultural-chip{font-size:0.74rem;padding:2px 7px;}',
             '@media (max-width:1150px){.px-info-line{font-size:0.92rem;padding:5px 8px;}.px-info-title{font-size:0.98rem;}.px-quiz-grid .exercise-prompt-pill{font-size:0.94rem !important;}}',
             '@media (max-width:680px){.px-info-grid{grid-template-columns:1fr;}.px-quiz-grid{grid-template-columns:1fr;}.px-quiz-grid.px-q-odd .exercise-question-box:last-child{grid-column:auto;max-width:none;}.px-chips-grid{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));}}'
         ].join('\n');
@@ -145,6 +158,29 @@
                     '</div>';
             }
             html += '</div><div class="exercise-feedback-banner"></div></div>';
+        }
+        html += '</div>';
+        return html;
+    }
+
+    function renderInterculturalBox(ib) {
+        if (!ib) return '';
+        var html = '<div class="px-intercultural-box">' +
+            '<div class="px-intercultural-head">' +
+            '<span class="px-intercultural-badge">' + hEsc(ib.badge || '🌍 E tu nel tuo Paese?') + '</span>' +
+            '<span class="px-intercultural-q">' + hEsc(ib.prompt || '') + '</span>' +
+            '</div>';
+        if (ib.starters && ib.starters.length) {
+            html += '<div class="px-intercultural-starters">';
+            for (var i = 0; i < ib.starters.length; i++) {
+                var st = ib.starters[i];
+                var txt = typeof st === 'string' ? st : (st.text || '');
+                var spk = typeof st === 'string' ? st : (st.speak || st.text || '');
+                html += '<div class="px-intercultural-chip" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(spk) + '\', this)">' +
+                    '<i class="ph ph-speaker-high audio-tap-icon" style="color:#b45309;flex-shrink:0;"></i>' +
+                    '<span>' + hEsc(txt) + '</span></div>';
+            }
+            html += '</div>';
         }
         html += '</div>';
         return html;
@@ -276,6 +312,8 @@
 
         var remainingQuestions = questions;
         var qStartOffset = 1;
+        var icBox = cfg.interculturalBox || null;
+        var icPlacedOnIntro = false;
 
         // 1. Scheda/e di scoperta — accorpando le prime 2 domande quando lo spazio lo permette (Zero-Vuoti + Zero-Scroll)
         if (hasChips && hasInfo) {
@@ -295,6 +333,7 @@
 
             var idInfo = allocId();
             pageIds.push(idInfo);
+            icPlacedOnIntro = !!icBox;
             registerSinglePage(idInfo, {
                 unit: cfg.unit,
                 unitName: cfg.unitName,
@@ -304,15 +343,16 @@
                 subheadline: 'Leggi e ascolta gli esempi principali prima di passare agli esercizi:',
                 accent: accent
             }, function () {
-                return renderInfoBoxes(cfg.infoBoxes, accent);
+                return renderInfoBoxes(cfg.infoBoxes, accent) + (icPlacedOnIntro ? renderInterculturalBox(icBox) : '');
             });
         } else if (hasInfo || hasChips) {
-            var packIntro = canPackIntroWithTwoQuestions(cfg, chips, questions);
+            var packIntro = !icBox && canPackIntroWithTwoQuestions(cfg, chips, questions);
             var packedQs = packIntro ? questions.slice(0, 2) : [];
             if (packIntro) {
                 remainingQuestions = questions.slice(2);
                 qStartOffset = 3;
             }
+            icPlacedOnIntro = !!(icBox && !packIntro);
             var idIntro = allocId();
             pageIds.push(idIntro);
             registerSinglePage(idIntro, {
@@ -328,7 +368,7 @@
                 if (packedQs.length) {
                     return topHtml + renderQuizList(packedQs, accent, 1, true);
                 }
-                return topHtml;
+                return topHtml + (icPlacedOnIntro ? renderInterculturalBox(icBox) : '');
             });
         }
 
@@ -347,6 +387,7 @@
                     var exSub = (hasInfo || hasChips)
                         ? ('Metti alla prova quello che hai imparato (domande ' + startNum + (slice.length > 1 ? '–' + endNum : '') + ' di ' + questions.length + '):')
                         : (cfg.subheadline || ('Scegli la risposta corretta (' + startNum + (slice.length > 1 ? '–' + endNum : '') + ' di ' + questions.length + '):'));
+                    var attachIcHere = !!(icBox && !icPlacedOnIntro && chunkIdx === totalChunks - 1);
                     registerSinglePage(idQ, {
                         unit: cfg.unit,
                         unitName: cfg.unitName,
@@ -356,7 +397,7 @@
                         subheadline: exSub,
                         accent: accent
                     }, function () {
-                        return renderQuizList(slice, accent, startNum, slice.length >= 3);
+                        return renderQuizList(slice, accent, startNum, slice.length >= 3) + (attachIcHere ? renderInterculturalBox(icBox) : '');
                     });
                 })(c, chunks[c], runningStart);
                 runningStart += chunks[c].length;
@@ -665,7 +706,14 @@
                     { label: 'COLORE', ok: false, msg: 'Il colore non è un dato del nome.' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Come si saluta un amico o un adulto nel tuo Paese d\'origine? Racconta anche cosa significa il tuo nome!',
+            starters: [
+                { text: 'Nel mio Paese per salutare diciamo "..."', speak: 'Nel mio Paese per salutare diciamo ciao.' },
+                { text: 'Il mio nome significa "..."', speak: 'Il mio nome ha un significato speciale.' }
+            ]
+        }
     });
 
     registerSheet({
@@ -1010,7 +1058,14 @@
                     { label: 'Non serve portarlo.', ok: false, msg: 'Rileggi: "si deve" indica un obbligo.' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Com\'era la scuola nel tuo Paese d\'origine? A che ora iniziavano le lezioni e quanti giorni a settimana si andava?',
+            starters: [
+                { text: 'Nel mio Paese la scuola inizia alle ... e finisce alle ...', speak: 'Nel mio Paese la scuola inizia la mattina presto.' },
+                { text: 'Da noi si va a scuola dal lunedì al ...', speak: 'Da noi si va a scuola cinque giorni a settimana.' }
+            ]
+        }
     });
 
     registerSheet({
@@ -2081,7 +2136,14 @@
                     { label: 'Lava la macchina', ok: false, msg: 'Rileggi l\'ultima frase!' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Nel tuo Paese d\'origine com\'è una giornata di festa o di riposo con la tua famiglia? Cosa fate insieme?',
+            starters: [
+                { text: 'Nel mio Paese la domenica (o il giorno di festa) noi...', speak: 'Nel mio Paese nel giorno di festa stiamo insieme in famiglia.' },
+                { text: 'A casa nostra ci piace...', speak: 'A casa nostra ci piace cucinare e parlare insieme.' }
+            ]
+        }
     });
 
     // --- UNITÀ 7: IL CIBO E LA MENSA (innesto dopo scheda 67) ---
@@ -2218,7 +2280,14 @@
                     { label: 'Parlare con la bocca piena e gridare', ok: false, msg: 'A tavola si parla con calma e a bocca vuota.' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Qual è il piatto tipico del tuo Paese che ami di più? E cosa si mangia di solito a colazione a casa tua?',
+            starters: [
+                { text: 'Il piatto tipico del mio Paese che preferisco è...', speak: 'Il piatto tipico del mio Paese che preferisco è molto buono.' },
+                { text: 'A colazione nel mio Paese mangiamo...', speak: 'A colazione nel mio Paese mangiamo pane, tè o frutta.' }
+            ]
+        }
     });
 
     registerSheet({
@@ -2730,7 +2799,14 @@
                     { label: 'OGNI ORA', ok: false, msg: '1-2 volte al mese è molto meno di ogni ora!' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Come si svolgeva la tua giornata prima di venire in Italia? Quale abitudine ti piace portare anche qui?',
+            starters: [
+                { text: 'Nel mio Paese la mia giornata iniziava alle...', speak: 'Nel mio Paese la mia giornata iniziava presto la mattina.' },
+                { text: 'Nel pomeriggio io giocavo / studiavo...', speak: 'Nel pomeriggio giocavo con i miei amici e studiavo.' }
+            ]
+        }
     });
 
     registerSheet({
@@ -6385,7 +6461,14 @@
                     { label: 'Non mi interessa venire.', ok: false, msg: 'Questa risposta è scortese: meglio dire "Mi dispiace, non posso"!' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Qual è la festa più importante nel tuo Paese d\'origine? Come si festeggia e che augurio si dice in quel giorno?',
+            starters: [
+                { text: 'Nel mio Paese la festa più bella si chiama ... e si festeggia in ...', speak: 'Nel mio Paese la festa più bella si festeggia con tutta la famiglia.' },
+                { text: 'In quel giorno ci scambiamo l\'augurio "..."', speak: 'In quel giorno ci facciamo tanti auguri.' }
+            ]
+        }
     });
 
     // =========================================================================
@@ -8243,8 +8326,259 @@
         ]
     });
 
+    // =========================================================================
+    // BLOCCO 9 · INNESTI CHIRURGICI ORIGINALI (ID 1104–1107)
+    // 10 Parole-Consegna (Q1), Suoni Trappola (Q1 & Q2), Le Parole dello Studio (Q3)
+    // =========================================================================
+
+    registerSheet({
+        id: 1104,
+        unit: 1,
+        unitName: 'Accoglienza e Alfabeto',
+        title: 'LE 10 PAROLE-CONSEGNA DELLA SCUOLA',
+        headerTitle: 'Le 10 Parole-Consegna della Scuola',
+        label: 'Le 10 Parole-Consegna della Scuola',
+        accent: '#0369a1',
+        subheadline: 'Tocca ogni icona per ascoltare i 10 verbi che trovi sempre negli esercizi e nelle verifiche di classe:',
+        audioChips: [
+            { label: 'OSSERVA', sub: 'Guarda con attenzione', icon: '👀', speak: 'Osserva: guarda bene la figura o il testo' },
+            { label: 'ASCOLTA', sub: 'Senti la voce o l\'audio', icon: '🎧', speak: 'Ascolta con attenzione' },
+            { label: 'LEGGI', sub: 'Scorri le parole del testo', icon: '📖', speak: 'Leggi il testo ad alta voce o in silenzio' },
+            { label: 'RIPETI', sub: 'Di\' di nuovo la parola', icon: '🗣️', speak: 'Ripeti la parola dopo il docente' },
+            { label: 'COMPLETA', sub: 'Riempi lo spazio vuoto', icon: '🧩', speak: 'Completa la frase con la parola mancante' },
+            { label: 'COLLEGA', sub: 'Unisci due elementi', icon: '🔗', speak: 'Collega ogni parola alla sua immagine' },
+            { label: 'SOTTOLINEA', sub: 'Traccia una riga sotto', icon: '🖍️', speak: 'Sottolinea le parole importanti nel testo' },
+            { label: 'METTI UNA X', sub: 'Segna la casella giusta', icon: '❎', speak: 'Metti una croce sulla risposta corretta' },
+            { label: 'SCRIVI', sub: 'Usa penna o tastiera', icon: '✍️', speak: 'Scrivi la risposta sul quaderno' },
+            { label: 'DISEGNA', sub: 'Rappresenta con un tratto', icon: '🎨', speak: 'Disegna l\'oggetto nel riquadro' }
+        ],
+        questions: [
+            {
+                prompt: 'Sul foglio c\'è una frase con uno spazio vuoto: "Io ___ italiano." Quale consegna ti chiede di riempirlo?',
+                emoji: '🧩',
+                options: [
+                    { label: 'COMPLETA', ok: true, msg: 'Esatto! COMPLETARE significa inserire la parola che manca!' },
+                    { label: 'DISEGNA', ok: false, msg: 'Disegnare serve per fare un disegno, non per riempire una frase!' },
+                    { label: 'ASCOLTA', ok: false, msg: 'Ascoltare usa le orecchie: per lo spazio vuoto ci vuole COMPLETA!' }
+                ]
+            },
+            {
+                prompt: 'L\'insegnante dice: "Traccia una riga sotto tutti i verbi del brano." Quale consegna stai facendo?',
+                emoji: '🖍️',
+                options: [
+                    { label: 'SOTTOLINEA', ok: true, msg: 'Bravissimo! SOTTOLINEARE significa tracciare una linea sotto una parola!' },
+                    { label: 'RIPETI', ok: false, msg: 'Ripetere si fa con la voce: tracciare una riga sotto è SOTTOLINEA!' },
+                    { label: 'COLLEGA', ok: false, msg: 'Collegare unisce due colonne: una riga sotto è SOTTOLINEA!' }
+                ]
+            },
+            {
+                prompt: 'A sinistra ci sono 4 parole e a destra 4 figure da unire con una freccia. Quale consegna è?',
+                emoji: '🔗',
+                options: [
+                    { label: 'COLLEGA', ok: true, msg: 'Perfetto! COLLEGARE significa abbinare gli elementi corrispondenti!' },
+                    { label: 'OSSERVA', ok: false, msg: 'Prima osservi, poi per unire con una freccia devi COLLEGARE!' },
+                    { label: 'METTI UNA X', ok: false, msg: 'Mettere una X serve per scegliere una casella, non per unire due colonne!' }
+                ]
+            },
+            {
+                prompt: 'Prima di rispondere a una domanda di comprensione, quale coppia di consegne fai sempre per prima?',
+                emoji: '📖',
+                options: [
+                    { label: 'OSSERVA E LEGGI', ok: true, msg: 'Ottimo! Prima si osserva bene la pagina e si legge con calma la consegna!' },
+                    { label: 'DISEGNA E CANCELLA', ok: false, msg: 'Per capire un esercizio bisogna prima osservare e leggere!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1105,
+        unit: 4,
+        unitName: 'Lettere e Sillabe',
+        title: 'SUONI DIFFICILI: C/G DOLCI E DURI (CHE, CHI, GHE, GHI)',
+        headerTitle: 'Suoni Difficili: C e G Dolci e Duri',
+        label: 'Suoni Difficili: C e G (CE/CI vs CHE/CHI)',
+        accent: '#0369a1',
+        subheadline: 'La lettera H cambia il suono di C e G! Tocca ogni riga per sentire la differenza e allenati:',
+        infoBoxes: [
+            {
+                title: '🔔 Suono DOLCE (senza H) vs Suono DURO (con H) · Lettera C',
+                color: '#0369a1',
+                lines: [
+                    { text: 'DOLCE → CE / CI: cena, cinema, amici, bicicletta', speak: 'Suono dolce: cena, cinema, amici, bicicletta.' },
+                    { text: 'DURO → CHE / CHI: forchetta, chiave, chiesa, amiche', speak: 'Suono duro con la H: forchetta, chiave, chiesa, amiche.' }
+                ]
+            },
+            {
+                title: '🔔 Suono DOLCE (senza H) vs Suono DURO (con H) · Lettera G',
+                color: '#0d9488',
+                lines: [
+                    { text: 'DOLCE → GE / GI: gelato, gita, pagina, giro', speak: 'Suono dolce: gelato, gita, pagina, giro.' },
+                    { text: 'DURO → GHE / GHI: spaghetti, ghiaccio, margherita, funghi', speak: 'Suono duro con la H: spaghetti, ghiaccio, margherita, funghi.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Come si scrive correttamente l\'oggetto che usi per aprire la porta di casa (suono duro)?',
+                emoji: '🔑',
+                options: [
+                    { label: 'CHIAVE', ok: true, msg: 'Esatto! Con la H si legge suono duro: CHIAVE!' },
+                    { label: 'CIAVE', ok: false, msg: 'Senza H si leggerebbe dolce "ciave": serve la H → CHIAVE!' }
+                ]
+            },
+            {
+                prompt: 'Quale parola si scrive SENZA la lettera H perché ha il suono dolce?',
+                emoji: '🍦',
+                options: [
+                    { label: 'GELATO', ok: true, msg: 'Bravissimo! GE ha il suono dolce, quindi nessuna H!' },
+                    { label: 'GHELATO', ok: false, msg: 'La H renderebbe il suono duro: si scrive GELATO!' }
+                ]
+            },
+            {
+                prompt: 'Completa il piatto italiano famoso (suono duro): "A pranzo mangio gli SPA___TTI."',
+                emoji: '🍝',
+                options: [
+                    { label: 'GHE (SPAGHETTI)', ok: true, msg: 'Perfetto! GHE ha il suono duro: SPAGHETTI!' },
+                    { label: 'GE (SPAGETTI)', ok: false, msg: 'Senza H si leggerebbe dolce: ci vuole GHE → SPAGHETTI!' }
+                ]
+            },
+            {
+                prompt: 'Un solo fungo → tanti ___. Quale plurale conserva il suono duro?',
+                emoji: '🍄',
+                options: [
+                    { label: 'FUNGHI', ok: true, msg: 'Esatto! Per tenere il suono duro davanti alla I serve la H: FUNGHI!' },
+                    { label: 'FUNGI', ok: false, msg: 'Senza H il suono diventerebbe dolce: il plurale corretto è FUNGHI!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1106,
+        unit: 1,
+        unitName: 'Consolidamento & Ortografia',
+        title: 'ORTOGRAFIA SENZA TRAPPOLE: GN, GL, SC, CQ E DOPPIE',
+        headerTitle: 'Ortografia senza Trappole: GN, GL, SC, CQ e Doppie',
+        label: 'Ortografia: GN, GL, SC, CQ e Doppie',
+        accent: '#c2410c',
+        subheadline: 'Ascolta i 4 gruppi di lettere più insidiosi dell\'italiano e il potere delle consonanti doppie:',
+        infoBoxes: [
+            {
+                title: '🎯 I Gruppi GN · GL · SC · CQ',
+                color: '#c2410c',
+                lines: [
+                    { text: 'GN: bagno, montagna, lavagna, compagno · GL: famiglia, foglia, bottiglia', speak: 'Bagno, montagna, lavagna, compagno. Famiglia, foglia, bottiglia.' },
+                    { text: 'SC dolce (SCE/SCI): pesce, piscina, uscita · CQ: acqua, acquario, acquistare', speak: 'Pesce, piscina, uscita. Acqua, acquario, acquistare.' }
+                ]
+            },
+            {
+                title: '⚡ Le Doppie Cambiano il Significato!',
+                color: '#0369a1',
+                lines: [
+                    { text: 'PALA (per scavare) ≠ PALLA (per giocare) · CASA (abitazione) ≠ CASSA (dove si paga)', speak: 'Pala e palla. Casa e cassa.' },
+                    { text: 'NOTE (di musica) ≠ NOTTE (buio) · CARO (costoso/amato) ≠ CARRO (veicolo)', speak: 'Note e notte. Caro e carro.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Scegli la parola scritta nel modo ESATTO per la famiglia di parole di ACQUA:',
+                emoji: '💧',
+                options: [
+                    { label: 'ACQUARIO', ok: true, msg: 'Esatto! Tutti i derivati di acqua si scrivono con CQ!' },
+                    { label: 'AQUARIO', ok: false, msg: 'Manca la C! Ricorda la famiglia di ACQUA: sempre CQ!' },
+                    { label: 'ACCUARIO', ok: false, msg: 'Non si usa CCU ma CQ: ACQUARIO!' }
+                ]
+            },
+            {
+                prompt: 'Completa la frase con la parola giusta: "Dopo il tramonto arriva la ___ e vediamo le stelle."',
+                emoji: '🌙',
+                options: [
+                    { label: 'NOTTE (doppia T)', ok: true, msg: 'Bravissimo! Con due T è NOTTE; con una sola T sono le NOTE musicali!' },
+                    { label: 'NOTE (una T)', ok: false, msg: 'Le NOTE sono quelle della musica: con le stelle serve NOTTE con due T!' }
+                ]
+            },
+            {
+                prompt: 'Quale parola contiene il suono corretto GLI come in FAMIGLIA?',
+                emoji: '🍃',
+                options: [
+                    { label: 'FOGLIA', ok: true, msg: 'Perfetto! FOGLIA si scrive con GLI proprio come famiglia e bottiglia!' },
+                    { label: 'FOLIA', ok: false, msg: 'Manca la G: il suono morbido è GLI → FOGLIA!' }
+                ]
+            },
+            {
+                prompt: 'In aula scrivi sulla ___ con il gesso o il pennarello. Come si scrive?',
+                emoji: '🧑‍🏫',
+                options: [
+                    { label: 'LAVAGNA', ok: true, msg: 'Esatto! Il suono è GN: LAVAGNA!' },
+                    { label: 'LAVANIA', ok: false, msg: 'Non si scrive con NI ma con GN: LAVAGNA!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1107,
+        unit: 1,
+        unitName: 'Metodo: Il Testo Disciplinare',
+        title: 'LE PAROLE DELLO STUDIO (SCUOLA SECONDARIA DI I GRADO)',
+        headerTitle: 'Le Parole dello Studio',
+        label: 'Le Parole dello Studio (Glossario Visivo)',
+        accent: '#6d28d9',
+        subheadline: 'Le 10 parole chiave indispensabili per capire le consegne, studiare le materie ed esporre in classe:',
+        audioChips: [
+            { label: 'CONSEGNA', sub: 'Istruzione dell\'esercizio', icon: '📋', speak: 'Consegna: è la richiesta che spiega cosa devi fare nell\'esercizio' },
+            { label: 'PAROLA CHIAVE', sub: 'Termine più importante', icon: '🔑', speak: 'Parola chiave: è la parola centrale che riassume un concetto' },
+            { label: 'PARAGRAFO', sub: 'Blocco di testo su 1 idea', icon: '📑', speak: 'Paragrafo: è una parte del testo dedicata a un singolo argomento' },
+            { label: 'MAPPA CONCETTUALE', sub: 'Rete di nodi e frecce', icon: '🗺️', speak: 'Mappa concettuale: collega le idee principali con frecce e parole legame' },
+            { label: 'RIASSUNTO', sub: 'Testo breve con l\'essenziale', icon: '✂️', speak: 'Riassunto: racconta solo le informazioni fondamentali in modo breve' },
+            { label: 'SCALETTA', sub: 'Elenco ordinato di punti', icon: '🪜', speak: 'Scaletta: è l\'elenco dei punti da seguire prima di scrivere o parlare' },
+            { label: 'SCHEMA', sub: 'Sintesi visiva ordinata', icon: '📊', speak: 'Schema: organizza date, cause o regole in modo chiaro a colpo d\'occhio' },
+            { label: 'SINONIMO', sub: 'Parola con significato simile', icon: '🔄', speak: 'Sinonimo: è una parola diversa con significato molto simile, come veloce e rapido' },
+            { label: 'VERIFICA', sub: 'Prova per controllare cosa sai', icon: '📝', speak: 'Verifica: serve a controllare cosa hai imparato in un argomento' },
+            { label: 'ESPOSIZIONE', sub: 'Spiegare a voce in classe', icon: '🎤', speak: 'Esposizione orale: è spiegare un argomento ad alta voce davanti alla classe' }
+        ],
+        questions: [
+            {
+                prompt: 'Prima di scrivere un testo o preparare un\'interrogazione, prepari un elenco ordinato dei punti da trattare. Come si chiama?',
+                emoji: '🪜',
+                options: [
+                    { label: 'SCALETTA', ok: true, msg: 'Esatto! La SCALETTA mette in ordine le idee prima di scrivere o esporre!' },
+                    { label: 'SINONIMO', ok: false, msg: 'Il sinonimo è una parola simile: l\'elenco ordinato di punti è la SCALETTA!' },
+                    { label: 'VERIFICA', ok: false, msg: 'La verifica è la prova finale: la guida a punti si chiama SCALETTA!' }
+                ]
+            },
+            {
+                prompt: 'Devi ridurre un testo di 30 righe in 8 righe tenendo solo le informazioni essenziali. Cosa stai facendo?',
+                emoji: '✂️',
+                options: [
+                    { label: 'UN RIASSUNTO', ok: true, msg: 'Bravissimo! Il RIASSUNTO condensa un testo mantenendo solo i fatti fondamentali!' },
+                    { label: 'UNA CONSEGNA', ok: false, msg: 'La consegna è la domanda del docente: ridurre un testo è un RIASSUNTO!' }
+                ]
+            },
+            {
+                prompt: 'Per evitare di ripetere sempre la parola "felice", usi "contento". Che cos\'è "contento" rispetto a "felice"?',
+                emoji: '🔄',
+                options: [
+                    { label: 'UN SINONIMO', ok: true, msg: 'Perfetto! Due parole con significato simile sono SINONIMI!' },
+                    { label: 'UN PARAGRAFO', ok: false, msg: 'Il paragrafo è un blocco di testo: una parola simile è un SINONIMO!' }
+                ]
+            },
+            {
+                prompt: 'Mentre studi una pagina di storia o geografia, sottolinei 5 termini centrali per ricordare tutto. Come si chiamano?',
+                emoji: '🔑',
+                options: [
+                    { label: 'PAROLE CHIAVE', ok: true, msg: 'Ottimo! Le PAROLE CHIAVE aprono il significato di ogni paragrafo!' },
+                    { label: 'ESPOSIZIONI', ok: false, msg: 'L\'esposizione è parlare a voce: i termini centrali sono le PAROLE CHIAVE!' }
+                ]
+            }
+        ]
+    });
+
     // Registro degli innesti nel percorso di Quaderno 3 (B1) — espanso in schede reali Zero-Scroll
     window.PARLA_EXTRA_INSERTS.q3 = expandSectionInserts([
+        { after: 236, ids: [1107] },                         // Tappa 1 · Le Parole dello Studio (ponte Q2 -> Q3)
         { after: 239, ids: [1094, 1095] },                   // Tappa 1 · Congiuntivo Presente & Imperfetto/Ipotesi
         { after: 311, ids: [1096, 1097] },                   // Tappa 13 · Ordinamento Repubblica & Feste Civili
         { after: 323, ids: [1098, 1099, 1100, 1101] },       // Tappa 15 · Conversazione 3°/4° tipo, Riformulazione & Intercultura
@@ -8253,7 +8587,7 @@
 
     // Registro degli innesti nel percorso di Quaderno 2 (A2) — espanso in schede reali Zero-Scroll
     window.PARLA_EXTRA_INSERTS.q2 = expandSectionInserts([
-        { after: 140, ids: [1047, 1048] },                   // Unità 1 · Consolidamento & Ortografia
+        { after: 140, ids: [1047, 1106, 1048] },             // Unità 1 · Consolidamento & Ortografia (+ GN/GL/SC/CQ/Doppie)
         { after: 144, ids: [1049, 1050, 1051] },             // Unità 2 · La Casa & C'è / Ci sono
         { after: 148, ids: [1052, 1053] },                   // Unità 3 · Fare la Spesa & Il Mercato
         { after: 152, ids: [1054, 1055, 1056] },             // Unità 4 · Al Bar, a Mensa & Cortesia
@@ -8274,10 +8608,11 @@
 
     // Registro degli innesti nel percorso di Quaderno 1 (A1) — espanso in schede reali Zero-Scroll
     window.PARLA_EXTRA_INSERTS.q1 = expandSectionInserts([
+        { after: 4,   ids: [1104] },                         // Unità 1 · Le 10 Parole-Consegna della Scuola
         { after: 9,   ids: [1001, 1002, 1003] },             // Unità 1 · Accoglienza e Alfabeto
         { after: 22,  ids: [1004, 1005, 1006, 1007, 1008] }, // Unità 2 · Comunicare e Conoscere
         { after: 30,  ids: [1009, 1010, 1011, 1012, 1013] }, // Unità 3 · La Nostra Scuola
-        { after: 45,  ids: [1014, 1015, 1016] },             // Unità 4 · Lettere e Sillabe
+        { after: 45,  ids: [1014, 1105, 1015, 1016] },       // Unità 4 · Lettere e Sillabe (+ Suoni C/G Dolci e Duri)
         { after: 53,  ids: [1017, 1018, 1019, 1020] },       // Unità 5 · Il Corpo e la Vita Quotidiana
         { after: 60,  ids: [1021, 1022, 1023, 1024, 1025] }, // Unità 6 · La Famiglia e la Casa
         { after: 67,  ids: [1026, 1027, 1028, 1029] },       // Unità 7 · Il Cibo e la Mensa

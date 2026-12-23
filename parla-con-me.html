@@ -450,7 +450,7 @@
     width: 100%;
     min-height: 0;
     box-sizing: border-box;
-    padding: 0.65rem 4.8rem 1rem 6.4rem;
+    padding: 0.65rem 4rem 1rem 4rem;
     overflow-y: auto;
     position: relative;
     background: #ffffff;
@@ -2235,60 +2235,117 @@ body.draw-toolbar-open .stage-content-fullscreen {
             letter-spacing: normal;
             margin-top: 1px;
         }
-        /* Safe-area & dock compatta su schermi medi/ridotti (fine cascata CSS) */
+        /* Safe-area & dock pagina compatta simmetrica alla dock strumenti (fine cascata CSS) */
+        .reader-page-dock {
+            bottom: 12px;
+            left: 12px;
+            width: 40px;
+            box-sizing: border-box;
+            flex-direction: column;
+            align-items: center;
+            padding: 5px 4px;
+            gap: 4px;
+            border-radius: 20px;
+        }
+        .dock-pagination {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 3px 2px;
+            gap: 2px;
+            border-radius: 14px;
+        }
+        .dock-page-box {
+            width: 100%;
+            gap: 2px;
+        }
+        .dock-page-box > span:first-child {
+            display: none;
+        }
+        .dock-page-input {
+            width: 30px;
+            padding: 2px 0;
+            font-size: 0.78rem;
+            border-radius: 6px;
+            -moz-appearance: textfield;
+        }
+        .dock-page-input::-webkit-outer-spin-button,
+        .dock-page-input::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        .dock-page-total {
+            font-size: 0.62rem;
+            line-height: 1.1;
+            white-space: nowrap;
+        }
+        .sync-badge {
+            font-size: 0.92rem;
+            line-height: 1;
+        }
+        #drawing-toolbar {
+            bottom: 12px;
+            max-width: calc(100% - 116px);
+            overflow-x: auto;
+            scrollbar-width: none;
+            box-sizing: border-box;
+        }
+        #drawing-toolbar::-webkit-scrollbar {
+            display: none;
+        }
         @media (min-width: 601px) and (max-width: 1150px) {
             .stage-content-fullscreen {
-                padding: 0.55rem 4.2rem 3.6rem 4.2rem !important;
+                padding: 0.55rem 3.8rem 3.6rem 3.8rem !important;
+            }
+            body.draw-toolbar-open .stage-content-fullscreen {
+                padding-bottom: 4.8rem !important;
+            }
+            .reader-page-dock {
+                bottom: 8px;
+                left: 8px;
+            }
+            .reader-tools-dock {
+                bottom: 8px;
+                right: 8px;
+                padding: 5px 4px;
+                gap: 4px;
+            }
+            #drawing-toolbar {
+                bottom: 8px;
+                padding: 5px 10px;
+                gap: 6px;
+            }
+            #drawing-toolbar .tool-btn {
+                width: 32px;
+                height: 32px;
+                flex-shrink: 0;
+            }
+        }
+        @media (max-width: 600px) {
+            .stage-content-fullscreen {
+                padding: 0.5rem 3.2rem 4.5rem 3.2rem !important;
             }
             body.draw-toolbar-open .stage-content-fullscreen {
                 padding-bottom: 5.2rem !important;
             }
             .reader-page-dock {
                 bottom: 8px;
-                left: 8px;
-                flex-direction: row;
-                padding: 4px 9px;
-                gap: 6px;
-                border-radius: 999px;
-                transition: opacity 0.18s ease;
-            }
-            body.draw-toolbar-open .reader-page-dock {
-                opacity: 0;
-                pointer-events: none;
-            }
-            .dock-pagination {
-                flex-direction: row;
-                padding: 2px 6px;
-                gap: 6px;
-                border-radius: 999px;
-            }
-            .dock-page-box {
-                flex-direction: row;
-                gap: 5px;
-                align-items: center;
-            }
-            .dock-page-box > span:first-child {
-                display: none;
-            }
-            .dock-page-input {
-                width: 42px;
-                padding: 2px 0;
-                font-size: 0.82rem;
+                left: 6px;
+                width: 38px;
             }
             .reader-tools-dock {
                 bottom: 8px;
-                right: 8px;
-                padding: 4px;
-                gap: 3px;
+                right: 6px;
             }
-        }
-        @media (max-width: 600px) {
-            body.draw-toolbar-open .reader-page-dock {
-                opacity: 0;
-                pointer-events: none;
+            #drawing-toolbar {
+                bottom: 8px;
+                max-width: calc(100% - 102px);
+                padding: 4px 8px;
+                gap: 5px;
             }
-            body.draw-toolbar-open .stage-content-fullscreen {
-                padding-bottom: 5.5rem !important;
+            #drawing-toolbar .tool-btn {
+                width: 30px;
+                height: 30px;
+                flex-shrink: 0;
             }
         }
 </style>
@@ -9429,7 +9486,10 @@ document.addEventListener('click', function(e) {
                 tb.classList.toggle('visible');
                 var isVis = tb.classList.contains('visible');
                 if (btn) btn.classList.toggle('active', isVis);
-                if (canvas) canvas.classList.toggle('active', isVis);
+                if (canvas) {
+                    canvas.classList.toggle('active', isVis);
+                    if (isVis && typeof initCanvasDrawing === 'function') initCanvasDrawing();
+                }
                 document.body.classList.toggle('draw-toolbar-open', isVis);
             }
         }
@@ -25820,13 +25880,45 @@ function initCanvasDrawing() {
         }
     }
 
+    if (canvas.dataset.eventsBound === '1') return;
+    canvas.dataset.eventsBound = '1';
+
     canvas.addEventListener('mousedown', startDraw);
     canvas.addEventListener('mousemove', draw);
     window.addEventListener('mouseup', stopDraw);
 
-    canvas.addEventListener('touchstart', startDraw, { passive: true });
-    canvas.addEventListener('touchmove', draw, { passive: true });
-    window.addEventListener('touchend', stopDraw);
+    var _twoFingerLastY = null;
+    canvas.addEventListener('wheel', function(e) {
+        var sheetBody = document.getElementById('sheet-body-content');
+        if (sheetBody && sheetBody.scrollHeight > sheetBody.clientHeight) {
+            sheetBody.scrollTop += e.deltaY;
+        }
+    }, { passive: true });
+    canvas.addEventListener('touchstart', function(e) {
+        if (e.touches && e.touches.length === 2) {
+            _twoFingerLastY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+            stopDraw();
+            return;
+        }
+        _twoFingerLastY = null;
+        startDraw(e);
+    }, { passive: true });
+    canvas.addEventListener('touchmove', function(e) {
+        if (e.touches && e.touches.length === 2) {
+            var curY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+            var sheetBody = document.getElementById('sheet-body-content');
+            if (sheetBody && _twoFingerLastY !== null) {
+                sheetBody.scrollTop += (_twoFingerLastY - curY);
+            }
+            _twoFingerLastY = curY;
+            return;
+        }
+        draw(e);
+    }, { passive: true });
+    window.addEventListener('touchend', function(e) {
+        if (!e.touches || e.touches.length < 2) _twoFingerLastY = null;
+        stopDraw();
+    });
 }
 
 function filterToc(query) {

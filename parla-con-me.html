@@ -2250,21 +2250,47 @@ body.draw-toolbar-open .stage-content-fullscreen {
         .dock-pagination {
             width: 100%;
             box-sizing: border-box;
-            padding: 3px 2px;
+            background: transparent;
+            border: none;
+            padding: 0;
             gap: 2px;
-            border-radius: 14px;
+            border-radius: 0;
         }
         .dock-page-box {
             width: 100%;
-            gap: 2px;
+            gap: 3px;
         }
         .dock-page-box > span:first-child {
             display: none;
         }
+        .dock-page-step-btn {
+            width: 28px;
+            height: 22px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            background: #f1f5f9;
+            color: #334155;
+            font-size: 0.72rem;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            line-height: 1;
+            transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+        }
+        .dock-page-step-btn:hover,
+        .dock-page-step-btn:focus-visible {
+            background: #e0f2fe;
+            color: #0284c7;
+            border-color: #38bdf8;
+            outline: none;
+        }
         .dock-page-input {
             width: 30px;
             padding: 2px 0;
-            font-size: 0.78rem;
+            font-size: 0.8rem;
             border-radius: 6px;
             -moz-appearance: textfield;
         }
@@ -2501,8 +2527,10 @@ body.draw-toolbar-open .stage-content-fullscreen {
                 <div class="dock-pagination">
                     <div class="dock-page-box">
                         <span style="font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.5px; color: #0284c7;">Scheda</span>
+                        <button type="button" class="dock-page-step-btn" onclick="changePage(-1)" title="Scheda precedente" aria-label="Scheda precedente">▲</button>
                         <input type="number" id="page-num-input" class="dock-page-input" min="1" max="64" value="1" onchange="goToPageInput(this.value)" aria-label="Numero di scheda">
                         <span class="dock-page-total">di <span id="page-count-total">64</span></span>
+                        <button type="button" class="dock-page-step-btn" onclick="changePage(1)" title="Scheda successiva" aria-label="Scheda successiva">▼</button>
                     </div>
                 </div>
                 <div id="sync-status-badge" class="sync-badge" data-tooltip="Modifiche salvate localmente" aria-label="Stato salvataggio">

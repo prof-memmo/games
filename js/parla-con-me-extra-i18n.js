@@ -3991,21 +3991,21 @@ window.PARLA_EXTRA_I18N = {
     "uk": "Початкова школа: від 6 до 10 років.",
     "zh": "小学：6 至 10 岁。"
   },
-  "Scuola Secondaria di I grado (Medie)": {
-    "en": "Lower Secondary School (Middle School)",
+  "Scuola Secondaria di I grado": {
+    "en": "Lower Secondary School",
     "fr": "Collège (Secondaire de 1er degré)",
     "es": "Escuela secundaria de primer grado",
-    "ar": "المدرسة الإعدادية (المتوسطة)",
+    "ar": "المدرسة الإعدادية (المرحلة الثانوية الأولى)",
     "uk": "Середня школа І ступеня",
-    "zh": "初级中学（初中）"
+    "zh": "初级中学"
   },
-  "Scuola Secondaria di I grado (medie): da 11 a 13 anni.": {
-    "en": "Lower Secondary School (middle school): ages 11 to 13.",
-    "fr": "Collège : de 11 à 13 ans.",
+  "Scuola Secondaria di I grado: da 11 a 13 anni.": {
+    "en": "Lower Secondary School: ages 11 to 13.",
+    "fr": "Collège (Secondaire de 1er degré) : de 11 à 13 ans.",
     "es": "Escuela secundaria de primer grado: de 11 a 13 años.",
-    "ar": "المدرسة الإعدادية (المتوسطة): من 11 إلى 13 سنة.",
+    "ar": "المدرسة الإعدادية: من 11 إلى 13 سنة.",
     "uk": "Середня школа І ступеня: від 11 до 13 років.",
-    "zh": "初级中学（初中）：11 至 13 岁。"
+    "zh": "初级中学：11 至 13 岁。"
   },
   "Scuola Secondaria di II grado (superiori): da 14 a 18 anni.": {
     "en": "Upper Secondary School (high school): ages 14 to 18.",
@@ -34705,5 +34705,101 @@ Object.assign(window.PARLA_EXTRA_I18N, {
     "ar": "ما المادة الدراسية التي تحبّها أكثر؟ وما الأدوات التي كنتم تستخدمونها للدراسة في بلدك؟",
     "uk": "Який шкільний предмет тобі подобається найбільше? Якими схемами чи зошитами ви користувалися?",
     "zh": "你最喜欢哪门学科？在你的国家你们通常用什么工具学习（地图、图表、笔记本）？"
+  },
+  "Ascolta le 8 parole visive e leggi in classe il dialogo esteso toccando ogni battuta:": {
+    "en": "Listen to the 8 visual words and read the extended dialogue together by tapping each line:",
+    "fr": "Écoute les 8 mots visuels et lis le dialogue étendu en classe en touchant chaque réplique :",
+    "es": "Escucha las 8 palabras visuales y lee el diálogo ampliado en clase tocando cada línea:",
+    "ar": "استمع إلى الكلمات البصرية الثماني واقرأ الحوار الموسّع في الصف بلمس كل جملة:",
+    "uk": "Прослухай 8 візуальних слів і прочитай розширений діалог у класі, натискаючи на репліки:",
+    "zh": "点击收听8个视觉词汇，并在课堂上点击每句台词一起朗读扩展对话："
+  },
+  "Esplora la mappa interattiva toccando i luoghi, poi leggete insieme il dialogo esteso alla LIM:": {
+    "en": "Explore the interactive map by tapping the places, then read the extended dialogue together:",
+    "fr": "Explore la carte interactive en touchant les lieux, puis lisez ensemble le dialogue étendu :",
+    "es": "Explora el mapa interactivo tocando los lugares y luego leed juntos el diálogo ampliado:",
+    "ar": "استكشف الخريطة التفاعلية بلمس الأماكن، ثم اقرؤوا الحوار الموسّع معاً على السبورة:",
+    "uk": "Досліджуй інтерактивну карту, натискаючи на місця, а потім прочитайте разом діалог:",
+    "zh": "点击地图上的地点探索互动地图，然后在白板上一起朗读扩展对话："
+  },
+  "Rispondete insieme alla LIM sul dialogo e sul lessico (Percorso Base ⭐ a sinistra, Percorso Sfida ⭐⭐ a destra):": {
+    "en": "Answer together on the board about the dialogue and vocabulary (Base Track ⭐ left, Challenge Track ⭐⭐ right):",
+    "fr": "Répondez ensemble au tableau sur le dialogue et le lexique (Parcours Base ⭐ à gauche, Défi ⭐⭐ à droite) :",
+    "es": "Responded juntos en la pizarra sobre el diálogo y el léxico (Nivel Base ⭐ izquierda, Reto ⭐⭐ derecha):",
+    "ar": "أجيبوا معاً على السبورة عن الحوار والمفردات (المسار الأساسي ⭐ يساراً، مسار التحدي ⭐⭐ يميناً):",
+    "uk": "Відповідайте разом на дошці за діалогом і лексикою (Базовий ⭐ зліва, Виклик ⭐⭐ справа):",
+    "zh": "在白板上一起回答关于对话和词汇的问题（基础路线 ⭐ 在左，挑战路线 ⭐⭐ 在右）："
+  },
+  "Alleniamoci su strutture e frasi alla LIM, poi svolgete l'attività guidata sul quaderno:": {
+    "en": "Practice grammar and sentences on the board, then complete the guided notebook activity:",
+    "fr": "Entraînons-nous sur les structures et les phrases au tableau, puis faites l'activité guidée dans le cahier :",
+    "es": "Practiquemos estructuras y frases en la pizarra y luego realizad la actividad guiada en el cuaderno:",
+    "ar": "لنتدرّب على التراكيب والجمل على السبورة، ثم نفّذوا النشاط الموجّه في الدفتر:",
+    "uk": "Потренуймо граматику та речення на дошці, а потім виконайте завдання в зошиті:",
+    "zh": "先在白板上练习语法和句子，然后在练习本上完成引导任务："
+  },
+  "Provate il dialogo a coppie, confrontatevi nel box interculturale e segnate la lezione svolta:": {
+    "en": "Practice the pair dialogue, share in the intercultural box, and mark the lesson as completed:",
+    "fr": "Essayez le dialogue en binôme, échangez dans l'encadré interculturel et marquez la leçon comme terminée :",
+    "es": "Practicad el diálogo en parejas, compartid en el cuadro intercultural y marcad la lección como realizada:",
+    "ar": "تدرّبوا على الحوار في ثنائيات، وتبادلوا الأفكار في الصندوق الثقافي، ثم حدّدوا الدرس كمكتمل:",
+    "uk": "Потренуйте діалог у парах, поділіться в міжкультурному блоці та позначте урок виконаним:",
+    "zh": "两人一组练习对话，在跨文化栏分享交流，并标记本课已完成："
+  },
+  "Giocate insieme alla LIM: toccate le parole di saluto e accoglienza (o scrivete parole libere) prima che scada il tempo!": {
+    "en": "Play together on the board: tap greeting and welcome words (or type your own) before time runs out!",
+    "fr": "Jouez ensemble au tableau : touchez les mots de salutation et d'accueil (ou écrivez-en) avant la fin du chrono !",
+    "es": "Jugad juntos en la pizarra: tocad las palabras de saludo y bienvenida (o escribid palabras libres) antes de que acabe el tiempo.",
+    "ar": "العبوا معاً على السبورة: المسوا كلمات التحيّة والترحيب (أو اكتبوا كلمات حرّة) قبل انتهاء الوقت!",
+    "uk": "Грайте разом на дошці: натискайте слова привітання (або пишіть власні) до закінчення часу!",
+    "zh": "一起在白板上玩：在倒计时结束前点击问候与欢迎词汇（或输入自由词汇）！"
+  },
+  "Sfida simultanea alla LIM: chi tocca per primo la risposta esatta sul proprio lato conquista +2 punti!": {
+    "en": "Simultaneous board duel: the first team to tap the right answer on its side wins +2 points!",
+    "fr": "Duel simultané au tableau : la première équipe qui touche la bonne réponse de son côté gagne +2 points !",
+    "es": "Duelo simultáneo en la pizarra: el primer equipo que toque la respuesta correcta en su lado gana +2 puntos.",
+    "ar": "تحدٍّ متزامن على السبورة: الفريق الأول الذي يلمس الإجابة الصحيحة في جهته يكسب نقطتين!",
+    "uk": "Одночасна дуель на дошці: команда, яка першою натисне правильну відповідь зі свого боку, отримує +2 бали!",
+    "zh": "白板同步对决：先在己方一侧点击正确答案的队伍获得+2分！"
+  },
+  "Toccate alla LIM solo le parole della scuola e delle consegne (o scrivete parole libere) prima del tempo!": {
+    "en": "Tap only school and instruction words on the board (or type your own) before time runs out!",
+    "fr": "Touchez au tableau uniquement les mots de l'école et des consignes (ou écrivez-en) avant la fin du chrono !",
+    "es": "Tocad en la pizarra solo las palabras de la escuela y las consignas (o escribid palabras libres) antes del tiempo.",
+    "ar": "المسوا على السبورة كلمات المدرسة والتعليمات فقط (أو اكتبوا كلمات حرّة) قبل انتهاء الوقت!",
+    "uk": "Натискайте на дошці лише слова про школу та завдання (або пишіть власні) до завершення часу!",
+    "zh": "在倒计时结束前，在白板上只点击学校和课堂指令词汇（或输入自由词汇）！"
+  },
+  "Sfida simultanea a destra e a sinistra: riordinate i sintagmi per costruire frasi corrette su famiglia e amici!": {
+    "en": "Left vs right simultaneous challenge: put the phrases in order to build sentences about family and friends!",
+    "fr": "Défi simultané droite contre gauche : remettez les groupes de mots dans l'ordre sur la famille et les amis !",
+    "es": "Reto simultáneo derecha e izquierda: ordenad los sintagmas para formar frases correctas sobre la familia y los amigos.",
+    "ar": "تحدٍّ متزامن يميناً ويساراً: رتّبوا العبارات لبناء جمل صحيحة عن العائلة والأصدقاء!",
+    "uk": "Одночасний виклик справа та зліва: впорядкуйте словосполучення про сім'ю та друзів!",
+    "zh": "左右同步挑战：排列词组，组成关于家人和朋友的正确句子！"
+  },
+  "Sfida simultanea alla LIM: riordinate i sintagmi per descrivere correttamente azioni e orari della giornata!": {
+    "en": "Simultaneous board challenge: order the phrases to describe daily routines and times correctly!",
+    "fr": "Défi simultané au tableau : ordonnez les groupes de mots pour décrire correctement les actions et horaires !",
+    "es": "Reto simultáneo en la pizarra: ordenad los sintagmas para describir correctamente acciones y horarios del día.",
+    "ar": "تحدٍّ متزامن على السبورة: رتّبوا العبارات لوصف الأعمال اليومية والأوقات بشكل صحيح!",
+    "uk": "Одночасний виклик на дошці: складіть правильні речення про щоденні справи та розклад!",
+    "zh": "白板同步挑战：排列词组，正确描述日常活动和时间！"
+  },
+  "Sfida simultanea alla LIM: toccate i cibi del tema (o aggiungete altri alimenti) prima dello scadere del tempo!": {
+    "en": "Simultaneous board challenge: tap food words matching the theme (or add more foods) before time runs out!",
+    "fr": "Défi simultané au tableau : touchez les aliments du thème (ou ajoutez-en d'autres) avant la fin du chrono !",
+    "es": "Reto simultáneo en la pizarra: tocad los alimentos del tema (o añadid otros) antes de que acabe el tiempo.",
+    "ar": "تحدٍّ متزامن على السبورة: المسوا الأطعمة المرتبطة بالموضوع (أو أضيفوا أطعمة أخرى) قبل انتهاء الوقت!",
+    "uk": "Одночасний виклик на дошці: натискайте слова про їжу за темою (або додавайте інші) до кінця таймера!",
+    "zh": "白板同步挑战：在倒计时结束前点击符合主题的食物词汇（或添加其他食物）！"
+  },
+  "Sfida simultanea alla LIM: componete parole italiane su vestiti, corpo e natura usando le 8 lettere (+1 Stella d'Oro ⭐)!": {
+    "en": "Simultaneous board challenge: build Italian words about clothes, body, and nature using the 8 letters (+1 Gold Star ⭐)!",
+    "fr": "Défi simultané au tableau : formez des mots italiens sur les vêtements, le corps et la nature avec les 8 lettres (+1 Étoile d'Or ⭐) !",
+    "es": "Reto simultáneo en la pizarra: formad palabras italianas sobre ropa, cuerpo y naturaleza con las 8 letras (+1 Estrella de Oro ⭐).",
+    "ar": "تحدٍّ متزامن على السبورة: كوّنوا كلمات إيطالية عن الملابس والجسم والطبيعة باستخدام الحروف الثمانية (+1 نجمة ذهبية ⭐)!",
+    "uk": "Одночасний виклик на дошці: складайте італійські слова про одяг, тіло та природу з 8 літер (+1 Золота зірка ⭐)!",
+    "zh": "白板同步挑战：用这8个字母拼出关于衣服、身体和自然的意大利语单词（+1 金星 ⭐）！"
   }
 });

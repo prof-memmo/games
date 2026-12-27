@@ -1029,7 +1029,7 @@
                 lines: [
                     { text: 'Scuola dell\'Infanzia: da 3 a 5 anni.', speak: 'Scuola dell\'Infanzia: da tre a cinque anni.' },
                     { text: 'Scuola Primaria (elementari): da 6 a 10 anni.', speak: 'Scuola Primaria: da sei a dieci anni.' },
-                    { text: 'Scuola Secondaria di I grado (medie): da 11 a 13 anni.', speak: 'Scuola Secondaria di primo grado, o medie: da undici a tredici anni.' },
+                    { text: 'Scuola Secondaria di I grado: da 11 a 13 anni.', speak: 'Scuola Secondaria di primo grado: da undici a tredici anni.' },
                     { text: 'Scuola Secondaria di II grado (superiori): da 14 a 18 anni.', speak: 'Scuola Secondaria di secondo grado, o superiori: da quattordici a diciotto anni.' }
                 ]
             },
@@ -1048,7 +1048,7 @@
                 emoji: '🎒',
                 options: [
                     { label: 'Scuola dell\'Infanzia', ok: false, msg: 'L\'Infanzia è per i bambini di 3-5 anni.' },
-                    { label: 'Scuola Secondaria di I grado (Medie)', ok: true, msg: 'Esatto! Dagli 11 ai 13 anni si frequentano le scuole medie!' },
+                    { label: 'Scuola Secondaria di I grado', ok: true, msg: 'Esatto! Dagli 11 ai 13 anni si frequenta la Scuola Secondaria di I grado!' },
                     { label: 'Scuola Superiore', ok: false, msg: 'Le superiori iniziano a 14 anni.' }
                 ]
             },

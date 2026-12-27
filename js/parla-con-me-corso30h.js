@@ -446,7 +446,8 @@
                     '<div class="c30-score-pill c30-score-blu"><span>🔵 ' + hEsc(state.teamBlueName) + '</span><span class="c30-score-num">' + state.scoreBlue + '</span>' +
                         '<button type="button" class="c30-nudge" onclick="PARLA_C30.addScore(\'blu\',-1)">−</button><button type="button" class="c30-nudge" onclick="PARLA_C30.addScore(\'blu\',1)">+</button></div>' +
                     '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;">' +
-                        '<button type="button" class="c30-btn c30-btn-primary c30-btn-sm" onclick="PARLA_C30.jumpTo(30002)">📋 Registro Lezioni (' + doneCount + '/15)</button>' +
+                        '<button type="button" class="c30-btn c30-btn-amber c30-btn-sm" onclick="PARLA_C30.jumpTo(30003)">⚡ Giochi Rapidi</button>' +
+                        '<button type="button" class="c30-btn c30-btn-primary c30-btn-sm" onclick="PARLA_C30.jumpTo(30002)">📋 Registro (' + doneCount + '/15)</button>' +
                         '<button type="button" class="' + newCourseCls + '" onclick="PARLA_C30.startNewCourse()">' + newCourseLbl + '</button>' +
                     '</div>' +
                     '<div class="c30-score-pill c30-score-rossa"><span>🔴 ' + hEsc(state.teamRedName) + '</span><span class="c30-score-num">' + state.scoreRed + '</span>' +

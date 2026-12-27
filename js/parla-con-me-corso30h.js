@@ -23,15 +23,15 @@
         var st = document.createElement('style');
         st.id = 'parla-corso30h-css';
         st.textContent = [
-            '.c30-sub{margin:0 auto 6px auto !important;font-size:0.96rem;line-height:1.28;color:#334155;font-weight:600;flex-shrink:0;}',
-            '.c30-shell{width:100%;max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;flex:0 0 auto;color:#0f172a;}',
-            '.c30-top-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:14px;padding:6px 12px;box-sizing:border-box;}',
-            '.c30-score-pill{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:11px;font-weight:800;font-size:0.94rem;border:2px solid transparent;min-height:42px;box-sizing:border-box;}',
+            '.c30-sub{margin:0 auto 6px auto !important;font-size:1.02rem;line-height:1.28;color:#334155;font-weight:700;flex-shrink:0;}',
+            '.c30-shell{width:100%;max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:10px;box-sizing:border-box;flex:1 0 auto;justify-content:space-between;color:#0f172a;}',
+            '.c30-top-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:14px;padding:7px 14px;box-sizing:border-box;}',
+            '.c30-score-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:11px;font-weight:800;font-size:1rem;border:2px solid transparent;min-height:44px;box-sizing:border-box;}',
             '.c30-score-blu{background:#eff6ff;border-color:#1d4ed8;color:#1e3a8a;}',
             '.c30-score-rossa{background:#fef2f2;border-color:#b91c1c;color:#7f1d1d;}',
-            '.c30-score-num{font-size:1.25rem;font-weight:900;min-width:24px;text-align:center;}',
-            '.c30-nudge{width:28px;height:28px;border-radius:7px;border:1.5px solid currentColor;background:#ffffff;color:inherit;font-weight:900;font-size:0.92rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;line-height:1;}',
-            '.c30-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:6px 13px;border-radius:10px;border:1.5px solid #cbd5e1;background:#ffffff;color:#0f172a;font-weight:800;font-size:0.88rem;cursor:pointer;transition:transform 0.1s,background-color 0.12s,border-color 0.12s;box-sizing:border-box;white-space:nowrap;}',
+            '.c30-score-num{font-size:1.35rem;font-weight:900;min-width:26px;text-align:center;}',
+            '.c30-nudge{width:30px;height:30px;border-radius:8px;border:1.5px solid currentColor;background:#ffffff;color:inherit;font-weight:900;font-size:0.96rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;line-height:1;}',
+            '.c30-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:7px 15px;border-radius:11px;border:1.5px solid #cbd5e1;background:#ffffff;color:#0f172a;font-weight:800;font-size:0.94rem;cursor:pointer;transition:transform 0.1s,background-color 0.12s,border-color 0.12s;box-sizing:border-box;white-space:nowrap;}',
             '.c30-btn:hover{background:#f1f5f9;border-color:#64748b;}',
             '.c30-btn:active{transform:scale(0.98);}',
             '.c30-btn-primary{background:#0f766e;border-color:#0f766e;color:#ffffff;}',
@@ -42,70 +42,66 @@
             '.c30-btn-rossa:hover{background:#991b1b;}',
             '.c30-btn-amber{background:#b45309;border-color:#b45309;color:#ffffff;}',
             '.c30-btn-amber:hover{background:#92400e;}',
-            '.c30-btn-sm{min-height:36px;padding:4px 10px;font-size:0.82rem;}',
-            '.c30-games-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%;}',
-            '.c30-game-card{background:#ffffff;border:2px solid var(--c30-accent,#0f766e);border-radius:13px;padding:9px 11px;cursor:pointer;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:3px;min-height:76px;box-sizing:border-box;transition:transform 0.12s,box-shadow 0.12s;}',
-            '.c30-game-card:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(15,23,42,0.1);}',
-            '.c30-game-title{font-size:0.96rem;font-weight:800;color:#0f172a;margin:0;display:flex;align-items:center;gap:6px;}',
-            '.c30-game-desc{font-size:0.78rem;color:#475569;line-height:1.22;margin:0;}',
-            '.c30-modules-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%;}',
-            '.c30-mod-card{background:#f8fafc;border:1.5px solid #cbd5e1;border-top:4px solid var(--c30-mod,#0f766e);border-radius:12px;padding:8px 9px;display:flex;flex-direction:column;gap:4px;box-sizing:border-box;text-align:left;}',
-            '.c30-mod-head{font-size:0.78rem;font-weight:900;color:var(--c30-mod,#0f766e);text-transform:uppercase;letter-spacing:0.3px;margin:0 0 2px 0;}',
-            '.c30-lez-row{display:flex;align-items:center;justify-content:space-between;gap:6px;background:#ffffff;border:1px solid #cbd5e1;border-radius:8px;padding:5px 7px;font-size:0.8rem;line-height:1.2;color:#1e293b;text-align:left;width:100%;box-sizing:border-box;cursor:pointer;font-weight:700;}',
+            '.c30-btn-sm{min-height:40px;padding:5px 12px;font-size:0.88rem;}',
+            '.c30-modules-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%;flex:1;align-items:stretch;}',
+            '.c30-mod-card{background:#f8fafc;border:1.5px solid #cbd5e1;border-top:5px solid var(--c30-mod,#0f766e);border-radius:14px;padding:12px 11px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;text-align:left;}',
+            '.c30-mod-head{font-size:0.88rem;font-weight:900;color:var(--c30-mod,#0f766e);text-transform:uppercase;letter-spacing:0.3px;margin:0 0 2px 0;}',
+            '.c30-lez-row{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#ffffff;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px 10px;font-size:0.92rem;line-height:1.25;color:#0f172a;text-align:left;width:100%;flex:1;box-sizing:border-box;cursor:pointer;font-weight:800;transition:border-color 0.12s,background-color 0.12s;}',
             '.c30-lez-row:hover{background:#f0fdfa;border-color:#0f766e;}',
-            '.c30-lez-row.is-done{background:#f0fdf4;border-color:#86efac;}',
-            '.c30-lez-num{background:#e2e8f0;color:#0f172a;font-weight:900;font-size:0.72rem;padding:2px 6px;border-radius:6px;flex-shrink:0;}',
-            '.c30-lez-tag{font-size:0.68rem;font-weight:800;color:#0f766e;background:#ccfbf1;padding:1px 6px;border-radius:999px;flex-shrink:0;}',
+            '.c30-lez-row.is-done{background:#f0fdf4;border-color:#22c55e;}',
+            '.c30-lez-num{background:#e2e8f0;color:#0f172a;font-weight:900;font-size:0.8rem;padding:3px 7px;border-radius:7px;flex-shrink:0;}',
+            '.c30-lez-tag{font-size:0.75rem;font-weight:800;color:#0f766e;background:#ccfbf1;padding:2px 8px;border-radius:999px;flex-shrink:0;}',
             '.c30-lez-tag.done{background:#dcfce7;color:#15803d;}',
-            '.c30-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;align-items:stretch;}',
-            '.c30-side{border-radius:14px;padding:9px 11px;display:flex;flex-direction:column;gap:7px;box-sizing:border-box;border:2.5px solid #cbd5e1;background:#ffffff;}',
+            '.c30-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;flex:1;align-items:stretch;}',
+            '.c30-side{border-radius:15px;padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;gap:9px;box-sizing:border-box;border:2.5px solid #cbd5e1;background:#ffffff;}',
             '.c30-side.blu{border-color:#1d4ed8;background:#f8fbff;}',
             '.c30-side.rossa{border-color:#b91c1c;background:#fffafa;}',
-            '.c30-side-head{display:flex;align-items:center;justify-content:space-between;gap:6px;}',
-            '.c30-banner{background:linear-gradient(135deg,#0f766e,#0369a1);color:#ffffff;border-radius:13px;padding:7px 13px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;box-sizing:border-box;}',
-            '.c30-banner-title{font-size:1.18rem;font-weight:900;margin:0;line-height:1.2;}',
-            '.c30-timer-pill{background:#ffffff;color:#0f172a;font-weight:900;font-size:1.2rem;padding:3px 12px;border-radius:9px;min-width:64px;text-align:center;border:2px solid #e2e8f0;}',
+            '.c30-side-head{display:flex;align-items:center;justify-content:space-between;gap:8px;}',
+            '.c30-banner{background:linear-gradient(135deg,#0f766e,#0369a1);color:#ffffff;border-radius:14px;padding:9px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;box-sizing:border-box;}',
+            '.c30-banner-title{font-size:1.3rem;font-weight:900;margin:0;line-height:1.2;}',
+            '.c30-timer-pill{background:#ffffff;color:#0f172a;font-weight:900;font-size:1.3rem;padding:4px 14px;border-radius:10px;min-width:68px;text-align:center;border:2px solid #e2e8f0;}',
             '.c30-timer-pill.warn{background:#fef3c7;color:#92400e;border-color:#d97706;}',
             '.c30-timer-pill.danger{background:#fee2e2;color:#991b1b;border-color:#dc2626;}',
-            '.c30-progress-wrap{width:100%;height:7px;background:#e2e8f0;border-radius:999px;overflow:hidden;}',
+            '.c30-progress-wrap{width:100%;height:8px;background:#e2e8f0;border-radius:999px;overflow:hidden;}',
             '.c30-progress-bar{height:100%;background:#0f766e;transition:width 0.35s linear,background-color 0.25s;}',
-            '.c30-input{min-height:42px;padding:5px 10px;border:1.5px solid #94a3b8;border-radius:10px;font-size:0.92rem;color:#0f172a;background:#ffffff;box-sizing:border-box;font-family:inherit;}',
+            '.c30-input{min-height:46px;padding:6px 12px;border:1.5px solid #94a3b8;border-radius:11px;font-size:1rem;color:#0f172a;background:#ffffff;box-sizing:border-box;font-family:inherit;}',
             '.c30-input:focus{outline:none;border-color:#0f766e;}',
-            '.c30-bomba-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%;}',
-            '.c30-bomba-tile{min-height:50px;padding:6px 8px;border-radius:11px;border:2px solid #cbd5e1;background:#ffffff;color:#0f172a;font-size:0.96rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:4px;text-align:center;line-height:1.15;box-sizing:border-box;}',
+            '.c30-bomba-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;flex:1;}',
+            '.c30-bomba-tile{min-height:64px;padding:8px 10px;border-radius:12px;border:2px solid #cbd5e1;background:#ffffff;color:#0f172a;font-size:1.08rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px;text-align:center;line-height:1.15;box-sizing:border-box;}',
             '.c30-bomba-tile:hover{border-color:#0f766e;background:#f0fdfa;}',
             '.c30-bomba-tile.is-ok{background:#dcfce7;border-color:#15803d;color:#14532d;cursor:default;}',
             '.c30-bomba-tile.is-ko{background:#fee2e2;border-color:#b91c1c;color:#7f1d1d;opacity:0.75;cursor:default;}',
-            '.c30-words-wrap{display:flex;flex-wrap:wrap;gap:5px;align-content:flex-start;min-height:30px;max-height:60px;overflow-y:auto;}',
-            '.c30-word-pill{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:0.84rem;font-weight:800;border:1.5px solid transparent;}',
+            '.c30-words-wrap{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;min-height:36px;max-height:76px;overflow-y:auto;}',
+            '.c30-word-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;font-size:0.92rem;font-weight:800;border:1.5px solid transparent;}',
             '.c30-word-pill.blu{background:#dbeafe;color:#1e3a8a;border-color:#93c5fd;}',
             '.c30-word-pill.rossa{background:#fee2e2;color:#7f1d1d;border-color:#fca5a5;}',
-            '.c30-letter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;width:100%;}',
-            '.c30-letter-tile{min-height:56px;border-radius:12px;border:2px solid #0f766e;background:#ffffff;color:#0f172a;font-size:1.55rem;font-weight:900;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;box-shadow:0 2px 0 #cbd5e1;}',
+            '.c30-letter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%;flex:1;}',
+            '.c30-letter-tile{min-height:72px;border-radius:14px;border:2.5px solid #0f766e;background:#ffffff;color:#0f172a;font-size:1.85rem;font-weight:900;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;box-shadow:0 3px 0 #cbd5e1;}',
             '.c30-letter-tile.golden{background:#fef3c7;border-color:#b45309;color:#78350f;}',
             '.c30-letter-tile.used{opacity:0.35;transform:scale(0.95);}',
-            '.c30-gold-tag{font-size:0.62rem;font-weight:900;position:absolute;top:2px;right:4px;color:#92400e;}',
-            '.c30-synth-track{min-height:54px;background:#ffffff;border:2px dashed #64748b;border-radius:11px;padding:6px 8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;box-sizing:border-box;}',
-            '.c30-synth-pool{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;}',
-            '.c30-synth-tile{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid #0369a1;background:#ffffff;color:#0f172a;font-size:0.96rem;font-weight:800;cursor:pointer;box-shadow:0 2px 0 #cbd5e1;}',
+            '.c30-gold-tag{font-size:0.72rem;font-weight:900;position:absolute;top:3px;right:5px;color:#92400e;}',
+            '.c30-synth-track{min-height:78px;background:#ffffff;border:2px dashed #64748b;border-radius:13px;padding:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;flex:1;}',
+            '.c30-synth-pool{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding:6px 0;}',
+            '.c30-synth-tile{min-height:52px;padding:8px 16px;border-radius:12px;border:2px solid #0369a1;background:#ffffff;color:#0f172a;font-size:1.08rem;font-weight:800;cursor:pointer;box-shadow:0 2px 0 #cbd5e1;}',
             '.c30-synth-tile.role-subj{border-color:#1d4ed8;background:#eff6ff;color:#1e3a8a;}',
             '.c30-synth-tile.role-verb{border-color:#047857;background:#ecfdf5;color:#065f46;}',
             '.c30-synth-tile.role-comp{border-color:#b45309;background:#fffbeb;color:#78350f;}',
             '.c30-synth-tile.is-placed{opacity:0.3;pointer-events:none;}',
-            '.c30-lampo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;width:100%;}',
-            '.c30-lampo-card{min-height:84px;border-radius:12px;border:2px solid #cbd5e1;background:#ffffff;padding:8px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:1.05rem;font-weight:800;color:#0f172a;box-sizing:border-box;}',
+            '.c30-lampo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;flex:1;}',
+            '.c30-lampo-card{min-height:112px;border-radius:14px;border:2.5px solid #cbd5e1;background:#ffffff;padding:10px 12px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:1.22rem;font-weight:800;color:#0f172a;box-sizing:border-box;}',
             '.c30-lampo-card:hover{border-color:#0f766e;background:#f0fdfa;}',
             '.c30-lampo-card.is-ok{border-color:#15803d;background:#dcfce7;color:#14532d;}',
             '.c30-lampo-card.is-ko{border-color:#b91c1c;background:#fee2e2;color:#7f1d1d;}',
-            '.c30-mini-fb{min-height:28px;border-radius:8px;padding:4px 9px;font-size:0.84rem;font-weight:800;display:flex;align-items:center;justify-content:center;text-align:center;}',
+            '.c30-mini-fb{min-height:34px;border-radius:9px;padding:5px 10px;font-size:0.92rem;font-weight:800;display:flex;align-items:center;justify-content:center;text-align:center;}',
             '.c30-mini-fb.ok{background:#dcfce7;color:#14532d;}',
             '.c30-mini-fb.ko{background:#fee2e2;color:#7f1d1d;}',
             '.c30-mini-fb.info{background:#f1f5f9;color:#475569;}',
-            '.c30-reg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%;}',
-            '.c30-reg-card{background:#ffffff;border:1.5px solid #cbd5e1;border-radius:10px;padding:6px 9px;display:flex;flex-direction:column;gap:4px;text-align:left;box-sizing:border-box;}',
+            '.c30-reg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%;flex:1;align-items:stretch;}',
+            '.c30-reg-card{background:#ffffff;border:2px solid #cbd5e1;border-radius:13px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;cursor:pointer;box-sizing:border-box;min-height:66px;transition:border-color 0.12s,background-color 0.12s;}',
+            '.c30-reg-card:hover{border-color:#0f766e;background:#f0fdfa;}',
             '.c30-reg-card.done{background:#f0fdf4;border-color:#16a34a;}',
-            '@media (max-width:960px){.c30-games-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.c30-modules-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.c30-split{grid-template-columns:1fr;}.c30-reg-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}',
-            '@media (max-width:600px){.c30-games-grid{grid-template-columns:1fr;}.c30-modules-grid{grid-template-columns:1fr;}.c30-reg-grid{grid-template-columns:1fr;}}',
+            '@media (max-width:960px){.c30-shell{flex:0 0 auto;}.c30-modules-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.c30-split{grid-template-columns:1fr;}.c30-reg-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}',
+            '@media (max-width:600px){.c30-modules-grid{grid-template-columns:1fr;}.c30-reg-grid{grid-template-columns:1fr;}}',
             '@media print{.reader-page-dock,.reader-tools-dock,.site-header,.site-footer,.c30-no-print{display:none !important;}.c30-reg-grid{grid-template-columns:repeat(3,1fr) !important;}}'
         ].join('\n');
         document.head.appendChild(st);
@@ -424,26 +420,6 @@
         var newCourseLbl = confirmNewCoursePending ? '⚠️ Conferma Nuovo Corso?' : '🔄 Nuovo Corso';
         var newCourseCls = confirmNewCoursePending ? 'c30-btn c30-btn-sm c30-btn-rossa' : 'c30-btn c30-btn-sm';
 
-        var gamesHtml =
-            '<div class="c30-games-grid">' +
-                '<button type="button" class="c30-game-card" style="--c30-accent:#dc2626;" onclick="PARLA_C30.jumpTo(30003)">' +
-                    '<div class="c30-game-title">💣 Bomba di Parole</div>' +
-                    '<p class="c30-game-desc">Sfida 50/50 · Tessere touch + parole libere.</p>' +
-                '</button>' +
-                '<button type="button" class="c30-game-card" style="--c30-accent:#d97706;" onclick="PARLA_C30.jumpTo(30004)">' +
-                    '<div class="c30-game-title">🔤 Fabbrica di Parole</div>' +
-                    '<p class="c30-game-desc">Sfida 50/50 · 8 lettere LIM + Stella d\'Oro.</p>' +
-                '</button>' +
-                '<button type="button" class="c30-game-card" style="--c30-accent:#0284c7;" onclick="PARLA_C30.jumpTo(30005)">' +
-                    '<div class="c30-game-title">🧩 Costruisci la Frase</div>' +
-                    '<p class="c30-game-desc">Sfida 50/50 · Riordino sintagmi simultaneo.</p>' +
-                '</button>' +
-                '<button type="button" class="c30-game-card" style="--c30-accent:#7c3aed;" onclick="PARLA_C30.jumpTo(30006)">' +
-                    '<div class="c30-game-title">🎯 Lampo Visivo</div>' +
-                    '<p class="c30-game-desc">Sfida 50/50 · Intruso &amp; Vero/Falso a tempo.</p>' +
-                '</button>' +
-            '</div>';
-
         var modsHtml = '<div class="c30-modules-grid">';
         for (var m = 0; m < SYLLABUS_MODULES.length; m++) {
             var mod = SYLLABUS_MODULES[m];
@@ -464,25 +440,24 @@
         modsHtml += '</div>';
 
         return ctx.renderSheetHeader('Corso in Classe · 30 Ore (Regia LIM)', ctx.pageId) +
-            '<p class="page-subheadline c30-sub">Scegli una delle 15 lezioni (scorri le slide con le frecce laterali) oppure avvia un gioco a squadre 50/50 alla LIM:</p>' +
+            '<p class="page-subheadline c30-sub">Scegli una delle 15 lezioni (i giochi 50/50 sono integrati in ogni percorso; scorri le slide con le frecce laterali):</p>' +
             '<div class="c30-shell">' +
                 '<div class="c30-top-bar">' +
                     '<div class="c30-score-pill c30-score-blu"><span>🔵 ' + hEsc(state.teamBlueName) + '</span><span class="c30-score-num">' + state.scoreBlue + '</span>' +
                         '<button type="button" class="c30-nudge" onclick="PARLA_C30.addScore(\'blu\',-1)">−</button><button type="button" class="c30-nudge" onclick="PARLA_C30.addScore(\'blu\',1)">+</button></div>' +
                     '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;">' +
-                        '<button type="button" class="c30-btn c30-btn-primary c30-btn-sm" onclick="PARLA_C30.jumpTo(30002)">📋 Registro Docente (' + doneCount + '/15)</button>' +
+                        '<button type="button" class="c30-btn c30-btn-primary c30-btn-sm" onclick="PARLA_C30.jumpTo(30002)">📋 Registro Lezioni (' + doneCount + '/15)</button>' +
                         '<button type="button" class="' + newCourseCls + '" onclick="PARLA_C30.startNewCourse()">' + newCourseLbl + '</button>' +
                     '</div>' +
                     '<div class="c30-score-pill c30-score-rossa"><span>🔴 ' + hEsc(state.teamRedName) + '</span><span class="c30-score-num">' + state.scoreRed + '</span>' +
                         '<button type="button" class="c30-nudge" onclick="PARLA_C30.addScore(\'rossa\',-1)">−</button><button type="button" class="c30-nudge" onclick="PARLA_C30.addScore(\'rossa\',1)">+</button></div>' +
                 '</div>' +
-                gamesHtml +
                 modsHtml +
             '</div>';
     }
 
     /* ----------------------------------------------------------------------
-       6. SCHEDA 30002 — REGISTRO DOCENTE STAMPABILE & NUOVO CORSO
+       6. SCHEDA 30002 — REGISTRO LEZIONI SVOLTE / DA FARE (STAMPABILE)
        ---------------------------------------------------------------------- */
     function renderRegistro30002(ctx) {
         var doneCount = 0;
@@ -499,31 +474,25 @@
             var lz = flat[i];
             var done = !!state.completedLessons[lz.n];
             var dt = state.completedDates[lz.n] || '';
-            var note = state.lessonNotes[lz.n] || '';
-            gridHtml += '<div class="c30-reg-card' + (done ? ' done' : '') + '">' +
-                '<div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">' +
-                    '<button type="button" style="border:none;background:none;padding:0;font-weight:900;font-size:0.84rem;color:#0f172a;cursor:pointer;text-align:left;flex:1;" onclick="PARLA_C30.toggleLessonDone(' + lz.n + ')">' +
-                        (done ? '✅ ' : '⬜ ') + 'L' + lz.n + ' · ' + hEsc(lz.title) +
-                    '</button>' +
-                    '<span style="font-size:0.72rem;font-weight:800;color:' + (done ? '#15803d' : '#64748b') + ';">' + (done ? hEsc(dt || 'Svolta') : 'Da fare') + '</span>' +
+            gridHtml += '<button type="button" class="c30-reg-card' + (done ? ' done' : '') + '" onclick="PARLA_C30.toggleLessonDone(' + lz.n + ')">' +
+                '<div style="display:flex;align-items:center;gap:9px;flex:1;min-width:0;">' +
+                    '<span style="font-size:1.35rem;flex-shrink:0;">' + (done ? '✅' : '⬜') + '</span>' +
+                    '<span style="font-weight:900;font-size:0.96rem;color:#0f172a;line-height:1.2;">L' + lz.n + ' · ' + hEsc(lz.title) + '</span>' +
                 '</div>' +
-                '<input class="c30-input" style="min-height:30px;padding:2px 7px;font-size:0.78rem;" type="text" maxlength="60" value="' + hEsc(note) + '" placeholder="Note classe / assenti / livello..." onchange="PARLA_C30.setLessonNote(' + lz.n + ', this.value)">' +
-            '</div>';
+                '<span style="font-size:0.78rem;font-weight:900;padding:4px 10px;border-radius:999px;flex-shrink:0;background:' + (done ? '#dcfce7;color:#15803d' : '#f1f5f9;color:#475569') + ';">' + (done ? (dt ? 'SVOLTA · ' + hEsc(dt) : 'SVOLTA') : 'DA FARE') + '</span>' +
+            '</button>';
         }
         gridHtml += '</div>';
 
         var newCourseLbl = confirmNewCoursePending ? '⚠️ Conferma: Azzera e Riparti!' : '🔄 Nuovo Corso (Riparti da zero)';
         var newCourseCls = confirmNewCoursePending ? 'c30-btn c30-btn-sm c30-btn-rossa' : 'c30-btn c30-btn-sm';
 
-        return ctx.renderSheetHeader('Registro Docente · Corso 30 Ore', ctx.pageId) +
-            '<p class="page-subheadline c30-sub">Segna le lezioni svolte, aggiungi note per la classe, stampa il registro o azzera tutto per avviare un nuovo corso:</p>' +
+        return ctx.renderSheetHeader('Registro Lezioni · Corso 30 Ore', ctx.pageId) +
+            '<p class="page-subheadline c30-sub">Tocca una lezione per segnarla come svolta o da fare, stampa il riepilogo oppure riparti da zero per il corso successivo:</p>' +
             '<div class="c30-shell">' +
                 '<div class="c30-top-bar">' +
-                    '<div style="display:flex;align-items:center;gap:8px;flex:1;min-width:220px;">' +
-                        '<input class="c30-input" style="min-height:38px;flex:1;max-width:290px;font-weight:800;" type="text" maxlength="40" value="' + hEsc(state.courseLabel) + '" placeholder="Nome classe / anno scolastico" onchange="PARLA_C30.setCourseLabel(this.value)">' +
-                        '<span style="font-size:0.86rem;font-weight:900;color:#0f766e;background:#ccfbf1;padding:5px 11px;border-radius:999px;">Svolte: ' + doneCount + ' / 15 (' + (doneCount * 2) + ' ore)</span>' +
-                    '</div>' +
-                    '<div class="c30-no-print" style="display:flex;flex-wrap:wrap;gap:6px;">' +
+                    '<span style="font-size:1rem;font-weight:900;color:#0f766e;background:#ccfbf1;padding:6px 14px;border-radius:999px;">Svolte: ' + doneCount + ' / 15 (' + (doneCount * 2) + ' ore)</span>' +
+                    '<div class="c30-no-print" style="display:flex;flex-wrap:wrap;gap:8px;">' +
                         '<button type="button" class="c30-btn c30-btn-primary c30-btn-sm" onclick="window.print()">🖨️ Stampa Registro</button>' +
                         '<button type="button" class="' + newCourseCls + '" onclick="PARLA_C30.startNewCourse()">' + newCourseLbl + '</button>' +
                         '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(30001)">🏠 Regia</button>' +

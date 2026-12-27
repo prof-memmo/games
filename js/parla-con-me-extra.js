@@ -10,6 +10,82 @@
     window.PARLA_EXTRA_SHEETS = window.PARLA_EXTRA_SHEETS || {};
     window.PARLA_EXTRA_INSERTS = window.PARLA_EXTRA_INSERTS || {};
     window.PARLA_EXTRA_APPEND_TO_SHEET = window.PARLA_EXTRA_APPEND_TO_SHEET || {};
+    var _EXPANDED_SHEET_IDS = {};
+
+    function ensureZeroScrollStyles() {
+        if (typeof document === 'undefined' || document.getElementById('parla-extra-zeroscroll-css')) return;
+        var st = document.createElement('style');
+        st.id = 'parla-extra-zeroscroll-css';
+        st.textContent = [
+            '.px-sub{margin:0 auto 6px auto !important;max-width:1080px !important;font-size:0.98rem;line-height:1.3;flex-shrink:0;}',
+            '.px-body-inner{width:100%;max-width:1060px;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;box-sizing:border-box;flex:0 0 auto;}',
+            '.px-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;width:100%;}',
+            '.px-info-card{background:#f8fafc;border:1.5px solid #cbd5e1;border-left:4px solid var(--px-box-accent,#0369a1);border-radius:12px;padding:10px 14px;text-align:left;box-sizing:border-box;}',
+            '.px-info-title{margin:0 0 6px 0;font-size:1.05rem;font-weight:800;color:var(--px-box-accent,#0369a1);line-height:1.25;}',
+            '.px-info-line{margin:4px 0;padding:6px 10px;background:#ffffff;border:1px solid #e2e8f0;border-radius:8px;font-size:0.98rem;color:#0f172a;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:7px;line-height:1.32;transition:border-color 0.12s,background-color 0.12s;}',
+            '.px-info-line:hover{border-color:#94a3b8;background:#f1f5f9;}',
+            '.px-info-text{margin:3px 0;font-size:0.96rem;color:#1e293b;line-height:1.35;}',
+            '.px-chips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;width:100%;}',
+            '.px-chips-grid.px-chips-5col{grid-template-columns:repeat(5,minmax(0,1fr));}',
+            '.px-chip-btn{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:12px;padding:8px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:58px;text-align:center;transition:transform 0.12s,border-color 0.12s,background-color 0.12s;}',
+            '.px-chip-btn:hover{border-color:var(--px-accent,#0369a1);background:#f0f9ff;transform:translateY(-1px);}',
+            '.px-chip-icon{font-size:1.45rem;line-height:1;}',
+            '.px-chip-sub{font-size:0.84rem;color:#475569;font-weight:600;line-height:1.22;}',
+            '.px-quiz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:1060px;margin:0 auto;align-items:stretch;}',
+            '.px-quiz-grid.px-q-single{grid-template-columns:minmax(0,820px);justify-content:center;}',
+            '.px-quiz-grid .exercise-question-box{margin-top:0 !important;padding:10px 14px !important;display:flex;flex-direction:column;justify-content:space-between;height:100%;box-sizing:border-box;}',
+            '.px-quiz-grid.px-q-odd .exercise-question-box:last-child{grid-column:1 / -1;max-width:780px;width:100%;margin:0 auto !important;}',
+            '.px-quiz-grid .exercise-prompt-pill{font-size:1.02rem !important;padding:6px 12px !important;margin-bottom:8px !important;line-height:1.28;}',
+            '.px-quiz-grid .exercise-grid{gap:8px !important;}',
+            '.px-quiz-grid .exercise-card{padding:8px 12px !important;min-height:50px !important;}',
+            '.px-quiz-grid.px-q-dense .exercise-question-box{padding:7px 11px !important;}',
+            '.px-quiz-grid.px-q-dense .exercise-prompt-pill{font-size:0.95rem !important;padding:5px 10px !important;margin-bottom:6px !important;}',
+            '.px-quiz-grid.px-q-dense .exercise-card{padding:7px 10px !important;min-height:44px !important;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]){gap:7px;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-info-card{padding:6px 10px;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-info-title{font-size:0.9rem;margin-bottom:3px;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-info-line{font-size:0.84rem;padding:4px 8px;margin:2px 0;line-height:1.22;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-chips-grid{gap:6px;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-chip-btn{padding:6px 8px;min-height:54px;gap:3px;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-chip-icon{font-size:1.25rem !important;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-chip-btn strong{font-size:0.92rem !important;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-chip-sub{font-size:0.76rem !important;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .exercise-question-box{padding:7px 11px !important;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .exercise-prompt-pill{font-size:0.88rem !important;padding:4px 9px !important;margin-bottom:5px !important;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .exercise-card{padding:5px 9px !important;min-height:42px !important;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .l2-word-trans-pill,.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .l2-block-trans{margin-top:2px !important;padding:2px 7px !important;font-size:0.75rem !important;line-height:1.2 !important;}',
+            '.px-intercultural-box{width:100%;max-width:1040px;background:#fffbeb;border:1.5px solid #d97706;border-left:5px solid #b45309;border-radius:12px;padding:8px 14px;text-align:left;box-sizing:border-box;display:flex;flex-direction:column;gap:5px;}',
+            '.px-intercultural-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;}',
+            '.px-intercultural-badge{background:#b45309;color:#ffffff;font-size:0.74rem;font-weight:800;letter-spacing:0.4px;padding:2px 9px;border-radius:999px;text-transform:uppercase;}',
+            '.px-intercultural-q{font-size:0.94rem;font-weight:700;color:#78350f;line-height:1.28;flex:1;min-width:220px;}',
+            '.px-intercultural-starters{display:flex;flex-wrap:wrap;gap:6px;}',
+            '.px-intercultural-chip{background:#ffffff;border:1px solid #f59e0b;border-radius:8px;padding:4px 10px;font-size:0.86rem;font-weight:600;color:#1e293b;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background-color 0.12s,border-color 0.12s;}',
+            '.px-intercultural-chip:hover{background:#fef3c7;border-color:#b45309;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-intercultural-box{padding:6px 11px;gap:4px;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-intercultural-q{font-size:0.84rem;}',
+            '.px-body-inner:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .px-intercultural-chip{font-size:0.78rem;padding:3px 8px;}',
+            '.px-intercultural-badge .l2-block-trans{background:rgba(255,255,255,0.22) !important;color:#ffffff !important;border:none !important;display:inline-block;margin:0 0 0 6px !important;padding:1px 6px !important;border-radius:999px;}',
+            '.px-body-inner.px-fit-tight{gap:4px !important;}',
+            '.px-body-inner.px-fit-tight .px-info-card{padding:4px 8px !important;}',
+            '.px-body-inner.px-fit-tight .px-info-title{font-size:0.82rem !important;margin-bottom:2px !important;}',
+            '.px-body-inner.px-fit-tight .px-info-line{font-size:0.76rem !important;padding:2px 6px !important;margin:2px 0 !important;line-height:1.15 !important;}',
+            '.px-body-inner.px-fit-tight .px-chips-grid{gap:4px !important;}',
+            '.px-body-inner.px-fit-tight .px-chip-btn{padding:3px 6px !important;min-height:38px !important;gap:1px !important;}',
+            '.px-body-inner.px-fit-tight .px-chip-icon{font-size:1.05rem !important;}',
+            '.px-body-inner.px-fit-tight .px-chip-btn strong{font-size:0.8rem !important;}',
+            '.px-body-inner.px-fit-tight .px-chip-sub{font-size:0.68rem !important;}',
+            '.px-body-inner.px-fit-tight .exercise-question-box{padding:4px 8px !important;}',
+            '.px-body-inner.px-fit-tight .exercise-prompt-pill{font-size:0.78rem !important;padding:2px 7px !important;margin-bottom:3px !important;}',
+            '.px-body-inner.px-fit-tight .exercise-card{padding:3px 7px !important;min-height:32px !important;}',
+            '.px-body-inner.px-fit-tight .l2-word-trans-pill,.px-body-inner.px-fit-tight .l2-block-trans{margin-top:1px !important;padding:1px 5px !important;font-size:0.68rem !important;line-height:1.15 !important;}',
+            '@media (max-width:1150px){.px-info-line{font-size:0.92rem;padding:5px 8px;}.px-info-title{font-size:0.98rem;}.px-quiz-grid .exercise-prompt-pill{font-size:0.94rem !important;}}',
+            '@media (max-width:900px){.px-chips-grid.px-chips-5col{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));}}',
+            '@media (max-width:680px){.px-info-grid{grid-template-columns:1fr;}.px-quiz-grid{grid-template-columns:1fr;}.px-quiz-grid.px-q-odd .exercise-question-box:last-child{grid-column:auto;max-width:none;}.px-chips-grid{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));}}'
+        ].join('\n');
+        document.head.appendChild(st);
+    }
+
+    ensureZeroScrollStyles();
 
     function hEsc(str) {
         return String(str == null ? '' : str)
@@ -29,16 +105,16 @@
 
     function renderAudioChips(items, accent) {
         accent = accent || '#0369a1';
-        var html = '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px;width:100%;max-width:860px;margin:0 auto 12px auto;">';
+        var gridCls = 'px-chips-grid' + ((items.length === 10 || items.length === 5) ? ' px-chips-5col' : '');
+        var html = '<div class="' + gridCls + '" style="--px-accent:' + accent + ';">';
         for (var i = 0; i < items.length; i++) {
             var it = items[i];
             var speak = it.speak || it.label;
-            var iconHtml = it.icon ? '<span style="font-size:1.35rem;line-height:1;">' + it.icon + '</span>' : '';
-            var subHtml = it.sub ? '<span style="font-size:0.76rem;color:#475569;font-weight:600;">' + hEsc(it.sub) + '</span>' : '';
-            html += '<div role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(speak) + '\', this)" ' +
-                'style="background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:12px;padding:8px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;text-align:center;transition:transform 0.12s,border-color 0.12s;">' +
+            var iconHtml = it.icon ? '<span class="px-chip-icon">' + it.icon + '</span>' : '';
+            var subHtml = it.sub ? '<span class="px-chip-sub">' + hEsc(it.sub) + '</span>' : '';
+            html += '<div class="px-chip-btn" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(speak) + '\', this)">' +
                 iconHtml +
-                '<strong style="font-size:0.92rem;color:' + accent + ';letter-spacing:0.2px;">' + hEsc(it.label) + '</strong>' +
+                '<strong style="font-size:1.02rem;color:' + accent + ';letter-spacing:0.2px;line-height:1.2;">' + hEsc(it.label) + '</strong>' +
                 subHtml +
                 '</div>';
         }
@@ -48,23 +124,23 @@
 
     function renderInfoBoxes(boxes, accent) {
         accent = accent || '#0369a1';
-        var html = '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;width:100%;max-width:860px;margin:0 auto 12px auto;">';
+        var html = '<div class="px-info-grid">';
         for (var i = 0; i < boxes.length; i++) {
             var b = boxes[i];
-            html += '<div style="background:#f8fafc;border:1.5px solid #cbd5e1;border-left:4px solid ' + (b.color || accent) + ';border-radius:12px;padding:10px 14px;text-align:left;">';
+            var col = b.color || accent;
+            html += '<div class="px-info-card" style="--px-box-accent:' + col + ';">';
             if (b.title) {
-                html += '<h4 style="margin:0 0 6px 0;font-size:0.92rem;font-weight:800;color:' + (b.color || accent) + ';">' + hEsc(b.title) + '</h4>';
+                html += '<h4 class="px-info-title">' + hEsc(b.title) + '</h4>';
             }
             if (b.lines && b.lines.length) {
                 for (var j = 0; j < b.lines.length; j++) {
                     var ln = b.lines[j];
                     if (typeof ln === 'string') {
-                        html += '<p style="margin:3px 0;font-size:0.86rem;color:#1e293b;line-height:1.4;">' + hEsc(ln) + '</p>';
+                        html += '<p class="px-info-text">' + hEsc(ln) + '</p>';
                     } else {
-                        html += '<div role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(ln.speak || ln.text) + '\', this)" ' +
-                            'style="margin:4px 0;padding:5px 8px;background:#ffffff;border:1px solid #e2e8f0;border-radius:8px;font-size:0.86rem;color:#0f172a;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:6px;">' +
-                            '<i class="ph ph-speaker-high audio-tap-icon" style="color:' + (b.color || accent) + ';flex-shrink:0;"></i>' +
-                            '<span style="flex:1;min-width:160px;">' + hEsc(ln.text) + '</span></div>';
+                        html += '<div class="px-info-line" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(ln.speak || ln.text) + '\', this)">' +
+                            '<i class="ph ph-speaker-high audio-tap-icon" style="color:' + col + ';flex-shrink:0;"></i>' +
+                            '<span style="flex:1;min-width:140px;">' + hEsc(ln.text) + '</span></div>';
                     }
                 }
             }
@@ -74,25 +150,31 @@
         return html;
     }
 
-    function renderQuizList(questions, accent) {
+    function renderQuizList(questions, accent, startNumber, dense) {
         accent = accent || '#0369a1';
-        var html = '<div class="exercise-container" style="gap:10px;max-width:860px;margin:0 auto;width:100%;">';
+        startNumber = startNumber || 1;
+        if (!questions || !questions.length) return '';
+        var cls = 'px-quiz-grid';
+        if (questions.length === 1) cls += ' px-q-single';
+        else if (questions.length % 2 === 1) cls += ' px-q-odd';
+        if (dense || questions.length >= 3) cls += ' px-q-dense';
+        var html = '<div class="' + cls + '">';
         for (var i = 0; i < questions.length; i++) {
             var q = questions[i];
-            html += '<div class="exercise-question-box" style="padding:10px 12px;">' +
-                '<div class="exercise-prompt-pill" style="font-size:0.9rem;padding:6px 12px;margin-bottom:8px;">' +
-                '<span>' + hEsc((i + 1) + '. ' + q.prompt) + '</span>' +
+            html += '<div class="exercise-question-box">' +
+                '<div class="exercise-prompt-pill">' +
+                '<span>' + hEsc((startNumber + i) + '. ' + q.prompt) + '</span>' +
                 (q.emoji ? '<span style="font-size:1.45rem;margin-left:8px;">' + q.emoji + '</span>' : '') +
                 '</div>' +
-                '<div class="exercise-grid" style="gap:8px;">';
+                '<div class="exercise-grid">';
             for (var j = 0; j < q.options.length; j++) {
                 var opt = q.options[j];
                 var okFlag = opt.ok ? 'true' : 'false';
                 var okMsg = opt.ok ? ("'" + jsEsc(opt.msg || q.okMsg || 'Bravissimo! Risposta esatta!') + "'") : 'null';
                 var koMsg = opt.ok ? 'null' : ("'" + jsEsc(opt.msg || q.koMsg || 'Riprova! Leggi bene la consegna.') + "'");
-                html += '<div class="exercise-card" role="button" tabindex="0" onclick="checkExerciseAnswer(this, ' + okFlag + ', ' + okMsg + ', ' + koMsg + ')" style="padding:10px 12px;min-height:46px;">' +
-                    (opt.icon ? '<span style="font-size:1.3rem;display:block;margin-bottom:2px;">' + opt.icon + '</span>' : '') +
-                    '<span style="font-size:0.9rem;font-weight:800;color:' + accent + ';">' + hEsc(opt.label) + '</span>' +
+                html += '<div class="exercise-card" role="button" tabindex="0" onclick="checkExerciseAnswer(this, ' + okFlag + ', ' + okMsg + ', ' + koMsg + ')">' +
+                    (opt.icon ? '<span style="font-size:1.35rem;display:block;margin-bottom:2px;">' + opt.icon + '</span>' : '') +
+                    '<span style="font-size:' + (dense || questions.length >= 3 ? '0.94rem' : '1rem') + ';font-weight:800;color:' + accent + ';">' + hEsc(opt.label) + '</span>' +
                     '</div>';
             }
             html += '</div><div class="exercise-feedback-banner"></div></div>';
@@ -101,39 +183,287 @@
         return html;
     }
 
-    function registerSheet(cfg) {
-        window.PARLA_EXTRA_SHEETS[cfg.id] = {
-            unit: cfg.unit,
-            unitName: cfg.unitName,
-            title: cfg.title,
-            label: cfg.label || cfg.title,
+    function renderInterculturalBox(ib) {
+        if (!ib) return '';
+        var html = '<div class="px-intercultural-box">' +
+            '<div class="px-intercultural-head">' +
+            '<span class="px-intercultural-badge">' + hEsc(ib.badge || '🌍 E tu nel tuo Paese?') + '</span>' +
+            '<span class="px-intercultural-q">' + hEsc(ib.prompt || '') + '</span>' +
+            '</div>';
+        if (ib.starters && ib.starters.length) {
+            html += '<div class="px-intercultural-starters">';
+            for (var i = 0; i < ib.starters.length; i++) {
+                var st = ib.starters[i];
+                var txt = typeof st === 'string' ? st : (st.text || '');
+                var spk = typeof st === 'string' ? st : (st.speak || st.text || '');
+                html += '<div class="px-intercultural-chip" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(spk) + '\', this)">' +
+                    '<i class="ph ph-speaker-high audio-tap-icon" style="color:#b45309;flex-shrink:0;"></i>' +
+                    '<span>' + hEsc(txt) + '</span></div>';
+            }
+            html += '</div>';
+        }
+        html += '</div>';
+        return html;
+    }
+
+    function measureInfoWeight(boxes) {
+        if (!boxes || !boxes.length) return { maxLines: 0, maxChars: 0, totalLines: 0 };
+        var maxLines = 0, maxChars = 0, totalLines = 0;
+        for (var i = 0; i < boxes.length; i++) {
+            var lines = (boxes[i] && boxes[i].lines) ? boxes[i].lines : [];
+            totalLines += lines.length;
+            if (lines.length > maxLines) maxLines = lines.length;
+            var chars = (boxes[i].title || '').length;
+            for (var j = 0; j < lines.length; j++) {
+                var t = typeof lines[j] === 'string' ? lines[j] : (lines[j].text || '');
+                chars += t.length;
+            }
+            if (chars > maxChars) maxChars = chars;
+        }
+        return { maxLines: maxLines, maxChars: maxChars, totalLines: totalLines };
+    }
+
+    function isCompactQuestion(q) {
+        if (!q) return false;
+        var pLen = (q.prompt || '').length;
+        var opts = q.options || [];
+        var maxOpt = 0;
+        var totalOpt = 0;
+        for (var i = 0; i < opts.length; i++) {
+            var l = (opts[i].label || '').length;
+            if (l > maxOpt) maxOpt = l;
+            totalOpt += l;
+        }
+        return pLen <= 165 && opts.length <= 4 && maxOpt <= 85 && totalOpt <= 190;
+    }
+
+    function canPackIntroWithTwoQuestions(cfg, chips, questions) {
+        if (!questions || !questions.length) return false;
+        var qSlice = questions.slice(0, 2);
+        for (var i = 0; i < qSlice.length; i++) {
+            if (!isCompactQuestion(qSlice[i])) return false;
+        }
+        var hasInfo = !!(cfg.infoBoxes && cfg.infoBoxes.length);
+        var hasChips = !!(chips && chips.length);
+        if (hasInfo && hasChips) return false;
+        if (hasInfo) {
+            var w = measureInfoWeight(cfg.infoBoxes);
+            if (cfg.infoBoxes.length >= 2) {
+                return w.maxLines <= 3 && w.maxChars <= 270;
+            }
+            return w.maxLines <= 3 && w.maxChars <= 290;
+        }
+        if (hasChips) {
+            return chips.length <= 10;
+        }
+        return false;
+    }
+
+    function buildQuestionChunks(questions) {
+        var n = questions.length;
+        if (n === 0) return [];
+        if (n <= 2) return [questions];
+        var allCompact = true;
+        for (var i = 0; i < n; i++) {
+            if (!isCompactQuestion(questions[i])) {
+                allCompact = false;
+                break;
+            }
+        }
+        if (n === 3) {
+            return [questions];
+        }
+        if (n === 4) {
+            return allCompact ? [questions] : [questions.slice(0, 2), questions.slice(2, 4)];
+        }
+        if (n === 5) {
+            return [questions.slice(0, 3), questions.slice(3, 5)];
+        }
+        var chunks = [];
+        var step = allCompact ? 3 : 2;
+        for (var k = 0; k < n; k += step) {
+            chunks.push(questions.slice(k, k + step));
+        }
+        return chunks;
+    }
+
+    function registerSinglePage(pageId, meta, renderBodyFn) {
+        window.PARLA_EXTRA_SHEETS[pageId] = {
+            unit: meta.unit,
+            unitName: meta.unitName,
+            title: meta.title,
+            label: meta.label,
             render: function (ctx) {
-                var accent = cfg.accent || '#0369a1';
-                var out = '<div style="width:100%;max-width:880px;margin:auto;flex-shrink:0;display:flex;flex-direction:column;align-items:center;padding:4px 0 18px 0;">';
-                out += ctx.renderSheetHeader(cfg.headerTitle || cfg.title, ctx.sectionPage);
-                if (cfg.subheadline) {
-                    out += '<p class="page-subheadline" style="margin:0 auto 10px auto;">' + hEsc(cfg.subheadline) + '</p>';
+                ensureZeroScrollStyles();
+                var out = ctx.renderSheetHeader(meta.headerTitle, ctx.sectionPage);
+                if (meta.subheadline) {
+                    out += '<p class="page-subheadline px-sub">' + hEsc(meta.subheadline) + '</p>';
                 }
-                if (cfg.infoBoxes && cfg.infoBoxes.length) {
-                    out += renderInfoBoxes(cfg.infoBoxes, accent);
-                }
-                var chips = cfg.audioChips || cfg.wordCards;
-                if (chips && chips.length) {
-                    out += renderAudioChips(chips, accent);
-                }
-                if (cfg.questions && cfg.questions.length) {
-                    out += renderQuizList(cfg.questions, accent);
-                }
-                if (cfg.writingPrompt) {
-                    out += '<div class="writing-guideline" style="margin-top:10px;max-width:860px;width:100%;">' +
-                        '<div class="writing-guideline-prompt">' + hEsc(cfg.writingPrompt) + '</div>' +
-                        '<div class="writing-single-line">' + hEsc(cfg.writingModel || '') + '</div>' +
-                        '</div>';
-                }
-                out += '</div>';
+                out += '<div class="px-body-inner" style="--px-accent:' + (meta.accent || '#0369a1') + ';">' + renderBodyFn(ctx) + '</div>';
                 return out;
             }
         };
+    }
+
+    function registerSheet(cfg) {
+        var accent = cfg.accent || '#0369a1';
+        var baseId = cfg.id;
+        var baseHeader = cfg.headerTitle || cfg.title;
+        var baseLabel = cfg.label || baseHeader;
+        var baseTitle = cfg.title || baseHeader;
+        var hasInfo = !!(cfg.infoBoxes && cfg.infoBoxes.length);
+        var chips = cfg.audioChips || cfg.wordCards;
+        var hasChips = !!(chips && chips.length);
+        var questions = (cfg.questions && cfg.questions.length) ? cfg.questions : [];
+        var hasWrite = !!cfg.writingPrompt;
+
+        var pageIds = [];
+        var usedBaseId = false;
+        var nextSub = 1;
+        function allocId() {
+            if (!usedBaseId) {
+                usedBaseId = true;
+                return baseId;
+            }
+            var subId = baseId * 10 + nextSub;
+            nextSub++;
+            return subId;
+        }
+
+        var remainingQuestions = questions;
+        var qStartOffset = 1;
+        var icBox = cfg.interculturalBox || null;
+        var icPlacedOnIntro = false;
+
+        // 1. Scheda/e di scoperta — accorpando le prime 2 domande quando lo spazio lo permette (Zero-Vuoti + Zero-Scroll)
+        if (hasChips && hasInfo) {
+            var idChips = allocId();
+            pageIds.push(idChips);
+            registerSinglePage(idChips, {
+                unit: cfg.unit,
+                unitName: cfg.unitName,
+                title: baseTitle + ' · PAROLE E AUDIO',
+                headerTitle: baseHeader + ' · Parole e Audio',
+                label: baseLabel + ' (Parole e Audio)',
+                subheadline: cfg.subheadline || 'Ascolta e ripeti le parole chiave toccando ogni riquadro:',
+                accent: accent
+            }, function () {
+                return renderAudioChips(chips, accent);
+            });
+
+            var idInfo = allocId();
+            pageIds.push(idInfo);
+            icPlacedOnIntro = !!icBox;
+            registerSinglePage(idInfo, {
+                unit: cfg.unit,
+                unitName: cfg.unitName,
+                title: baseTitle + ' · SCHEDA',
+                headerTitle: baseHeader + ' · Scheda',
+                label: baseLabel + ' (Scheda)',
+                subheadline: 'Leggi e ascolta gli esempi principali prima di passare agli esercizi:',
+                accent: accent
+            }, function () {
+                return renderInfoBoxes(cfg.infoBoxes, accent) + (icPlacedOnIntro ? renderInterculturalBox(icBox) : '');
+            });
+        } else if (hasInfo || hasChips) {
+            var packIntro = !icBox && canPackIntroWithTwoQuestions(cfg, chips, questions);
+            var packedQs = packIntro ? questions.slice(0, 2) : [];
+            if (packIntro) {
+                remainingQuestions = questions.slice(2);
+                qStartOffset = 3;
+            }
+            icPlacedOnIntro = !!(icBox && !packIntro);
+            var idIntro = allocId();
+            pageIds.push(idIntro);
+            registerSinglePage(idIntro, {
+                unit: cfg.unit,
+                unitName: cfg.unitName,
+                title: baseTitle,
+                headerTitle: baseHeader,
+                label: baseLabel,
+                subheadline: cfg.subheadline,
+                accent: accent
+            }, function () {
+                var topHtml = hasInfo ? renderInfoBoxes(cfg.infoBoxes, accent) : renderAudioChips(chips, accent);
+                if (packedQs.length) {
+                    return topHtml + renderQuizList(packedQs, accent, 1, true);
+                }
+                return topHtml + (icPlacedOnIntro ? renderInterculturalBox(icBox) : '');
+            });
+        }
+
+        // 2. Schede Esercizi (accorpamento intelligente in griglia 2x2 / 3 domande Zero-Scroll)
+        if (remainingQuestions.length) {
+            var chunks = buildQuestionChunks(remainingQuestions);
+            var totalChunks = chunks.length;
+            var runningStart = qStartOffset;
+            for (var c = 0; c < totalChunks; c++) {
+                (function (chunkIdx, slice, startNum) {
+                    var idQ = allocId();
+                    pageIds.push(idQ);
+                    var partSuffix = totalChunks > 1 ? (' (' + (chunkIdx + 1) + '/' + totalChunks + ')') : '';
+                    var exSuffix = (hasInfo || hasChips) ? (' · Esercizi' + partSuffix) : (totalChunks > 1 ? (' · Parte ' + (chunkIdx + 1) + '/' + totalChunks) : '');
+                    var endNum = startNum + slice.length - 1;
+                    var exSub = (hasInfo || hasChips)
+                        ? ('Metti alla prova quello che hai imparato (domande ' + startNum + (slice.length > 1 ? '–' + endNum : '') + ' di ' + questions.length + '):')
+                        : (cfg.subheadline || ('Scegli la risposta corretta (' + startNum + (slice.length > 1 ? '–' + endNum : '') + ' di ' + questions.length + '):'));
+                    var attachIcHere = !!(icBox && !icPlacedOnIntro && chunkIdx === totalChunks - 1);
+                    registerSinglePage(idQ, {
+                        unit: cfg.unit,
+                        unitName: cfg.unitName,
+                        title: baseTitle + exSuffix.toUpperCase(),
+                        headerTitle: baseHeader + exSuffix,
+                        label: baseLabel + exSuffix,
+                        subheadline: exSub,
+                        accent: accent
+                    }, function () {
+                        return renderQuizList(slice, accent, startNum, slice.length >= 3) + (attachIcHere ? renderInterculturalBox(icBox) : '');
+                    });
+                })(c, chunks[c], runningStart);
+                runningStart += chunks[c].length;
+            }
+        }
+
+        // 3. Scheda Scrittura (se presente)
+        if (hasWrite) {
+            var idW = allocId();
+            pageIds.push(idW);
+            registerSinglePage(idW, {
+                unit: cfg.unit,
+                unitName: cfg.unitName,
+                title: baseTitle + ' · SCRIVI',
+                headerTitle: baseHeader + ' · Scrivi sul Quaderno',
+                label: baseLabel + ' (Scrivi)',
+                subheadline: 'Completa e copia sul tuo quaderno seguendo il modello:',
+                accent: accent
+            }, function () {
+                return '<div class="writing-guideline" style="margin-top:4px;max-width:860px;width:100%;">' +
+                    '<div class="writing-guideline-prompt">' + hEsc(cfg.writingPrompt) + '</div>' +
+                    '<div class="writing-single-line">' + hEsc(cfg.writingModel || '') + '</div>' +
+                    '</div>';
+            });
+        }
+
+        _EXPANDED_SHEET_IDS[baseId] = pageIds;
+    }
+
+    function expandSectionInserts(secList) {
+        if (!secList || !secList.length) return secList;
+        var out = [];
+        for (var i = 0; i < secList.length; i++) {
+            var entry = secList[i];
+            var expanded = [];
+            for (var j = 0; j < entry.ids.length; j++) {
+                var origId = entry.ids[j];
+                if (_EXPANDED_SHEET_IDS[origId] && _EXPANDED_SHEET_IDS[origId].length) {
+                    expanded = expanded.concat(_EXPANDED_SHEET_IDS[origId]);
+                } else {
+                    expanded.push(origId);
+                }
+            }
+            out.push({ after: entry.after, ids: expanded });
+        }
+        return out;
     }
 
     // Expose helpers for future blocks (Blocchi 2-8)
@@ -143,7 +473,9 @@
         renderAudioChips: renderAudioChips,
         renderInfoBoxes: renderInfoBoxes,
         renderQuizList: renderQuizList,
-        registerSheet: registerSheet
+        registerSinglePage: registerSinglePage,
+        registerSheet: registerSheet,
+        expandSectionInserts: expandSectionInserts
     };
 
     /* ======================================================================
@@ -394,7 +726,14 @@
                     { label: 'COLORE', ok: false, msg: 'Il colore non è un dato del nome.' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Come si saluta un amico o un adulto nel tuo Paese d\'origine? Racconta anche cosa significa il tuo nome!',
+            starters: [
+                { text: 'Nel mio Paese per salutare diciamo "..."', speak: 'Nel mio Paese per salutare diciamo ciao.' },
+                { text: 'Il mio nome significa "..."', speak: 'Il mio nome ha un significato speciale.' }
+            ]
+        }
     });
 
     registerSheet({
@@ -690,7 +1029,7 @@
                 lines: [
                     { text: 'Scuola dell\'Infanzia: da 3 a 5 anni.', speak: 'Scuola dell\'Infanzia: da tre a cinque anni.' },
                     { text: 'Scuola Primaria (elementari): da 6 a 10 anni.', speak: 'Scuola Primaria: da sei a dieci anni.' },
-                    { text: 'Scuola Secondaria di I grado (medie): da 11 a 13 anni.', speak: 'Scuola Secondaria di primo grado, o medie: da undici a tredici anni.' },
+                    { text: 'Scuola Secondaria di I grado: da 11 a 13 anni.', speak: 'Scuola Secondaria di primo grado: da undici a tredici anni.' },
                     { text: 'Scuola Secondaria di II grado (superiori): da 14 a 18 anni.', speak: 'Scuola Secondaria di secondo grado, o superiori: da quattordici a diciotto anni.' }
                 ]
             },
@@ -709,7 +1048,7 @@
                 emoji: '🎒',
                 options: [
                     { label: 'Scuola dell\'Infanzia', ok: false, msg: 'L\'Infanzia è per i bambini di 3-5 anni.' },
-                    { label: 'Scuola Secondaria di I grado (Medie)', ok: true, msg: 'Esatto! Dagli 11 ai 13 anni si frequentano le scuole medie!' },
+                    { label: 'Scuola Secondaria di I grado', ok: true, msg: 'Esatto! Dagli 11 ai 13 anni si frequenta la Scuola Secondaria di I grado!' },
                     { label: 'Scuola Superiore', ok: false, msg: 'Le superiori iniziano a 14 anni.' }
                 ]
             },
@@ -739,7 +1078,14 @@
                     { label: 'Non serve portarlo.', ok: false, msg: 'Rileggi: "si deve" indica un obbligo.' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Com\'era la scuola nel tuo Paese d\'origine? A che ora iniziavano le lezioni e quanti giorni a settimana si andava?',
+            starters: [
+                { text: 'Nel mio Paese la scuola inizia alle ... e finisce alle ...', speak: 'Nel mio Paese la scuola inizia la mattina presto.' },
+                { text: 'Da noi si va a scuola dal lunedì al ...', speak: 'Da noi si va a scuola cinque giorni a settimana.' }
+            ]
+        }
     });
 
     registerSheet({
@@ -1810,7 +2156,14 @@
                     { label: 'Lava la macchina', ok: false, msg: 'Rileggi l\'ultima frase!' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Nel tuo Paese d\'origine com\'è una giornata di festa o di riposo con la tua famiglia? Cosa fate insieme?',
+            starters: [
+                { text: 'Nel mio Paese la domenica (o il giorno di festa) noi...', speak: 'Nel mio Paese nel giorno di festa stiamo insieme in famiglia.' },
+                { text: 'A casa nostra ci piace...', speak: 'A casa nostra ci piace cucinare e parlare insieme.' }
+            ]
+        }
     });
 
     // --- UNITÀ 7: IL CIBO E LA MENSA (innesto dopo scheda 67) ---
@@ -1947,7 +2300,14 @@
                     { label: 'Parlare con la bocca piena e gridare', ok: false, msg: 'A tavola si parla con calma e a bocca vuota.' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Qual è il piatto tipico del tuo Paese che ami di più? E cosa si mangia di solito a colazione a casa tua?',
+            starters: [
+                { text: 'Il piatto tipico del mio Paese che preferisco è...', speak: 'Il piatto tipico del mio Paese che preferisco è molto buono.' },
+                { text: 'A colazione nel mio Paese mangiamo...', speak: 'A colazione nel mio Paese mangiamo pane, tè o frutta.' }
+            ]
+        }
     });
 
     registerSheet({
@@ -2459,7 +2819,14 @@
                     { label: 'OGNI ORA', ok: false, msg: '1-2 volte al mese è molto meno di ogni ora!' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Come si svolgeva la tua giornata prima di venire in Italia? Quale abitudine ti piace portare anche qui?',
+            starters: [
+                { text: 'Nel mio Paese la mia giornata iniziava alle...', speak: 'Nel mio Paese la mia giornata iniziava presto la mattina.' },
+                { text: 'Nel pomeriggio io giocavo / studiavo...', speak: 'Nel pomeriggio giocavo con i miei amici e studiavo.' }
+            ]
+        }
     });
 
     registerSheet({
@@ -6114,7 +6481,14 @@
                     { label: 'Non mi interessa venire.', ok: false, msg: 'Questa risposta è scortese: meglio dire "Mi dispiace, non posso"!' }
                 ]
             }
-        ]
+        ],
+        interculturalBox: {
+            prompt: 'Qual è la festa più importante nel tuo Paese d\'origine? Come si festeggia e che augurio si dice in quel giorno?',
+            starters: [
+                { text: 'Nel mio Paese la festa più bella si chiama ... e si festeggia in ...', speak: 'Nel mio Paese la festa più bella si festeggia con tutta la famiglia.' },
+                { text: 'In quel giorno ci scambiamo l\'augurio "..."', speak: 'In quel giorno ci facciamo tanti auguri.' }
+            ]
+        }
     });
 
     // =========================================================================
@@ -6388,38 +6762,48 @@
     // =========================================================================
 
     function registerAntologiaAppend(pageId, accent, questions) {
-        window.PARLA_EXTRA_APPEND_TO_SHEET[pageId] = function (body) {
-            if (!body || !questions || !questions.length) return;
-            body.style.justifyContent = 'flex-start';
-            var wrap = document.createElement('div');
-            wrap.className = 'parla-extra-antologia-wrap';
-            wrap.style.cssText = 'max-width:760px;margin:10px auto 18px auto;width:100%;flex-shrink:0;';
-            var html = '<div class="exercise-container" style="gap:10px;width:100%;">';
-            for (var i = 0; i < questions.length; i++) {
-                var q = questions[i];
-                var qNum = i + 2;
-                html += '<div class="exercise-question-box" style="padding:10px 12px;">' +
-                    '<div class="exercise-prompt-pill" style="font-size:0.88rem;padding:6px 12px;margin-bottom:8px;">' +
-                    '<span>' + hEsc(qNum + '. ' + q.prompt) + '</span>' +
-                    (q.emoji ? '<span style="font-size:1.35rem;margin-left:8px;">' + q.emoji + '</span>' : '') +
-                    '</div>' +
-                    '<div class="exercise-grid" style="gap:8px;">';
-                for (var j = 0; j < q.options.length; j++) {
-                    var opt = q.options[j];
-                    var okFlag = opt.ok ? 'true' : 'false';
-                    var okMsg = opt.ok ? ("'" + jsEsc(opt.msg || 'Bravissimo! Risposta esatta!') + "'") : 'null';
-                    var koMsg = opt.ok ? 'null' : ("'" + jsEsc(opt.msg || 'Rileggi il brano e riprova!') + "'");
-                    html += '<div class="exercise-card" role="button" tabindex="0" onclick="checkExerciseAnswer(this, ' + okFlag + ', ' + okMsg + ', ' + koMsg + ')" style="padding:9px 12px;min-height:44px;">' +
-                        '<span style="font-size:0.88rem;font-weight:800;color:' + accent + ';">' + hEsc(opt.label) + '</span>' +
-                        '</div>';
-                }
-                html += '</div><div class="exercise-feedback-banner"></div></div>';
+        if (!questions || !questions.length) return;
+        var sec = 'antologia_a1';
+        var rangeStart = 107;
+        var levelLbl = 'A1';
+        if (pageId >= 203 && pageId <= 234) {
+            sec = 'antologia_a2';
+            rangeStart = 203;
+            levelLbl = 'A2';
+        } else if (pageId >= 331 && pageId <= 362) {
+            sec = 'antologia_b1';
+            rangeStart = 331;
+            levelLbl = 'B1';
+        }
+        var epIdx = Math.floor((pageId - rangeStart) / 2) + 1;
+        var newId = 20000 + pageId;
+        var basePNum = pageId - rangeStart + 1;
+
+        window.PARLA_EXTRA_SHEETS[newId] = {
+            unit: epIdx,
+            unitName: 'Antologia ' + levelLbl + ' · Ep. ' + epIdx,
+            title: 'EPISODIO ' + epIdx + ' · COMPRENSIONE (PARTE 2)',
+            label: 'Episodio ' + epIdx + ': Comprensione (Parte 2)',
+            render: function (ctx) {
+                ensureZeroScrollStyles();
+                var headerTitle = 'Antologia ' + levelLbl + ' · Episodio ' + epIdx + ' - Comprensione (2/2)';
+                try {
+                    if (typeof _getBaseSectionPageMeta === 'function') {
+                        var bm = _getBaseSectionPageMeta(sec, basePNum);
+                        if (bm && bm.title) {
+                            headerTitle = bm.title + ' (Parte 2)';
+                        }
+                    }
+                } catch (e) {}
+                var out = ctx.renderSheetHeader(headerTitle, ctx.sectionPage);
+                out += '<p class="page-subheadline px-sub">Continua la verifica della comprensione del racconto:</p>';
+                out += '<div class="px-body-inner" style="--px-accent:' + accent + ';">' + renderQuizList(questions, accent, 2) + '</div>';
+                return out;
             }
-            html += '</div>';
-            wrap.innerHTML = html;
-            body.appendChild(wrap);
-            body.scrollTop = 0;
         };
+
+        window.PARLA_EXTRA_INSERTS[sec] = window.PARLA_EXTRA_INSERTS[sec] || [];
+        window.PARLA_EXTRA_INSERTS[sec].push({ after: pageId, ids: [newId] });
     }
 
     // --- ANTOLOGIA 1 · LIVELLO A1 (16 schede: 108..138, accento #047857) ---
@@ -7962,17 +8346,268 @@
         ]
     });
 
-    // Registro degli innesti nel percorso di Quaderno 3 (B1)
-    window.PARLA_EXTRA_INSERTS.q3 = [
+    // =========================================================================
+    // BLOCCO 9 · INNESTI CHIRURGICI ORIGINALI (ID 1104–1107)
+    // 10 Parole-Consegna (Q1), Suoni Trappola (Q1 & Q2), Le Parole dello Studio (Q3)
+    // =========================================================================
+
+    registerSheet({
+        id: 1104,
+        unit: 1,
+        unitName: 'Accoglienza e Alfabeto',
+        title: 'LE 10 PAROLE-CONSEGNA DELLA SCUOLA',
+        headerTitle: 'Le 10 Parole-Consegna della Scuola',
+        label: 'Le 10 Parole-Consegna della Scuola',
+        accent: '#0369a1',
+        subheadline: 'Tocca ogni icona per ascoltare i 10 verbi che trovi sempre negli esercizi e nelle verifiche di classe:',
+        audioChips: [
+            { label: 'OSSERVA', sub: 'Guarda con attenzione', icon: '👀', speak: 'Osserva: guarda bene la figura o il testo' },
+            { label: 'ASCOLTA', sub: 'Senti la voce o l\'audio', icon: '🎧', speak: 'Ascolta con attenzione' },
+            { label: 'LEGGI', sub: 'Scorri le parole del testo', icon: '📖', speak: 'Leggi il testo ad alta voce o in silenzio' },
+            { label: 'RIPETI', sub: 'Di\' di nuovo la parola', icon: '🗣️', speak: 'Ripeti la parola dopo il docente' },
+            { label: 'COMPLETA', sub: 'Riempi lo spazio vuoto', icon: '🧩', speak: 'Completa la frase con la parola mancante' },
+            { label: 'COLLEGA', sub: 'Unisci due elementi', icon: '🔗', speak: 'Collega ogni parola alla sua immagine' },
+            { label: 'SOTTOLINEA', sub: 'Traccia una riga sotto', icon: '🖍️', speak: 'Sottolinea le parole importanti nel testo' },
+            { label: 'METTI UNA X', sub: 'Segna la casella giusta', icon: '❎', speak: 'Metti una croce sulla risposta corretta' },
+            { label: 'SCRIVI', sub: 'Usa penna o tastiera', icon: '✍️', speak: 'Scrivi la risposta sul quaderno' },
+            { label: 'DISEGNA', sub: 'Rappresenta con un tratto', icon: '🎨', speak: 'Disegna l\'oggetto nel riquadro' }
+        ],
+        questions: [
+            {
+                prompt: 'Sul foglio c\'è una frase con uno spazio vuoto: "Io ___ italiano." Quale consegna ti chiede di riempirlo?',
+                emoji: '🧩',
+                options: [
+                    { label: 'COMPLETA', ok: true, msg: 'Esatto! COMPLETARE significa inserire la parola che manca!' },
+                    { label: 'DISEGNA', ok: false, msg: 'Disegnare serve per fare un disegno, non per riempire una frase!' },
+                    { label: 'ASCOLTA', ok: false, msg: 'Ascoltare usa le orecchie: per lo spazio vuoto ci vuole COMPLETA!' }
+                ]
+            },
+            {
+                prompt: 'L\'insegnante dice: "Traccia una riga sotto tutti i verbi del brano." Quale consegna stai facendo?',
+                emoji: '🖍️',
+                options: [
+                    { label: 'SOTTOLINEA', ok: true, msg: 'Bravissimo! SOTTOLINEARE significa tracciare una linea sotto una parola!' },
+                    { label: 'RIPETI', ok: false, msg: 'Ripetere si fa con la voce: tracciare una riga sotto è SOTTOLINEA!' },
+                    { label: 'COLLEGA', ok: false, msg: 'Collegare unisce due colonne: una riga sotto è SOTTOLINEA!' }
+                ]
+            },
+            {
+                prompt: 'A sinistra ci sono 4 parole e a destra 4 figure da unire con una freccia. Quale consegna è?',
+                emoji: '🔗',
+                options: [
+                    { label: 'COLLEGA', ok: true, msg: 'Perfetto! COLLEGARE significa abbinare gli elementi corrispondenti!' },
+                    { label: 'OSSERVA', ok: false, msg: 'Prima osservi, poi per unire con una freccia devi COLLEGARE!' },
+                    { label: 'METTI UNA X', ok: false, msg: 'Mettere una X serve per scegliere una casella, non per unire due colonne!' }
+                ]
+            },
+            {
+                prompt: 'Prima di rispondere a una domanda di comprensione, quale coppia di consegne fai sempre per prima?',
+                emoji: '📖',
+                options: [
+                    { label: 'OSSERVA E LEGGI', ok: true, msg: 'Ottimo! Prima si osserva bene la pagina e si legge con calma la consegna!' },
+                    { label: 'DISEGNA E CANCELLA', ok: false, msg: 'Per capire un esercizio bisogna prima osservare e leggere!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1105,
+        unit: 4,
+        unitName: 'Lettere e Sillabe',
+        title: 'SUONI DIFFICILI: C/G DOLCI E DURI (CHE, CHI, GHE, GHI)',
+        headerTitle: 'Suoni Difficili: C e G Dolci e Duri',
+        label: 'Suoni Difficili: C e G (CE/CI vs CHE/CHI)',
+        accent: '#0369a1',
+        subheadline: 'La lettera H cambia il suono di C e G! Tocca ogni riga per sentire la differenza e allenati:',
+        infoBoxes: [
+            {
+                title: '🔔 Suono DOLCE (senza H) vs Suono DURO (con H) · Lettera C',
+                color: '#0369a1',
+                lines: [
+                    { text: 'DOLCE → CE / CI: cena, cinema, amici, bicicletta', speak: 'Suono dolce: cena, cinema, amici, bicicletta.' },
+                    { text: 'DURO → CHE / CHI: forchetta, chiave, chiesa, amiche', speak: 'Suono duro con la H: forchetta, chiave, chiesa, amiche.' }
+                ]
+            },
+            {
+                title: '🔔 Suono DOLCE (senza H) vs Suono DURO (con H) · Lettera G',
+                color: '#0d9488',
+                lines: [
+                    { text: 'DOLCE → GE / GI: gelato, gita, pagina, giro', speak: 'Suono dolce: gelato, gita, pagina, giro.' },
+                    { text: 'DURO → GHE / GHI: spaghetti, ghiaccio, margherita, funghi', speak: 'Suono duro con la H: spaghetti, ghiaccio, margherita, funghi.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Come si scrive correttamente l\'oggetto che usi per aprire la porta di casa (suono duro)?',
+                emoji: '🔑',
+                options: [
+                    { label: 'CHIAVE', ok: true, msg: 'Esatto! Con la H si legge suono duro: CHIAVE!' },
+                    { label: 'CIAVE', ok: false, msg: 'Senza H si leggerebbe dolce "ciave": serve la H → CHIAVE!' }
+                ]
+            },
+            {
+                prompt: 'Quale parola si scrive SENZA la lettera H perché ha il suono dolce?',
+                emoji: '🍦',
+                options: [
+                    { label: 'GELATO', ok: true, msg: 'Bravissimo! GE ha il suono dolce, quindi nessuna H!' },
+                    { label: 'GHELATO', ok: false, msg: 'La H renderebbe il suono duro: si scrive GELATO!' }
+                ]
+            },
+            {
+                prompt: 'Completa il piatto italiano famoso (suono duro): "A pranzo mangio gli SPA___TTI."',
+                emoji: '🍝',
+                options: [
+                    { label: 'GHE (SPAGHETTI)', ok: true, msg: 'Perfetto! GHE ha il suono duro: SPAGHETTI!' },
+                    { label: 'GE (SPAGETTI)', ok: false, msg: 'Senza H si leggerebbe dolce: ci vuole GHE → SPAGHETTI!' }
+                ]
+            },
+            {
+                prompt: 'Un solo fungo → tanti ___. Quale plurale conserva il suono duro?',
+                emoji: '🍄',
+                options: [
+                    { label: 'FUNGHI', ok: true, msg: 'Esatto! Per tenere il suono duro davanti alla I serve la H: FUNGHI!' },
+                    { label: 'FUNGI', ok: false, msg: 'Senza H il suono diventerebbe dolce: il plurale corretto è FUNGHI!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1106,
+        unit: 1,
+        unitName: 'Consolidamento & Ortografia',
+        title: 'ORTOGRAFIA SENZA TRAPPOLE: GN, GL, SC, CQ E DOPPIE',
+        headerTitle: 'Ortografia senza Trappole: GN, GL, SC, CQ e Doppie',
+        label: 'Ortografia: GN, GL, SC, CQ e Doppie',
+        accent: '#c2410c',
+        subheadline: 'Ascolta i 4 gruppi di lettere più insidiosi dell\'italiano e il potere delle consonanti doppie:',
+        infoBoxes: [
+            {
+                title: '🎯 I Gruppi GN · GL · SC · CQ',
+                color: '#c2410c',
+                lines: [
+                    { text: 'GN: bagno, montagna, lavagna, compagno · GL: famiglia, foglia, bottiglia', speak: 'Bagno, montagna, lavagna, compagno. Famiglia, foglia, bottiglia.' },
+                    { text: 'SC dolce (SCE/SCI): pesce, piscina, uscita · CQ: acqua, acquario, acquistare', speak: 'Pesce, piscina, uscita. Acqua, acquario, acquistare.' }
+                ]
+            },
+            {
+                title: '⚡ Le Doppie Cambiano il Significato!',
+                color: '#0369a1',
+                lines: [
+                    { text: 'PALA (per scavare) ≠ PALLA (per giocare) · CASA (abitazione) ≠ CASSA (dove si paga)', speak: 'Pala e palla. Casa e cassa.' },
+                    { text: 'NOTE (di musica) ≠ NOTTE (buio) · CARO (costoso/amato) ≠ CARRO (veicolo)', speak: 'Note e notte. Caro e carro.' }
+                ]
+            }
+        ],
+        questions: [
+            {
+                prompt: 'Scegli la parola scritta nel modo ESATTO per la famiglia di parole di ACQUA:',
+                emoji: '💧',
+                options: [
+                    { label: 'ACQUARIO', ok: true, msg: 'Esatto! Tutti i derivati di acqua si scrivono con CQ!' },
+                    { label: 'AQUARIO', ok: false, msg: 'Manca la C! Ricorda la famiglia di ACQUA: sempre CQ!' },
+                    { label: 'ACCUARIO', ok: false, msg: 'Non si usa CCU ma CQ: ACQUARIO!' }
+                ]
+            },
+            {
+                prompt: 'Completa la frase con la parola giusta: "Dopo il tramonto arriva la ___ e vediamo le stelle."',
+                emoji: '🌙',
+                options: [
+                    { label: 'NOTTE (doppia T)', ok: true, msg: 'Bravissimo! Con due T è NOTTE; con una sola T sono le NOTE musicali!' },
+                    { label: 'NOTE (una T)', ok: false, msg: 'Le NOTE sono quelle della musica: con le stelle serve NOTTE con due T!' }
+                ]
+            },
+            {
+                prompt: 'Quale parola contiene il suono corretto GLI come in FAMIGLIA?',
+                emoji: '🍃',
+                options: [
+                    { label: 'FOGLIA', ok: true, msg: 'Perfetto! FOGLIA si scrive con GLI proprio come famiglia e bottiglia!' },
+                    { label: 'FOLIA', ok: false, msg: 'Manca la G: il suono morbido è GLI → FOGLIA!' }
+                ]
+            },
+            {
+                prompt: 'In aula scrivi sulla ___ con il gesso o il pennarello. Come si scrive?',
+                emoji: '🧑‍🏫',
+                options: [
+                    { label: 'LAVAGNA', ok: true, msg: 'Esatto! Il suono è GN: LAVAGNA!' },
+                    { label: 'LAVANIA', ok: false, msg: 'Non si scrive con NI ma con GN: LAVAGNA!' }
+                ]
+            }
+        ]
+    });
+
+    registerSheet({
+        id: 1107,
+        unit: 1,
+        unitName: 'Metodo: Il Testo Disciplinare',
+        title: 'LE PAROLE DELLO STUDIO (SCUOLA SECONDARIA DI I GRADO)',
+        headerTitle: 'Le Parole dello Studio',
+        label: 'Le Parole dello Studio (Glossario Visivo)',
+        accent: '#6d28d9',
+        subheadline: 'Le 10 parole chiave indispensabili per capire le consegne, studiare le materie ed esporre in classe:',
+        audioChips: [
+            { label: 'CONSEGNA', sub: 'Istruzione dell\'esercizio', icon: '📋', speak: 'Consegna: è la richiesta che spiega cosa devi fare nell\'esercizio' },
+            { label: 'PAROLA CHIAVE', sub: 'Termine più importante', icon: '🔑', speak: 'Parola chiave: è la parola centrale che riassume un concetto' },
+            { label: 'PARAGRAFO', sub: 'Blocco di testo su 1 idea', icon: '📑', speak: 'Paragrafo: è una parte del testo dedicata a un singolo argomento' },
+            { label: 'MAPPA CONCETTUALE', sub: 'Rete di nodi e frecce', icon: '🗺️', speak: 'Mappa concettuale: collega le idee principali con frecce e parole legame' },
+            { label: 'RIASSUNTO', sub: 'Testo breve con l\'essenziale', icon: '✂️', speak: 'Riassunto: racconta solo le informazioni fondamentali in modo breve' },
+            { label: 'SCALETTA', sub: 'Elenco ordinato di punti', icon: '🪜', speak: 'Scaletta: è l\'elenco dei punti da seguire prima di scrivere o parlare' },
+            { label: 'SCHEMA', sub: 'Sintesi visiva ordinata', icon: '📊', speak: 'Schema: organizza date, cause o regole in modo chiaro a colpo d\'occhio' },
+            { label: 'SINONIMO', sub: 'Parola con significato simile', icon: '🔄', speak: 'Sinonimo: è una parola diversa con significato molto simile, come veloce e rapido' },
+            { label: 'VERIFICA', sub: 'Prova per controllare cosa sai', icon: '📝', speak: 'Verifica: serve a controllare cosa hai imparato in un argomento' },
+            { label: 'ESPOSIZIONE', sub: 'Spiegare a voce in classe', icon: '🎤', speak: 'Esposizione orale: è spiegare un argomento ad alta voce davanti alla classe' }
+        ],
+        questions: [
+            {
+                prompt: 'Prima di scrivere un testo o preparare un\'interrogazione, prepari un elenco ordinato dei punti da trattare. Come si chiama?',
+                emoji: '🪜',
+                options: [
+                    { label: 'SCALETTA', ok: true, msg: 'Esatto! La SCALETTA mette in ordine le idee prima di scrivere o esporre!' },
+                    { label: 'SINONIMO', ok: false, msg: 'Il sinonimo è una parola simile: l\'elenco ordinato di punti è la SCALETTA!' },
+                    { label: 'VERIFICA', ok: false, msg: 'La verifica è la prova finale: la guida a punti si chiama SCALETTA!' }
+                ]
+            },
+            {
+                prompt: 'Devi ridurre un testo di 30 righe in 8 righe tenendo solo le informazioni essenziali. Cosa stai facendo?',
+                emoji: '✂️',
+                options: [
+                    { label: 'UN RIASSUNTO', ok: true, msg: 'Bravissimo! Il RIASSUNTO condensa un testo mantenendo solo i fatti fondamentali!' },
+                    { label: 'UNA CONSEGNA', ok: false, msg: 'La consegna è la domanda del docente: ridurre un testo è un RIASSUNTO!' }
+                ]
+            },
+            {
+                prompt: 'Per evitare di ripetere sempre la parola "felice", usi "contento". Che cos\'è "contento" rispetto a "felice"?',
+                emoji: '🔄',
+                options: [
+                    { label: 'UN SINONIMO', ok: true, msg: 'Perfetto! Due parole con significato simile sono SINONIMI!' },
+                    { label: 'UN PARAGRAFO', ok: false, msg: 'Il paragrafo è un blocco di testo: una parola simile è un SINONIMO!' }
+                ]
+            },
+            {
+                prompt: 'Mentre studi una pagina di storia o geografia, sottolinei 5 termini centrali per ricordare tutto. Come si chiamano?',
+                emoji: '🔑',
+                options: [
+                    { label: 'PAROLE CHIAVE', ok: true, msg: 'Ottimo! Le PAROLE CHIAVE aprono il significato di ogni paragrafo!' },
+                    { label: 'ESPOSIZIONI', ok: false, msg: 'L\'esposizione è parlare a voce: i termini centrali sono le PAROLE CHIAVE!' }
+                ]
+            }
+        ]
+    });
+
+    // Registro degli innesti nel percorso di Quaderno 3 (B1) — espanso in schede reali Zero-Scroll
+    window.PARLA_EXTRA_INSERTS.q3 = expandSectionInserts([
+        { after: 236, ids: [1107] },                         // Tappa 1 · Le Parole dello Studio (ponte Q2 -> Q3)
         { after: 239, ids: [1094, 1095] },                   // Tappa 1 · Congiuntivo Presente & Imperfetto/Ipotesi
         { after: 311, ids: [1096, 1097] },                   // Tappa 13 · Ordinamento Repubblica & Feste Civili
         { after: 323, ids: [1098, 1099, 1100, 1101] },       // Tappa 15 · Conversazione 3°/4° tipo, Riformulazione & Intercultura
         { after: 329, ids: [1102, 1103] }                    // Tappa 16 · Verifica Finale B1 (prima di 330 Gran Traguardo Q3)
-    ];
+    ]);
 
-    // Registro degli innesti nel percorso di Quaderno 2 (A2)
-    window.PARLA_EXTRA_INSERTS.q2 = [
-        { after: 140, ids: [1047, 1048] },                   // Unità 1 · Consolidamento & Ortografia
+    // Registro degli innesti nel percorso di Quaderno 2 (A2) — espanso in schede reali Zero-Scroll
+    window.PARLA_EXTRA_INSERTS.q2 = expandSectionInserts([
+        { after: 140, ids: [1047, 1106, 1048] },             // Unità 1 · Consolidamento & Ortografia (+ GN/GL/SC/CQ/Doppie)
         { after: 144, ids: [1049, 1050, 1051] },             // Unità 2 · La Casa & C'è / Ci sono
         { after: 148, ids: [1052, 1053] },                   // Unità 3 · Fare la Spesa & Il Mercato
         { after: 152, ids: [1054, 1055, 1056] },             // Unità 4 · Al Bar, a Mensa & Cortesia
@@ -7989,14 +8624,15 @@
         { after: 196, ids: [1088, 1089] },                   // Unità 15 · Musica, Cinema, Sport & Feste
         { after: 200, ids: [1090, 1091] },                   // Unità 16 · L'Italia & Tavole Verbi A2
         { after: 201, ids: [1092, 1093] }                    // Unità 16 · Verifica Completa A2 (prima del Gran Traguardo 202)
-    ];
+    ]);
 
-    // Registro degli innesti nel percorso di Quaderno 1 (A1)
-    window.PARLA_EXTRA_INSERTS.q1 = [
+    // Registro degli innesti nel percorso di Quaderno 1 (A1) — espanso in schede reali Zero-Scroll
+    window.PARLA_EXTRA_INSERTS.q1 = expandSectionInserts([
+        { after: 4,   ids: [1104] },                         // Unità 1 · Le 10 Parole-Consegna della Scuola
         { after: 9,   ids: [1001, 1002, 1003] },             // Unità 1 · Accoglienza e Alfabeto
         { after: 22,  ids: [1004, 1005, 1006, 1007, 1008] }, // Unità 2 · Comunicare e Conoscere
         { after: 30,  ids: [1009, 1010, 1011, 1012, 1013] }, // Unità 3 · La Nostra Scuola
-        { after: 45,  ids: [1014, 1015, 1016] },             // Unità 4 · Lettere e Sillabe
+        { after: 45,  ids: [1014, 1105, 1015, 1016] },       // Unità 4 · Lettere e Sillabe (+ Suoni C/G Dolci e Duri)
         { after: 53,  ids: [1017, 1018, 1019, 1020] },       // Unità 5 · Il Corpo e la Vita Quotidiana
         { after: 60,  ids: [1021, 1022, 1023, 1024, 1025] }, // Unità 6 · La Famiglia e la Casa
         { after: 67,  ids: [1026, 1027, 1028, 1029] },       // Unità 7 · Il Cibo e la Mensa
@@ -8006,5 +8642,5 @@
         { after: 95,  ids: [1039, 1040, 1041] },             // Unità 11 · Le Emozioni
         { after: 102, ids: [1042, 1043, 1044] },             // Unità 12 · Prime Frasi e Creatività
         { after: 105, ids: [1045, 1046] }                    // Unità 12 · Verifica Completa A1
-    ];
+    ]);
 })();

@@ -25,9 +25,9 @@
     <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
     <script src="js/firebase-init.js"></script>
     <script src="js/parla-con-me-i18n.js?v=20261206_full"></script>
-    <script src="js/parla-con-me-extra-i18n.js?v=20261223_b2"></script>
-    <script src="js/parla-con-me-extra.js?v=20261223_b2"></script>
-    <script src="js/parla-con-me-corso30h.js?v=20261223_b3"></script>
+    <script src="js/parla-con-me-extra-i18n.js?v=20261223_b3_i18n"></script>
+    <script src="js/parla-con-me-extra.js?v=20261223_b3_i18n"></script>
+    <script src="js/parla-con-me-corso30h.js?v=20261223_b3_i18n"></script>
 
     <!-- Configurazione Hub & Protezione Abbonamenti -->
     <script>window.HUB_GAME_ID = "parla-con-me";</script>
@@ -8660,6 +8660,24 @@ body.draw-toolbar-open .stage-content-fullscreen {
                 var cardText = _extractElementPureText(card).toUpperCase();
                 if (cardText === 'AMIR' || cardText === 'SARA' || cardText === 'MAESTRA') return;
 
+                // Per chip lessicali (.px-chip-btn) e chip interculturali (.px-intercultural-chip): solo match esatti, mai parole casuali da sottotitoli/audio
+                if (card.classList.contains('px-chip-btn') || card.classList.contains('px-intercultural-chip')) {
+                    var stEl = card.querySelector('strong');
+                    var stTxt = stEl ? _extractElementPureText(stEl) : '';
+                    var chipTr = getPhraseTranslation(_extractElementPureText(card), currentHelpLang) ||
+                                 (stTxt ? getPhraseTranslation(stTxt, currentHelpLang) : null);
+                    if (chipTr) {
+                        var pillC = document.createElement('div');
+                        pillC.className = 'l2-word-trans-pill';
+                        pillC.style.cssText = 'margin-top: 3px; font-size: 0.76rem; padding: 2px 8px; display: inline-block; line-height: 1.25;';
+                        if (isRtl) pillC.setAttribute('dir', 'rtl');
+                        pillC.textContent = '🌐 ' + chipTr;
+                        card.appendChild(pillC);
+                        card.setAttribute('data-l2-translated', '1');
+                    }
+                    return;
+                }
+
                 var foundTr = getPhraseTranslation(_extractElementPureText(card), currentHelpLang);
 
                 if (!foundTr) {
@@ -8694,8 +8712,8 @@ body.draw-toolbar-open .stage-content-fullscreen {
                 }
             });
 
-            // 7. Copertura universale: titoli h2/h3/h4, paragrafi descrittivi, callout/missioni, pulsanti, liste, punti elenco
-            sheetRoot.querySelectorAll('h2, h3, h4, p, button, li, td, th, .mode-pill, div').forEach(function(el) {
+            // 7. Copertura universale: titoli h2/h3/h4, paragrafi descrittivi, callout/missioni, pulsanti, liste, punti elenco, box interculturali
+            sheetRoot.querySelectorAll('h2, h3, h4, p, button, li, td, th, .mode-pill, .px-intercultural-q, .px-intercultural-badge, div').forEach(function(el) {
                 if (el.getAttribute('data-l2-translated') === '1') return;
                 if (el.closest('[data-l2-translated="1"]')) return;
                 if (el.classList.contains('l2-word-trans-pill') || el.classList.contains('subheadline-trans-pill') ||
@@ -8753,6 +8771,15 @@ body.draw-toolbar-open .stage-content-fullscreen {
                     el.setAttribute('data-l2-translated', '1');
                 }
             });
+
+            // Compattazione selettiva solo se la scheda bilingue supera l'altezza Zero-Scroll su desktop/LIM
+            var pxInner = sheetRoot.querySelector('.px-body-inner');
+            if (pxInner) {
+                pxInner.classList.remove('px-fit-tight');
+                if (window.innerWidth > 960 && sheetRoot.scrollHeight > sheetRoot.clientHeight + 2) {
+                    pxInner.classList.add('px-fit-tight');
+                }
+            }
         }
 
         function saveStudentName(name) {

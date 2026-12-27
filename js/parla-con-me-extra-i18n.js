@@ -33448,3 +33448,794 @@ window.PARLA_EXTRA_I18N = {
     "zh": "每个人都带来一座由知识、故事和经历筑成的桥梁，丰富每一个人"
   }
 };
+
+/* Blocco 2 (Schede 1104-1107 + 6 Box Interculturali) & Blocco 3 (Corso 30 Ore) */
+Object.assign(window.PARLA_EXTRA_I18N, {
+  // --- SCHEDA 1104: LE 10 PAROLE-CONSEGNA DELLA SCUOLA ---
+  "Le 10 Parole-Consegna della Scuola": {
+    "en": "The 10 Classroom Instruction Words",
+    "fr": "Les 10 Mots de Consigne de l'École",
+    "es": "Las 10 Palabras de Consigna de la Escuela",
+    "ar": "أهم 10 كلمات للتعليمات المدرسية",
+    "uk": "10 головних слів-інструкцій у школі",
+    "zh": "课堂必学的10个指令动词"
+  },
+  "Le 10 Parole-Consegna della Scuola — Esercizi": {
+    "en": "The 10 Classroom Instruction Words — Exercises",
+    "fr": "Les 10 Mots de Consigne — Exercices",
+    "es": "Las 10 Palabras de Consigna — Ejercicios",
+    "ar": "أهم 10 كلمات للتعليمات المدرسية — تمارين",
+    "uk": "10 слів-інструкцій у школі — Вправи",
+    "zh": "课堂10个指令动词 — 练习"
+  },
+  "Tocca ogni icona per ascoltare i 10 verbi che trovi sempre negli esercizi e nelle verifiche di classe:": {
+    "en": "Tap each icon to listen to the 10 verbs you always find in class exercises and tests:",
+    "fr": "Touche chaque icône pour écouter les 10 verbes que tu trouves toujours dans les exercices et les contrôles :",
+    "es": "Toca cada icono para escuchar los 10 verbos que siempre encuentras en los ejercicios y exámenes:",
+    "ar": "المس كل أيقونة للاستماع إلى الأفعال العشرة التي تجدها دائماً في التمارين والاختبارات:",
+    "uk": "Торкнися кожної іконки, щоб послухати 10 дієслів із класних вправ та контрольних:",
+    "zh": "点击每个图标，听一听课堂练习和测验中最常见的10个动词："
+  },
+  "OSSERVA": {
+    "en": "OBSERVE / LOOK",
+    "fr": "OBSERVE",
+    "es": "OBSERVA",
+    "ar": "لاحِظ / انظر",
+    "uk": "РОЗГЛЯНЬ",
+    "zh": "观察"
+  },
+  "ASCOLTA": {
+    "en": "LISTEN",
+    "fr": "ÉCOUTE",
+    "es": "ESCUCHA",
+    "ar": "استمع",
+    "uk": "ПОСЛУХАЙ",
+    "zh": "听"
+  },
+  "LEGGI": {
+    "en": "READ",
+    "fr": "LIS",
+    "es": "LEE",
+    "ar": "اقرأ",
+    "uk": "ПРОЧИТАЙ",
+    "zh": "读"
+  },
+  "RIPETI": {
+    "en": "REPEAT",
+    "fr": "RÉPÈTE",
+    "es": "REPITE",
+    "ar": "كرّر",
+    "uk": "ПОВТОРИ",
+    "zh": "重复"
+  },
+  "COMPLETA": {
+    "en": "COMPLETE / FILL IN",
+    "fr": "COMPLÈTE",
+    "es": "COMPLETA",
+    "ar": "أكمل الفراغ",
+    "uk": "ДОПОВНИ",
+    "zh": "填空/补全"
+  },
+  "COLLEGA": {
+    "en": "MATCH / CONNECT",
+    "fr": "RELIE",
+    "es": "UNE / RELACIONA",
+    "ar": "صِل / اربط",
+    "uk": "З'ЄДНАЙ",
+    "zh": "连线"
+  },
+  "SOTTOLINEA": {
+    "en": "UNDERLINE",
+    "fr": "SOULIGNE",
+    "es": "SUBRAYA",
+    "ar": "ضَع خطّاً تحت",
+    "uk": "ПІДКРЕСЛИ",
+    "zh": "画下划线"
+  },
+  "METTI UNA X": {
+    "en": "PUT AN X / TICK",
+    "fr": "METS UNE CROIX",
+    "es": "PON UNA X",
+    "ar": "ضَع علامة X",
+    "uk": "ПОСТАВ ХРЕСТИК",
+    "zh": "打叉/勾选"
+  },
+  "SCRIVI": {
+    "en": "WRITE",
+    "fr": "ÉCRIS",
+    "es": "ESCRIBE",
+    "ar": "اكتب",
+    "uk": "НАПИШИ",
+    "zh": "写"
+  },
+  "DISEGNA": {
+    "en": "DRAW",
+    "fr": "DESSINE",
+    "es": "DIBUJA",
+    "ar": "ارسم",
+    "uk": "НАМАЛЮЙ",
+    "zh": "画"
+  },
+  "OSSERVA E LEGGI": {
+    "en": "OBSERVE AND READ",
+    "fr": "OBSERVE ET LIS",
+    "es": "OBSERVA Y LEE",
+    "ar": "لاحِظ واقرأ",
+    "uk": "РОЗГЛЯНЬ І ПРОЧИТАЙ",
+    "zh": "观察并阅读"
+  },
+  "DISEGNA E CANCELLA": {
+    "en": "DRAW AND ERASE",
+    "fr": "DESSINE ET EFFACE",
+    "es": "DIBUJA Y BORRA",
+    "ar": "ارسم وامسح",
+    "uk": "НАМАЛЮЙ І ЗІТРИ",
+    "zh": "画画并擦掉"
+  },
+  "1. Sul foglio c'è una frase con uno spazio vuoto: \"Io ___ italiano.\" Quale consegna ti chiede di riempirlo?": {
+    "en": "1. On the sheet there is a sentence with a blank space: \"Io ___ italiano.\" Which instruction asks you to fill it in?",
+    "fr": "1. Sur la feuille, il y a une phrase à trou : « Io ___ italiano. » Quelle consigne te demande de le remplir ?",
+    "es": "1. En la hoja hay una frase con un espacio vacío: «Io ___ italiano.» ¿Qué consigna te pide completarlo?",
+    "ar": "1. يوجد في الورقة جملة بها فراغ: \"Io ___ italiano.\" أي تعليمة تطلب منك ملء الفراغ؟",
+    "uk": "1. На аркуші є речення з пропуском: \"Io ___ italiano.\" Яке завдання просить заповнити його?",
+    "zh": "1. 纸上有一个带空格的句子：“Io ___ italiano.” 哪个指令要求你把空格填满？"
+  },
+  "2. L'insegnante dice: \"Traccia una riga sotto tutti i verbi del brano.\" Quale consegna stai facendo?": {
+    "en": "2. The teacher says: \"Draw a line under all the verbs in the text.\" Which instruction are you following?",
+    "fr": "2. L'enseignant dit : « Trace un trait sous tous les verbes du texte. » Quelle consigne fais-tu ?",
+    "es": "2. El profesor dice: «Traza una línea debajo de todos los verbos del texto.» ¿Qué consigna estás haciendo?",
+    "ar": "2. يقول المعلم: \"ضع خطاً تحت جميع الأفعال في النص.\" أي تعليمة تنفّذ الآن؟",
+    "uk": "2. Учитель каже: «Проведи лінію під усіма дієсловами в тексті». Яке завдання ти виконуєш?",
+    "zh": "2. 老师说：“在短文的所有动词下面画一条线。”你正在执行哪个指令？"
+  },
+  "3. A sinistra ci sono 4 parole e a destra 4 figure da unire con una freccia. Quale consegna è?": {
+    "en": "3. On the left there are 4 words and on the right 4 pictures to connect with an arrow. Which instruction is it?",
+    "fr": "3. À gauche il y a 4 mots et à droite 4 images à relier par une flèche. Quelle est cette consigne ?",
+    "es": "3. A la izquierda hay 4 palabras y a la derecha 4 dibujos para unir con una flecha. ¿Qué consigna es?",
+    "ar": "3. على اليسار 4 كلمات وعلى اليمين 4 صور يجب ربطها بسهم. ما هي هذه التعليمة؟",
+    "uk": "3. Зліва 4 слова, а справа 4 малюнки, які треба з'єднати стрілкою. Яке це завдання?",
+    "zh": "3. 左边有4个单词，右边有4幅图，需要用箭头连起来。这是哪个指令？"
+  },
+  "4. Prima di rispondere a una domanda di comprensione, quale coppia di consegne fai sempre per prima?": {
+    "en": "4. Before answering a comprehension question, which pair of instructions do you always do first?",
+    "fr": "4. Avant de répondre à une question de compréhension, quelles deux consignes fais-tu toujours en premier ?",
+    "es": "4. Antes de responder a una pregunta de comprensión, ¿qué par de consignas haces siempre primero?",
+    "ar": "4. قبل الإجابة عن سؤال الفهم، أي زوج من التعليمات تنفّذه دائماً أولاً؟",
+    "uk": "4. Перш ніж відповісти на запитання до тексту, які два завдання ти завжди виконуєш спершу?",
+    "zh": "4. 在回答阅读理解问题之前，你总是先做哪两个指令？"
+  },
+
+  // --- SCHEDA 1105: SUONI DIFFICILI C/G DOLCI E DURI ---
+  "Suoni Difficili: C e G Dolci e Duri": {
+    "en": "Tricky Sounds: Soft and Hard C & G",
+    "fr": "Sons Difficiles : C et G Doux et Durs",
+    "es": "Sonidos Difíciles: C y G Suaves y Fuertes",
+    "ar": "أصوات صعبة: حرفا C و G الناعم والقوي",
+    "uk": "Складні звуки: м'які та тверді C і G",
+    "zh": "难点发音：C 和 G 的软音与硬音"
+  },
+  "Suoni Difficili: C e G Dolci e Duri — Esercizi": {
+    "en": "Tricky Sounds: Soft and Hard C & G — Exercises",
+    "fr": "Sons Difficiles : C et G — Exercices",
+    "es": "Sonidos Difíciles: C y G — Ejercicios",
+    "ar": "أصوات صعبة: حرفا C و G — تمارين",
+    "uk": "Складні звуки C і G — Вправи",
+    "zh": "C 和 G 软硬音 — 练习"
+  },
+  "La lettera H cambia il suono di C e G! Tocca ogni riga per sentire la differenza e allenati:": {
+    "en": "The letter H changes the sound of C and G! Tap each line to hear the difference and practice:",
+    "fr": "La lettre H change le son de C et G ! Touche chaque ligne pour entendre la différence et entraîne-toi :",
+    "es": "¡La letra H cambia el sonido de C y G! Toca cada línea para oír la diferencia y practica:",
+    "ar": "حرف H يغيّر نطق حرفَي C و G! المس كل سطر لتسمع الفرق وتدرّب:",
+    "uk": "Літера H змінює звучання C і G! Торкнися кожного рядка, щоб почути різницю:",
+    "zh": "字母 H 会改变 C 和 G 的发音！点击每一行听辨区别并练习："
+  },
+  "Suono DOLCE (senza H) vs Suono DURO (con H) · Lettera C": {
+    "en": "SOFT sound (without H) vs HARD sound (with H) · Letter C",
+    "fr": "Son DOUX (sans H) vs Son DUR (avec H) · Lettre C",
+    "es": "Sonido SUAVE (sin H) vs Sonido FUERTE (con H) · Letra C",
+    "ar": "الصوت الناعم (بدون H) مقابل الصوت القوي (مع H) · حرف C",
+    "uk": "М'ЯКИЙ звук (без H) проти ТВЕРДОГО (з H) · Літера C",
+    "zh": "软音（无 H）对比 硬音（带 H）· 字母 C"
+  },
+  "Suono DOLCE (senza H) vs Suono DURO (con H) · Lettera G": {
+    "en": "SOFT sound (without H) vs HARD sound (with H) · Letter G",
+    "fr": "Son DOUX (sans H) vs Son DUR (avec H) · Lettre G",
+    "es": "Sonido SUAVE (sin H) vs Sonido FUERTE (con H) · Letra G",
+    "ar": "الصوت الناعم (بدون H) مقابل الصوت القوي (مع H) · حرف G",
+    "uk": "М'ЯКИЙ звук (без H) проти ТВЕРДОГО (з H) · Літера G",
+    "zh": "软音（无 H）对比 硬音（带 H）· 字母 G"
+  },
+  "DOLCE → CE / CI: cena, cinema, amici, bicicletta": {
+    "en": "SOFT → CE / CI: dinner, cinema, friends, bicycle",
+    "fr": "DOUX → CE / CI : dîner, cinéma, amis, vélo",
+    "es": "SUAVE → CE / CI: cena, cine, amigos, bicicleta",
+    "ar": "ناعم ← CE / CI: عشاء، سينما، أصدقاء، دراجة",
+    "uk": "М'ЯКИЙ → CE / CI: вечеря, кіно, друзі, велосипед",
+    "zh": "软音 → CE / CI：晚餐、电影院、朋友、自行车"
+  },
+  "DURO → CHE / CHI: forchetta, chiave, chiesa, amiche": {
+    "en": "HARD → CHE / CHI: fork, key, church, female friends",
+    "fr": "DUR → CHE / CHI : fourchette, clé, église, amies",
+    "es": "FUERTE → CHE / CHI: tenedor, llave, iglesia, amigas",
+    "ar": "قوي ← CHE / CHI: شوكة، مفتاح، كنيسة، صديقات",
+    "uk": "ТВЕРДИЙ → CHE / CHI: виделка, ключ, церква, подруги",
+    "zh": "硬音 → CHE / CHI：叉子、钥匙、教堂、女性朋友"
+  },
+  "DOLCE → GE / GI: gelato, gita, pagina, giro": {
+    "en": "SOFT → GE / GI: ice cream, trip, page, walk/tour",
+    "fr": "DOUX → GE / GI : glace, sortie, page, tour",
+    "es": "SUAVE → GE / GI: helado, excursión, página, paseo",
+    "ar": "ناعم ← GE / GI: مثلجات، رحلة، صفحة، جولة",
+    "uk": "М'ЯКИЙ → GE / GI: морозиво, поїздка, сторінка, прогулянка",
+    "zh": "软音 → GE / GI：冰淇淋、出游、页、散步"
+  },
+  "DURO → GHE / GHI: spaghetti, ghiaccio, margherita, funghi": {
+    "en": "HARD → GHE / GHI: spaghetti, ice, daisy, mushrooms",
+    "fr": "DUR → GHE / GHI : spaghettis, glace (glaçon), marguerite, champignons",
+    "es": "FUERTE → GHE / GHI: espaguetis, hielo, margarita, setas",
+    "ar": "قوي ← GHE / GHI: سباغيتي، ثلج، زهرة الأقحوان، فطر",
+    "uk": "ТВЕРДИЙ → GHE / GHI: спагеті, лід, ромашка, гриби",
+    "zh": "硬音 → GHE / GHI：意大利面、冰块、雏菊、蘑菇"
+  },
+  "1. Come si scrive correttamente l'oggetto che usi per aprire la porta di casa (suono duro)?": {
+    "en": "1. How do you correctly spell the object you use to open your house door (hard sound)?",
+    "fr": "1. Comment écrit-on correctement l'objet pour ouvrir la porte de la maison (son dur) ?",
+    "es": "1. ¿Cómo se escribe correctamente el objeto que usas para abrir la puerta de casa (sonido fuerte)?",
+    "ar": "1. كيف يُكتب بشكل صحيح الشيء الذي تستخدمه لفتح باب المنزل (صوت قوي)؟",
+    "uk": "1. Як правильно пишеться предмет, яким відчиняють двері дому (твердий звук)?",
+    "zh": "1. 用来开家门的物品（硬音）正确拼写是什么？"
+  },
+  "2. Quale parola si scrive SENZA la lettera H perché ha il suono dolce?": {
+    "en": "2. Which word is written WITHOUT the letter H because it has a soft sound?",
+    "fr": "2. Quel mot s'écrit SANS la lettre H parce qu'il a un son doux ?",
+    "es": "2. ¿Qué palabra se escribe SIN la letra H porque tiene sonido suave?",
+    "ar": "2. أي كلمة تُكتب بدون حرف H لأن صوتها ناعم؟",
+    "uk": "2. Яке слово пишеться БЕЗ літери H, бо має м'який звук?",
+    "zh": "2. 哪个词因为是软音所以不带字母 H？"
+  },
+  "3. Completa il piatto italiano famoso (suono duro): \"A pranzo mangio gli SPA___TTI.\"": {
+    "en": "3. Complete the famous Italian dish (hard sound): \"A pranzo mangio gli SPA___TTI.\"",
+    "fr": "3. Complète le célèbre plat italien (son dur) : « A pranzo mangio gli SPA___TTI. »",
+    "es": "3. Completa el famoso plato italiano (sonido fuerte): «A pranzo mangio gli SPA___TTI.»",
+    "ar": "3. أكمل اسم الطبق الإيطالي الشهير (صوت قوي): \"A pranzo mangio gli SPA___TTI.\"",
+    "uk": "3. Доповни назву відомої італійської страви (твердий звук): \"A pranzo mangio gli SPA___TTI.\"",
+    "zh": "3. 补全著名的意大利菜名（硬音）：“A pranzo mangio gli SPA___TTI.”"
+  },
+  "4. Un solo fungo → tanti ___. Quale plurale conserva il suono duro?": {
+    "en": "4. One mushroom (fungo) → many ___. Which plural keeps the hard sound?",
+    "fr": "4. Un seul champignon (fungo) → plusieurs ___. Quel pluriel garde le son dur ?",
+    "es": "4. Un solo hongo (fungo) → muchos ___. ¿Qué plural conserva el sonido fuerte?",
+    "ar": "4. فطر واحد (fungo) ← الكثير من ___. أي صيغة جمع تحافظ على الصوت القوي؟",
+    "uk": "4. Один гриб (fungo) → багато ___. Яка форма множини зберігає твердий звук?",
+    "zh": "4. 一个蘑菇（fungo）→ 许多 ___。哪个复数保留硬音？"
+  },
+
+  // --- SCHEDA 1106: ORTOGRAFIA SENZA TRAPPOLE ---
+  "Ortografia senza Trappole: GN, GL, SC, CQ e Doppie": {
+    "en": "Trap-Free Spelling: GN, GL, SC, CQ and Double Letters",
+    "fr": "Orthographe sans Pièges : GN, GL, SC, CQ et Doubles Consonnes",
+    "es": "Ortografía sin Trampas: GN, GL, SC, CQ y Dobles",
+    "ar": "إملاء بلا أخطاء: GN و GL و SC و CQ والحروف المشددة",
+    "uk": "Правопис без пасток: GN, GL, SC, CQ та подвоєння",
+    "zh": "无陷阱拼写：GN、GL、SC、CQ 与双辅音"
+  },
+  "Ortografia senza Trappole: GN, GL, SC, CQ e Doppie — Esercizi": {
+    "en": "Trap-Free Spelling: GN, GL, SC, CQ and Double Letters — Exercises",
+    "fr": "Orthographe sans Pièges — Exercices",
+    "es": "Ortografía sin Trampas — Ejercicios",
+    "ar": "إملاء بلا أخطاء — تمارين",
+    "uk": "Правопис без пасток — Вправи",
+    "zh": "无陷阱拼写 — 练习"
+  },
+  "Ascolta i 4 gruppi di lettere più insidiosi dell'italiano e il potere delle consonanti doppie:": {
+    "en": "Listen to the 4 trickiest letter groups in Italian and the power of double consonants:",
+    "fr": "Écoute les 4 groupes de lettres les plus délicats en italien et le pouvoir des doubles consonnes :",
+    "es": "Escucha los 4 grupos de letras más difíciles del italiano y el poder de las consonantes dobles:",
+    "ar": "استمع إلى أصعب 4 مجموعات حروف في الإيطالية وأهمية الحروف المشددة (المضاعفة):",
+    "uk": "Послухай 4 найскладніші буквосполучення італійської та силу подвоєних приголосних:",
+    "zh": "听一听意大利语最易错的4组字母以及双辅音的区分作用："
+  },
+  "I Gruppi GN · GL · SC · CQ": {
+    "en": "The Groups GN · GL · SC · CQ",
+    "fr": "Les Groupes GN · GL · SC · CQ",
+    "es": "Los Grupos GN · GL · SC · CQ",
+    "ar": "مجموعات الحروف GN · GL · SC · CQ",
+    "uk": "Сполучення GN · GL · SC · CQ",
+    "zh": "字母组合 GN · GL · SC · CQ"
+  },
+  "Le Doppie Cambiano il Significato!": {
+    "en": "Double Letters Change the Meaning!",
+    "fr": "Les Doubles Consonnes Changent le Sens !",
+    "es": "¡Las Dobles Consonantes Cambian el Significado!",
+    "ar": "تشديد الحروف يغيّر المعنى!",
+    "uk": "Подвоєння змінює значення!",
+    "zh": "双辅音会改变词义！"
+  },
+  "GN: bagno, montagna, lavagna, compagno · GL: famiglia, foglia, bottiglia": {
+    "en": "GN: bathroom, mountain, board, classmate · GL: family, leaf, bottle",
+    "fr": "GN : salle de bain, montagne, tableau, camarade · GL : famille, feuille, bouteille",
+    "es": "GN: baño, montaña, pizarra, compañero · GL: familia, hoja, botella",
+    "ar": "GN: حمّام، جبل، سبورة، زميل · GL: عائلة، ورقة شجر، زجاجة",
+    "uk": "GN: ванна, гора, дошка, однокласник · GL: сім'я, листок, пляшка",
+    "zh": "GN：浴室、山、黑板、同学 · GL：家庭、树叶、瓶子"
+  },
+  "SC dolce (SCE/SCI): pesce, piscina, uscita · CQ: acqua, acquario, acquistare": {
+    "en": "Soft SC (SCE/SCI): fish, pool, exit · CQ: water, aquarium, to buy",
+    "fr": "SC doux (SCE/SCI) : poisson, piscine, sortie · CQ : eau, aquarium, acheter",
+    "es": "SC suave (SCE/SCI): pez, piscina, salida · CQ: agua, acuario, comprar",
+    "ar": "SC ناعم (SCE/SCI): سمكة، مسبح، مخرج · CQ: ماء، حوض أسماك، يشتري",
+    "uk": "М'який SC (SCE/SCI): риба, басейн, вихід · CQ: вода, акваріум, купувати",
+    "zh": "软音 SC (SCE/SCI)：鱼、泳池、出口 · CQ：水、水族馆、购买"
+  },
+  "PALA (per scavare) ≠ PALLA (per giocare) · CASA (abitazione) ≠ CASSA (dove si paga)": {
+    "en": "PALA (shovel) ≠ PALLA (ball) · CASA (house) ≠ CASSA (checkout)",
+    "fr": "PALA (pelle) ≠ PALLA (balle) · CASA (maison) ≠ CASSA (caisse)",
+    "es": "PALA (pala) ≠ PALLA (pelota) · CASA (casa) ≠ CASSA (caja)",
+    "ar": "PALA (مجرفة) ≠ PALLA (كرة) · CASA (منزل) ≠ CASSA (صندوق الدفع)",
+    "uk": "PALA (лопата) ≠ PALLA (м'яч) · CASA (дім) ≠ CASSA (каса)",
+    "zh": "PALA（铲子）≠ PALLA（球）· CASA（房子）≠ CASSA（收银台）"
+  },
+  "NOTE (di musica) ≠ NOTTE (buio) · CARO (costoso/amato) ≠ CARRO (veicolo)": {
+    "en": "NOTE (music notes) ≠ NOTTE (night) · CARO (dear/expensive) ≠ CARRO (cart)",
+    "fr": "NOTE (notes de musique) ≠ NOTTE (nuit) · CARO (cher) ≠ CARRO (chariot)",
+    "es": "NOTE (notas musicales) ≠ NOTTE (noche) · CARO (caro/querido) ≠ CARRO (carro)",
+    "ar": "NOTE (نوتات موسيقية) ≠ NOTTE (ليل) · CARO (غالٍ/عزيز) ≠ CARRO (عربة)",
+    "uk": "NOTE (ноти) ≠ NOTTE (ніч) · CARO (дорогий) ≠ CARRO (віз)",
+    "zh": "NOTE（音符）≠ NOTTE（夜晚）· CARO（贵/亲爱）≠ CARRO（车）"
+  },
+  "1. Scegli la parola scritta nel modo ESATTO per la famiglia di parole di ACQUA:": {
+    "en": "1. Choose the CORRECTLY spelled word from the ACQUA (water) word family:",
+    "fr": "1. Choisis le mot écrit CORRECTEMENT de la famille de ACQUA (eau) :",
+    "es": "1. Elige la palabra escrita CORRECTAMENTE de la familia de ACQUA (agua):",
+    "ar": "1. اختر الكلمة المكتوبة بشكل صحيح من عائلة كلمة ACQUA (الماء):",
+    "uk": "1. Обери ПРАВИЛЬНО написане слово з родини слів ACQUA (вода):",
+    "zh": "1. 选择属于 ACQUA（水）词族且拼写正确的单词："
+  },
+  "2. Completa la frase con la parola giusta: \"Dopo il tramonto arriva la ___ e vediamo le stelle.\"": {
+    "en": "2. Complete the sentence with the right word: \"Dopo il tramonto arriva la ___ e vediamo le stelle.\"",
+    "fr": "2. Complète la phrase avec le bon mot : « Dopo il tramonto arriva la ___ e vediamo le stelle. »",
+    "es": "2. Completa la frase con la palabra correcta: «Dopo il tramonto arriva la ___ e vediamo le stelle.»",
+    "ar": "2. أكمل الجملة بالكلمة الصحيحة: \"Dopo il tramonto arriva la ___ e vediamo le stelle.\"",
+    "uk": "2. Доповни речення правильним словом: \"Dopo il tramonto arriva la ___ e vediamo le stelle.\"",
+    "zh": "2. 用正确的单词补全句子：“Dopo il tramonto arriva la ___ e vediamo le stelle.”"
+  },
+  "3. Quale parola contiene il suono corretto GLI come in FAMIGLIA?": {
+    "en": "3. Which word contains the correct GLI sound as in FAMIGLIA?",
+    "fr": "3. Quel mot contient le bon son GLI comme dans FAMIGLIA ?",
+    "es": "3. ¿Qué palabra contiene el sonido correcto GLI como en FAMIGLIA?",
+    "ar": "3. أي كلمة تحتوي على الصوت الصحيح GLI كما في FAMIGLIA؟",
+    "uk": "3. Яке слово містить правильний звук GLI, як у FAMIGLIA?",
+    "zh": "3. 哪个词包含和 FAMIGLIA 一样的正确发音 GLI？"
+  },
+  "4. In aula scrivi sulla ___ con il gesso o il pennarello. Come si scrive?": {
+    "en": "4. In class you write on the ___ with chalk or a marker. How is it spelled?",
+    "fr": "4. En classe, tu écris sur le ___ avec la craie ou le feutre. Comment s'écrit-il ?",
+    "es": "4. En clase escribes en la ___ con tiza o rotulador. ¿Cómo se escribe?",
+    "ar": "4. في الصف تكتب على ___ بالطباشير أو القلم. كيف تُكتب؟",
+    "uk": "4. У класі пишуть на ___ крейдою або маркером. Як це пишеться?",
+    "zh": "4. 在教室里你用粉笔或白板笔在 ___ 上写字。这个词怎么拼？"
+  },
+  "NOTTE (doppia T)": {
+    "en": "NOTTE (double T — night)",
+    "fr": "NOTTE (double T — nuit)",
+    "es": "NOTTE (doble T — noche)",
+    "ar": "NOTTE (حرف T مضاعف — ليل)",
+    "uk": "NOTTE (подвійна T — ніч)",
+    "zh": "NOTTE（双 T — 夜晚）"
+  },
+  "NOTE (una T)": {
+    "en": "NOTE (single T — music notes)",
+    "fr": "NOTE (un seul T — notes)",
+    "es": "NOTE (una T — notas)",
+    "ar": "NOTE (حرف T واحد — نوتات)",
+    "uk": "NOTE (одна T — ноти)",
+    "zh": "NOTE（单 T — 音符）"
+  },
+
+  // --- SCHEDA 1107: LE PAROLE DELLO STUDIO ---
+  "Le Parole dello Studio": {
+    "en": "Study Vocabulary",
+    "fr": "Les Mots pour Étudier",
+    "es": "Las Palabras del Estudio",
+    "ar": "كلمات ومصطلحات الدراسة",
+    "uk": "Слова для навчання",
+    "zh": "学科学习核心词汇"
+  },
+  "Le Parole dello Studio — Esercizi": {
+    "en": "Study Vocabulary — Exercises",
+    "fr": "Les Mots pour Étudier — Exercices",
+    "es": "Las Palabras del Estudio — Ejercicios",
+    "ar": "كلمات ومصطلحات الدراسة — تمارين",
+    "uk": "Слова для навчання — Вправи",
+    "zh": "学科学习核心词汇 — 练习"
+  },
+  "Le 10 parole chiave indispensabili per capire le consegne, studiare le materie ed esporre in classe:": {
+    "en": "The 10 essential keywords to understand instructions, study subjects, and present in class:",
+    "fr": "Les 10 mots-clés indispensables pour comprendre les consignes, étudier les matières et présenter en classe :",
+    "es": "Las 10 palabras clave esenciales para entender consignas, estudiar asignaturas y exponer en clase:",
+    "ar": "الكلمات العشر الأساسية لفهم التعليمات، ودراسة المواد، والعرض الشفهي في الصف:",
+    "uk": "10 ключових слів, щоб розуміти завдання, вивчати предмети та відповідати в класі:",
+    "zh": "理解作业要求、学习各门学科和课堂展示必备的10个关键词："
+  },
+  "CONSEGNA": {
+    "en": "INSTRUCTION / TASK",
+    "fr": "CONSIGNE",
+    "es": "CONSIGNA",
+    "ar": "التعليمة / المطلوب",
+    "uk": "ІНСТРУКЦІЯ / ЗАВДАННЯ",
+    "zh": "题目要求"
+  },
+  "PAROLA CHIAVE": {
+    "en": "KEYWORD",
+    "fr": "MOT-CLÉ",
+    "es": "PALABRA CLAVE",
+    "ar": "كلمة مفتاحية",
+    "uk": "КЛЮЧОВЕ СЛОВО",
+    "zh": "关键词"
+  },
+  "PARAGRAFO": {
+    "en": "PARAGRAPH",
+    "fr": "PARAGRAPHE",
+    "es": "PÁRRAFO",
+    "ar": "فَقرة",
+    "uk": "АБЗАЦ",
+    "zh": "段落"
+  },
+  "MAPPA CONCETTUALE": {
+    "en": "CONCEPT MAP",
+    "fr": "CARTE MENTALE",
+    "es": "MAPA CONCEPTUAL",
+    "ar": "خريطة مفاهيم",
+    "uk": "КОНЦЕПТУАЛЬНА КАРТА",
+    "zh": "概念图"
+  },
+  "RIASSUNTO": {
+    "en": "SUMMARY",
+    "fr": "RÉSUMÉ",
+    "es": "RESUMEN",
+    "ar": "ملخّص",
+    "uk": "ПЕРЕКАЗ / СТИСЛИЙ ВИКЛАД",
+    "zh": "总结/摘要"
+  },
+  "SCALETTA": {
+    "en": "OUTLINE",
+    "fr": "PLAN / TRAME",
+    "es": "ESQUEMA / GUION",
+    "ar": "خطة نقاط مرتبة",
+    "uk": "ПЛАН ВИКЛАДУ",
+    "zh": "提纲"
+  },
+  "SCHEMA": {
+    "en": "DIAGRAM / CHART",
+    "fr": "SCHÉMA",
+    "es": "ESQUEMA VISUAL",
+    "ar": "مخطط توضيحي",
+    "uk": "СХЕМА",
+    "zh": "图表/框架"
+  },
+  "SINONIMO": {
+    "en": "SYNONYM",
+    "fr": "SYNONYME",
+    "es": "SINÓNIMO",
+    "ar": "مرادف",
+    "uk": "СИНОНІМ",
+    "zh": "近义词"
+  },
+  "VERIFICA": {
+    "en": "TEST / QUIZ",
+    "fr": "CONTRÔLE / TEST",
+    "es": "EXAMEN / PRUEBA",
+    "ar": "اختبار",
+    "uk": "КОНТРОЛЬНА РОБОТА",
+    "zh": "测验"
+  },
+  "ESPOSIZIONE": {
+    "en": "ORAL PRESENTATION",
+    "fr": "EXPOSÉ ORAL",
+    "es": "EXPOSICIÓN ORAL",
+    "ar": "عرض شفهي",
+    "uk": "УСНИЙ ВИСТУП",
+    "zh": "口头展示"
+  },
+  "UN RIASSUNTO": {
+    "en": "A SUMMARY",
+    "fr": "UN RÉSUMÉ",
+    "es": "UN RESUMEN",
+    "ar": "ملخّص",
+    "uk": "СТИСЛИЙ ВИКЛАД",
+    "zh": "一篇摘要"
+  },
+  "UNA CONSEGNA": {
+    "en": "AN INSTRUCTION",
+    "fr": "UNE CONSIGNE",
+    "es": "UNA CONSIGNA",
+    "ar": "تعليمة",
+    "uk": "ЗАВДАННЯ",
+    "zh": "一道要求"
+  },
+  "UN SINONIMO": {
+    "en": "A SYNONYM",
+    "fr": "UN SYNONYME",
+    "es": "UN SINÓNIMO",
+    "ar": "مرادف",
+    "uk": "СИНОНІМ",
+    "zh": "一个近义词"
+  },
+  "UN PARAGRAFO": {
+    "en": "A PARAGRAPH",
+    "fr": "UN PARAGRAPHE",
+    "es": "UN PÁRRAFO",
+    "ar": "فَقرة",
+    "uk": "АБЗАЦ",
+    "zh": "一个段落"
+  },
+  "PAROLE CHIAVE": {
+    "en": "KEYWORDS",
+    "fr": "MOTS-CLÉS",
+    "es": "PALABRAS CLAVE",
+    "ar": "كلمات مفتاحية",
+    "uk": "КЛЮЧОВІ СЛОВА",
+    "zh": "关键词"
+  },
+  "ESPOSIZIONI": {
+    "en": "PRESENTATIONS",
+    "fr": "EXPOSÉS",
+    "es": "EXPOSICIONES",
+    "ar": "عروض شفهية",
+    "uk": "ВИСТУПИ",
+    "zh": "口头展示"
+  },
+  "1. Prima di scrivere un testo o preparare un'interrogazione, prepari un elenco ordinato dei punti da trattare. Come si chiama?": {
+    "en": "1. Before writing a text or preparing an oral test, you make an ordered list of points to cover. What is it called?",
+    "fr": "1. Avant d'écrire un texte ou de préparer un exposé, tu fais une liste ordonnée des points à aborder. Comment cela s'appelle-t-il ?",
+    "es": "1. Antes de escribir un texto o preparar una exposición, haces una lista ordenada de los puntos. ¿Cómo se llama?",
+    "ar": "1. قبل كتابة نص أو التحضير لعرض شفهي، تُعدّ قائمة مرتبة بالنقاط الأساسية. ماذا تُسمّى؟",
+    "uk": "1. Перед написанням тексту чи відповіддю ти складаєш упорядкований список пунктів. Як він називається?",
+    "zh": "1. 在写作或准备口头回答前，你把要讲的要点按顺序列出来。这叫什么？"
+  },
+  "2. Devi ridurre un testo di 30 righe in 8 righe tenendo solo le informazioni essenziali. Cosa stai facendo?": {
+    "en": "2. You have to shorten a 30-line text into 8 lines keeping only the essential facts. What are you making?",
+    "fr": "2. Tu dois réduire un texte de 30 lignes à 8 lignes en gardant l'essentiel. Que fais-tu ?",
+    "es": "2. Debes reducir un texto de 30 líneas a 8 conservando solo lo esencial. ¿Qué estás haciendo?",
+    "ar": "2. يجب أن تختصر نصاً من 30 سطراً إلى 8 أسطر مع الحفاظ على المعلومات الأساسية فقط. ماذا تفعل؟",
+    "uk": "2. Потрібно скоротити текст із 30 рядків до 8, залишивши лише головне. Що ти робиш?",
+    "zh": "2. 你需要把30行的文章缩减成8行，只保留核心信息。你在做什么？"
+  },
+  "3. Per evitare di ripetere sempre la parola \"felice\", usi \"contento\". Che cos'è \"contento\" rispetto a \"felice\"?": {
+    "en": "3. To avoid repeating \"felice\", you use \"contento\". What is \"contento\" compared to \"felice\"?",
+    "fr": "3. Pour éviter de répéter « felice », tu utilises « contento ». Qu'est-ce que « contento » par rapport à « felice » ?",
+    "es": "3. Para no repetir «felice», usas «contento». ¿Qué es «contento» respecto a «felice»?",
+    "ar": "3. لتجنّب تكرار كلمة \"felice\"، تستخدم \"contento\". ماذا تُعدّ كلمة \"contento\" بالنسبة إلى \"felice\"؟",
+    "uk": "3. Щоб не повторювати слово \"felice\", ти вживаєш \"contento\". Чим є \"contento\" щодо \"felice\"?",
+    "zh": "3. 为了避免重复“felice”，你改用“contento”。“contento”相对于“felice”是什么？"
+  },
+  "4. Mentre studi una pagina di storia o geografia, sottolinei 5 termini centrali per ricordare tutto. Come si chiamano?": {
+    "en": "4. While studying a history or geography page, you underline 5 central terms to remember everything. What are they called?",
+    "fr": "4. En étudiant une page d'histoire ou de géographie, tu soulignes 5 termes clés pour tout retenir. Comment s'appellent-ils ?",
+    "es": "4. Al estudiar historia o geografía, subrayas 5 términos centrales para recordarlo todo. ¿Cómo se llaman?",
+    "ar": "4. أثناء دراسة صفحة في التاريخ أو الجغرافيا، تضع خطاً تحت 5 مصطلحات أساسية لتتذكّر كل شيء. ماذا تُسمّى؟",
+    "uk": "4. Вивчаючи сторінку історії чи географії, ти підкреслюєш 5 головних термінів. Як вони називаються?",
+    "zh": "4. 学习历史或地理页面时，你画出5个核心词来帮助记忆。它们叫什么？"
+  },
+
+  // --- 6 BOX INTERCULTURALI: "E TU NEL TUO PAESE?" ---
+  "E tu nel tuo Paese?": {
+    "en": "And in your Country?",
+    "fr": "Et dans ton Pays ?",
+    "es": "¿Y en tu País?",
+    "ar": "وأنت في بلدك؟",
+    "uk": "А у твоїй країні?",
+    "zh": "在你的国家呢？"
+  },
+  "Come si saluta un amico o un adulto nel tuo Paese d'origine? Racconta anche cosa significa il tuo nome!": {
+    "en": "How do you greet a friend or an adult in your home country? Also tell us what your name means!",
+    "fr": "Comment salue-t-on un ami ou un adulte dans ton pays d'origine ? Raconte aussi ce que signifie ton prénom !",
+    "es": "¿Cómo se saluda a un amigo o a un adulto en tu país de origen? ¡Cuenta también qué significa tu nombre!",
+    "ar": "كيف تحيّي صديقاً أو شخصاً بالغاً في بلدك الأصلي؟ احكِ لنا أيضاً ماذا يعني اسمك!",
+    "uk": "Як вітаються з другом чи дорослим у твоїй рідній країні? Розкажи також, що означає твоє ім'я!",
+    "zh": "在你的家乡，人们如何问候朋友或长辈？也讲讲你名字的含义吧！"
+  },
+  "Nel mio Paese per salutare diciamo \"...\"": {
+    "en": "In my country to say hello we say \"...\"",
+    "fr": "Dans mon pays, pour saluer nous disons « ... »",
+    "es": "En mi país para saludar decimos «...»",
+    "ar": "في بلدي نقول للتحية \"...\"",
+    "uk": "У моїй країні для привітання кажуть «...»",
+    "zh": "在我的国家，我们打招呼时会说“……”"
+  },
+  "Il mio nome significa \"...\"": {
+    "en": "My name means \"...\"",
+    "fr": "Mon prénom signifie « ... »",
+    "es": "Mi nombre significa «...»",
+    "ar": "اسمي يعني \"...\"",
+    "uk": "Моє ім'я означає «...»",
+    "zh": "我的名字意思是“……”"
+  },
+  "Com'era la scuola nel tuo Paese d'origine? A che ora iniziavano le lezioni e quanti giorni a settimana si andava?": {
+    "en": "What was school like in your home country? What time did lessons start and how many days a week did you go?",
+    "fr": "Comment était l'école dans ton pays d'origine ? À quelle heure commençaient les cours et combien de jours par semaine y allait-on ?",
+    "es": "¿Cómo era la escuela en tu país de origen? ¿A qué hora empezaban las clases y cuántos días a la semana se iba?",
+    "ar": "كيف كانت المدرسة في بلدك الأصلي؟ في أي ساعة كانت تبدأ الدروس وكم يوماً في الأسبوع كنتم تذهبون؟",
+    "uk": "Якою була школа у твоїй рідній країні? О котрій починалися уроки й скільки днів на тиждень вчилися?",
+    "zh": "你家乡的学校是什么样的？几点开始上课，每周上几天课？"
+  },
+  "Nel mio Paese la scuola inizia alle ... e finisce alle ...": {
+    "en": "In my country school starts at ... and finishes at ...",
+    "fr": "Dans mon pays, l'école commence à ... et finit à ...",
+    "es": "En mi país la escuela empieza a las ... y termina a las ...",
+    "ar": "في بلدي تبدأ المدرسة الساعة ... وتنتهي الساعة ...",
+    "uk": "У моїй країні школа починається о ... і закінчується о ...",
+    "zh": "在我的国家，学校……点开始，……点放学"
+  },
+  "Da noi si va a scuola dal lunedì al ...": {
+    "en": "In our country we go to school from Monday to ...",
+    "fr": "Chez nous, on va à l'école du lundi au ...",
+    "es": "En mi país vamos a la escuela de lunes a ...",
+    "ar": "عندنا نذهب إلى المدرسة من الإثنين إلى ...",
+    "uk": "У нас до школи ходять з понеділка по ...",
+    "zh": "我们那里从星期一上到星期……"
+  },
+  "Nel tuo Paese d'origine com'è una giornata di festa o di riposo con la tua famiglia? Cosa fate insieme?": {
+    "en": "In your home country, what is a holiday or rest day like with your family? What do you do together?",
+    "fr": "Dans ton pays d'origine, comment se passe un jour de fête ou de repos en famille ? Que faites-vous ensemble ?",
+    "es": "En tu país de origen, ¿cómo es un día festivo o de descanso con tu familia? ¿Qué hacéis juntos?",
+    "ar": "في بلدك الأصلي، كيف يمرّ يوم العيد أو العطلة مع عائلتك؟ ماذا تفعلون معاً؟",
+    "uk": "Як проходить святковий або вихідний день із родиною у твоїй країні? Що ви робите разом?",
+    "zh": "在你的家乡，和家人一起过节或休息日是什么样的？你们一起做什么？"
+  },
+  "Nel mio Paese la domenica (o il giorno di festa) noi...": {
+    "en": "In my country on Sunday (or on a holiday) we...",
+    "fr": "Dans mon pays, le dimanche (ou un jour de fête) nous...",
+    "es": "En mi país el domingo (o el día de fiesta) nosotros...",
+    "ar": "في بلدي يوم الأحد (أو يوم العطلة) نحن...",
+    "uk": "У моїй країні в неділю (або у свято) ми...",
+    "zh": "在我的国家，星期天（或节日）我们……"
+  },
+  "A casa nostra ci piace...": {
+    "en": "At our home we like to...",
+    "fr": "Chez nous, nous aimons...",
+    "es": "En nuestra casa nos gusta...",
+    "ar": "في بيتنا نحبّ أن...",
+    "uk": "У нас вдома ми любимо...",
+    "zh": "在我们家，我们喜欢……"
+  },
+  "Qual è il piatto tipico del tuo Paese che ami di più? E cosa si mangia di solito a colazione a casa tua?": {
+    "en": "What is your favorite traditional dish from your country? And what do you usually eat for breakfast at home?",
+    "fr": "Quel est le plat typique de ton pays que tu préfères ? Et que mange-t-on d'habitude au petit-déjeuner chez toi ?",
+    "es": "¿Cuál es el plato típico de tu país que más te gusta? ¿Y qué se desayuna normalmente en tu casa?",
+    "ar": "ما هو الطبق التقليدي المفضّل لديك في بلدك؟ وماذا تتناولون عادةً على الفطور في منزلك؟",
+    "uk": "Яка традиційна страва твоєї країни тобі найбільше подобається? І що зазвичай їдять на сніданок у тебе вдома?",
+    "zh": "你最喜欢的家乡特色菜是什么？你家早餐通常吃什么？"
+  },
+  "Il piatto tipico del mio Paese che preferisco è...": {
+    "en": "My favorite traditional dish from my country is...",
+    "fr": "Le plat typique de mon pays que je préfère est...",
+    "es": "El plato típico de mi país que prefiero es...",
+    "ar": "الطبق التقليدي المفضّل من بلدي هو...",
+    "uk": "Моя улюблена традиційна страва моєї країни — це...",
+    "zh": "我最喜欢的家乡特色菜是……"
+  },
+  "A colazione nel mio Paese mangiamo...": {
+    "en": "For breakfast in my country we eat...",
+    "fr": "Au petit-déjeuner dans mon pays nous mangeons...",
+    "es": "Para desayunar en mi país comemos...",
+    "ar": "على الفطور في بلدي نأكل...",
+    "uk": "На сніданок у моїй країні ми їмо...",
+    "zh": "在我的国家，我们早餐吃……"
+  },
+  "Come si svolgeva la tua giornata prima di venire in Italia? Quale abitudine ti piace portare anche qui?": {
+    "en": "What was your daily routine like before coming to Italy? Which habit do you like keeping here too?",
+    "fr": "Comment se déroulait ta journée avant de venir en Italie ? Quelle habitude aimes-tu garder ici aussi ?",
+    "es": "¿Cómo era tu día antes de venir a Italia? ¿Qué costumbre te gusta mantener también aquí?",
+    "ar": "كيف كان يمرّ يومك قبل القدوم إلى إيطاليا؟ وأي عادة تحبّ أن تحافظ عليها هنا أيضاً؟",
+    "uk": "Як проходив твій день до приїзду в Італію? Яку звичку ти любиш зберігати й тут?",
+    "zh": "来意大利之前你的一天是怎么过的？你喜欢把哪项习惯也带到这里？"
+  },
+  "Nel mio Paese la mia giornata iniziava alle...": {
+    "en": "In my country my day started at...",
+    "fr": "Dans mon pays, ma journée commençait à...",
+    "es": "En mi país mi día empezaba a las...",
+    "ar": "في بلدي كان يومي يبدأ الساعة...",
+    "uk": "У моїй країні мій день починався о...",
+    "zh": "在我的国家，我的一天从……点开始"
+  },
+  "Nel pomeriggio io giocavo / studiavo...": {
+    "en": "In the afternoon I used to play / study...",
+    "fr": "L'après-midi, je jouais / j'étudiais...",
+    "es": "Por la tarde yo jugaba / estudiaba...",
+    "ar": "في المساء كنت ألعب / أدرس...",
+    "uk": "Удень я грався / навчався...",
+    "zh": "下午我通常会玩/学习……"
+  },
+  "Qual è la festa più importante nel tuo Paese d'origine? Come si festeggia e che augurio si dice in quel giorno?": {
+    "en": "What is the most important holiday in your home country? How is it celebrated and what greeting do people say?",
+    "fr": "Quelle est la fête la plus importante dans ton pays d'origine ? Comment la célèbre-t-on et quel vœu dit-on ce jour-là ?",
+    "es": "¿Cuál es la fiesta más importante en tu país de origen? ¿Cómo se celebra y qué felicitación se dice ese día?",
+    "ar": "ما هو أهم عيد في بلدك الأصلي؟ كيف يُحتفل به وما هي التهنئة التي تُقال في ذلك اليوم؟",
+    "uk": "Яке найважливіше свято у твоїй країні? Як його святкують і що бажають у цей день?",
+    "zh": "你家乡最重要的节日是什么？人们怎么庆祝，那天会说什么祝福语？"
+  },
+  "Nel mio Paese la festa più bella si chiama ... e si festeggia in ...": {
+    "en": "In my country the nicest holiday is called ... and is celebrated in ...",
+    "fr": "Dans mon pays, la plus belle fête s'appelle ... et se fête en ...",
+    "es": "En mi país la fiesta más bonita se llama ... y se celebra en ...",
+    "ar": "في بلدي أجمل عيد يُسمّى ... ويُحتفل به في ...",
+    "uk": "У моїй країні найкраще свято називається ... і святкується в ...",
+    "zh": "在我的国家，最美的节日叫……，在……庆祝"
+  },
+  "In quel giorno ci scambiamo l'augurio \"...\"": {
+    "en": "On that day we exchange the greeting \"...\"",
+    "fr": "Ce jour-là, nous nous souhaitons « ... »",
+    "es": "Ese día nos decimos el deseo «...»",
+    "ar": "في ذلك اليوم نتبادل التهنئة \"...\"",
+    "uk": "У цей день ми бажаємо одне одному «...»",
+    "zh": "在那天我们互相祝福“……”"
+  },
+
+  // --- BLOCCO 3: SEZIONE 7 CORSO IN CLASSE · 30 ORE ---
+  "Corso in Classe · 30 Ore (15 Lezioni × 90 min)": {
+    "en": "Classroom Course · 30 Hours (15 Lessons × 90 min)",
+    "fr": "Cours en Classe · 30 Heures (15 Leçons × 90 min)",
+    "es": "Curso en Clase · 30 Horas (15 Lecciones × 90 min)",
+    "ar": "دورة صفّية · 30 ساعة (15 درساً × 90 دقيقة)",
+    "uk": "Курс у класі · 30 годин (15 уроків × 90 хв)",
+    "zh": "课堂小组课程 · 30小时（15节课 × 90分钟）"
+  },
+  "Regia a squadre, Lezione 0 (mappatura d'ingresso), 4 giochi di attivazione da 5 min e lezioni guidate.": {
+    "en": "Team scoreboard, Lesson 0 (entry mapping), 4 quick 5-min warm-up games, and guided lessons.",
+    "fr": "Tableau des équipes, Leçon 0 (positionnement), 4 jeux d'activation de 5 min et leçons guidées.",
+    "es": "Marcador por equipos, Lección 0 (evaluación inicial), 4 juegos de activación de 5 min y lecciones guiadas.",
+    "ar": "لوحة نقاط للفرق، الدرس 0 (تحديد المستوى)، 4 ألعاب تنشيط سريعة (5 دقائق) ودروس موجّهة.",
+    "uk": "Командне табло, Урок 0 (вхідне оцінювання), 4 швидкі ігри по 5 хв та керовані уроки.",
+    "zh": "小组计分台、第0课（入学分层）、4个5分钟热身游戏及引导式课程。"
+  },
+  "Corso in Classe · 30 Ore (Regia LIM)": {
+    "en": "Classroom Course · 30 Hours (Board Control)",
+    "fr": "Cours en Classe · 30 Heures (Tableau TNI)",
+    "es": "Curso en Clase · 30 Horas (Panel PDI)",
+    "ar": "دورة صفّية · 30 ساعة (لوحة التحكم)",
+    "uk": "Курс у класі · 30 годин (Панель класу)",
+    "zh": "课堂小组课程 · 30小时（白板控制台）"
+  },
+  "Lezione 0 · Mappatura d'Ingresso & Squadre Equilibrate": {
+    "en": "Lesson 0 · Entry Mapping & Balanced Teams",
+    "fr": "Leçon 0 · Positionnement & Équipes Équilibrées",
+    "es": "Lección 0 · Evaluación Inicial y Equipos Equilibrados",
+    "ar": "الدرس 0 · تحديد المستوى وتكوين فريقين متوازنين",
+    "uk": "Урок 0 · Вхідне оцінювання та збалансовані команди",
+    "zh": "第0课 · 入学分层与均衡分组"
+  },
+  "Gioco 1 · Bomba di Parole (Destra vs Sinistra)": {
+    "en": "Game 1 · Word Bomb (Left vs Right)",
+    "fr": "Jeu 1 · Bombe de Mots (Gauche vs Droite)",
+    "es": "Juego 1 · Bomba de Palabras (Izquierda vs Derecha)",
+    "ar": "اللعبة 1 · قنبلة الكلمات (يمين ضد يسار)",
+    "uk": "Гра 1 · Бомба слів (Ліворуч проти Праворуч)",
+    "zh": "游戏 1 · 词汇炸弹（左右对决）"
+  },
+  "Gioco 2 · Fabbrica di Parole (Lettere in Gioco)": {
+    "en": "Game 2 · Word Factory (Letters in Play)",
+    "fr": "Jeu 2 · Fabrique de Mots (Lettres en Jeu)",
+    "es": "Juego 2 · Fábrica de Palabras (Letras en Juego)",
+    "ar": "اللعبة 2 · مصنع الكلمات (حروف اللعب)",
+    "uk": "Гра 2 · Фабрика слів (Літери в грі)",
+    "zh": "游戏 2 · 造词工厂（字母拼词）"
+  },
+  "Gioco 3 · Costruisci la Frase (Riordino Sintagmi)": {
+    "en": "Game 3 · Build the Sentence (Word Order)",
+    "fr": "Jeu 3 · Construis la Phrase (Ordre des Mots)",
+    "es": "Juego 3 · Construye la Frase (Ordena los Sintagmas)",
+    "ar": "اللعبة 3 · كوّن الجملة (ترتيب العبارات)",
+    "uk": "Гра 3 · Склади речення (Порядок слів)",
+    "zh": "游戏 3 · 句子拼装（短语排序）"
+  },
+  "Gioco 4 · Lampo Visivo (Intruso & Vero/Falso)": {
+    "en": "Game 4 · Visual Flash (Odd One Out & True/False)",
+    "fr": "Jeu 4 · Éclair Visuel (Intrus & Vrai/Faux)",
+    "es": "Juego 4 · Destello Visual (Intruso y Verdadero/Falso)",
+    "ar": "اللعبة 4 · الوميض البصري (الدخيل وصح/خطأ)",
+    "uk": "Гра 4 · Візуальний спалах (Зайве та Правда/Неправда)",
+    "zh": "游戏 4 · 视觉快闪（找不同与是非题）"
+  }
+});

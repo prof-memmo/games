@@ -23,7 +23,7 @@
         var st = document.createElement('style');
         st.id = 'parla-corso30h-css';
         st.textContent = [
-            '.c30-sub{margin:0 auto 6px auto !important;font-size:1.02rem;line-height:1.28;color:#334155;font-weight:700;flex-shrink:0;}',
+            '.c30-sub{margin:0 auto 6px auto !important;max-width:1180px !important;font-size:1rem;line-height:1.25;color:#334155;font-weight:700;flex-shrink:0;}',
             '.c30-shell{width:100%;max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:10px;box-sizing:border-box;flex:1 0 auto;justify-content:space-between;color:#0f172a;}',
             '.c30-top-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:14px;padding:7px 14px;box-sizing:border-box;}',
             '.c30-score-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:11px;font-weight:800;font-size:1rem;border:2px solid transparent;min-height:44px;box-sizing:border-box;}',

@@ -17,7 +17,7 @@
         var st = document.createElement('style');
         st.id = 'parla-extra-zeroscroll-css';
         st.textContent = [
-            '.px-sub{margin:0 auto 6px auto !important;font-size:0.98rem;line-height:1.3;flex-shrink:0;}',
+            '.px-sub{margin:0 auto 6px auto !important;max-width:1080px !important;font-size:0.98rem;line-height:1.3;flex-shrink:0;}',
             '.px-body-inner{width:100%;max-width:1060px;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;box-sizing:border-box;flex:0 0 auto;}',
             '.px-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;width:100%;}',
             '.px-info-card{background:#f8fafc;border:1.5px solid #cbd5e1;border-left:4px solid var(--px-box-accent,#0369a1);border-radius:12px;padding:10px 14px;text-align:left;box-sizing:border-box;}',

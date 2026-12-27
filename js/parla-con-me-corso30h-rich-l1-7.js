@@ -18,7 +18,7 @@
         game: {
             type: 'bomba',
             title: 'Bomba 50/50 · Saluti, Nomi e Classe',
-            sub: 'Giocate insieme alla LIM: toccate le parole di saluto e accoglienza (o scrivete parole libere) prima che scada il tempo!',
+            sub: 'Toccate alla LIM le parole di saluto e accoglienza (o scrivete parole libere) prima del tempo!',
             rounds: [
                 {
                     icon: '👋', topic: 'Saluti e parole dell\'accoglienza',
@@ -124,7 +124,7 @@
         game: {
             type: 'lampo',
             title: 'Lampo 50/50 · Numeri, Età e Mesi',
-            sub: 'Sfida simultanea alla LIM: chi tocca per primo la risposta esatta sul proprio lato conquista +2 punti!',
+            sub: 'Chi tocca per primo la risposta esatta sul proprio lato della LIM conquista +2 punti!',
             items: [
                 { type: 'intruso', prompt: 'Trova l\'INTRUSO tra i numeri!', cards: [{ icon: '1️⃣2️⃣', label: 'Dodici' }, { icon: '2️⃣0️⃣', label: 'Venti' }, { icon: '🍎', label: 'Mela', ok: true }, { icon: '5️⃣0️⃣', label: 'Cinquanta' }], explain: 'La mela è un frutto, non un numero!' },
                 { type: 'vf', icons: '🎂 1️⃣2️⃣ 🏫', statement: 'In italiano per dire l\'età si usa il verbo AVERE: «Io ho dodici anni».', isTrue: true, explain: 'VERO! In italiano si dice sempre IO HO ... anni!' },
@@ -224,7 +224,7 @@
         game: {
             type: 'bomba',
             title: 'Bomba 50/50 · Scuola Secondaria, Materie e Consegne',
-            sub: 'Toccate alla LIM solo le parole della scuola e delle consegne (o scrivete parole libere) prima del tempo!',
+            sub: 'Toccate alla LIM solo le parole di scuola e consegne (o scrivete parole libere) prima del tempo!',
             rounds: [
                 {
                     icon: '🏫', topic: 'Spazi e materie della Scuola Secondaria di I grado',
@@ -330,7 +330,7 @@
         game: {
             type: 'frase',
             title: 'Costruisci la Frase 50/50 · Famiglia e Amici',
-            sub: 'Sfida simultanea a destra e a sinistra: riordinate i sintagmi per costruire frasi corrette su famiglia e amici!',
+            sub: 'Riordinate i sintagmi sui due lati della LIM per costruire frasi su famiglia e amici!',
             duels: [
                 {
                     level: 'base', theme: '👨‍👩‍👧‍👦 La mia famiglia',
@@ -436,7 +436,7 @@
         game: {
             type: 'frase',
             title: 'Costruisci la Frase 50/50 · La Giornata e le Ore',
-            sub: 'Sfida simultanea alla LIM: riordinate i sintagmi per descrivere correttamente azioni e orari della giornata!',
+            sub: 'Riordinate i sintagmi alla LIM per descrivere azioni e orari della giornata!',
             duels: [
                 {
                     level: 'base', theme: '🌅 Al mattino',
@@ -542,7 +542,7 @@
         game: {
             type: 'bomba',
             title: 'Bomba 50/50 · Cibo, Mensa e Bevande',
-            sub: 'Sfida alla LIM: toccate solo i cibi e le bevande del tema (o aggiungete parole libere) prima dello scadere!',
+            sub: 'Toccate alla LIM cibi e bevande del tema (o aggiungete parole libere) prima del tempo!',
             rounds: [
                 {
                     icon: '🍎', topic: 'Frutta, verdura e cibi sani',
@@ -648,7 +648,7 @@
         game: {
             type: 'fabbrica',
             title: 'Fabbrica 50/50 · Corpo, Vestiti e Stagioni',
-            sub: 'Sfida simultanea alla LIM: componete parole italiane su vestiti, corpo e natura usando le 8 lettere (+1 Stella d\'Oro ⭐)!',
+            sub: 'Componete parole su vestiti, corpo e natura con le 8 lettere (+1 Stella d\'Oro ⭐)!',
             sets: [
                 { letters: ['S', 'C', 'A', 'R', 'P', 'E', 'O', 'I'], goldIdx: 0, sample: 'SCARPE / SERA / PESCA' },
                 { letters: ['G', 'I', 'A', 'C', 'O', 'L', 'E', 'N'], goldIdx: 0, sample: 'GOLA / GELO / LAGO / CANE' }

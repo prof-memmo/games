@@ -1751,13 +1751,13 @@ window.PARLA_EXTRA_I18N = {
     "uk": "Правильно! За допомогою «Vengo da...» (Я з...) ти називаєш свою країну походження!",
     "zh": "正确！用“Vengo da...”说出你的来源国家！"
   },
-  "Esatto! Dagli 11 ai 13 anni si frequentano le scuole medie!": {
-    "en": "Correct! From age 11 to 13 you attend middle school!",
-    "fr": "Exact! De 11 à 13 ans, on va au collège (scuole medie)!",
-    "es": "¡Exacto! ¡De los 11 a los 13 años se cursa la escuela media (secundaria)!",
+  "Esatto! Dagli 11 ai 13 anni si frequenta la Scuola Secondaria di I grado!": {
+    "en": "Correct! From age 11 to 13 you attend Lower Secondary School!",
+    "fr": "Exact ! De 11 à 13 ans, on fréquente le collège (Secondaire de 1er degré) !",
+    "es": "¡Exacto! ¡De los 11 a los 13 años se cursa la escuela secundaria de primer grado!",
     "ar": "صحيح! من سن 11 إلى 13 عاماً يدرس الطلاب في المدرسة الإعدادية!",
-    "uk": "Правильно! З 11 до 13 років навчаються в середній школі (scuole medie)!",
-    "zh": "正确！11 到 13 岁上初中（scuole medie）！"
+    "uk": "Правильно! З 11 до 13 років навчаються в середній школі І ступеня!",
+    "zh": "正确！11 到 13 岁就读初级中学！"
   },
   "Esatto! G come GATTO!": {
     "en": "Correct! G as in GATTO (cat)!",
@@ -34809,5 +34809,133 @@ Object.assign(window.PARLA_EXTRA_I18N, {
     "ar": "جهّزوا الفريقين أمام السبورة (الأزرق يساراً والأحمر يميناً) واضغطوا «ابدأ»: سيبدأ الوقت فوراً!",
     "uk": "Підготуйте дві команди перед дошкою (Сині зліва, Червоні справа) і натисніть СТАРТ: таймер запуститься одразу!",
     "zh": "请两队在白板前准备好（蓝队在左，红队在右），点击“开始”后倒计时立即启动！"
+  },
+  "Squadre davanti alla LIM (Blu a sinistra, Rossa a destra): premi AVVIA e il tempo parte subito!": {
+    "en": "Teams at the board (Blue left, Red right): press START and the timer begins immediately!",
+    "fr": "Équipes devant le tableau (Bleue à gauche, Rouge à droite) : appuyez sur DÉMARRER !",
+    "es": "Equipos frente a la pizarra (Azul izquierda, Rojo derecha): ¡pulsa INICIAR y empieza el tiempo!",
+    "ar": "الفريقان أمام السبورة (الأزرق يساراً والأحمر يميناً): اضغط «ابدأ» وسيبدأ الوقت فوراً!",
+    "uk": "Команди біля дошки (Сині зліва, Червоні справа): натисніть СТАРТ і час піде одразу!",
+    "zh": "两队站在白板前（蓝队在左，红队在右）：点击“开始”，倒计时立即启动！"
+  },
+  "Rispondete insieme alla LIM sul dialogo e sul lessico (Base ⭐ a sinistra, Sfida ⭐⭐ a destra):": {
+    "en": "Answer together on the board about the dialogue and vocabulary (Base ⭐ left, Challenge ⭐⭐ right):",
+    "fr": "Répondez ensemble au tableau sur le dialogue et le lexique (Base ⭐ à gauche, Défi ⭐⭐ à droite) :",
+    "es": "Responded juntos en la pizarra sobre el diálogo y el léxico (Base ⭐ izquierda, Reto ⭐⭐ derecha):",
+    "ar": "أجيبوا معاً على السبورة عن الحوار والمفردات (الأساسي ⭐ يساراً، التحدي ⭐⭐ يميناً):",
+    "uk": "Відповідайте разом на дошці за діалогом і лексикою (База ⭐ зліва, Виклик ⭐⭐ справа):",
+    "zh": "在白板上一起回答对话和词汇问题（基础 ⭐ 在左，挑战 ⭐⭐ 在右）："
+  },
+  "Toccate alla LIM le parole di saluto e accoglienza (o scrivete parole libere) prima del tempo!": {
+    "en": "Tap greeting and welcome words on the board (or type your own) before time runs out!",
+    "fr": "Touchez au tableau les mots de salutation et d'accueil (ou écrivez-en) avant la fin du chrono !",
+    "es": "Tocad en la pizarra las palabras de saludo y bienvenida (o escribid palabras libres) antes del tiempo.",
+    "ar": "المسوا على السبورة كلمات التحيّة والترحيب (أو اكتبوا كلمات حرّة) قبل انتهاء الوقت!",
+    "uk": "Натискайте на дошці слова привітання (або пишіть власні) до завершення часу!",
+    "zh": "在倒计时结束前点击白板上的问候与欢迎词汇（或输入自由词汇）！"
+  },
+  "Chi tocca per primo la risposta esatta sul proprio lato della LIM conquista +2 punti!": {
+    "en": "The first team to tap the right answer on its side of the board wins +2 points!",
+    "fr": "La première équipe qui touche la bonne réponse de son côté gagne +2 points !",
+    "es": "¡El primer equipo que toque la respuesta correcta en su lado gana +2 puntos!",
+    "ar": "الفريق الأول الذي يلمس الإجابة الصحيحة في جهته على السبورة يكسب نقطتين!",
+    "uk": "Команда, яка першою натисне правильну відповідь зі свого боку дошки, отримує +2 бали!",
+    "zh": "先在白板己方一侧点击正确答案的队伍获得+2分！"
+  },
+  "Toccate alla LIM solo le parole di scuola e consegne (o scrivete parole libere) prima del tempo!": {
+    "en": "Tap only school and instruction words on the board (or type your own) before time runs out!",
+    "fr": "Touchez uniquement les mots d'école et de consignes (ou écrivez-en) avant la fin du chrono !",
+    "es": "Tocad solo las palabras de escuela y consignas (o escribid palabras libres) antes del tiempo.",
+    "ar": "المسوا على السبورة كلمات المدرسة والتعليمات فقط (أو اكتبوا كلمات حرّة) قبل انتهاء الوقت!",
+    "uk": "Натискайте на дошці лише слова про школу та завдання (або пишіть власні) до кінця часу!",
+    "zh": "在倒计时结束前只点击学校和课堂指令词汇（或输入自由词汇）！"
+  },
+  "Riordinate i sintagmi sui due lati della LIM per costruire frasi su famiglia e amici!": {
+    "en": "Order the phrases on both sides of the board to build sentences about family and friends!",
+    "fr": "Ordonnez les groupes de mots des deux côtés du tableau sur la famille et les amis !",
+    "es": "Ordenad los sintagmas en ambos lados de la pizarra sobre familia y amigos.",
+    "ar": "رتّبوا العبارات على جانبي السبورة لبناء جمل عن العائلة والأصدقاء!",
+    "uk": "Впорядкуйте словосполучення з обох боків дошки про сім'ю та друзів!",
+    "zh": "在白板两侧排列词组，组成关于家人和朋友的句子！"
+  },
+  "Riordinate i sintagmi alla LIM per descrivere azioni e orari della giornata!": {
+    "en": "Order the phrases on the board to describe daily routines and times!",
+    "fr": "Ordonnez les groupes de mots au tableau pour décrire la journée et les horaires !",
+    "es": "Ordenad los sintagmas en la pizarra para describir acciones y horarios del día.",
+    "ar": "رتّبوا العبارات على السبورة لوصف الأعمال اليومية والأوقات!",
+    "uk": "Впорядкуйте словосполучення на дошці про щоденні дії та розклад!",
+    "zh": "在白板上排列词组，描述日常活动和时间！"
+  },
+  "Toccate alla LIM cibi e bevande del tema (o aggiungete parole libere) prima del tempo!": {
+    "en": "Tap foods and drinks matching the theme (or add your own) before time runs out!",
+    "fr": "Touchez les aliments et boissons du thème (ou ajoutez-en) avant la fin du chrono !",
+    "es": "Tocad los alimentos y bebidas del tema (o añadid palabras libres) antes del tiempo.",
+    "ar": "المسوا على السبورة الأطعمة والمشروبات المرتبطة بالموضوع (أو أضيفوا كلمات حرّة) قبل انتهاء الوقت!",
+    "uk": "Натискайте на дошці їжу та напої за темою (або додавайте власні) до кінця часу!",
+    "zh": "在倒计时结束前点击符合主题的食物和饮品（或添加自由词汇）！"
+  },
+  "Componete parole su vestiti, corpo e natura con le 8 lettere (+1 Stella d'Oro ⭐)!": {
+    "en": "Build words about clothes, body, and nature with the 8 letters (+1 Gold Star ⭐)!",
+    "fr": "Formez des mots sur les vêtements, le corps et la nature avec les 8 lettres (+1 ⭐) !",
+    "es": "Formad palabras sobre ropa, cuerpo y naturaleza con las 8 letras (+1 Estrella de Oro ⭐).",
+    "ar": "كوّنوا كلمات عن الملابس والجسم والطبيعة باستخدام الحروف الثمانية (+1 نجمة ذهبية ⭐)!",
+    "uk": "Складайте слова про одяг, тіло та природу з 8 літер (+1 Золота зірка ⭐)!",
+    "zh": "用这8个字母拼出关于衣服、身体和自然的词汇（+1 金星 ⭐）！"
+  },
+  "Toccate alla LIM le parole della casa (o scrivete parole libere) prima del tempo!": {
+    "en": "Tap home and room words on the board (or type your own) before time runs out!",
+    "fr": "Touchez au tableau les mots de la maison (ou écrivez-en) avant la fin du chrono !",
+    "es": "Tocad en la pizarra las palabras de la casa (o escribid palabras libres) antes del tiempo.",
+    "ar": "المسوا على السبورة كلمات المنزل والغرف (أو اكتبوا كلمات حرّة) قبل انتهاء الوقت!",
+    "uk": "Натискайте на дошці слова про дім і кімнати (або пишіть власні) до завершення часу!",
+    "zh": "在倒计时结束前点击白板上关于房屋和房间的词汇（或输入自由词汇）！"
+  },
+  "Componete parole su sport, musica e feste con le 8 lettere (+1 Stella d'Oro ⭐)!": {
+    "en": "Build words about sports, music, and holidays with the 8 letters (+1 Gold Star ⭐)!",
+    "fr": "Formez des mots sur le sport, la musique et les fêtes avec les 8 lettres (+1 ⭐) !",
+    "es": "Formad palabras sobre deporte, música y fiestas con las 8 letras (+1 Estrella de Oro ⭐).",
+    "ar": "كوّنوا كلمات عن الرياضة والموسيقى والأعياد باستخدام الحروف الثمانية (+1 نجمة ذهبية ⭐)!",
+    "uk": "Складайте слова про спорт, музику та свята з 8 літер (+1 Золота зірка ⭐)!",
+    "zh": "用这8个字母拼出关于运动、音乐和节日的词汇（+1 金星 ⭐）！"
+  },
+  "Riordinate i sintagmi alla LIM per dare indicazioni stradali chiare nel quartiere!": {
+    "en": "Order the phrases on the board to give clear street directions in the neighborhood!",
+    "fr": "Ordonnez les groupes de mots au tableau pour donner des indications claires dans le quartier !",
+    "es": "Ordenad los sintagmas en la pizarra para dar indicaciones claras en el barrio.",
+    "ar": "رتّبوا العبارات على السبورة لإعطاء اتجاهات واضحة في الحي!",
+    "uk": "Впорядкуйте словосполучення на дошці, щоб пояснити дорогу в районі!",
+    "zh": "在白板上排列词组，在社区里给出清晰的指路说明！"
+  },
+  "Toccate alla LIM le parole dei negozi e della spesa (o scrivete parole libere)!": {
+    "en": "Tap shop and shopping words on the board (or type your own) before time runs out!",
+    "fr": "Touchez les mots des magasins et des courses (ou écrivez-en) avant la fin du chrono !",
+    "es": "Tocad en la pizarra las palabras de tiendas y compras (o escribid palabras libres).",
+    "ar": "المسوا على السبورة كلمات المتاجر والتسوّق (أو اكتبوا كلمات حرّة)!",
+    "uk": "Натискайте на дошці слова про магазини та покупки (або пишіть власні)!",
+    "zh": "在白板上点击商店和购物词汇（或输入自由词汇）！"
+  },
+  "Riordinate i sintagmi alla LIM per raccontare un episodio al passato prossimo!": {
+    "en": "Order the phrases on the board to tell a short story in the past tense!",
+    "fr": "Ordonnez les groupes de mots au tableau pour raconter un épisode au passé composé !",
+    "es": "Ordenad los sintagmas en la pizarra para contar un episodio en pasado.",
+    "ar": "رتّبوا العبارات على السبورة لرواية حدث بالزمن الماضي!",
+    "uk": "Впорядкуйте словосполучення на дошці, щоб розповісти історію в минулому часі!",
+    "zh": "在白板上排列词组，用过去时讲述一个小故事！"
+  },
+  "Componete parole di Storia, Geografia e Scienze con le 8 lettere (+1 ⭐)!": {
+    "en": "Build History, Geography, and Science words with the 8 letters (+1 ⭐)!",
+    "fr": "Formez des mots d'Histoire, Géographie et Sciences avec les 8 lettres (+1 ⭐) !",
+    "es": "Formad palabras de Historia, Geografía y Ciencias con las 8 letras (+1 ⭐).",
+    "ar": "كوّنوا كلمات في التاريخ والجغرافيا والعلوم باستخدام الحروف الثمانية (+1 ⭐)!",
+    "uk": "Складайте слова з історії, географії та природознавства з 8 літер (+1 ⭐)!",
+    "zh": "用这8个字母拼出历史、地理和科学词汇（+1 ⭐）！"
+  },
+  "Sfida finale su tutte le 30 ore: chi tocca per primo la risposta esatta vince +2 punti!": {
+    "en": "Final challenge across all 30 hours: the first team to tap the right answer wins +2 points!",
+    "fr": "Défi final sur les 30 heures : la première équipe qui touche la bonne réponse gagne +2 points !",
+    "es": "Reto final de las 30 horas: ¡el primer equipo que toque la respuesta correcta gana +2 puntos!",
+    "ar": "التحدّي الختامي لكامل الساعات الـ30: الفريق الأول الذي يلمس الإجابة الصحيحة يكسب نقطتين!",
+    "uk": "Фінальний виклик за всі 30 годин: перша команда з правильною відповіддю отримує +2 бали!",
+    "zh": "30小时课程总决赛挑战：先点击正确答案的队伍赢得+2分！"
   }
 });

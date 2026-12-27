@@ -34527,5 +34527,183 @@ Object.assign(window.PARLA_EXTRA_I18N, {
     "ar": "في الأعياد التقليدية في بلدي نرتدي...",
     "uk": "На традиційні свята у моїй країні одягають...",
     "zh": "在我的国家，传统节日里人们会穿……"
+  },
+
+  // --- BLOCCO 5: LEZIONI 8-15 (CORSO 30 ORE · 90 MIN) ---
+  "Lezione 8 · La casa, le stanze e gli oggetti": {
+    "en": "Lesson 8 · Home, Rooms & Everyday Objects",
+    "fr": "Leçon 8 · La Maison, les Pièces et les Objets",
+    "es": "Lección 8 · La Casa, las Habitaciones y los Objetos",
+    "ar": "الدرس 8 · المنزل والغرف والأغراض اليومية",
+    "uk": "Урок 8 · Дім, кімнати та предмети побуту",
+    "zh": "第8课 · 家、房间与日常物品"
+  },
+  "Lezione 9 · Tempo libero, sport e feste dell'anno": {
+    "en": "Lesson 9 · Free Time, Sports & Yearly Celebrations",
+    "fr": "Leçon 9 · Temps Libre, Sports et Fêtes de l'Année",
+    "es": "Lección 9 · Tiempo Libre, Deportes y Fiestas del Año",
+    "ar": "الدرس 9 · وقت الفراغ والرياضة وأعياد السنة",
+    "uk": "Урок 9 · Вільний час, спорт і свята року",
+    "zh": "第9课 · 课余时间、运动与年度节日"
+  },
+  "Lezione 10 · Il quartiere, la mappa e i percorsi": {
+    "en": "Lesson 10 · Neighborhood, Map & Directions",
+    "fr": "Leçon 10 · Le Quartier, le Plan et les Itinéraires",
+    "es": "Lección 10 · El Barrio, el Mapa y los Recorridos",
+    "ar": "الدرس 10 · الحيّ والخريطة والاتجاهات",
+    "uk": "Урок 10 · Район, карта та маршрути",
+    "zh": "第10课 · 街区、地图与指路"
+  },
+  "Lezione 11 · Negozi, spesa, prezzi e dialoghi reali": {
+    "en": "Lesson 11 · Shops, Groceries, Prices & Real Dialogues",
+    "fr": "Leçon 11 · Magasins, Courses, Prix et Dialogues Réels",
+    "es": "Lección 11 · Tiendas, Compra, Precios y Diálogos Reales",
+    "ar": "الدرس 11 · المتاجر والتسوّق والأسعار وحوارات واقعية",
+    "uk": "Урок 11 · Магазини, покупки, ціни та реальні діалоги",
+    "zh": "第11课 · 商店、购物、价格与真实对话"
+  },
+  "Lezione 12 · Trasporti, meteo e stagioni in città": {
+    "en": "Lesson 12 · Transport, Weather & Seasons in Town",
+    "fr": "Leçon 12 · Transports, Météo et Saisons en Ville",
+    "es": "Lección 12 · Transportes, Tiempo y Estaciones en la Ciudad",
+    "ar": "الدرس 12 · المواصلات والطقس والفصول في المدينة",
+    "uk": "Урок 12 · Транспорт, погода та пори року в місті",
+    "zh": "第12课 · 城市交通、天气与四季"
+  },
+  "Lezione 13 · Leggere, capire e raccontare brevi storie": {
+    "en": "Lesson 13 · Reading, Understanding & Telling Short Stories",
+    "fr": "Leçon 13 · Lire, Comprendre et Raconter de Courtes Histoires",
+    "es": "Lección 13 · Leer, Entender y Contar Historias Cortas",
+    "ar": "الدرس 13 · قراءة وفهم وسرد القصص القصيرة",
+    "uk": "Урок 13 · Читати, розуміти та переказувати короткі історії",
+    "zh": "第13课 · 阅读、理解并讲述短篇故事"
+  },
+  "Lezione 14 · Le parole dello studio (Storia, Geo, Scienze)": {
+    "en": "Lesson 14 · Study Words (History, Geography, Science)",
+    "fr": "Leçon 14 · Les Mots pour Étudier (Histoire, Géo, Sciences)",
+    "es": "Lección 14 · Palabras del Estudio (Historia, Geo, Ciencias)",
+    "ar": "الدرس 14 · كلمات الدراسة (التاريخ والجغرافيا والعلوم)",
+    "uk": "Урок 14 · Слова для навчання (Історія, Географія, Природознавство)",
+    "zh": "第14课 · 学科学习词汇（历史、地理、科学）"
+  },
+  "Lezione 15 · Torneo Finale & Portfolio L2 (Traguardo 30 Ore)": {
+    "en": "Lesson 15 · Final Tournament & L2 Portfolio (30-Hour Milestone)",
+    "fr": "Leçon 15 · Tournoi Final & Portfolio L2 (Objectif 30 Heures)",
+    "es": "Lección 15 · Torneo Final y Portfolio L2 (Meta 30 Horas)",
+    "ar": "الدرس 15 · البطولة الختامية وملف الإنجاز L2 (إتمام 30 ساعة)",
+    "uk": "Урок 15 · Фінальний турнір і Портфоліо L2 (30 годин)",
+    "zh": "第15课 · 终极竞赛与L2学习档案（30小时里程碑）"
+  },
+  "Nominare le stanze e i mobili principali, usare «c'è / ci sono» e descrivere dove si trovano gli oggetti.": {
+    "en": "Name rooms and furniture, use \"c'è / ci sono\" (there is/are), and describe where objects are.",
+    "fr": "Nommer les pièces et meubles, utiliser « c'è / ci sono » et décrire où sont les objets.",
+    "es": "Nombrar habitaciones y muebles, usar «c'è / ci sono» y describir dónde están los objetos.",
+    "ar": "تسمية الغرف والأثاث، واستخدام «c'è / ci sono» (يوجد)، ووصف أماكن الأشياء.",
+    "uk": "Називати кімнати й меблі, вживати «c'è / ci sono» та описувати розташування речей.",
+    "zh": "说出房间与家具名称，运用“c'è / ci sono”并描述物品位置。"
+  },
+  "Parlare di hobby, sport e musica, fare inviti gentili e raccontare le festività dell'anno.": {
+    "en": "Talk about hobbies, sports, and music, make polite invitations, and describe yearly holidays.",
+    "fr": "Parler de loisirs, sport et musique, faire des invitations polies et raconter les fêtes.",
+    "es": "Hablar de aficiones, deporte y música, hacer invitaciones corteses y contar las fiestas.",
+    "ar": "الحديث عن الهوايات والرياضة والموسيقى، وتوجيه دعوات لطيفة، ووصف الأعياد.",
+    "uk": "Розповідати про хобі, спорт і музику, ввічливо запрошувати та описувати свята.",
+    "zh": "谈论爱好、运动和音乐，礼貌发出邀请并介绍年度节日。"
+  },
+  "Orientarsi sulla mappa del quartiere, nominare i servizi pubblici e dare/capire indicazioni stradali.": {
+    "en": "Find your way on a neighborhood map, name public services, and give/follow street directions.",
+    "fr": "S'orienter sur le plan du quartier, nommer les services publics et donner/comprendre un itinéraire.",
+    "es": "Orientarse en el mapa del barrio, nombrar servicios públicos y dar/entender direcciones.",
+    "ar": "الاهتداء على خريطة الحيّ، تسمية المرافق العامة، وإعطاء وفهم اتجاهات الطريق.",
+    "uk": "Орієнтуватися на карті району, називати заклади та давати/розуміти вказівки дороги.",
+    "zh": "看懂街区地图、说出公共场所名称，并能指路和听懂路线指引。"
+  },
+  "Riconoscere i negozi di quartiere, chiedere prezzi e quantità, leggere uno scontrino reale e pagare.": {
+    "en": "Recognize neighborhood shops, ask prices and quantities, read a receipt, and pay.",
+    "fr": "Reconnaître les commerces, demander prix et quantités, lire un ticket de caisse et payer.",
+    "es": "Reconocer tiendas del barrio, pedir precios y cantidades, leer un ticket real y pagar.",
+    "ar": "التعرّف إلى متاجر الحيّ، والسؤال عن الأسعار والكميات، وقراءة الفاتورة والدفع.",
+    "uk": "Розрізняти магазини, питати ціни й кількість, читати чек і розраховуватися.",
+    "zh": "认识社区商店、询问价格和数量、看懂小票并完成付款。"
+  },
+  "Scegliere il mezzo di trasporto giusto, leggere un orario dei bus/treni e descrivere le previsioni meteo.": {
+    "en": "Choose the right transport, read bus/train timetables, and describe weather forecasts.",
+    "fr": "Choisir le bon transport, lire les horaires de bus/train et décrire la météo.",
+    "es": "Elegir el transporte adecuado, leer horarios de bus/tren y describir el pronóstico del tiempo.",
+    "ar": "اختيار وسيلة النقل المناسبة، وقراءة مواعيد الحافلات والقطارات، ووصف حالة الطقس.",
+    "uk": "Обирати транспорт, читати розклад автобусів/потягів і описувати прогноз погоди.",
+    "zh": "选择合适的交通工具、看懂公交/火车时刻表，并描述天气预报。"
+  },
+  "Individuare personaggi, luogo, tempo e sequenza di un racconto (inizio, sviluppo, finale) e usare il passato prossimo.": {
+    "en": "Identify characters, setting, and story sequence (beginning, middle, end) and use the past tense.",
+    "fr": "Identifier personnages, lieu, temps et structure d'un récit et utiliser le passé composé.",
+    "es": "Identificar personajes, lugar, tiempo y secuencia de un relato y usar el pasado.",
+    "ar": "تحديد الشخصيات والمكان والزمان وتسلسل القصة (البداية، الوسط، النهاية) واستخدام الزمن الماضي.",
+    "uk": "Визначати персонажів, місце, час і послідовність подій та вживати минулий час.",
+    "zh": "找出故事的人物、地点、时间和结构（开头、发展、结尾）并使用过去时。"
+  },
+  "Usare parole chiave, mappe concettuali, causa-effetto e scalette per studiare e fare una breve esposizione orale.": {
+    "en": "Use keywords, concept maps, cause-and-effect, and outlines to study and give a short oral presentation.",
+    "fr": "Utiliser mots-clés, cartes mentales, cause-effet et plans pour étudier et faire un exposé oral.",
+    "es": "Usar palabras clave, mapas conceptuales, causa-efecto y guiones para estudiar y exponer.",
+    "ar": "استخدام الكلمات المفتاحية وخرائط المفاهيم والسبب والنتيجة والخطط للدراسة والعرض الشفهي.",
+    "uk": "Використовувати ключові слова, схеми, причинно-наслідкові зв'язки та план для виступу.",
+    "zh": "运用关键词、概念图、因果关系和提纲进行学科学习与简短口头展示。"
+  },
+  "Celebrare i progressi delle 30 ore con il Gran Torneo a squadre sui 4 giochi e completare il Portfolio L2 «Cosa so fare in italiano!».": {
+    "en": "Celebrate 30 hours of progress with the Grand Team Tournament and complete your L2 Can-Do Portfolio!",
+    "fr": "Célébrer les progrès des 30 heures avec le Grand Tournoi et compléter ton Portfolio L2 !",
+    "es": "¡Celebrar el progreso de las 30 horas con el Gran Torneo por equipos y completar el Portfolio L2!",
+    "ar": "الاحتفال بتقدّم 30 ساعة بالبطولة الختامية الكبرى للفرق وإكمال ملف الإنجاز L2!",
+    "uk": "Відсвяткувати прогрес за 30 годин Великим турніром команд і заповнити Портфоліо L2!",
+    "zh": "通过四大游戏终极团体赛庆祝30小时进步，并完成L2“我能用意大利语做什么”档案！"
+  },
+  "Com'erano le case nel tuo Paese d'origine? C'era un cortile, una terrazza o un oggetto speciale a cui sei legato?": {
+    "en": "What were homes like in your home country? Was there a courtyard, terrace, or special object you love?",
+    "fr": "Comment étaient les maisons dans ton pays ? Y avait-il une cour, une terrasse ou un objet cher ?",
+    "es": "¿Cómo eran las casas en tu país? ¿Había patio, terraza o algún objeto especial?",
+    "ar": "كيف كانت المنازل في بلدك الأصلي؟ هل كان فيها فناء أو شرفة أو شيء مميّز تحبّه؟",
+    "uk": "Якими були будинки у твоїй країні? Чи було подвір'я, тераса чи особлива річ?",
+    "zh": "你家乡的房子是什么样的？有没有院子、露台或让你难忘的特别物品？"
+  },
+  "Com'è fatto il quartiere o il villaggio da cui vieni? Qual era il luogo più frequentato da bambini e ragazzi?": {
+    "en": "What is your home neighborhood or village like? Where did kids and teens gather most?",
+    "fr": "Comment est ton quartier ou village d'origine ? Quel était le lieu le plus fréquenté par les jeunes ?",
+    "es": "¿Cómo es tu barrio o pueblo de origen? ¿Cuál era el lugar más visitado por los jóvenes?",
+    "ar": "كيف يبدو الحيّ أو القرية التي جئت منها؟ وما أكثر مكان كان يلتقي فيه الأطفال والشباب؟",
+    "uk": "Яким є твій рідний район чи село? Де найчастіше збиралися діти й підлітки?",
+    "zh": "你来自的社区或村庄是什么样的？孩子们和青少年最常去的地方是哪里？"
+  },
+  "Com'è il mercato nel tuo Paese d'origine? Si contratta il prezzo, ci sono bancarelle di spezie o negozi speciali?": {
+    "en": "What is the market like in your home country? Do people bargain, or are there spice stalls and special shops?",
+    "fr": "Comment est le marché dans ton pays ? Négocie-t-on les prix, y a-t-il des étals d'épices ?",
+    "es": "¿Cómo es el mercado en tu país? ¿Se regatea el precio o hay puestos de especias y tiendas especiales?",
+    "ar": "كيف يكون السوق في بلدك الأصلي؟ هل يوجد تفاوض على الأسعار أو أكشاك توابل ومتاجر مميّزة؟",
+    "uk": "Який ринок у твоїй країні? Чи торгуються там, чи є прилавки зі спеціями?",
+    "zh": "你家乡的集市是什么样的？可以讨价还价吗？有香料摊或特色小店吗？"
+  },
+  "Quali mezzi di trasporto si usano di più nella città o nel paese da cui vieni? Com'è il meteo nella stagione che preferisci?": {
+    "en": "Which means of transport are used most in your hometown? What is the weather like in your favorite season?",
+    "fr": "Quels transports utilise-t-on le plus dans ta ville d'origine ? Quel temps fait-il dans ta saison préférée ?",
+    "es": "¿Qué transportes se usan más en tu ciudad de origen? ¿Qué tiempo hace en tu estación favorita?",
+    "ar": "ما وسائل النقل الأكثر استخداماً في مدينتك الأصلية؟ وكيف يكون الطقس في فصلك المفضّل؟",
+    "uk": "Яким транспортом найчастіше користуються у твоєму рідному місті? Яка погода в улюблену пору року?",
+    "zh": "你的家乡最常用什么交通工具？你最喜欢的季节天气怎么样？"
+  },
+  "Ricordi una favola, una leggenda o un racconto tradizionale famoso nel tuo Paese d'origine? Chi era il protagonista?": {
+    "en": "Do you remember a famous fable, legend, or traditional tale from your country? Who was the main character?",
+    "fr": "Te souviens-tu d'une fable ou légende célèbre de ton pays ? Qui était le personnage principal ?",
+    "es": "¿Recuerdas una fábula, leyenda o cuento tradicional de tu país? ¿Quién era el protagonista?",
+    "ar": "هل تتذكّر قصة أو أسطورة تقليدية مشهورة من بلدك الأصلي؟ ومن كان بطلها؟",
+    "uk": "Чи пам'ятаєш відому казку або легенду твоєї країни? Хто був головним героєм?",
+    "zh": "你还记得家乡著名的寓言、传说或传统故事吗？主角是谁？"
+  },
+  "Qual è la materia di studio che ti piace di più? Nel tuo Paese quali strumenti usavate per studiare (mappe, schemi, quaderni)?": {
+    "en": "Which school subject do you enjoy most? In your country, what tools did you use to study (maps, charts, notebooks)?",
+    "fr": "Quelle matière scolaire préfères-tu ? Dans ton pays, quels outils utilisais-tu pour étudier ?",
+    "es": "¿Qué asignatura te gusta más? ¿Qué herramientas usabas para estudiar en tu país?",
+    "ar": "ما المادة الدراسية التي تحبّها أكثر؟ وما الأدوات التي كنتم تستخدمونها للدراسة في بلدك؟",
+    "uk": "Який шкільний предмет тобі подобається найбільше? Якими схемами чи зошитами ви користувалися?",
+    "zh": "你最喜欢哪门学科？在你的国家你们通常用什么工具学习（地图、图表、笔记本）？"
   }
 });

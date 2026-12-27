@@ -64,6 +64,17 @@
             '.c30l-ic-chip:hover{background:#fef3c7;border-color:#b45309;}',
             '.c30l-exit-box{background:#f0fdfa;border:2px solid #0f766e;border-radius:14px;padding:10px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;text-align:left;}',
             '.c30l-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-top:2px;}',
+            '.c30l-scene-row{display:flex;align-items:center;gap:12px;width:100%;}',
+            '.c30l-scene-img{width:230px;height:130px;object-fit:cover;border-radius:12px;border:2px solid #cbd5e1;background:#ffffff;flex-shrink:0;box-shadow:0 3px 10px rgba(15,23,42,0.08);}',
+            '.c30l-map-wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:10px;width:100%;align-items:stretch;}',
+            '.c30l-map-svg{width:100%;height:190px;border-radius:12px;border:2px solid #cbd5e1;background:#f8fafc;display:block;}',
+            '.c30l-map-node{cursor:pointer;transition:opacity 0.12s;}',
+            '.c30l-map-node:hover{opacity:0.86;}',
+            '.c30l-port-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:100%;}',
+            '.c30l-port-item{background:#ffffff;border:1.5px solid #cbd5e1;border-radius:10px;padding:6px 10px;display:flex;align-items:center;gap:8px;cursor:pointer;font-size:0.86rem;font-weight:700;color:#0f172a;text-align:left;min-height:42px;box-sizing:border-box;}',
+            '.c30l-port-item.checked{background:#dcfce7;border-color:#15803d;color:#14532d;}',
+            '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-scene-img{width:180px;height:102px;}',
+            '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-map-svg{height:155px;}',
             '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]){gap:5px;}',
             '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-hero{padding:6px 11px;gap:6px;}',
             '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-card{padding:7px 11px;gap:5px;}',
@@ -73,7 +84,7 @@
             '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-qprompt{font-size:0.8rem;}',
             '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-qbtn{min-height:34px;padding:3px 8px;font-size:0.78rem;}',
             '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .l2-block-trans,.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .l2-word-trans-pill{font-size:0.72rem !important;padding:1px 6px !important;margin-top:2px !important;}',
-            '@media (max-width:960px){.c30l-starters-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.c30l-vocab-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.c30l-two-col{grid-template-columns:1fr;}.c30l-dial-list{grid-template-columns:1fr;}}',
+            '@media (max-width:960px){.c30l-starters-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.c30l-vocab-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.c30l-two-col{grid-template-columns:1fr;}.c30l-dial-list{grid-template-columns:1fr;}.c30l-scene-row{flex-direction:column;align-items:stretch;}.c30l-scene-img{width:100%;height:150px;}.c30l-map-wrap{grid-template-columns:1fr;}.c30l-port-grid{grid-template-columns:1fr;}}',
             '@media (max-width:600px){.c30l-starters-grid{grid-template-columns:1fr;}.c30l-vocab-grid{grid-template-columns:1fr;}}'
         ].join('\n');
         document.head.appendChild(st);
@@ -638,8 +649,650 @@
                 { text: 'Nelle feste tradizionali nel mio Paese si porta...', speak: 'Nelle feste tradizionali nel mio Paese indossiamo abiti colorati.' }
             ],
             exitChallenge: 'Sfida lampo (+2 pt): «Valigia della gita» — una squadra nomina una stagione, l\'altra elenca 4 vestiti giusti in 15 secondi!'
+        },
+        {
+            n: 8,
+            pageId: 30018,
+            mod: 2,
+            modName: 'Mod. 2 · Vita Quotidiana',
+            title: 'La casa, le stanze e gli oggetti',
+            goal: 'Nominare le stanze e i mobili principali, usare «c\'è / ci sono» e descrivere dove si trovano gli oggetti.',
+            heroImage: 'assets/parla-con-me/casa_stanze_linea_chiara.jpg',
+            heroAlt: 'Illustrazione Linea Chiara delle stanze della casa',
+            gameId: 30003,
+            gameLabel: '💣 Apri Bomba di Parole (Stanze e Casa)',
+            quadernoPage: 1049,
+            quadernoLabel: '📙 Scheda Q2 · La Casa & C\'è / Ci sono',
+            warmupPrompt: 'Osserva la casa illustrata (15 min): indica una stanza alla LIM e chiedi alla classe cosa c\'è dentro; poi 2 round di Bomba di Parole sulle stanze e gli oggetti domestici.',
+            warmupStarters: [
+                { icon: '🛋️', word: 'In salotto c\'è...', sub: 'Singolare (c\'è)', speak: 'In salotto c\'è un divano comodo.' },
+                { icon: '🪑', word: 'In cucina ci sono...', sub: 'Plurale (ci sono)', speak: 'In cucina ci sono quattro sedie.' },
+                { icon: '📍', word: 'Sopra · Sotto · Vicino', sub: 'Indicare la posizione', speak: 'La lampada è sopra la scrivania.' },
+                { icon: '🛏️', word: 'La mia stanza preferita', sub: 'Descrivere la casa', speak: 'La mia stanza preferita è la camera da letto.' }
+            ],
+            vocab: [
+                { icon: '🍳', word: 'Cucina · Tavolo · Frigorifero', sub: 'Dove si cucina', speak: 'Cucina, tavolo, frigorifero, fornelli.' },
+                { icon: '🛋️', word: 'Salotto · Divano · Libreria', sub: 'Relax in famiglia', speak: 'Salotto, divano, lampada, libreria.' },
+                { icon: '🛏️', word: 'Camera · Letto · Scrivania', sub: 'Dormire e studiare', speak: 'Camera da letto, letto, armadio, scrivania.' },
+                { icon: '🚿', word: 'Bagno · Doccia · Lavandino', sub: 'Cura personale', speak: 'Bagno, doccia, specchio, lavandino.' },
+                { icon: '🪟', word: 'Finestra · Balcone · Porta', sub: 'Spazi e luce', speak: 'Finestra, balcone, porta d\'ingresso.' },
+                { icon: '📍', word: 'Dentro · Fuori · Accanto', sub: 'Preposizioni di luogo', speak: 'Dentro, fuori, sopra, sotto, accanto.' }
+            ],
+            dialogueTitle: '💬 Descrivo la mia casa a un compagno',
+            dialogue: [
+                { who: 'Elena', text: 'Dove abiti Karim? È grande la tua casa nuova?' },
+                { who: 'Karim', text: 'Abito al terzo piano vicino al parco: c\'è una cucina luminosa e un bel balcone.' },
+                { who: 'Elena', text: 'Hai una scrivania in camera per fare i compiti?' },
+                { who: 'Karim', text: 'Sì! Sotto la finestra c\'è la mia scrivania e accanto ci sono i miei libri.' }
+            ],
+            baseQuiz: [
+                {
+                    prompt: 'Completa scegliendo tra «c\'è» (1 oggetto) e «ci sono» (tanti oggetti): «In camera ___ un letto grande.»',
+                    opts: [
+                        { label: 'C\'È', ok: true, msg: 'Esatto! Un letto è singolare, quindi si usa C\'È!' },
+                        { label: 'CI SONO', ok: false, msg: 'Ci sono si usa al plurale (due letti): con un letto si usa C\'È!' }
+                    ]
+                },
+                {
+                    prompt: 'In quale stanza della casa si prepara la cena?',
+                    opts: [
+                        { label: 'In cucina', ok: true, msg: 'Bravissimo! La cena si prepara in cucina!' },
+                        { label: 'In bagno', ok: false, msg: 'In bagno ci si lava: si cucina in cucina!' }
+                    ]
+                }
+            ],
+            baseWorkbook: 'Disegna la pianta semplice di 4 stanze della tua casa (o della casa dei sogni) e scrivi 2 oggetti per ogni stanza.',
+            sfidaQuiz: [
+                {
+                    prompt: 'Completa correttamente al plurale: «Nel nostro salotto ___ due poltrone e molte piante.»',
+                    opts: [
+                        { label: 'ci sono', ok: true, msg: 'Perfetto! Con più elementi si usa CI SONO!' },
+                        { label: 'c\'è', ok: false, msg: 'Due poltrone è plurale: serve CI SONO!' }
+                    ]
+                },
+                {
+                    prompt: 'Il libro è appoggiato sul piano della scrivania. Quale frase è esatta?',
+                    opts: [
+                        { label: 'Il libro è sopra la scrivania.', ok: true, msg: 'Ottimo! "Sopra" indica la posizione sul piano!' },
+                        { label: 'Il libro è dentro il frigorifero.', ok: false, msg: 'Sulla scrivania si dice "sopra la scrivania"!' }
+                    ]
+                }
+            ],
+            sfidaWorkbook: 'Descrivi la tua stanza ideale in 5 frasi usando almeno due volte «c\'è», due volte «ci sono» e tre parole di posizione.',
+            icPrompt: 'Com\'erano le case nel tuo Paese d\'origine? C\'era un cortile, una terrazza o un oggetto speciale a cui sei legato?',
+            icStarters: [
+                { text: 'Nel mio Paese le case spesso hanno...', speak: 'Nel mio Paese le case spesso hanno un bel cortile o una terrazza.' },
+                { text: 'Nella mia stanza non può mai mancare...', speak: 'Nella mia stanza non può mai mancare un oggetto della mia famiglia.' }
+            ],
+            exitChallenge: 'Sfida lampo (+2 pt): «Caccia all\'oggetto in casa» — una squadra dice una stanza, l\'altra elenca 4 mobili/oggetti in 15 secondi!'
+        },
+        {
+            n: 9,
+            pageId: 30019,
+            mod: 3,
+            modName: 'Mod. 3 · Territorio & Città',
+            title: 'Tempo libero, sport e feste dell\'anno',
+            goal: 'Parlare di hobby, sport e musica, fare inviti gentili e raccontare le festività dell\'anno.',
+            gameId: 30004,
+            gameLabel: '🔤 Apri Fabbrica di Parole (Sport & Feste)',
+            quadernoPage: 1089,
+            quadernoLabel: '📙 Scheda Q2 · Sport, Musica & Feste',
+            warmupPrompt: 'Statua dello sport (15 min): a turno uno studente mima uno sport o un hobby e le due squadre indovinano il verbo; poi 1 manche di Fabbrica di Parole alla LIM.',
+            warmupStarters: [
+                { icon: '⚽', word: 'Nel tempo libero gioco a...', sub: 'Sport di squadra', speak: 'Nel tempo libero gioco a pallavolo.' },
+                { icon: '🎵', word: 'Mi piace ascoltare musica', sub: 'Passioni e hobby', speak: 'Mi piace ascoltare musica e disegnare.' },
+                { icon: '📩', word: 'Ti va di venire al parco?', sub: 'Fare un invito', speak: 'Sabato ti va di venire al parco con noi?' },
+                { icon: '🎉', word: 'Tanti auguri! / Buona festa!', sub: 'Auguri festivi', speak: 'Tanti auguri e buona festa!' }
+            ],
+            vocab: [
+                { icon: '⚽', word: 'Calcio · Pallavolo · Basket', sub: 'Sport di squadra', speak: 'Calcio, pallavolo, pallacanestro.' },
+                { icon: '🏊', word: 'Nuoto · Bici · Corsa', sub: 'Sport individuali', speak: 'Nuoto, ciclismo, corsa, pattinaggio.' },
+                { icon: '🎸', word: 'Musica · Disegno · Lettura', sub: 'Hobby creativi', speak: 'Ascoltare musica, suonare, disegnare, leggere.' },
+                { icon: '🎬', word: 'Cinema · Parco · Biblioteca', sub: 'Luoghi del tempo libero', speak: 'Andare al cinema, al parco o in biblioteca.' },
+                { icon: '🎉', word: 'Capodanno · Primavera · Feste', sub: 'Ricorrenze dell\'anno', speak: 'Capodanno, feste di primavera, feste di fine anno.' },
+                { icon: '🤝', word: 'Volentieri! / Mi dispiace...', sub: 'Accettare o rifiutare', speak: 'Sì, volentieri! Mi dispiace, oggi non posso.' }
+            ],
+            dialogueTitle: '💬 Ci vediamo sabato pomeriggio?',
+            dialogue: [
+                { who: 'Luca', text: 'Ciao Nadia! Sabato pomeriggio ti va di giocare a pallavolo al parco?' },
+                { who: 'Nadia', text: 'Sì, volentieri! A che ora vi trovate davanti al cancello?' },
+                { who: 'Luca', text: 'Alle quattro! Viene anche Youssef con il pallone nuovo.' },
+                { who: 'Nadia', text: 'Perfetto, porto la bottiglia d\'acqua e poi facciamo merenda insieme!' }
+            ],
+            baseQuiz: [
+                {
+                    prompt: 'Un compagno ti invita al parco sabato e tu vuoi andare. Come rispondi?',
+                    opts: [
+                        { label: 'Sì, volentieri!', ok: true, msg: 'Esatto! "Sì, volentieri!" è la risposta cordiale perfetta!' },
+                        { label: 'Buon compleanno!', ok: false, msg: 'Per accettare un invito si dice "Sì, volentieri!"!' }
+                    ]
+                },
+                {
+                    prompt: 'Quale verbo si usa con gli sport come calcio, pallavolo e basket?',
+                    opts: [
+                        { label: 'GIOCARE A (gioco a calcio)', ok: true, msg: 'Bravissimo! Con gli sport con la palla si usa GIOCARE A!' },
+                        { label: 'MANGIARE A', ok: false, msg: 'Con gli sport di squadra si usa GIOCARE A!' }
+                    ]
+                }
+            ],
+            baseWorkbook: 'Scrivi 3 cose che ami fare nel tempo libero («Mi piace...») e 1 cosa che non ami fare («Non mi piace...»).',
+            sfidaQuiz: [
+                {
+                    prompt: 'Non puoi partecipare a una festa sabato perché hai un impegno in famiglia. Come rifiuti gentilmente?',
+                    opts: [
+                        { label: 'Grazie dell\'invito, mi dispiace ma sabato non posso!', ok: true, msg: 'Perfetto! Ringrazi e spieghi con gentilezza!' },
+                        { label: 'Non vengo, ciao.', ok: false, msg: 'Meglio usare sempre una formula gentile: Grazie, mi dispiace ma non posso!' }
+                    ]
+                },
+                {
+                    prompt: 'Quale frase è grammaticalmente corretta per parlare di un hobby abituale?',
+                    opts: [
+                        { label: 'Ogni martedì vado in piscina con mia sorella.', ok: true, msg: 'Ottimo! "Vado in piscina" è perfetto!' },
+                        { label: 'Ogni martedì vado a piscina con mia sorella.', ok: false, msg: 'Con "piscina" si usa la preposizione IN: vado IN piscina!' }
+                    ]
+                }
+            ],
+            sfidaWorkbook: 'Scrivi un breve messaggio d\'invito (4 righe) per un pomeriggio di sport o musica di classe: giorno, ora, luogo e cosa portare.',
+            icPrompt: 'Qual è la festa più importante nel tuo Paese d\'origine? Quale sport o gioco amavi fare con gli amici?',
+            icStarters: [
+                { text: 'Nel mio Paese la festa più bella è ... e festeggiamo con...', speak: 'Nel mio Paese la festa più bella si festeggia con musica e dolci.' },
+                { text: 'Con i miei amici nel tempo libero giocavo spesso a...', speak: 'Con i miei amici nel tempo libero giocavo spesso all\'aperto.' }
+            ],
+            exitChallenge: 'Sfida lampo (+2 pt): «Invito lampo» — 2 studenti per squadra improvvisano un mini-invito di 3 battute (invito, ora/luogo, risposta)!'
+        },
+        {
+            n: 10,
+            pageId: 30020,
+            mod: 3,
+            modName: 'Mod. 3 · Territorio & Città',
+            title: 'Il quartiere, la mappa e i percorsi',
+            goal: 'Orientarsi sulla mappa del quartiere, nominare i servizi pubblici e dare/capire indicazioni stradali.',
+            heroImage: 'assets/parla-con-me/quartiere_linea_chiara.jpg',
+            heroAlt: 'Illustrazione Linea Chiara del quartiere con negozi e ragazzi',
+            interactiveMap: true,
+            gameId: 30005,
+            gameLabel: '🧩 Apri Costruisci la Frase (Nel Quartiere)',
+            quadernoPage: 1065,
+            quadernoLabel: '📙 Scheda Q2 · Indicazioni Stradali',
+            warmupPrompt: 'Robot in aula (15 min): uno studente guida un compagno bendato (o con il dito sulla LIM) dicendo «vai dritto, gira a destra, gira a sinistra, fermati!»; poi 2 turni di Costruisci la Frase.',
+            warmupStarters: [
+                { icon: '⬆️', word: 'Vai sempre dritto', sub: 'Proseguire', speak: 'Vai sempre dritto fino alla piazza.' },
+                { icon: '↪️', word: 'Gira a destra / sinistra', sub: 'Cambiare strada', speak: 'Al semaforo gira a destra, poi gira a sinistra.' },
+                { icon: '🦓', word: 'Attraversa sulle strisce', sub: 'Sicurezza stradale', speak: 'Attraversa la strada sulle strisce pedonali.' },
+                { icon: '🗺️', word: 'Scusi, dov\'è la biblioteca?', sub: 'Chiedere strada', speak: 'Scusi, dov\'è la biblioteca comunale?' }
+            ],
+            vocab: [
+                { icon: '🏫', word: 'Scuola', sub: 'Punto di partenza', speak: 'La scuola è su Via Roma.' },
+                { icon: '📚', word: 'Biblioteca', sub: 'Di fronte al parco', speak: 'La biblioteca è a destra della piazza.' },
+                { icon: '🌳', word: 'Parco pubblico', sub: 'Area verde', speak: 'Il parco è dietro la scuola.' },
+                { icon: '🥐', word: 'Fornaio / Panificio', sub: 'All\'angolo della piazza', speak: 'Il fornaio è all\'angolo di Piazza Sole.' },
+                { icon: '➕', word: 'Farmacia', sub: 'Vicino alla fermata', speak: 'La farmacia è vicino alla fermata dell\'autobus.' },
+                { icon: '🚌', word: 'Fermata autobus', sub: 'Su Viale Stazione', speak: 'La fermata dell\'autobus è davanti alla farmacia.' }
+            ],
+            dialogueTitle: '💬 Come arrivo alla biblioteca dalla scuola?',
+            dialogue: [
+                { who: 'Sara', text: 'Scusa Marco, sai dov\'è la biblioteca del quartiere?' },
+                { who: 'Marco', text: 'Certo! Esci dalla scuola, vai dritto fino a Piazza Sole.' },
+                { who: 'Sara', text: 'Poi devo girare a destra o a sinistra?' },
+                { who: 'Marco', text: 'Gira a destra dopo il fornaio: la biblioteca è proprio davanti al parco!' }
+            ],
+            baseQuiz: [
+                {
+                    prompt: 'Guarda la mappa del quartiere: dove si comprano le medicine se hai la febbre?',
+                    opts: [
+                        { label: 'In farmacia', ok: true, msg: 'Esatto! Le medicine si trovano in farmacia!' },
+                        { label: 'Dal fornaio', ok: false, msg: 'Dal fornaio si compra il pane: le medicine sono in farmacia!' }
+                    ]
+                },
+                {
+                    prompt: 'Vuoi chiedere indicazioni a una persona per strada. Come inizi la frase?',
+                    opts: [
+                        { label: 'Scusi, dov\'è la fermata dell\'autobus?', ok: true, msg: 'Bravissimo! "Scusi, dov\'è..." è la formula educata e chiara!' },
+                        { label: 'Ehi, fermata!', ok: false, msg: 'Con gli sconosciuti si inizia sempre con "Scusi, dov\'è...?"!' }
+                    ]
+                }
+            ],
+            baseWorkbook: 'Disegna una mini-mappa dal portone di casa tua alla scuola (o a un parco) segnando 3 punti di riferimento.',
+            sfidaQuiz: [
+                {
+                    prompt: 'Sulla mappa: sei alla Scuola e vuoi andare al Fornaio passando da Piazza Sole. Quale indicazione è corretta?',
+                    opts: [
+                        { label: 'Vai dritto fino alla piazza e attraversa sulle strisce verso l\'angolo.', ok: true, msg: 'Perfetto! Indicazione precisa e sicura!' },
+                        { label: 'Torna dentro la palestra e sali al terzo piano.', ok: false, msg: 'Per raggiungere il fornaio si esce su Via Roma e si va verso la piazza!' }
+                    ]
+                },
+                {
+                    prompt: 'Quale preposizione indica che due edifici si trovano uno davanti all\'altro ai due lati della via?',
+                    opts: [
+                        { label: 'Di fronte a', ok: true, msg: 'Esatto! "Di fronte a" significa proprio dall\'altro lato della strada!' },
+                        { label: 'Dentro a', ok: false, msg: '"Dentro" significa all\'interno: davanti dall\'altro lato si dice "di fronte a"!' }
+                    ]
+                }
+            ],
+            sfidaWorkbook: 'Scrivi le indicazioni complete (4 passaggi) per andare dalla Scuola alla Farmacia o alla Biblioteca usando dritto, destra, sinistra, attraversa.',
+            icPrompt: 'Com\'è fatto il quartiere o il villaggio da cui vieni? Qual era il luogo più frequentato da bambini e ragazzi?',
+            icStarters: [
+                { text: 'Nel mio quartiere d\'origine c\'era una grande ... dove...', speak: 'Nel mio quartiere d\'origine c\'era una piazza molto vivace.' },
+                { text: 'Qui nel mio nuovo quartiere il posto che mi piace di più è...', speak: 'Qui nel mio nuovo quartiere mi piace molto il parco e la biblioteca.' }
+            ],
+            exitChallenge: 'Sfida lampo (+2 pt): «Navigatore sulla Mappa» — il prof sceglie partenza e arrivo sulla mappa SVG e le squadre guidano a voce senza errori!'
+        },
+        {
+            n: 11,
+            pageId: 30021,
+            mod: 3,
+            modName: 'Mod. 3 · Territorio & Città',
+            title: 'Negozi, spesa, prezzi e dialoghi reali',
+            goal: 'Riconoscere i negozi di quartiere, chiedere prezzi e quantità, leggere uno scontrino reale e pagare.',
+            heroImage: 'assets/parla-con-me/negozi_mercato_linea_chiara.jpg',
+            heroAlt: 'Illustrazione Linea Chiara del fornaio e banco frutta nel quartiere',
+            gameId: 30003,
+            gameLabel: '💣 Apri Bomba di Parole (Cibi & Negozi)',
+            quadernoPage: 1052,
+            quadernoLabel: '📙 Scheda Q2 · Fare la Spesa',
+            warmupPrompt: 'Mercato in aula (15 min): mostriamo 4 prezzi alla LIM (€ 1,50 · € 2,20 · € 0,80 · € 5,00) e leggiamoli ad alta voce in euro e centesimi; poi 2 round di Bomba di Parole.',
+            warmupStarters: [
+                { icon: '💶', word: 'Quanto costa?', sub: 'Chiedere il prezzo', speak: 'Scusi, quanto costa un chilo di mele?' },
+                { icon: '🥖', word: 'Vorrei mezzo chilo di...', sub: 'Chiedere quantità', speak: 'Buongiorno, vorrei mezzo chilo di pane.' },
+                { icon: '🧾', word: 'Ecco lo scontrino e il resto', sub: 'Alla cassa', speak: 'Ecco lo scontrino e il resto, grazie!' },
+                { icon: '🛍️', word: 'Posso pagare in contanti?', sub: 'Pagare al negozio', speak: 'Posso pagare in contanti o con la carta?' }
+            ],
+            vocab: [
+                { icon: '🥖', word: 'Panificio / Fornaio', sub: 'Pane, pizza, focaccia', speak: 'Al panificio compro il pane caldo.' },
+                { icon: '🍎', word: 'Fruttivendolo / Mercato', sub: 'Frutta e verdura fresca', speak: 'Al mercato compro frutta e verdura.' },
+                { icon: '🛒', word: 'Supermercato', sub: 'Spesa completa', speak: 'Al supermercato uso il carrello e vado alla cassa.' },
+                { icon: '📚', word: 'Cartoleria / Libreria', sub: 'Quaderni, penne, libri', speak: 'In cartoleria compro quaderni e matite.' },
+                { icon: '⚖️', word: 'Un chilo · Un etto · Un litro', sub: 'Misure reali', speak: 'Un chilo di arance, due etti di formaggio, un litro di latte.' },
+                { icon: '🧾', word: 'Scontrino · Prezzo · Resto', sub: 'Parole della cassa', speak: 'Controllo il prezzo, pago e prendo lo scontrino e il resto.' }
+            ],
+            dialogueTitle: '💬 Al mercato di quartiere (Scontrino: Mele € 2,40 + Pane € 1,60 = € 4,00)',
+            dialogue: [
+                { who: 'Negoziante', text: 'Buongiorno ragazzi! Cosa desiderate oggi?' },
+                { who: 'Amina', text: 'Buongiorno! Vorrei un chilo di mele rosse e due panini, per favore.' },
+                { who: 'Negoziante', text: 'Ecco qui! Le mele sono € 2,40 e il pane € 1,60: in tutto sono 4 euro.' },
+                { who: 'Amina', text: 'Ecco una banconota da 5 euro. Grazie per il resto e buona giornata!' }
+            ],
+            baseQuiz: [
+                {
+                    prompt: 'Devi comprare un quaderno nuovo e due penne blu. In quale negozio vai?',
+                    opts: [
+                        { label: 'In cartoleria', ok: true, msg: 'Esatto! Quaderni e penne si comprano in cartoleria!' },
+                        { label: 'Dal fruttivendolo', ok: false, msg: 'Dal fruttivendolo si vende frutta: per i quaderni vai in cartoleria!' }
+                    ]
+                },
+                {
+                    prompt: 'Sullo scontrino leggi: Pane € 1,50 + Succo € 1,50. Quanto spendi in totale?',
+                    opts: [
+                        { label: '3 euro (€ 3,00)', ok: true, msg: 'Bravissimo! 1,50 + 1,50 fa esattamente 3 euro!' },
+                        { label: '10 euro (€ 10,00)', ok: false, msg: 'Somma i due prezzi: € 1,50 + € 1,50 = € 3,00!' }
+                    ]
+                }
+            ],
+            baseWorkbook: 'Scrivi una lista della spesa di 6 prodotti dividendoli tra Panificio, Fruttivendolo e Cartoleria.',
+            sfidaQuiz: [
+                {
+                    prompt: 'Spendi € 3,50 e paghi con una banconota da € 5,00. Quanto resto devi ricevere?',
+                    opts: [
+                        { label: '€ 1,50 (un euro e cinquanta)', ok: true, msg: 'Perfetto! 5,00 meno 3,50 fa 1 euro e 50 centesimi!' },
+                        { label: '€ 2,50 (due euro e cinquanta)', ok: false, msg: 'Calcola bene: 5,00 − 3,50 = € 1,50!' }
+                    ]
+                },
+                {
+                    prompt: 'Quale domanda usi per sapere il costo di più oggetti (es. le arance, plurale)?',
+                    opts: [
+                        { label: 'Quanto costano le arance?', ok: true, msg: 'Esatto! Con il plurale si usa COSTANO!' },
+                        { label: 'Quanto costa le arance?', ok: false, msg: 'Le arance è plurale: si chiede "Quanto costano le arance?"!' }
+                    ]
+                }
+            ],
+            sfidaWorkbook: 'Scrivi un dialogo completo di 6 battute tra cliente e negoziante (saluto, 2 prodotti, prezzo, pagamento con resto, saluto finale).',
+            icPrompt: 'Com\'è il mercato nel tuo Paese d\'origine? Si contratta il prezzo, ci sono bancarelle di spezie o negozi speciali?',
+            icStarters: [
+                { text: 'Nel mio Paese al mercato si trovano spesso...', speak: 'Nel mio Paese al mercato si trovano spezie, frutta fresca e tessuti.' },
+                { text: 'La moneta del mio Paese si chiama...', speak: 'La moneta del mio Paese ha un nome e colori diversi dall\'euro.' }
+            ],
+            exitChallenge: 'Sfida lampo (+2 pt): «Alla cassa in 20 secondi» — il prof dà una lista da 2 articoli e una banconota, le squadre calcolano totale e resto in italiano!'
+        },
+        {
+            n: 12,
+            pageId: 30022,
+            mod: 3,
+            modName: 'Mod. 3 · Territorio & Città',
+            title: 'Trasporti, meteo e stagioni in città',
+            goal: 'Scegliere il mezzo di trasporto giusto, leggere un orario dei bus/treni e descrivere le previsioni meteo.',
+            gameId: 30006,
+            gameLabel: '🎯 Apri Lampo Visivo (Trasporti & Meteo)',
+            quadernoPage: 1068,
+            quadernoLabel: '📙 Scheda Q2 · I Trasporti',
+            warmupPrompt: 'Previsioni in diretta (15 min): uno studente fa il «meteorologo alla LIM» mimando sole, pioggia, vento o neve; poi 4 turni di Lampo Visivo su trasporti e stagioni.',
+            warmupStarters: [
+                { icon: '🚌', word: 'Vado a scuola in autobus', sub: 'Mezzo pubblico', speak: 'Vado a scuola in autobus o a piedi.' },
+                { icon: '🎫', word: 'Devo timbrare il biglietto', sub: 'Regola sui mezzi', speak: 'Quando salgo sul bus timbro sempre il biglietto.' },
+                { icon: '🌧️', word: 'Oggi piove, prendo l\'ombrello', sub: 'Descrivere il meteo', speak: 'Oggi piove forte, prendo l\'ombrello!' },
+                { icon: '🚆', word: 'A che ora parte il treno?', sub: 'Orari e binario', speak: 'Scusi, a che ora parte il treno per Firenze?' }
+            ],
+            vocab: [
+                { icon: '🚌', word: 'Autobus · Tram · Metro', sub: 'Trasporti urbani', speak: 'Autobus, tram, metropolitana.' },
+                { icon: '🚆', word: 'Treno · Stazione · Binario', sub: 'Viaggiare tra città', speak: 'Treno, stazione, binario tre, partenza, arrivo.' },
+                { icon: '🚲', word: 'Bicicletta · A piedi', sub: 'Mobilità sostenibile', speak: 'In bicicletta, a piedi sulla pista ciclabile.' },
+                { icon: '🎫', word: 'Biglietto · Abbonamento', sub: 'Titoli di viaggio', speak: 'Biglietto, abbonamento mensile, fermata.' },
+                { icon: '☀️', word: 'Soleggiato · Nuvoloso · Ventoso', sub: 'Cielo e tempo', speak: 'Soleggiato, nuvoloso, ventoso.' },
+                { icon: '🌧️', word: 'Pioggia · Neve · Temporale', sub: 'Precipitazioni', speak: 'Pioggia, neve, nebbia, temporale.' }
+            ],
+            dialogueTitle: '💬 Alla fermata del bus con la pioggia',
+            dialogue: [
+                { who: 'Lin', text: 'Guarda che nuvole scure! Sta iniziando a piovere.' },
+                { who: 'Mateo', text: 'Meno male che ho l\'ombrello! A che ora passa il numero 12?' },
+                { who: 'Lin', text: 'Leggo sul tabellone: arriva tra cinque minuti, alle 14:10.' },
+                { who: 'Mateo', text: 'Hai l\'abbonamento nello zaino? Ricordiamoci di scendere alla quarta fermata!' }
+            ],
+            baseQuiz: [
+                {
+                    prompt: 'Scegli la preposizione corretta: «Ogni mattina vengo a scuola ___ piedi, mentre mio fratello viene ___ autobus.»',
+                    opts: [
+                        { label: 'a piedi / in autobus', ok: true, msg: 'Esatto! Si dice sempre A PIEDI e IN AUTOBUS / IN TRENO / IN BICI!' },
+                        { label: 'in piedi / a autobus', ok: false, msg: 'Ricorda la regola d\'oro: A piedi, ma IN autobus!' }
+                    ]
+                },
+                {
+                    prompt: 'Sul tabellone in stazione leggi: «Treno per Roma · Binario 4 · Partenza 10:30». Dove devi andare?',
+                    opts: [
+                        { label: 'Al binario 4 prima delle 10:30', ok: true, msg: 'Bravissimo! Sai leggere benissimo il tabellone della stazione!' },
+                        { label: 'Al binario 10 alle 4:00', ok: false, msg: 'Rileggi bene i numeri: Binario 4, partenza alle 10:30!' }
+                    ]
+                }
+            ],
+            baseWorkbook: 'Disegna 4 simboli del meteo (sole, nuvole, pioggia, neve) e scrivi accanto il mezzo di trasporto migliore per quel giorno.',
+            sfidaQuiz: [
+                {
+                    prompt: 'Perché spostarsi a piedi o in bicicletta su tragitti brevi fa bene alla città?',
+                    opts: [
+                        { label: 'Non inquina l\'aria e fa bene alla salute', ok: true, msg: 'Perfetto! Mobilità sostenibile = aria pulita e movimento!' },
+                        { label: 'Perché fa arrivare più traffico in centro', ok: false, msg: 'Bici e camminata riducono il traffico e l\'inquinamento!' }
+                    ]
+                },
+                {
+                    prompt: 'Quale parola indica il documento che ti permette di prendere l\'autobus tutto il mese senza comprare biglietti ogni giorno?',
+                    opts: [
+                        { label: 'L\'abbonamento mensile', ok: true, msg: 'Ottimo! L\'abbonamento vale per tutto il mese o l\'anno scolastico!' },
+                        { label: 'Lo scontrino del bar', ok: false, msg: 'Per viaggiare tutto il mese serve l\'abbonamento!' }
+                    ]
+                }
+            ],
+            sfidaWorkbook: 'Scrivi un mini-bollettino meteo di 4 frasi per il weekend nella tua città e consiglia come vestirsi e come spostarsi.',
+            icPrompt: 'Quali mezzi di trasporto si usano di più nella città o nel paese da cui vieni? Com\'è il meteo nella stagione che preferisci?',
+            icStarters: [
+                { text: 'Nel mio Paese ci si sposta spesso con...', speak: 'Nel mio Paese ci si sposta spesso in autobus, treno o bicicletta.' },
+                { text: 'La stagione che amo di più è ... perché...', speak: 'La stagione che amo di più è la primavera perché c\'è il sole.' }
+            ],
+            exitChallenge: 'Sfida lampo (+2 pt): «Indovina il mezzo!» — una squadra descrive un trasporto in 2 indizi («viaggia sui binari, ha molti vagoni») e l\'altra indovina!'
+        },
+        {
+            n: 13,
+            pageId: 30023,
+            mod: 4,
+            modName: 'Mod. 4 · Studio & Traguardo',
+            title: 'Leggere, capire e raccontare brevi storie',
+            goal: 'Individuare personaggi, luogo, tempo e sequenza di un racconto (inizio, sviluppo, finale) e usare il passato prossimo.',
+            gameId: 30005,
+            gameLabel: '🧩 Apri Costruisci la Frase (Raccontare)',
+            quadernoPage: 107,
+            quadernoLabel: '📗 Antologia A1 · Episodio 1',
+            warmupPrompt: 'Storia a staffetta (15 min): il prof dice l\'inizio («Ieri mattina un gatto curioso è entrato in cortile...») e ogni studente aggiunge 1 frase; poi 2 turni di Costruisci la Frase.',
+            warmupStarters: [
+                { icon: '📖', word: 'Chi? Dove? Quando?', sub: 'Le 3 domande chiave', speak: 'In una storia cerchiamo sempre chi, dove e quando.' },
+                { icon: '⏳', word: 'Ieri ho visto / sono andato', sub: 'Passato prossimo', speak: 'Ieri sono andato al parco e ho visto uno scoiattolo.' },
+                { icon: '🔗', word: 'All\'inizio · Poi · Alla fine', sub: 'Struttura narrativa', speak: 'All\'inizio c\'è un problema, poi trovano un\'idea, alla fine festeggiano.' },
+                { icon: '💡', word: 'Secondo me la storia insegna...', sub: 'Esprimere opinioni', speak: 'Secondo me questa storia insegna il valore dell\'amicizia.' }
+            ],
+            vocab: [
+                { icon: '🧑', word: 'Protagonista / Personaggi', sub: 'Chi vive la storia', speak: 'Il protagonista è il personaggio principale.' },
+                { icon: '🗺️', word: 'Luogo e Tempo', sub: 'Dove e quando succede', speak: 'Ogni racconto ha un luogo e un tempo.' },
+                { icon: '🎬', word: 'Inizio · Sviluppo · Finale', sub: 'Le 3 parti del racconto', speak: 'Inizio, sviluppo e finale.' },
+                { icon: '⚡', word: 'Problema e Soluzione', sub: 'Il cuore dell\'avventura', speak: 'Il problema fa iniziare l\'avventura, poi arriva la soluzione.' },
+                { icon: '🔙', word: 'Ho letto · Ho trovato · È arrivato', sub: 'Verbi al passato', speak: 'Ho letto, ho trovato, abbiamo scoperto, è arrivato.' },
+                { icon: '✨', word: 'All\'improvviso / Finalmente', sub: 'Parole per coinvolgere', speak: 'All\'improvviso, dopo poco, finalmente!' }
+            ],
+            dialogueTitle: '📖 Mini-racconto originale: «La chiave nel cortile della scuola»',
+            dialogue: [
+                { who: 'Inizio', text: 'Ieri mattina, prima della campanella, Sofia ha trovato una piccola chiave d\'ottone vicino a un albero.' },
+                { who: 'Sviluppo 1', text: 'Con il suo amico Omar ha chiesto al collaboratore scolastico e in segreteria di chi fosse.' },
+                { who: 'Sviluppo 2', text: 'All\'improvviso il custode ha sorriso: era la chiave dell\'armadietto dei palloni da pallavolo!' },
+                { who: 'Finale', text: 'Alla fine tutta la classe ha ringraziato Sofia e Omar e ha giocato una bellissima partita.' }
+            ],
+            baseQuiz: [
+                {
+                    prompt: 'Nel mini-racconto sopra, CHI ha trovato la chiave d\'ottone in cortile?',
+                    opts: [
+                        { label: 'Sofia', ok: true, msg: 'Esatto! Sofia ha trovato la chiave vicino a un albero!' },
+                        { label: 'Il gatto del custode', ok: false, msg: 'Rileggi l\'inizio: la protagonista che trova la chiave è Sofia!' }
+                    ]
+                },
+                {
+                    prompt: 'Quale parola collega l\'ultima parte di una storia?',
+                    opts: [
+                        { label: 'Alla fine / Finalmente', ok: true, msg: 'Bravissimo! "Alla fine" introduce la conclusione della storia!' },
+                        { label: 'Prima di iniziare', ok: false, msg: 'Per chiudere un racconto si usa "Alla fine" o "Finalmente"!' }
+                    ]
+                }
+            ],
+            baseWorkbook: 'Disegna il mini-racconto in 3 vignette (Inizio · Sviluppo · Finale) e scrivi una frase breve sotto ogni vignetta.',
+            sfidaQuiz: [
+                {
+                    prompt: 'Qual è la forma corretta del passato prossimo nella frase: «Ieri noi ___ una storia emozionante»? ',
+                    opts: [
+                        { label: 'abbiamo letto', ok: true, msg: 'Perfetto! Il participio passato di leggere è LETTO: abbiamo letto!' },
+                        { label: 'abbiamo legguto', ok: false, msg: 'Attenzione al participio irregolare: leggere → letto (abbiamo letto)!' }
+                    ]
+                },
+                {
+                    prompt: 'Perché il comportamento di Sofia e Omar nel racconto è un buon esempio per la classe?',
+                    opts: [
+                        { label: 'Hanno restituito subito l\'oggetto trovato aiutando tutta la scuola', ok: true, msg: 'Ottimo! Onestà e collaborazione migliorano la vita di classe!' },
+                        { label: 'Hanno nascosto la chiave nello zaino', ok: false, msg: 'Sofia e Omar hanno portato la chiave al custode e aiutato tutti!' }
+                    ]
+                }
+            ],
+            sfidaWorkbook: 'Inventa un mini-racconto di 6 righe su un oggetto smarrito e ritrovato a scuola usando almeno 3 verbi al passato prossimo.',
+            icPrompt: 'Ricordi una favola, una leggenda o un racconto tradizionale famoso nel tuo Paese d\'origine? Chi era il protagonista?',
+            icStarters: [
+                { text: 'Nel mio Paese c\'è una storia famosa che parla di...', speak: 'Nel mio Paese c\'è una storia tradizionale molto bella.' },
+                { text: 'Questa storia insegna che è importante...', speak: 'Questa storia insegna che è importante aiutarsi a vicenda.' }
+            ],
+            exitChallenge: 'Sfida lampo (+2 pt): «Racconto in 3 parole» — il prof dà 3 parole (es. zaino, pioggia, sorriso) e ogni squadra inventa una mini-storia in 3 frasi!'
+        },
+        {
+            n: 14,
+            pageId: 30024,
+            mod: 4,
+            modName: 'Mod. 4 · Studio & Traguardo',
+            title: 'Le parole dello studio (Storia, Geo, Scienze)',
+            goal: 'Usare parole chiave, mappe concettuali, causa-effetto e scalette per studiare e fare una breve esposizione orale.',
+            gameId: 30004,
+            gameLabel: '🔤 Apri Fabbrica di Parole (Lessico Studio)',
+            quadernoPage: 1107,
+            quadernoLabel: '🔮 Scheda Q3 · Le Parole dello Studio',
+            warmupPrompt: 'Sottolinea i 3 tesori (15 min): proiettiamo un mini-paragrafo di Scienze alla LIM e le due squadre scelgono le 3 parole chiave più importanti; poi 1 manche di Fabbrica di Parole.',
+            warmupStarters: [
+                { icon: '🔑', word: 'La parola chiave è...', sub: 'Trovare il concetto centrale', speak: 'La parola chiave di questo paragrafo è fotosintesi.' },
+                { icon: '➡️', word: 'Perché / Quindi / Perciò', sub: 'Causa ed effetto', speak: 'La pianta riceve luce, perciò produce ossigeno.' },
+                { icon: '🗺️', word: 'Mappa concettuale', sub: 'Collegare le idee', speak: 'Con la mappa concettuale colleghiamo le idee con frecce.' },
+                { icon: '🎤', word: 'Oggi vi presento...', sub: 'Esposizione orale', speak: 'Buongiorno a tutti, oggi vi presento il ciclo dell\'acqua.' }
+            ],
+            vocab: [
+                { icon: '🏛️', word: 'Fonte · Linea del tempo · Secolo', sub: 'Parole di Storia', speak: 'Fonte storica, linea del tempo, secolo, civiltà.' },
+                { icon: '🌍', word: 'Carta · Legenda · Paesaggio', sub: 'Parole di Geografia', speak: 'Carta geografica, legenda, montagna, pianura, fiume.' },
+                { icon: '🧪', word: 'Osservare · Ipotesi · Esperimento', sub: 'Parole di Scienze', speak: 'Osservare, ipotesi, esperimento, risultato.' },
+                { icon: '🔑', word: 'Parola chiave · Paragrafo', sub: 'Capire il testo', speak: 'Dividi in paragrafi e sottolinea le parole chiave.' },
+                { icon: '🪜', word: 'Scaletta · Schema · Riassunto', sub: 'Metodo di studio', speak: 'Prepara una scaletta, uno schema o un riassunto breve.' },
+                { icon: '🔗', word: 'Prima · Perché · Quindi', sub: 'Connettivi logici', speak: 'Prima, poi, perché, quindi, invece.' }
+            ],
+            dialogueTitle: '🧪 Testo di studio guidato: «Il ciclo dell\'acqua in 4 passi»',
+            dialogue: [
+                { who: '1. Evaporazione', text: 'Il sole riscalda l\'acqua del mare e dei fiumi, perciò l\'acqua sale nell\'aria come vapore.' },
+                { who: '2. Nuvole', text: 'In alto nel cielo l\'aria è più fredda, quindi il vapore si trasforma in goccioline e forma le nuvole.' },
+                { who: '3. Pioggia', text: 'Quando le gocce diventano pesanti, cadono sulla terra come pioggia o neve.' },
+                { who: '4. Ritorno', text: 'Infine l\'acqua scende nei fiumi e ritorna al mare, ricominciando il ciclo!' }
+            ],
+            baseQuiz: [
+                {
+                    prompt: 'Nel testo sul ciclo dell\'acqua, CHE COSA riscalda l\'acqua del mare facendola evaporare?',
+                    opts: [
+                        { label: 'Il sole', ok: true, msg: 'Esatto! Il calore del sole fa evaporare l\'acqua!' },
+                        { label: 'La neve', ok: false, msg: 'Rileggi il passo 1: è il sole che riscalda l\'acqua!' }
+                    ]
+                },
+                {
+                    prompt: 'In quale materia scolastica si usano parole come «linea del tempo», «fonti» e «secolo»?',
+                    opts: [
+                        { label: 'Storia', ok: true, msg: 'Bravissimo! Linea del tempo e fonti sono parole chiave di Storia!' },
+                        { label: 'Musica', ok: false, msg: 'Linea del tempo e fonti storiche appartengono a Storia!' }
+                    ]
+                }
+            ],
+            baseWorkbook: 'Disegna la mini-mappa del ciclo dell\'acqua in 4 caselle collegate da frecce: SOLE → NUVOLE → PIOGGIA → FIUMI E MARE.',
+            sfidaQuiz: [
+                {
+                    prompt: 'Quale parola-legame indica una CONSEGUENZA (effetto) nella frase: «In alto l\'aria è fredda, ___ si formano le nuvole»?',
+                    opts: [
+                        { label: 'quindi / perciò', ok: true, msg: 'Perfetto! "Quindi" e "perciò" introducono la conseguenza!' },
+                        { label: 'oppure', ok: false, msg: '"Oppure" indica una scelta: la conseguenza si esprime con QUINDI o PERCIÒ!' }
+                    ]
+                },
+                {
+                    prompt: 'Devi esporre un argomento di Geografia per 1 minuto davanti alla classe. Quale strategia ti aiuta di più?',
+                    opts: [
+                        { label: 'Seguire una scaletta con 3 parole chiave e parlare con calma', ok: true, msg: 'Ottimo! Una scaletta breve guida la memoria e rende chiara l\'esposizione!' },
+                        { label: 'Leggere velocissimo senza alzare mai lo sguardo', ok: false, msg: 'Meglio usare una scaletta con 3 punti chiave e guardare chi ascolta!' }
+                    ]
+                }
+            ],
+            sfidaWorkbook: 'Prepara una scaletta di 3 punti su un argomento di Storia, Geografia o Scienze che stai studiando in classe e provala a voce con un compagno.',
+            icPrompt: 'Qual è la materia di studio che ti piace di più? Nel tuo Paese quali strumenti usavate per studiare (mappe, schemi, quaderni)?',
+            icStarters: [
+                { text: 'La materia che mi appassiona di più è ... perché...', speak: 'La materia che mi appassiona di più è geografia perché amo le carte.' },
+                { text: 'Per ricordare bene una lezione io di solito...', speak: 'Per ricordare bene una lezione io faccio uno schema colorato.' }
+            ],
+            exitChallenge: 'Sfida lampo (+2 pt): «Esposizione in 30 secondi» — 1 volontario per squadra spiega il ciclo dell\'acqua in 4 passi usando «prima, poi, quindi, infine»!'
+        },
+        {
+            n: 15,
+            pageId: 30025,
+            mod: 4,
+            modName: 'Mod. 4 · Studio & Traguardo',
+            title: 'Torneo Finale & Portfolio L2 (Traguardo 30 Ore)',
+            goal: 'Celebrare i progressi delle 30 ore con il Gran Torneo a squadre sui 4 giochi e completare il Portfolio L2 «Cosa so fare in italiano!».',
+            isPortfolioFinal: true,
+            gameId: 30003,
+            gameLabel: '🏆 Avvia Gran Torneo · Bomba di Parole',
+            quadernoPage: 1045,
+            quadernoLabel: '📘 Verifica Completa A1 (Q1)',
+            warmupPrompt: 'Gran Torneo Finale (40 min): 1 round per ciascuno dei 4 giochi della Regia (💣 Bomba · 🔤 Fabbrica · 🧩 Frase · 🎯 Lampo)! Tutti i punti si sommano sul podio finale.',
+            warmupStarters: [
+                { icon: '💣', word: 'Tappa 1 · Bomba di Parole', sub: 'Lessico veloce (30003)', speak: 'Prima tappa del torneo: Bomba di Parole!' },
+                { icon: '🔤', word: 'Tappa 2 · Fabbrica di Parole', sub: 'Lettere + ⭐ (30004)', speak: 'Seconda tappa del torneo: Fabbrica di Parole!' },
+                { icon: '🧩', word: 'Tappa 3 · Costruisci la Frase', sub: 'Sintassi in squadra (30005)', speak: 'Terza tappa del torneo: Costruisci la Frase!' },
+                { icon: '🎯', word: 'Tappa 4 · Lampo Visivo', sub: 'Intruso & Vero/Falso (30006)', speak: 'Quarta tappa del torneo: Lampo Visivo!' }
+            ],
+            vocab: [
+                { icon: '👋', word: 'Presentarmi e salutare', sub: 'Modulo 1 · Traguardo', speak: 'So presentarmi, salutare e parlare della mia famiglia.' },
+                { icon: '🏫', word: 'Capire le consegne', sub: 'Modulo 1 · Traguardo', speak: 'Capisco le 10 parole-consegna e l\'orario scolastico.' },
+                { icon: '⏰', word: 'Raccontare la giornata', sub: 'Modulo 2 · Traguardo', speak: 'So raccontare la mia giornata, i pasti e come mi sento.' },
+                { icon: '🗺️', word: 'Orientarmi nel quartiere', sub: 'Modulo 3 · Traguardo', speak: 'So leggere una mappa, fare la spesa e chiedere indicazioni.' },
+                { icon: '📖', word: 'Leggere e studiare', sub: 'Modulo 4 · Traguardo', speak: 'So trovare parole chiave, fare schemi e raccontare storie.' },
+                { icon: '🌍', word: 'Condividere le culture', sub: 'Ponte interculturale', speak: 'So raccontare le tradizioni del mio Paese in italiano!' }
+            ],
+            dialogueTitle: '🏆 Gran Finale: Le 4 Sfide del Torneo di Classe',
+            dialogue: [
+                { who: 'Round 1 (Bomba)', text: 'Ogni squadra raccoglie parole di scuola, cibo, casa e città: ogni parola vale +1 punto!' },
+                { who: 'Round 2 (Fabbrica)', text: 'Con le 8 lettere LIM costruiamo parole italiane: +1 Base, +2 Sfida e +1 con la Stella d\'Oro!' },
+                { who: 'Round 3 (Frase)', text: 'Riordiniamo insieme una frase Base e una frase Sfida leggendola forte e chiaro.' },
+                { who: 'Round 4 (Lampo)', text: 'Sfida finale di Intruso e Vero/Falso: poi tutti sul Podio e consegna del Portfolio L2!' }
+            ],
+            baseQuiz: [
+                {
+                    prompt: 'Domanda del Gran Torneo (Base ⭐): Come chiedi in modo educato di ripetere una parola?',
+                    opts: [
+                        { label: 'Puoi ripetere più piano, per favore?', ok: true, msg: 'Bravissimo! Un punto d\'oro per la tua padronanza in classe!' },
+                        { label: 'Arrivederci a lunedì!', ok: false, msg: 'Per chiedere di ripetere si dice: Puoi ripetere più piano, per favore?' }
+                    ]
+                },
+                {
+                    prompt: 'Domanda del Gran Torneo (Base ⭐): Completa correttamente: «Io ___ tredici anni e vado a scuola ___ piedi.»',
+                    opts: [
+                        { label: 'ho / a', ok: true, msg: 'Perfetto! Ho tredici anni e vado a scuola a piedi!' },
+                        { label: 'sono / in', ok: false, msg: 'Ricorda: età con AVERE (ho) e spostamento A piedi!' }
+                    ]
+                }
+            ],
+            baseWorkbook: 'Sul tuo quaderno: scrivi le 5 parole italiane più belle che hai imparato in questo corso di 30 ore e fai un piccolo disegno accanto.',
+            sfidaQuiz: [
+                {
+                    prompt: 'Domanda del Gran Torneo (Sfida ⭐⭐): Quale frase collega correttamente causa ed effetto?',
+                    opts: [
+                        { label: 'Abbiamo lavorato insieme con impegno, perciò oggi parliamo italiano con sicurezza!', ok: true, msg: 'STRAORDINARIO! Frase perfetta e traguardo meritato!' },
+                        { label: 'Abbiamo lavorato insieme, invece ieri domani.', ok: false, msg: 'Per collegare causa ed effetto usa PERCIÒ / QUINDI!' }
+                    ]
+                },
+                {
+                    prompt: 'Domanda del Gran Torneo (Sfida ⭐⭐): Scegli il plurale e l\'accordo esatti: «In classe ___ molti compagni ___.»',
+                    opts: [
+                        { label: 'ci sono / gentili', ok: true, msg: 'Perfetto! Ci sono (plurale) + compagni gentili!' },
+                        { label: 'c\'è / gentile', ok: false, msg: 'Con "molti compagni" (plurale) serve CI SONO e GENTILI!' }
+                    ]
+                }
+            ],
+            sfidaWorkbook: 'Scrivi una breve lettera (6 righe) a un nuovo studente che arriverà il prossimo anno: dagli 3 consigli utili per imparare l\'italiano!',
+            icPrompt: 'Qual è la parola o l\'esperienza più bella di queste 30 ore insieme? Cosa vuoi condividere della tua cultura con tutta la classe?',
+            icStarters: [
+                { text: 'In questo corso ho imparato a ... e sono felice di...', speak: 'In questo corso ho imparato a parlare italiano e sono felice!' },
+                { text: 'Ringrazio la mia classe e nella mia lingua dico "..."', speak: 'Grazie a tutta la classe per questo bellissimo percorso insieme!' }
+            ],
+            exitChallenge: 'Premiazione Finale (+5 pt Fair Play a entrambe le squadre!): celebra il podio e completa il Portfolio L2 «Cosa so fare in italiano!»'
         }
     ];
+
+    var PORTFOLIO_ITEMS = [
+        '👋 So salutare, presentarmi e parlare della mia famiglia.',
+        '🏫 Capisco le 10 parole-consegna, l\'orario e le materie.',
+        '⏰ So raccontare la mia giornata, i cibi e come mi sento.',
+        '🗺️ So orientarmi nel quartiere, fare la spesa e usare i mezzi.',
+        '📖 So leggere una breve storia e trovare le parole chiave.',
+        '🌍 So raccontare tradizioni e abitudini del mio Paese in italiano.'
+    ];
+
+    var mapActiveMsg = 'Tocca un luogo sulla mappa per ascoltare il nome e il percorso dalla Scuola!';
+
+    function renderNeighborhoodSvgMap() {
+        var landmarks = [
+            { id: 'scuola', x: 24, y: 20, w: 120, h: 46, fill: '#dbeafe', stroke: '#1d4ed8', icon: '🏫', name: 'SCUOLA', dir: 'Partenza: Scuola Secondaria di I grado su Via Roma.' },
+            { id: 'parco', x: 24, y: 118, w: 120, h: 50, fill: '#dcfce7', stroke: '#15803d', icon: '🌳', name: 'PARCO', dir: 'Dalla Scuola attraversa Via Roma e scendi dritto: arrivi al Parco!' },
+            { id: 'fornaio', x: 192, y: 20, w: 118, h: 46, fill: '#fef3c7', stroke: '#b45309', icon: '🥐', name: 'FORNAIO', dir: 'Dalla Scuola vai dritto verso Piazza Sole: il Fornaio è all\'angolo a sinistra!' },
+            { id: 'biblioteca', x: 356, y: 20, w: 124, h: 46, fill: '#ede9fe', stroke: '#6d28d9', icon: '📚', name: 'BIBLIOTECA', dir: 'Vai dritto oltre Piazza Sole e gira a destra dopo il Fornaio: ecco la Biblioteca!' },
+            { id: 'farmacia', x: 356, y: 118, w: 124, h: 50, fill: '#fee2e2', stroke: '#b91c1c', icon: '➕', name: 'FARMACIA', dir: 'Dalla Piazza gira a destra su Viale Stazione: la Farmacia è accanto alla fermata!' },
+            { id: 'bus', x: 192, y: 122, w: 118, h: 46, fill: '#cffafe', stroke: '#0e7490', icon: '🚌', name: 'BUS 12', dir: 'Attraversa Piazza Sole sulle strisce pedonali: la fermata del Bus 12 è proprio davanti!' }
+        ];
+        var svg = '<svg class="c30l-map-svg" viewBox="0 0 500 185" role="img" aria-label="Mappa interattiva del quartiere">' +
+            '<rect x="0" y="0" width="500" height="185" fill="#f1f5f9"/>' +
+            '<rect x="0" y="76" width="500" height="32" fill="#cbd5e1"/>' +
+            '<line x1="10" y1="92" x2="490" y2="92" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="10,8"/>' +
+            '<rect x="158" y="0" width="24" height="185" fill="#cbd5e1"/>' +
+            '<rect x="322" y="0" width="24" height="185" fill="#cbd5e1"/>' +
+            '<circle cx="250" cy="92" r="21" fill="#fde68a" stroke="#d97706" stroke-width="2"/>' +
+            '<text x="250" y="96" text-anchor="middle" font-size="10" font-weight="900" fill="#78350f">PIAZZA</text>' +
+            '<text x="82" y="96" text-anchor="middle" font-size="9" font-weight="800" fill="#334155">VIA ROMA</text>' +
+            '<text x="415" y="96" text-anchor="middle" font-size="9" font-weight="800" fill="#334155">VIALE STAZIONE</text>';
+        for (var i = 0; i < landmarks.length; i++) {
+            var lm = landmarks[i];
+            svg += '<g class="c30l-map-node" onclick="PARLA_C30_LEZ.tapMap(\'' + jsEsc(lm.name + ': ' + lm.dir) + '\')">' +
+                '<rect x="' + lm.x + '" y="' + lm.y + '" width="' + lm.w + '" height="' + lm.h + '" rx="9" fill="' + lm.fill + '" stroke="' + lm.stroke + '" stroke-width="2.2"/>' +
+                '<text x="' + (lm.x + lm.w / 2) + '" y="' + (lm.y + 21) + '" text-anchor="middle" font-size="16">' + lm.icon + '</text>' +
+                '<text x="' + (lm.x + lm.w / 2) + '" y="' + (lm.y + 38) + '" text-anchor="middle" font-size="11" font-weight="900" fill="#0f172a">' + lm.name + '</text>' +
+            '</g>';
+        }
+        svg += '</svg>';
+        return svg;
+    }
 
     /* ----------------------------------------------------------------------
        3. MOTORE DI RENDER DELLE LEZIONI (4 FASI ZERO-SCROLL)
@@ -680,18 +1333,30 @@
             }
             startersHtml += '</div>';
 
+            var routineInner =
+                '<div style="flex:1;min-width:220px;display:flex;flex-direction:column;gap:5px;">' +
+                    '<div style="font-size:0.9rem;font-weight:800;color:#0369a1;">⚡ Routine di Avvio (15 min)</div>' +
+                    '<p style="margin:0;font-size:0.92rem;color:#1e293b;line-height:1.34;">' + hEsc(lesson.warmupPrompt) + '</p>' +
+                    '<div style="font-size:0.82rem;font-weight:800;color:#475569;margin-top:2px;">🔊 Frasi-chiave da ascoltare e ripetere insieme in classe:</div>' +
+                '</div>';
+
+            var sceneBlock = lesson.heroImage
+                ? '<div class="c30l-scene-row">' +
+                    '<img class="c30l-scene-img" src="' + hEsc(lesson.heroImage) + '" alt="' + hEsc(lesson.heroAlt || lesson.title) + '" onerror="this.style.display=\'none\'">' +
+                    routineInner +
+                  '</div>'
+                : routineInner;
+
             bodyHtml =
                 '<div class="c30l-hero">' +
                     '<div style="flex:1;min-width:260px;">' +
                         '<div style="font-size:0.76rem;font-weight:900;color:#0f766e;text-transform:uppercase;letter-spacing:0.4px;">🎯 Obiettivo della lezione (90 minuti · Livello Misto CAD)</div>' +
-                        '<div style="font-size:1.05rem;font-weight:800;color:#0f172a;margin-top:2px;">' + hEsc(lesson.goal) + '</div>' +
+                        '<div style="font-size:1.03rem;font-weight:800;color:#0f172a;margin-top:2px;">' + hEsc(lesson.goal) + '</div>' +
                     '</div>' +
                     '<button type="button" class="c30-btn c30-btn-primary" onclick="PARLA_C30.jumpTo(' + lesson.gameId + ')">' + hEsc(lesson.gameLabel) + '</button>' +
                 '</div>' +
                 '<div class="c30l-card">' +
-                    '<div style="font-size:0.9rem;font-weight:800;color:#0369a1;">⚡ Routine di Avvio (15 min)</div>' +
-                    '<p style="margin:0;font-size:0.94rem;color:#1e293b;line-height:1.35;">' + hEsc(lesson.warmupPrompt) + '</p>' +
-                    '<div style="font-size:0.84rem;font-weight:800;color:#475569;margin-top:2px;">🔊 Frasi-chiave da ascoltare e ripetere insieme in classe:</div>' +
+                    sceneBlock +
                     startersHtml +
                 '</div>';
         } else if (phase === 1) {
@@ -719,15 +1384,41 @@
             }
             dialHtml += '</div>';
 
-            bodyHtml =
-                '<div class="c30l-card" style="padding:8px 12px;gap:6px;">' +
-                    '<div style="font-size:0.88rem;font-weight:900;color:#0f766e;">🖼️ Parole Visive della Lezione (tocca per ascoltare)</div>' +
-                    vocHtml +
-                '</div>' +
-                '<div class="c30l-card" style="padding:8px 12px;gap:6px;">' +
-                    '<div style="font-size:0.88rem;font-weight:900;color:#0369a1;">' + hEsc(lesson.dialogueTitle) + '</div>' +
-                    dialHtml +
-                '</div>';
+            if (lesson.interactiveMap) {
+                var dialCompact = '<div style="display:flex;flex-direction:column;gap:5px;">';
+                for (var dm = 0; dm < lesson.dialogue.length; dm++) {
+                    var dlm = lesson.dialogue[dm];
+                    dialCompact += '<div class="c30l-dial-line' + (dm % 2 === 1 ? ' alt' : '') + '" style="padding:5px 8px;font-size:0.83rem;" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(dlm.text) + '\', this)">' +
+                        '<i class="ph ph-speaker-high audio-tap-icon" style="color:' + (dm % 2 === 1 ? '#0f766e' : '#0284c7') + ';flex-shrink:0;margin-top:2px;"></i>' +
+                        '<span style="flex:1;"><strong>' + hEsc(dlm.who) + ':</strong> ' + hEsc(dlm.text) + '</span>' +
+                    '</div>';
+                }
+                dialCompact += '</div>';
+                bodyHtml =
+                    '<div class="c30l-card" style="padding:8px 12px;gap:6px;">' +
+                        '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">' +
+                            '<span style="font-size:0.88rem;font-weight:900;color:#0f766e;">🗺️ Mappa Interattiva del Quartiere (tocca un edificio alla LIM!)</span>' +
+                            '<span id="c30l-map-msg" style="font-size:0.8rem;font-weight:800;color:#0369a1;background:#e0f2fe;padding:3px 10px;border-radius:999px;">' + hEsc(mapActiveMsg) + '</span>' +
+                        '</div>' +
+                        '<div class="c30l-map-wrap">' +
+                            renderNeighborhoodSvgMap() +
+                            '<div style="display:flex;flex-direction:column;gap:5px;">' +
+                                '<div style="font-size:0.84rem;font-weight:900;color:#0369a1;">' + hEsc(lesson.dialogueTitle) + '</div>' +
+                                dialCompact +
+                            '</div>' +
+                        '</div>' +
+                    '</div>';
+            } else {
+                bodyHtml =
+                    '<div class="c30l-card" style="padding:8px 12px;gap:6px;">' +
+                        '<div style="font-size:0.88rem;font-weight:900;color:#0f766e;">🖼️ Parole Visive della Lezione (tocca per ascoltare)</div>' +
+                        vocHtml +
+                    '</div>' +
+                    '<div class="c30l-card" style="padding:8px 12px;gap:6px;">' +
+                        '<div style="font-size:0.88rem;font-weight:900;color:#0369a1;">' + hEsc(lesson.dialogueTitle) + '</div>' +
+                        dialHtml +
+                    '</div>';
+            }
         } else if (phase === 2) {
             /* FASE 3: PRATICA CAD BASE ⭐ / SFIDA ⭐⭐ (35 MIN) */
             function renderTrackQuiz(trackKey, list) {
@@ -777,24 +1468,64 @@
             }
             icStartersHtml += '</div>';
 
-            bodyHtml =
-                '<div class="c30l-ic-box">' +
-                    '<span class="c30l-ic-badge px-intercultural-badge">🌍 E tu nel tuo Paese?</span>' +
-                    '<div class="c30l-ic-q px-intercultural-q">' + hEsc(lesson.icPrompt) + '</div>' +
-                    '<div style="font-size:0.84rem;font-weight:700;color:#92400e;">🔊 Tocca una frase d\'avvio per aiutare gli studenti a raccontarsi in italiano:</div>' +
-                    icStartersHtml +
-                '</div>' +
-                '<div class="c30l-exit-box">' +
-                    '<div style="flex:1;min-width:260px;">' +
-                        '<div style="font-size:0.8rem;font-weight:900;color:#0f766e;text-transform:uppercase;">🏆 Verifica Finale & Bonus Squadre (5 min)</div>' +
-                        '<div style="font-size:0.96rem;font-weight:800;color:#0f172a;margin-top:2px;">' + hEsc(lesson.exitChallenge) + '</div>' +
+            if (lesson.isPortfolioFinal) {
+                var pChecks = st.portfolioChecks || {};
+                var pDoneCount = 0;
+                var portHtml = '<div class="c30l-port-grid">';
+                for (var pi = 0; pi < PORTFOLIO_ITEMS.length; pi++) {
+                    var chk = !!pChecks[pi];
+                    if (chk) pDoneCount++;
+                    portHtml += '<button type="button" class="c30l-port-item' + (chk ? ' checked' : '') + '" onclick="PARLA_C30_LEZ.togglePortfolio(' + pi + ')">' +
+                        '<span style="font-size:1.1rem;">' + (chk ? '✅' : '⬜') + '</span>' +
+                        '<span style="flex:1;">' + hEsc(PORTFOLIO_ITEMS[pi]) + '</span>' +
+                    '</button>';
+                }
+                portHtml += '</div>';
+                var podiumTxt = st.scoreBlue > st.scoreRed
+                    ? ('🏆 In testa: ' + st.teamBlueName + ' (' + st.scoreBlue + ' vs ' + st.scoreRed + ')')
+                    : (st.scoreRed > st.scoreBlue
+                        ? ('🏆 In testa: ' + st.teamRedName + ' (' + st.scoreRed + ' vs ' + st.scoreBlue + ')')
+                        : ('🤝 Parità perfetta (' + st.scoreBlue + ' - ' + st.scoreRed + ')!'));
+
+                bodyHtml =
+                    '<div class="c30l-card" style="padding:9px 14px;gap:7px;background:#fffbeb;border-color:#d97706;">' +
+                        '<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">' +
+                            '<span style="font-size:0.96rem;font-weight:900;color:#78350f;">🎓 Portfolio L2 · Cosa so fare dopo 30 ore di italiano! (' + pDoneCount + '/6)</span>' +
+                            '<span style="font-size:0.84rem;font-weight:900;background:#fef3c7;color:#92400e;padding:3px 10px;border-radius:999px;border:1px solid #f59e0b;">' + hEsc(podiumTxt) + '</span>' +
+                        '</div>' +
+                        portHtml +
                     '</div>' +
-                    '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
-                        '<button type="button" class="c30-btn c30-btn-blu c30-btn-sm" onclick="PARLA_C30.addScore(\'blu\', 2)">🔵 +2 ' + hEsc(st.teamBlueName) + '</button>' +
-                        '<button type="button" class="c30-btn c30-btn-rossa c30-btn-sm" onclick="PARLA_C30.addScore(\'rossa\', 2)">🔴 +2 ' + hEsc(st.teamRedName) + '</button>' +
-                        '<button type="button" class="c30-btn c30-btn-sm ' + (isDone ? 'c30-btn-primary' : '') + '" id="c30l-done-btn" onclick="PARLA_C30_LEZ.toggleDone(' + lesson.n + ')">' + (isDone ? '✅ Lezione Completata' : '☑️ Segna Completata') + '</button>' +
+                    '<div class="c30l-exit-box">' +
+                        '<div style="flex:1;min-width:240px;">' +
+                            '<div style="font-size:0.78rem;font-weight:900;color:#0f766e;text-transform:uppercase;">🎉 Traguardo Corso 30 Ore · Fair Play &amp; Celebrazione</div>' +
+                            '<div style="font-size:0.92rem;font-weight:800;color:#0f172a;margin-top:2px;">' + hEsc(lesson.exitChallenge) + '</div>' +
+                        '</div>' +
+                        '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
+                            '<button type="button" class="c30-btn c30-btn-blu c30-btn-sm" onclick="PARLA_C30.addScore(\'blu\', 5)">🔵 +5 Fair Play</button>' +
+                            '<button type="button" class="c30-btn c30-btn-rossa c30-btn-sm" onclick="PARLA_C30.addScore(\'rossa\', 5)">🔴 +5 Fair Play</button>' +
+                            '<button type="button" class="c30-btn c30-btn-sm ' + (isDone ? 'c30-btn-primary' : '') + '" id="c30l-done-btn" onclick="PARLA_C30_LEZ.toggleDone(' + lesson.n + ')">' + (isDone ? '✅ Corso Completato!' : '☑️ Segna Completato') + '</button>' +
+                        '</div>' +
+                    '</div>';
+            } else {
+                bodyHtml =
+                    '<div class="c30l-ic-box">' +
+                        '<span class="c30l-ic-badge px-intercultural-badge">🌍 E tu nel tuo Paese?</span>' +
+                        '<div class="c30l-ic-q px-intercultural-q">' + hEsc(lesson.icPrompt) + '</div>' +
+                        '<div style="font-size:0.84rem;font-weight:700;color:#92400e;">🔊 Tocca una frase d\'avvio per aiutare gli studenti a raccontarsi in italiano:</div>' +
+                        icStartersHtml +
                     '</div>' +
-                '</div>';
+                    '<div class="c30l-exit-box">' +
+                        '<div style="flex:1;min-width:260px;">' +
+                            '<div style="font-size:0.8rem;font-weight:900;color:#0f766e;text-transform:uppercase;">🏆 Verifica Finale & Bonus Squadre (5 min)</div>' +
+                            '<div style="font-size:0.96rem;font-weight:800;color:#0f172a;margin-top:2px;">' + hEsc(lesson.exitChallenge) + '</div>' +
+                        '</div>' +
+                        '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
+                            '<button type="button" class="c30-btn c30-btn-blu c30-btn-sm" onclick="PARLA_C30.addScore(\'blu\', 2)">🔵 +2 ' + hEsc(st.teamBlueName) + '</button>' +
+                            '<button type="button" class="c30-btn c30-btn-rossa c30-btn-sm" onclick="PARLA_C30.addScore(\'rossa\', 2)">🔴 +2 ' + hEsc(st.teamRedName) + '</button>' +
+                            '<button type="button" class="c30-btn c30-btn-sm ' + (isDone ? 'c30-btn-primary' : '') + '" id="c30l-done-btn" onclick="PARLA_C30_LEZ.toggleDone(' + lesson.n + ')">' + (isDone ? '✅ Lezione Completata' : '☑️ Segna Completata') + '</button>' +
+                        '</div>' +
+                    '</div>';
+            }
         }
 
         var nextLessonPage = lesson.pageId + 1;
@@ -866,6 +1597,21 @@
             var st = getCoreState();
             st.completedLessons = st.completedLessons || {};
             st.completedLessons[lessonNum] = !st.completedLessons[lessonNum];
+            saveCoreState();
+            rerenderLessonNow();
+        },
+        tapMap: function (dirText) {
+            mapActiveMsg = dirText;
+            var el = document.getElementById('c30l-map-msg');
+            if (el) el.textContent = dirText;
+            if (typeof window.speakWord === 'function') {
+                try { window.speakWord(dirText); } catch (e) {}
+            }
+        },
+        togglePortfolio: function (idx) {
+            var st = getCoreState();
+            st.portfolioChecks = st.portfolioChecks || {};
+            st.portfolioChecks[idx] = !st.portfolioChecks[idx];
             saveCoreState();
             rerenderLessonNow();
         },

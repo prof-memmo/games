@@ -196,6 +196,9 @@
                 savedName: (localStorage.getItem('l2_student_name') || '').toUpperCase(),
                 renderSheetHeader: window.renderSheetHeader
             });
+            if (typeof window.applyDynamicHelpTranslations === 'function') {
+                setTimeout(window.applyDynamicHelpTranslations, 10);
+            }
             return;
         }
         if (typeof window.goToPage === 'function' && pid) {

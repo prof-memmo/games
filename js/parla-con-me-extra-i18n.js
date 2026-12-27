@@ -34237,5 +34237,295 @@ Object.assign(window.PARLA_EXTRA_I18N, {
     "ar": "اللعبة 4 · الوميض البصري (الدخيل وصح/خطأ)",
     "uk": "Гра 4 · Візуальний спалах (Зайве та Правда/Неправда)",
     "zh": "游戏 4 · 视觉快闪（找不同与是非题）"
+  },
+
+  // --- BLOCCO 4: LEZIONI 1-7 (CORSO 30 ORE · 90 MIN) ---
+  "Lezione 1 · Saluti, nomi e alfabeto in classe": {
+    "en": "Lesson 1 · Greetings, Names & Classroom Alphabet",
+    "fr": "Leçon 1 · Salutations, Prénoms et Alphabet en Classe",
+    "es": "Lección 1 · Saludos, Nombres y Alfabeto en Clase",
+    "ar": "الدرس 1 · التحيات والأسماء والأبجدية في الصف",
+    "uk": "Урок 1 · Привітання, імена та алфавіт у класі",
+    "zh": "第1课 · 课堂问候、姓名与字母表"
+  },
+  "Lezione 2 · Numeri, età, data e classe": {
+    "en": "Lesson 2 · Numbers, Age, Date & Class",
+    "fr": "Leçon 2 · Nombres, Âge, Date et Classe",
+    "es": "Lección 2 · Números, Edad, Fecha y Clase",
+    "ar": "الدرس 2 · الأرقام والعمر والتاريخ والصف",
+    "uk": "Урок 2 · Числа, вік, дата та клас",
+    "zh": "第2课 · 数字、年龄、日期与班级"
+  },
+  "Lezione 3 · La Scuola Secondaria di I grado e l'orario": {
+    "en": "Lesson 3 · Lower Secondary School & Timetable",
+    "fr": "Leçon 3 · Le Collège et l'Emploi du Temps",
+    "es": "Lección 3 · La Escuela Secundaria y el Horario",
+    "ar": "الدرس 3 · المدرسة الإعدادية والجدول الدراسي",
+    "uk": "Урок 3 · Середня школа I ступеня та розклад",
+    "zh": "第3课 · 初中校园与课程表"
+  },
+  "Lezione 4 · Famiglia, amici e Paesi d'origine": {
+    "en": "Lesson 4 · Family, Friends & Home Countries",
+    "fr": "Leçon 4 · Famille, Amis et Pays d'Origine",
+    "es": "Lección 4 · Familia, Amigos y Países de Origen",
+    "ar": "الدرس 4 · العائلة والأصدقاء والبلدان الأصلية",
+    "uk": "Урок 4 · Сім'я, друзі та рідні країни",
+    "zh": "第4课 · 家庭、朋友与家乡"
+  },
+  "Lezione 5 · La giornata tipo, le ore e i giorni": {
+    "en": "Lesson 5 · Daily Routine, Time & Days",
+    "fr": "Leçon 5 · La Journée Type, les Heures et les Jours",
+    "es": "Lección 5 · Rutina Diaria, las Horas y los Días",
+    "ar": "الدرس 5 · اليوم الدراسي والساعات وأيام الأسبوع",
+    "uk": "Урок 5 · Розпорядок дня, години та дні тижня",
+    "zh": "第5课 · 日常作息、时间与星期"
+  },
+  "Lezione 6 · Cibo, mensa scolastica e gusti": {
+    "en": "Lesson 6 · Food, School Canteen & Tastes",
+    "fr": "Leçon 6 · Nourriture, Cantine Scolaire et Goûts",
+    "es": "Lección 6 · Comida, Comedor Escolar y Gustos",
+    "ar": "الدرس 6 · الطعام والمقصف المدرسي والأذواق",
+    "uk": "Урок 6 · Їжа, шкільна їдальня та смаки",
+    "zh": "第6课 · 食物、学校食堂与喜好"
+  },
+  "Lezione 7 · Corpo, salute, stagioni e vestiti": {
+    "en": "Lesson 7 · Body, Health, Seasons & Clothes",
+    "fr": "Leçon 7 · Corps, Santé, Saisons et Vêtements",
+    "es": "Lección 7 · Cuerpo, Salud, Estaciones y Ropa",
+    "ar": "الدرس 7 · الجسم والصحة والفصول والملابس",
+    "uk": "Урок 7 · Тіло, здоров'я, пори року та одяг",
+    "zh": "第7课 · 身体、健康、季节与衣物"
+  },
+  "Obiettivo della lezione (90 minuti · Livello Misto CAD)": {
+    "en": "Lesson Goal (90 min · Mixed-Level Class)",
+    "fr": "Objectif de la leçon (90 min · Niveau Mixte)",
+    "es": "Objetivo de la lección (90 min · Nivel Mixto)",
+    "ar": "هدف الدرس (90 دقيقة · مستوى مختلط)",
+    "uk": "Мета уроку (90 хв · змішаний рівень)",
+    "zh": "课程目标（90分钟 · 混合水平班）"
+  },
+  "Routine di Avvio (15 min)": {
+    "en": "Warm-Up Routine (15 min)",
+    "fr": "Routine de Démarrage (15 min)",
+    "es": "Rutina de Inicio (15 min)",
+    "ar": "نشاط التمهيد (15 دقيقة)",
+    "uk": "Розминка на старті (15 хв)",
+    "zh": "热身环节（15分钟）"
+  },
+  "Frasi-chiave da ascoltare e ripetere insieme in classe:": {
+    "en": "Key phrases to listen to and repeat together in class:",
+    "fr": "Phrases clés à écouter et répéter ensemble en classe :",
+    "es": "Frases clave para escuchar y repetir juntos en clase:",
+    "ar": "عبارات أساسية للاستماع والترديد معاً في الصف:",
+    "uk": "Ключові фрази для прослуховування та повторення в класі:",
+    "zh": "全班一起听读跟练的核心句型："
+  },
+  "Parole Visive della Lezione (tocca per ascoltare)": {
+    "en": "Lesson Visual Words (tap to listen)",
+    "fr": "Mots Visuels de la Leçon (touche pour écouter)",
+    "es": "Palabras Visuales de la Lección (toca para escuchar)",
+    "ar": "كلمات الدرس المصوّرة (المس للاستماع)",
+    "uk": "Візуальні слова уроку (торкнися, щоб послухати)",
+    "zh": "本课视觉词汇（点击听发音）"
+  },
+  "Presentarsi, salutare docenti e compagni, fare lo spelling del proprio nome.": {
+    "en": "Introduce yourself, greet teachers and classmates, and spell your name.",
+    "fr": "Se présenter, saluer les professeurs et camarades, épeler son prénom.",
+    "es": "Presentarse, saludar a profesores y compañeros, deletrear tu nombre.",
+    "ar": "التعريف بالنفس، تحية المعلمين والزملاء، وتهجئة الاسم.",
+    "uk": "Представитися, привітатися з учителями й однокласниками, назвати ім'я по літерах.",
+    "zh": "自我介绍、向老师和同学问好，并拼读自己的名字。"
+  },
+  "Usare i numeri da 0 a 100, dire età e data di nascita, leggere classe e piano.": {
+    "en": "Use numbers 0–100, say your age and birthdate, and read class and floor.",
+    "fr": "Utiliser les nombres de 0 à 100, dire son âge et sa date de naissance, lire la classe et l'étage.",
+    "es": "Usar los números de 0 a 100, decir edad y fecha de nacimiento, leer clase y planta.",
+    "ar": "استخدام الأرقام من 0 إلى 100، ذكر العمر وتاريخ الميلاد، وقراءة الصف والطابق.",
+    "uk": "Вживати числа від 0 до 100, називати вік і дату народження, читати номер класу й поверху.",
+    "zh": "使用0到100的数字、说出年龄和生日，并读懂班级与楼层。"
+  },
+  "Riconoscere gli ambienti scolastici, le materie, le 10 parole-consegna e l'orario settimanale.": {
+    "en": "Recognize school spaces, subjects, the 10 classroom instructions, and the weekly timetable.",
+    "fr": "Reconnaître les espaces scolaires, les matières, les 10 consignes et l'emploi du temps.",
+    "es": "Reconocer los espacios escolares, las asignaturas, las 10 consignas y el horario semanal.",
+    "ar": "التعرّف إلى مرافق المدرسة والمواد وأهم 10 تعليمات والجدول الأسبوعي.",
+    "uk": "Розпізнавати шкільні приміщення, предмети, 10 слів-інструкцій і тижневий розклад.",
+    "zh": "认识校园场所、学科名称、10个课堂指令词以及每周课程表。"
+  },
+  "Descrivere i familiari e gli amici, usare possessivi di base (mio/mia) e parlare delle lingue conosciute.": {
+    "en": "Describe family and friends, use basic possessives (mio/mia), and talk about languages you speak.",
+    "fr": "Décrire sa famille et ses amis, utiliser les possessifs (mio/mia) et parler des langues parlées.",
+    "es": "Describir a la familia y amigos, usar posesivos básicos (mio/mia) y hablar de los idiomas que sabes.",
+    "ar": "وصف العائلة والأصدقاء، واستخدام ضمائر الملكية الأساسية (mio/mia)، والحديث عن اللغات التي تتقنها.",
+    "uk": "Описувати родину й друзів, вживати присвійні займенники (mio/mia) та розповідати про мови.",
+    "zh": "介绍家人和朋友、使用基本物主代词（mio/mia）并谈论自己会说的语言。"
+  },
+  "Raccontare le azioni quotidiane con l'ora esatta e i connettivi temporali (prima, poi, infine).": {
+    "en": "Describe daily actions with exact times and time connectors (first, then, finally).",
+    "fr": "Raconter ses actions quotidiennes avec l'heure exacte et les connecteurs (d'abord, puis, enfin).",
+    "es": "Contar las acciones diarias con la hora exacta y conectores temporales (primero, luego, por último).",
+    "ar": "وصف الأنشطة اليومية مع الساعة الدقيقة وروابط الزمن (أولاً، ثم، أخيراً).",
+    "uk": "Розповідати про щоденні дії з точним часом і сполучниками (спершу, потім, нарешті).",
+    "zh": "用准确时间和顺序连接词（先、然后、最后）讲述日常活动。"
+  },
+  "Nominare cibi e bevande, esprimere preferenze (mi piace / non mi piace) e ordinare in mensa o al bar.": {
+    "en": "Name foods and drinks, express preferences (I like / I don't like), and order at the canteen.",
+    "fr": "Nommer les aliments et boissons, exprimer ses goûts et commander à la cantine.",
+    "es": "Nombrar comidas y bebidas, expresar gustos (me gusta / no me gusta) y pedir en el comedor.",
+    "ar": "تسمية الأطعمة والمشروبات، التعبير عن التفضيلات (أحب / لا أحب)، والطلب في المقصف.",
+    "uk": "Називати страви й напої, висловлювати вподобання та робити замовлення в їдальні.",
+    "zh": "说出食物和饮品名称、表达喜好，并在食堂或吧台点餐。"
+  },
+  "Nominare le parti del corpo, spiegare un malessere al docente e scegliere l'abbigliamento adatto alla stagione.": {
+    "en": "Name body parts, explain feeling unwell to the teacher, and choose clothes for each season.",
+    "fr": "Nommer les parties du corps, expliquer un malaise au professeur et choisir des vêtements de saison.",
+    "es": "Nombrar las partes del cuerpo, explicar un malestar al profesor y elegir ropa para cada estación.",
+    "ar": "تسمية أجزاء الجسم، وشرح الشعور بالتعب للمعلم، واختيار الملابس المناسبة لكل فصل.",
+    "uk": "Називати частини тіла, повідомляти вчителю про самопочуття та обирати одяг за сезоном.",
+    "zh": "说出身体部位名称、向老师表达身体不适，并根据季节选择合适衣物。"
+  },
+  "Come si saluta un amico e come si saluta un adulto nel tuo Paese d'origine? Racconta anche cosa significa il tuo nome!": {
+    "en": "How do you greet a friend and an adult in your home country? Also tell us what your name means!",
+    "fr": "Comment salue-t-on un ami et un adulte dans ton pays d'origine ? Dis aussi ce que signifie ton prénom !",
+    "es": "¿Cómo se saluda a un amigo y a un adulto en tu país de origen? ¡Cuenta también qué significa tu nombre!",
+    "ar": "كيف تحيّي صديقاً وكيف تحيّي شخصاً بالغاً في بلدك الأصلي؟ احكِ لنا أيضاً ماذا يعني اسمك!",
+    "uk": "Як вітаються з другом і дорослим у твоїй рідній країні? Розкажи також значення свого імені!",
+    "zh": "在你的家乡，人们如何问候朋友和长辈？也讲讲你名字的意思吧！"
+  },
+  "Il mio nome nella mia lingua significa \"...\"": {
+    "en": "My name in my language means \"...\"",
+    "fr": "Mon prénom dans ma langue signifie « ... »",
+    "es": "Mi nombre en mi idioma significa «...»",
+    "ar": "اسمي بلغتي يعني \"...\"",
+    "uk": "Моє ім'я моєю мовою означає «...»",
+    "zh": "我的名字在我的母语里意思是“……”"
+  },
+  "Come si festeggia il compleanno nel tuo Paese d'origine? C'è un numero portafortuna o una canzone speciale?": {
+    "en": "How is a birthday celebrated in your home country? Is there a lucky number or special song?",
+    "fr": "Comment fête-t-on l'anniversaire dans ton pays d'origine ? Y a-t-il un chiffre porte-bonheur ou une chanson ?",
+    "es": "¿Cómo se celebra el cumpleaños en tu país de origen? ¿Hay un número de la suerte o una canción especial?",
+    "ar": "كيف يُحتفل بعيد الميلاد في بلدك الأصلي؟ هل يوجد رقم حظ أو أغنية خاصة؟",
+    "uk": "Як святкують день народження у твоїй країні? Чи є щасливе число або особлива пісня?",
+    "zh": "在你的家乡人们怎么庆祝生日？有没有幸运数字或特别的歌曲？"
+  },
+  "Nel mio Paese per il compleanno noi...": {
+    "en": "In my country for birthdays we...",
+    "fr": "Dans mon pays pour l'anniversaire nous...",
+    "es": "En mi país para el cumpleaños nosotros...",
+    "ar": "في بلدي في عيد الميلاد نحن...",
+    "uk": "У моїй країні на день народження ми...",
+    "zh": "在我的国家，过生日时我们……"
+  },
+  "Il mio compleanno è il ... e mi piace...": {
+    "en": "My birthday is on ... and I like to...",
+    "fr": "Mon anniversaire est le ... et j'aime...",
+    "es": "Mi cumpleaños es el ... y me gusta...",
+    "ar": "عيد ميلادي يوم ... وأحب أن...",
+    "uk": "Мій день народження ... і мені подобається...",
+    "zh": "我的生日是……，我喜欢……"
+  },
+  "Com'era la scuola nel tuo Paese d'origine? A che ora iniziavano le lezioni, c'era la divisa e quali materie ti piacevano?": {
+    "en": "What was school like in your home country? When did classes start, was there a uniform, and what subjects did you like?",
+    "fr": "Comment était l'école dans ton pays ? À quelle heure commençaient les cours, y avait-il un uniforme et quelles matières aimais-tu ?",
+    "es": "¿Cómo era la escuela en tu país? ¿A qué hora empezaba, había uniforme y qué asignaturas te gustaban?",
+    "ar": "كيف كانت المدرسة في بلدك؟ متى كانت تبدأ الدروس، وهل كان هناك زيّ مدرسي، وما المواد التي أحببتها؟",
+    "uk": "Якою була школа у твоїй країні? Коли починалися уроки, чи була форма та які предмети подобалися?",
+    "zh": "你家乡的学校是什么样的？几点上课，有校服吗，你喜欢哪些科目？"
+  },
+  "Nel mio Paese la scuola iniziava alle ... e finiva alle ...": {
+    "en": "In my country school started at ... and ended at ...",
+    "fr": "Dans mon pays l'école commençait à ... et finissait à ...",
+    "es": "En mi país la escuela empezaba a las ... y terminaba a las ...",
+    "ar": "في بلدي كانت المدرسة تبدأ الساعة ... وتنتهي الساعة ...",
+    "uk": "У моїй країні школа починалася о ... і закінчувалася о ...",
+    "zh": "在我的国家，学校……点上课，……点放学"
+  },
+  "La materia che preferivo era ... perché...": {
+    "en": "My favorite subject was ... because...",
+    "fr": "Ma matière préférée était ... parce que...",
+    "es": "Mi asignatura favorita era ... porque...",
+    "ar": "المادة التي كنت أفضّلها هي ... لأن...",
+    "uk": "Моїм улюбленим предметом був ... тому що...",
+    "zh": "我最喜欢的科目是……因为……"
+  },
+  "Nel tuo Paese d'origine chi vive vicino o insieme alla famiglia? Quali lingue parli in casa e con i tuoi parenti?": {
+    "en": "In your home country, who lives near or with the family? Which languages do you speak at home and with relatives?",
+    "fr": "Dans ton pays d'origine, qui vit près ou avec la famille ? Quelles langues parles-tu à la maison ?",
+    "es": "En tu país de origen, ¿quién vive cerca o con la familia? ¿Qué idiomas hablas en casa?",
+    "ar": "في بلدك الأصلي، من يعيش مع العائلة أو بالقرب منها؟ وما اللغات التي تتحدثها في البيت ومع أقاربك؟",
+    "uk": "Хто живе поруч чи разом із родиною у твоїй країні? Якими мовами ти говориш удома?",
+    "zh": "在你的家乡，谁和家人住在一起或住在附近？你在家里和亲戚说什么语言？"
+  },
+  "Nella mia famiglia siamo in ... persone e a casa parliamo...": {
+    "en": "In my family there are ... people and at home we speak...",
+    "fr": "Dans ma famille nous sommes ... personnes et à la maison nous parlons...",
+    "es": "En mi familia somos ... personas y en casa hablamos...",
+    "ar": "في عائلتي نحن ... أشخاص وفي البيت نتحدث...",
+    "uk": "У моїй родині ... людей і вдома ми говоримо...",
+    "zh": "我家有……口人，我们在家说……"
+  },
+  "Con i miei parenti ci piace ritrovarci per...": {
+    "en": "With my relatives we like getting together to...",
+    "fr": "Avec ma famille élargie, nous aimons nous retrouver pour...",
+    "es": "Con mis parientes nos gusta reunirnos para...",
+    "ar": "مع أقاربي نحب أن نجتمع من أجل...",
+    "uk": "З родичами ми любимо збиратися, щоб...",
+    "zh": "和亲戚们在一起时，我们喜欢聚起来……"
+  },
+  "Come si svolgeva la tua giornata prima di arrivare in Italia? A che ora si pranzava o cenava nel tuo Paese?": {
+    "en": "What was your day like before coming to Italy? What time did people have lunch or dinner in your country?",
+    "fr": "Comment se passait ta journée avant d'arriver en Italie ? À quelle heure déjeunait-on ou dînait-on ?",
+    "es": "¿Cómo era tu día antes de llegar a Italia? ¿A qué hora se comía o cenaba en tu país?",
+    "ar": "كيف كان يومك قبل الوصول إلى إيطاليا؟ وفي أي ساعة كنتم تتناولون الغداء أو العشاء في بلدك؟",
+    "uk": "Як проходив твій день до приїзду в Італію? О котрій обідали чи вечеряли у твоїй країні?",
+    "zh": "来意大利前你的一天是怎么过的？在你的国家大家几点吃午饭或晚饭？"
+  },
+  "Una bella abitudine che voglio portare anche qui è...": {
+    "en": "A nice habit I want to keep here too is...",
+    "fr": "Une belle habitude que je veux garder ici aussi est...",
+    "es": "Una bonita costumbre que quiero mantener aquí es...",
+    "ar": "عادة جميلة أريد الحفاظ عليها هنا أيضاً هي...",
+    "uk": "Гарна звичка, яку я хочу зберегти й тут, — це...",
+    "zh": "我想在这里也保留的好习惯是……"
+  },
+  "Qual è il piatto tipico del tuo Paese che ami di più? Quali ingredienti contiene e quando lo mangiate in famiglia?": {
+    "en": "What is your favorite traditional dish from your country? What ingredients does it have and when do you eat it?",
+    "fr": "Quel est ton plat typique préféré ? Quels ingrédients contient-il et quand le mangez-vous en famille ?",
+    "es": "¿Cuál es tu plato típico favorito? ¿Qué ingredientes lleva y cuándo lo coméis en familia?",
+    "ar": "ما هو الطبق التقليدي المفضّل لديك في بلدك؟ وما مكوّناته ومتى تتناولونه مع العائلة؟",
+    "uk": "Яка твоя улюблена традиційна страва? Які в ній інгредієнти та коли ви її їсте в родині?",
+    "zh": "你最喜欢的家乡传统菜是什么？它有哪些食材，家人什么时候会吃？"
+  },
+  "Si prepara con ... e si mangia spesso...": {
+    "en": "It is made with ... and is often eaten...",
+    "fr": "Il se prépare avec ... et se mange souvent...",
+    "es": "Se prepara con ... y se come a menudo...",
+    "ar": "يُحضّر بـ ... ويؤكل غالباً...",
+    "uk": "Її готують із ... та часто їдять...",
+    "zh": "它用……制作，通常在……吃"
+  },
+  "Com'è il clima nel tuo Paese d'origine durante l'anno? Esiste un abito tradizionale che si indossa nelle feste?": {
+    "en": "What is the climate like in your home country throughout the year? Is there traditional clothing for celebrations?",
+    "fr": "Quel est le climat dans ton pays durant l'année ? Existe-t-il un vêtement traditionnel pour les fêtes ?",
+    "es": "¿Cómo es el clima en tu país durante el año? ¿Existe un traje tradicional para las fiestas?",
+    "ar": "كيف يكون الطقس في بلدك خلال العام؟ وهل يوجد زيّ تقليدي يُرتدى في الأعياد؟",
+    "uk": "Який клімат у твоїй країні протягом року? Чи є традиційний одяг для свят?",
+    "zh": "你的家乡一年四季气候怎么样？节日时有没有传统服饰？"
+  },
+  "Nel mio Paese il clima è spesso ... e indossiamo...": {
+    "en": "In my country the weather is often ... and we wear...",
+    "fr": "Dans mon pays le climat est souvent ... et nous portons...",
+    "es": "En mi país el clima es a menudo ... y llevamos...",
+    "ar": "في بلدي الطقس غالباً ... ونرتدي...",
+    "uk": "У моїй країні погода часто ... і ми носимо...",
+    "zh": "在我的国家天气常常很……，我们穿……"
+  },
+  "Nelle feste tradizionali nel mio Paese si porta...": {
+    "en": "During traditional holidays in my country people wear...",
+    "fr": "Lors des fêtes traditionnelles dans mon pays on porte...",
+    "es": "En las fiestas tradicionales de mi país se lleva...",
+    "ar": "في الأعياد التقليدية في بلدي نرتدي...",
+    "uk": "На традиційні свята у моїй країні одягають...",
+    "zh": "在我的国家，传统节日里人们会穿……"
   }
 });

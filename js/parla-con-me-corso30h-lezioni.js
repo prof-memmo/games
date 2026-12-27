@@ -19,6 +19,7 @@
         var st = document.createElement('style');
         st.id = 'parla-corso30h-lez-css';
         st.textContent = [
+            '.c30l-sub{margin:0 auto 6px auto !important;font-size:0.96rem;line-height:1.28;color:#334155;font-weight:600;flex-shrink:0;}',
             '.c30l-shell{width:100%;max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;flex:0 0 auto;color:#0f172a;}',
             '.c30l-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:14px;padding:6px 10px;box-sizing:border-box;}',
             '.c30l-tabs{display:flex;flex-wrap:wrap;align-items:center;gap:5px;flex:1;justify-content:center;}',
@@ -1295,169 +1296,168 @@
     }
 
     /* ----------------------------------------------------------------------
-       3. MOTORE DI RENDER DELLE LEZIONI (4 FASI ZERO-SCROLL)
+       3. MOTORE A 3 SLIDE REALI PER LEZIONE (NAVIGATE CON LE FRECCE < >)
+       ZERO TAB INTERNI · CONSEGNA SEMPRE IN ALTO · MAX ESERCIZI & GUIDE
        ---------------------------------------------------------------------- */
-    function renderLessonSheet(lesson, ctx) {
-        var st = getCoreState();
-        var phase = activePhases[lesson.n] || 0;
-        var isDone = !!(st.completedLessons && st.completedLessons[lesson.n]);
-
-        var phaseTabs = [
-            { idx: 0, label: '1. ⚡ Attivazione (15\')' },
-            { idx: 1, label: '2. 👀 Scopri (25\')' },
-            { idx: 2, label: '3. ⭐/⭐⭐ Pratica (35\')' },
-            { idx: 3, label: '4. 🌍 Intercultura (15\')' }
-        ];
-        var tabsHtml = '<div class="c30l-tabs">';
-        for (var t = 0; t < phaseTabs.length; t++) {
-            var pt = phaseTabs[t];
-            tabsHtml += '<button type="button" class="c30l-tab' + (phase === pt.idx ? ' active' : '') + '" onclick="PARLA_C30_LEZ.setPhase(' + lesson.n + ',' + pt.idx + ')">' + pt.label + '</button>';
-        }
-        tabsHtml += '</div>';
-
-        var bodyHtml = '';
-
-        if (phase === 0) {
-            /* FASE 1: ATTIVAZIONE (15 MIN) */
-            var startersHtml = '<div class="c30l-starters-grid">';
-            for (var s = 0; s < lesson.warmupStarters.length; s++) {
-                var ws = lesson.warmupStarters[s];
-                startersHtml += '<div class="c30l-vocab-item px-chip-btn" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(ws.speak) + '\', this)">' +
-                    '<span class="c30l-vocab-ico">' + ws.icon + '</span>' +
-                    '<div style="flex:1;min-width:0;">' +
-                        '<strong class="c30l-vocab-word" style="display:block;">' + hEsc(ws.word) + '</strong>' +
-                        '<span class="c30l-vocab-sub px-chip-sub" style="display:block;">' + hEsc(ws.sub) + '</span>' +
-                    '</div>' +
-                    '<i class="ph ph-speaker-high audio-tap-icon" style="color:#0f766e;flex-shrink:0;"></i>' +
-                '</div>';
-            }
-            startersHtml += '</div>';
-
-            var routineInner =
-                '<div style="flex:1;min-width:220px;display:flex;flex-direction:column;gap:5px;">' +
-                    '<div style="font-size:0.9rem;font-weight:800;color:#0369a1;">⚡ Routine di Avvio (15 min)</div>' +
-                    '<p style="margin:0;font-size:0.92rem;color:#1e293b;line-height:1.34;">' + hEsc(lesson.warmupPrompt) + '</p>' +
-                    '<div style="font-size:0.82rem;font-weight:800;color:#475569;margin-top:2px;">🔊 Frasi-chiave da ascoltare e ripetere insieme in classe:</div>' +
-                '</div>';
-
-            var sceneBlock = lesson.heroImage
-                ? '<div class="c30l-scene-row">' +
-                    '<img class="c30l-scene-img" src="' + hEsc(lesson.heroImage) + '" alt="' + hEsc(lesson.heroAlt || lesson.title) + '" onerror="this.style.display=\'none\'">' +
-                    routineInner +
-                  '</div>'
-                : routineInner;
-
-            bodyHtml =
-                '<div class="c30l-hero">' +
-                    '<div style="flex:1;min-width:260px;">' +
-                        '<div style="font-size:0.76rem;font-weight:900;color:#0f766e;text-transform:uppercase;letter-spacing:0.4px;">🎯 Obiettivo della lezione (90 minuti · Livello Misto CAD)</div>' +
-                        '<div style="font-size:1.03rem;font-weight:800;color:#0f172a;margin-top:2px;">' + hEsc(lesson.goal) + '</div>' +
-                    '</div>' +
-                    '<button type="button" class="c30-btn c30-btn-primary" onclick="PARLA_C30.jumpTo(' + lesson.gameId + ')">' + hEsc(lesson.gameLabel) + '</button>' +
+    function renderSlide1(lesson, ctx) {
+        var vocHtml = '<div class="c30l-vocab-grid">';
+        for (var v = 0; v < lesson.vocab.length; v++) {
+            var vc = lesson.vocab[v];
+            vocHtml += '<div class="c30l-vocab-item px-chip-btn" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(vc.speak) + '\', this)">' +
+                '<span class="c30l-vocab-ico">' + vc.icon + '</span>' +
+                '<div style="flex:1;min-width:0;">' +
+                    '<strong class="c30l-vocab-word" style="display:block;">' + hEsc(vc.word) + '</strong>' +
+                    '<span class="c30l-vocab-sub px-chip-sub" style="display:block;">' + hEsc(vc.sub) + '</span>' +
                 '</div>' +
-                '<div class="c30l-card">' +
-                    sceneBlock +
-                    startersHtml +
+            '</div>';
+        }
+        vocHtml += '</div>';
+
+        var dialHtml = '<div class="c30l-dial-list">';
+        for (var d = 0; d < lesson.dialogue.length; d++) {
+            var dl = lesson.dialogue[d];
+            dialHtml += '<div class="c30l-dial-line' + (d % 2 === 1 ? ' alt' : '') + '" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(dl.text) + '\', this)">' +
+                '<i class="ph ph-speaker-high audio-tap-icon" style="color:' + (d % 2 === 1 ? '#0f766e' : '#0284c7') + ';flex-shrink:0;margin-top:2px;"></i>' +
+                '<span style="flex:1;"><strong>' + hEsc(dl.who) + ':</strong> ' + hEsc(dl.text) + '</span>' +
+            '</div>';
+        }
+        dialHtml += '</div>';
+
+        var subTxt = lesson.interactiveMap
+            ? 'Tocca un edificio sulla mappa per ascoltare il nome e le indicazioni stradali, poi leggete insieme il dialogo:'
+            : 'Tocca le parole visive e le battute del dialogo per ascoltare la pronuncia e leggere insieme alla LIM:';
+
+        var mainBody = '';
+        if (lesson.interactiveMap) {
+            var dialCompact = '<div style="display:flex;flex-direction:column;gap:6px;">';
+            for (var dm = 0; dm < lesson.dialogue.length; dm++) {
+                var dlm = lesson.dialogue[dm];
+                dialCompact += '<div class="c30l-dial-line' + (dm % 2 === 1 ? ' alt' : '') + '" style="padding:6px 10px;font-size:0.88rem;" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(dlm.text) + '\', this)">' +
+                    '<i class="ph ph-speaker-high audio-tap-icon" style="color:' + (dm % 2 === 1 ? '#0f766e' : '#0284c7') + ';flex-shrink:0;margin-top:2px;"></i>' +
+                    '<span style="flex:1;"><strong>' + hEsc(dlm.who) + ':</strong> ' + hEsc(dlm.text) + '</span>' +
                 '</div>';
-        } else if (phase === 1) {
-            /* FASE 2: SCOPRI & ASCOLTA (25 MIN) */
-            var vocHtml = '<div class="c30l-vocab-grid">';
-            for (var v = 0; v < lesson.vocab.length; v++) {
-                var vc = lesson.vocab[v];
-                vocHtml += '<div class="c30l-vocab-item px-chip-btn" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(vc.speak) + '\', this)">' +
-                    '<span class="c30l-vocab-ico">' + vc.icon + '</span>' +
-                    '<div style="flex:1;min-width:0;">' +
-                        '<strong class="c30l-vocab-word" style="display:block;">' + hEsc(vc.word) + '</strong>' +
-                        '<span class="c30l-vocab-sub px-chip-sub" style="display:block;">' + hEsc(vc.sub) + '</span>' +
+            }
+            dialCompact += '</div>';
+            mainBody =
+                '<div class="c30l-card" style="padding:10px 14px;gap:8px;">' +
+                    '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">' +
+                        '<span style="font-size:0.92rem;font-weight:900;color:#0f766e;">🗺️ Mappa Interattiva del Quartiere</span>' +
+                        '<span id="c30l-map-msg" style="font-size:0.84rem;font-weight:800;color:#0369a1;background:#e0f2fe;padding:4px 12px;border-radius:999px;">' + hEsc(mapActiveMsg) + '</span>' +
+                    '</div>' +
+                    '<div class="c30l-map-wrap">' +
+                        renderNeighborhoodSvgMap() +
+                        '<div style="display:flex;flex-direction:column;gap:6px;">' +
+                            '<div style="font-size:0.88rem;font-weight:900;color:#0369a1;">' + hEsc(lesson.dialogueTitle) + '</div>' +
+                            dialCompact +
+                        '</div>' +
                     '</div>' +
                 '</div>';
-            }
-            vocHtml += '</div>';
+        } else if (lesson.heroImage) {
+            mainBody =
+                '<div class="c30l-card" style="padding:9px 12px;gap:8px;">' +
+                    '<div class="c30l-scene-row">' +
+                        '<img class="c30l-scene-img" src="' + hEsc(lesson.heroImage) + '" alt="' + hEsc(lesson.heroAlt || lesson.title) + '" onerror="this.style.display=\'none\'">' +
+                        '<div style="flex:1;min-width:0;">' + vocHtml + '</div>' +
+                    '</div>' +
+                '</div>' +
+                '<div class="c30l-card" style="padding:9px 12px;gap:6px;">' +
+                    '<div style="font-size:0.9rem;font-weight:900;color:#0369a1;">' + hEsc(lesson.dialogueTitle) + '</div>' +
+                    dialHtml +
+                '</div>';
+        } else {
+            mainBody =
+                '<div class="c30l-card" style="padding:10px 14px;gap:8px;">' +
+                    vocHtml +
+                '</div>' +
+                '<div class="c30l-card" style="padding:10px 14px;gap:7px;">' +
+                    '<div style="font-size:0.92rem;font-weight:900;color:#0369a1;">' + hEsc(lesson.dialogueTitle) + '</div>' +
+                    dialHtml +
+                '</div>';
+        }
 
-            var dialHtml = '<div class="c30l-dial-list">';
-            for (var d = 0; d < lesson.dialogue.length; d++) {
-                var dl = lesson.dialogue[d];
-                dialHtml += '<div class="c30l-dial-line' + (d % 2 === 1 ? ' alt' : '') + '" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(dl.text) + '\', this)">' +
-                    '<i class="ph ph-speaker-high audio-tap-icon" style="color:' + (d % 2 === 1 ? '#0f766e' : '#0284c7') + ';flex-shrink:0;margin-top:2px;"></i>' +
-                    '<span style="flex:1;"><strong>' + hEsc(dl.who) + ':</strong> ' + hEsc(dl.text) + '</span>' +
+        return ctx.renderSheetHeader('Lezione ' + lesson.n + ' · ' + lesson.title, ctx.pageId) +
+            '<p class="page-subheadline c30l-sub">' + hEsc(subTxt) + '</p>' +
+            '<div class="c30l-shell">' + mainBody + '</div>';
+    }
+
+    function renderSlide2(lesson, ctx) {
+        function renderTrackQuiz(trackKey, list) {
+            var out = '';
+            for (var i = 0; i < list.length; i++) {
+                var q = list[i];
+                var qKey = 'L' + lesson.n + '_' + trackKey + '_' + i;
+                var fb = quizFeedback[qKey] || null;
+                out += '<div class="c30l-qbox">' +
+                    '<div class="c30l-qprompt">' + hEsc((i + 1) + '. ' + q.prompt) + '</div>' +
+                    '<div class="c30l-qopts">';
+                for (var j = 0; j < q.opts.length; j++) {
+                    var op = q.opts[j];
+                    var btnCls = 'c30l-qbtn';
+                    if (fb && fb.picked === j) btnCls += op.ok ? ' is-ok' : ' is-ko';
+                    out += '<button type="button" class="' + btnCls + '" onclick="PARLA_C30_LEZ.answerQuiz(' + lesson.n + ',\'' + qKey + '\',' + j + ',' + (op.ok ? 'true' : 'false') + ',\'' + jsEsc(op.msg) + '\')">' + hEsc(op.label) + '</button>';
+                }
+                out += '</div>' +
+                    (fb ? ('<div class="c30l-qfb" style="color:' + (fb.ok ? '#15803d' : '#b91c1c') + ';">' + hEsc(fb.msg) + '</div>') : '') +
                 '</div>';
             }
-            dialHtml += '</div>';
+            return out;
+        }
 
-            if (lesson.interactiveMap) {
-                var dialCompact = '<div style="display:flex;flex-direction:column;gap:5px;">';
-                for (var dm = 0; dm < lesson.dialogue.length; dm++) {
-                    var dlm = lesson.dialogue[dm];
-                    dialCompact += '<div class="c30l-dial-line' + (dm % 2 === 1 ? ' alt' : '') + '" style="padding:5px 8px;font-size:0.83rem;" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(dlm.text) + '\', this)">' +
-                        '<i class="ph ph-speaker-high audio-tap-icon" style="color:' + (dm % 2 === 1 ? '#0f766e' : '#0284c7') + ';flex-shrink:0;margin-top:2px;"></i>' +
-                        '<span style="flex:1;"><strong>' + hEsc(dlm.who) + ':</strong> ' + hEsc(dlm.text) + '</span>' +
-                    '</div>';
-                }
-                dialCompact += '</div>';
-                bodyHtml =
-                    '<div class="c30l-card" style="padding:8px 12px;gap:6px;">' +
-                        '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">' +
-                            '<span style="font-size:0.88rem;font-weight:900;color:#0f766e;">🗺️ Mappa Interattiva del Quartiere (tocca un edificio alla LIM!)</span>' +
-                            '<span id="c30l-map-msg" style="font-size:0.8rem;font-weight:800;color:#0369a1;background:#e0f2fe;padding:3px 10px;border-radius:999px;">' + hEsc(mapActiveMsg) + '</span>' +
-                        '</div>' +
-                        '<div class="c30l-map-wrap">' +
-                            renderNeighborhoodSvgMap() +
-                            '<div style="display:flex;flex-direction:column;gap:5px;">' +
-                                '<div style="font-size:0.84rem;font-weight:900;color:#0369a1;">' + hEsc(lesson.dialogueTitle) + '</div>' +
-                                dialCompact +
-                            '</div>' +
-                        '</div>' +
-                    '</div>';
-            } else {
-                bodyHtml =
-                    '<div class="c30l-card" style="padding:8px 12px;gap:6px;">' +
-                        '<div style="font-size:0.88rem;font-weight:900;color:#0f766e;">🖼️ Parole Visive della Lezione (tocca per ascoltare)</div>' +
-                        vocHtml +
-                    '</div>' +
-                    '<div class="c30l-card" style="padding:8px 12px;gap:6px;">' +
-                        '<div style="font-size:0.88rem;font-weight:900;color:#0369a1;">' + hEsc(lesson.dialogueTitle) + '</div>' +
-                        dialHtml +
-                    '</div>';
-            }
-        } else if (phase === 2) {
-            /* FASE 3: PRATICA CAD BASE ⭐ / SFIDA ⭐⭐ (35 MIN) */
-            function renderTrackQuiz(trackKey, list) {
-                var out = '';
-                for (var i = 0; i < list.length; i++) {
-                    var q = list[i];
-                    var qKey = 'L' + lesson.n + '_' + trackKey + '_' + i;
-                    var fb = quizFeedback[qKey] || null;
-                    out += '<div class="c30l-qbox">' +
-                        '<div class="c30l-qprompt">' + hEsc((i + 1) + '. ' + q.prompt) + '</div>' +
-                        '<div class="c30l-qopts">';
-                    for (var j = 0; j < q.opts.length; j++) {
-                        var op = q.opts[j];
-                        var btnCls = 'c30l-qbtn';
-                        if (fb && fb.picked === j) btnCls += op.ok ? ' is-ok' : ' is-ko';
-                        out += '<button type="button" class="' + btnCls + '" onclick="PARLA_C30_LEZ.answerQuiz(' + lesson.n + ',\'' + qKey + '\',' + j + ',' + (op.ok ? 'true' : 'false') + ',\'' + jsEsc(op.msg) + '\')">' + hEsc(op.label) + '</button>';
-                    }
-                    out += '</div>' +
-                        (fb ? ('<div class="c30l-qfb" style="color:' + (fb.ok ? '#15803d' : '#b91c1c') + ';">' + hEsc(fb.msg) + '</div>') : '') +
-                    '</div>';
-                }
-                return out;
-            }
-
-            bodyHtml =
+        return ctx.renderSheetHeader('Lezione ' + lesson.n + ' · Esercizi in Classe', ctx.pageId) +
+            '<p class="page-subheadline c30l-sub">Scegliete insieme alla LIM la risposta corretta (Percorso Base ⭐ a sinistra, Percorso Sfida ⭐⭐ a destra):</p>' +
+            '<div class="c30l-shell">' +
                 '<div class="c30l-two-col">' +
                     '<div class="c30l-track base">' +
                         '<div class="c30l-track-head" style="color:#0369a1;"><span>⭐ Percorso Base (Pre-A1)</span><span style="font-size:0.74rem;background:#e0f2fe;padding:2px 8px;border-radius:999px;">Guidato</span></div>' +
                         renderTrackQuiz('base', lesson.baseQuiz) +
-                        '<div class="c30l-wb-note"><strong>📓 Quaderno / Libro:</strong> ' + hEsc(lesson.baseWorkbook) + '</div>' +
+                        '<div class="c30l-wb-note"><strong>📓 Guida Quaderno:</strong> ' + hEsc(lesson.baseWorkbook) + '</div>' +
                     '</div>' +
                     '<div class="c30l-track sfida">' +
                         '<div class="c30l-track-head" style="color:#92400e;"><span>⭐⭐ Percorso Sfida (A1)</span><span style="font-size:0.74rem;background:#fef3c7;padding:2px 8px;border-radius:999px;">Autonomia</span></div>' +
                         renderTrackQuiz('sfida', lesson.sfidaQuiz) +
-                        '<div class="c30l-wb-note"><strong>📓 Quaderno / Libro:</strong> ' + hEsc(lesson.sfidaWorkbook) + '</div>' +
+                        '<div class="c30l-wb-note"><strong>📓 Guida Quaderno:</strong> ' + hEsc(lesson.sfidaWorkbook) + '</div>' +
                     '</div>' +
+                '</div>' +
+            '</div>';
+    }
+
+    function renderSlide3(lesson, ctx) {
+        var st = getCoreState();
+        var isDone = !!(st.completedLessons && st.completedLessons[lesson.n]);
+
+        var startersHtml = '<div class="c30l-starters-grid">';
+        for (var s = 0; s < lesson.warmupStarters.length; s++) {
+            var ws = lesson.warmupStarters[s];
+            startersHtml += '<div class="c30l-vocab-item px-chip-btn" role="button" tabindex="0" onclick="speakWord(\'' + jsEsc(ws.speak) + '\', this)">' +
+                '<span class="c30l-vocab-ico">' + ws.icon + '</span>' +
+                '<div style="flex:1;min-width:0;">' +
+                    '<strong class="c30l-vocab-word" style="display:block;">' + hEsc(ws.word) + '</strong>' +
+                    '<span class="c30l-vocab-sub px-chip-sub" style="display:block;">' + hEsc(ws.sub) + '</span>' +
+                '</div>' +
+            '</div>';
+        }
+        startersHtml += '</div>';
+
+        var middleBlock = '';
+        if (lesson.isPortfolioFinal) {
+            var pChecks = st.portfolioChecks || {};
+            var pDoneCount = 0;
+            var portHtml = '<div class="c30l-port-grid">';
+            for (var pi = 0; pi < PORTFOLIO_ITEMS.length; pi++) {
+                var chk = !!pChecks[pi];
+                if (chk) pDoneCount++;
+                portHtml += '<button type="button" class="c30l-port-item' + (chk ? ' checked' : '') + '" onclick="PARLA_C30_LEZ.togglePortfolio(' + pi + ')">' +
+                    '<span style="font-size:1.1rem;">' + (chk ? '✅' : '⬜') + '</span>' +
+                    '<span style="flex:1;">' + hEsc(PORTFOLIO_ITEMS[pi]) + '</span>' +
+                '</button>';
+            }
+            portHtml += '</div>';
+            middleBlock =
+                '<div class="c30l-card" style="padding:10px 14px;gap:7px;background:#fffbeb;border-color:#d97706;">' +
+                    '<div style="font-size:0.96rem;font-weight:900;color:#78350f;">🎓 Portfolio L2 · Cosa so fare dopo 30 ore! (' + pDoneCount + '/6)</div>' +
+                    portHtml +
                 '</div>';
         } else {
-            /* FASE 4: INTERCULTURA & VERIFICA FINALE (15 MIN) */
             var icStartersHtml = '<div class="c30l-ic-starters">';
             for (var c = 0; c < lesson.icStarters.length; c++) {
                 var ic = lesson.icStarters[c];
@@ -1468,95 +1468,34 @@
             }
             icStartersHtml += '</div>';
 
-            if (lesson.isPortfolioFinal) {
-                var pChecks = st.portfolioChecks || {};
-                var pDoneCount = 0;
-                var portHtml = '<div class="c30l-port-grid">';
-                for (var pi = 0; pi < PORTFOLIO_ITEMS.length; pi++) {
-                    var chk = !!pChecks[pi];
-                    if (chk) pDoneCount++;
-                    portHtml += '<button type="button" class="c30l-port-item' + (chk ? ' checked' : '') + '" onclick="PARLA_C30_LEZ.togglePortfolio(' + pi + ')">' +
-                        '<span style="font-size:1.1rem;">' + (chk ? '✅' : '⬜') + '</span>' +
-                        '<span style="flex:1;">' + hEsc(PORTFOLIO_ITEMS[pi]) + '</span>' +
-                    '</button>';
-                }
-                portHtml += '</div>';
-                var podiumTxt = st.scoreBlue > st.scoreRed
-                    ? ('🏆 In testa: ' + st.teamBlueName + ' (' + st.scoreBlue + ' vs ' + st.scoreRed + ')')
-                    : (st.scoreRed > st.scoreBlue
-                        ? ('🏆 In testa: ' + st.teamRedName + ' (' + st.scoreRed + ' vs ' + st.scoreBlue + ')')
-                        : ('🤝 Parità perfetta (' + st.scoreBlue + ' - ' + st.scoreRed + ')!'));
+            var icInner =
+                '<div style="flex:1;min-width:220px;display:flex;flex-direction:column;gap:7px;">' +
+                    '<span class="c30l-ic-badge px-intercultural-badge">🌍 E tu nel tuo Paese?</span>' +
+                    '<div class="c30l-ic-q px-intercultural-q">' + hEsc(lesson.icPrompt) + '</div>' +
+                    icStartersHtml +
+                '</div>';
 
-                bodyHtml =
-                    '<div class="c30l-card" style="padding:9px 14px;gap:7px;background:#fffbeb;border-color:#d97706;">' +
-                        '<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">' +
-                            '<span style="font-size:0.96rem;font-weight:900;color:#78350f;">🎓 Portfolio L2 · Cosa so fare dopo 30 ore di italiano! (' + pDoneCount + '/6)</span>' +
-                            '<span style="font-size:0.84rem;font-weight:900;background:#fef3c7;color:#92400e;padding:3px 10px;border-radius:999px;border:1px solid #f59e0b;">' + hEsc(podiumTxt) + '</span>' +
-                        '</div>' +
-                        portHtml +
-                    '</div>' +
-                    '<div class="c30l-exit-box">' +
-                        '<div style="flex:1;min-width:240px;">' +
-                            '<div style="font-size:0.78rem;font-weight:900;color:#0f766e;text-transform:uppercase;">🎉 Traguardo Corso 30 Ore · Fair Play &amp; Celebrazione</div>' +
-                            '<div style="font-size:0.92rem;font-weight:800;color:#0f172a;margin-top:2px;">' + hEsc(lesson.exitChallenge) + '</div>' +
-                        '</div>' +
-                        '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
-                            '<button type="button" class="c30-btn c30-btn-blu c30-btn-sm" onclick="PARLA_C30.addScore(\'blu\', 5)">🔵 +5 Fair Play</button>' +
-                            '<button type="button" class="c30-btn c30-btn-rossa c30-btn-sm" onclick="PARLA_C30.addScore(\'rossa\', 5)">🔴 +5 Fair Play</button>' +
-                            '<button type="button" class="c30-btn c30-btn-sm ' + (isDone ? 'c30-btn-primary' : '') + '" id="c30l-done-btn" onclick="PARLA_C30_LEZ.toggleDone(' + lesson.n + ')">' + (isDone ? '✅ Corso Completato!' : '☑️ Segna Completato') + '</button>' +
-                        '</div>' +
-                    '</div>';
-            } else {
-                bodyHtml =
-                    '<div class="c30l-ic-box">' +
-                        '<span class="c30l-ic-badge px-intercultural-badge">🌍 E tu nel tuo Paese?</span>' +
-                        '<div class="c30l-ic-q px-intercultural-q">' + hEsc(lesson.icPrompt) + '</div>' +
-                        '<div style="font-size:0.84rem;font-weight:700;color:#92400e;">🔊 Tocca una frase d\'avvio per aiutare gli studenti a raccontarsi in italiano:</div>' +
-                        icStartersHtml +
-                    '</div>' +
-                    '<div class="c30l-exit-box">' +
-                        '<div style="flex:1;min-width:260px;">' +
-                            '<div style="font-size:0.8rem;font-weight:900;color:#0f766e;text-transform:uppercase;">🏆 Verifica Finale & Bonus Squadre (5 min)</div>' +
-                            '<div style="font-size:0.96rem;font-weight:800;color:#0f172a;margin-top:2px;">' + hEsc(lesson.exitChallenge) + '</div>' +
-                        '</div>' +
-                        '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
-                            '<button type="button" class="c30-btn c30-btn-blu c30-btn-sm" onclick="PARLA_C30.addScore(\'blu\', 2)">🔵 +2 ' + hEsc(st.teamBlueName) + '</button>' +
-                            '<button type="button" class="c30-btn c30-btn-rossa c30-btn-sm" onclick="PARLA_C30.addScore(\'rossa\', 2)">🔴 +2 ' + hEsc(st.teamRedName) + '</button>' +
-                            '<button type="button" class="c30-btn c30-btn-sm ' + (isDone ? 'c30-btn-primary' : '') + '" id="c30l-done-btn" onclick="PARLA_C30_LEZ.toggleDone(' + lesson.n + ')">' + (isDone ? '✅ Lezione Completata' : '☑️ Segna Completata') + '</button>' +
-                        '</div>' +
-                    '</div>';
-            }
+            middleBlock = '<div class="c30l-ic-box">' +
+                (lesson.interactiveMap && lesson.heroImage
+                    ? '<div class="c30l-scene-row"><img class="c30l-scene-img" src="' + hEsc(lesson.heroImage) + '" alt="' + hEsc(lesson.heroAlt || lesson.title) + '" onerror="this.style.display=\'none\'">' + icInner + '</div>'
+                    : icInner) +
+            '</div>';
         }
 
-        var nextLessonPage = lesson.pageId + 1;
-        var hasNextLesson = !!(window.PARLA_EXTRA_SHEETS && window.PARLA_EXTRA_SHEETS[nextLessonPage]);
-        var prevPhaseBtn = phase > 0
-            ? '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.setPhase(' + lesson.n + ',' + (phase - 1) + ')">← Fase Precedente</button>'
-            : '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(30001)">🏠 Regia 30 Ore</button>';
-        var nextPhaseBtn = phase < 3
-            ? '<button type="button" class="c30-btn c30-btn-primary c30-btn-sm" onclick="PARLA_C30_LEZ.setPhase(' + lesson.n + ',' + (phase + 1) + ')">Prossima Fase →</button>'
-            : (hasNextLesson
-                ? '<button type="button" class="c30-btn c30-btn-primary c30-btn-sm" onclick="PARLA_C30.jumpTo(' + nextLessonPage + ')">▶ Vai alla Lezione ' + (lesson.n + 1) + ' →</button>'
-                : '<button type="button" class="c30-btn c30-btn-primary c30-btn-sm" onclick="PARLA_C30.jumpTo(30001)">🏠 Torna alla Regia 30 Ore</button>');
-
-        return ctx.renderSheetHeader('Lezione ' + lesson.n + ' · ' + lesson.title, ctx.pageId) +
+        return ctx.renderSheetHeader('Lezione ' + lesson.n + ' · Guida, Intercultura & Gioco', ctx.pageId) +
+            '<p class="page-subheadline c30l-sub">Ripassate le espressioni chiave, confrontatevi nel box interculturale, avviate il gioco 50/50 o segnate la lezione svolta:</p>' +
             '<div class="c30l-shell">' +
-                '<div class="c30l-bar">' +
-                    '<div class="c30l-mini-scores">' +
-                        '<span class="c30l-ms blu">🔵 ' + st.scoreBlue + '</span>' +
-                        '<span class="c30l-ms rossa">🔴 ' + st.scoreRed + '</span>' +
-                    '</div>' +
-                    tabsHtml +
-                    '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(30001)">🏠 Regia</button>' +
-                '</div>' +
-                bodyHtml +
-                '<div class="c30l-foot">' +
-                    prevPhaseBtn +
-                    '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;">' +
-                        '<span style="font-size:0.8rem;font-weight:700;color:#475569;">' + hEsc(lesson.modName) + ' · L' + lesson.n + '/15</span>' +
+                startersHtml +
+                middleBlock +
+                '<div class="c30l-exit-box">' +
+                    '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">' +
+                        '<button type="button" class="c30-btn c30-btn-primary c30-btn-sm" onclick="PARLA_C30.jumpTo(' + lesson.gameId + ')">' + hEsc(lesson.gameLabel) + '</button>' +
                         '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(' + lesson.quadernoPage + ')">' + hEsc(lesson.quadernoLabel) + ' →</button>' +
                     '</div>' +
-                    nextPhaseBtn +
+                    '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">' +
+                        '<button type="button" class="c30-btn c30-btn-sm ' + (isDone ? 'c30-btn-primary' : '') + '" id="c30l-done-btn" onclick="PARLA_C30_LEZ.toggleDone(' + lesson.n + ')">' + (isDone ? '✅ Lezione Svolta' : '☑️ Segna Lezione Svolta') + '</button>' +
+                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(30001)">🏠 Regia</button>' +
+                    '</div>' +
                 '</div>' +
             '</div>';
     }
@@ -1571,7 +1510,7 @@
                 pageId: pid,
                 section: window.currentSection || 'corso_30h',
                 sectionPage: window.currentSectionPage || 1,
-                sectionTotal: (typeof window.getSectionTotalPages === 'function') ? window.getSectionTotalPages('corso_30h') : 13,
+                sectionTotal: (typeof window.getSectionTotalPages === 'function') ? window.getSectionTotalPages('corso_30h') : 51,
                 savedName: (localStorage.getItem('l2_student_name') || '').toUpperCase(),
                 renderSheetHeader: window.renderSheetHeader
             });
@@ -1582,10 +1521,6 @@
     }
 
     window.PARLA_C30_LEZ = {
-        setPhase: function (lessonNum, phaseIdx) {
-            activePhases[lessonNum] = Math.max(0, Math.min(3, parseInt(phaseIdx, 10) || 0));
-            rerenderLessonNow();
-        },
         answerQuiz: function (lessonNum, qKey, optIdx, isOk, msg) {
             quizFeedback[qKey] = { picked: optIdx, ok: !!isOk, msg: msg || (isOk ? 'Esatto!' : 'Riprova!') };
             if (typeof window.speakWord === 'function') {
@@ -1594,6 +1529,10 @@
             rerenderLessonNow();
         },
         toggleDone: function (lessonNum) {
+            if (window.PARLA_C30 && typeof window.PARLA_C30.toggleLessonDone === 'function') {
+                window.PARLA_C30.toggleLessonDone(lessonNum);
+                return;
+            }
             var st = getCoreState();
             st.completedLessons = st.completedLessons || {};
             st.completedLessons[lessonNum] = !st.completedLessons[lessonNum];
@@ -1619,21 +1558,41 @@
     };
 
     /* ----------------------------------------------------------------------
-       4. REGISTRAZIONE AUTOMATICA LEZIONI 1–7 IN SEZIONE 7 ('corso_30h')
+       4. REGISTRAZIONE DI 45 SLIDE SFOGLIABILI (15 LEZIONI × 3 SLIDE)
        ---------------------------------------------------------------------- */
+    window.PARLA_C30_LEZ_MAP = window.PARLA_C30_LEZ_MAP || {};
     var lessonIds = [];
     for (var i = 0; i < LESSONS.length; i++) {
         (function (lez) {
-            lessonIds.push(lez.pageId);
-            window.PARLA_EXTRA_SHEETS[lez.pageId] = {
+            var p1 = 30010 + (lez.n - 1) * 3 + 1;
+            var p2 = p1 + 1;
+            var p3 = p1 + 2;
+            window.PARLA_C30_LEZ_MAP[lez.n] = p1;
+            lessonIds.push(p1, p2, p3);
+
+            window.PARLA_EXTRA_SHEETS[p1] = {
                 unit: lez.mod + 1,
                 unitName: lez.modName,
-                badge: 'LEZIONE ' + lez.n + ' · 90 MIN',
+                badge: 'LEZIONE ' + lez.n + ' · 1/3',
                 title: 'Lezione ' + lez.n + ' · ' + lez.title,
-                label: 'Lezione ' + lez.n + ': ' + lez.title,
-                render: function (ctx) {
-                    return renderLessonSheet(lez, ctx);
-                }
+                label: 'L' + lez.n + ' (1/3) · ' + lez.title,
+                render: function (ctx) { return renderSlide1(lez, ctx); }
+            };
+            window.PARLA_EXTRA_SHEETS[p2] = {
+                unit: lez.mod + 1,
+                unitName: lez.modName,
+                badge: 'LEZIONE ' + lez.n + ' · 2/3',
+                title: 'Lezione ' + lez.n + ' · Esercizi',
+                label: 'L' + lez.n + ' (2/3) · Esercizi Base/Sfida',
+                render: function (ctx) { return renderSlide2(lez, ctx); }
+            };
+            window.PARLA_EXTRA_SHEETS[p3] = {
+                unit: lez.mod + 1,
+                unitName: lez.modName,
+                badge: 'LEZIONE ' + lez.n + ' · 3/3',
+                title: 'Lezione ' + lez.n + ' · Intercultura & Gioco',
+                label: 'L' + lez.n + ' (3/3) · Intercultura & Traguardo',
+                render: function (ctx) { return renderSlide3(lez, ctx); }
             };
         })(LESSONS[i]);
     }

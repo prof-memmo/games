@@ -76,6 +76,24 @@
             '.c30l-port-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%;flex:1;}',
             '.c30l-port-item{background:#ffffff;border:1.5px solid #cbd5e1;border-radius:11px;padding:9px 13px;display:flex;align-items:center;gap:9px;cursor:pointer;font-size:0.96rem;font-weight:700;color:#0f172a;text-align:left;min-height:50px;box-sizing:border-box;}',
             '.c30l-port-item.checked{background:#dcfce7;border-color:#15803d;color:#14532d;}',
+            '.c30l-launch-card{background:linear-gradient(180deg,#f8fafc 0%,#f0fdfa 100%);border:2.5px solid #0f766e;border-radius:20px;padding:22px 26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;flex:1;box-sizing:border-box;}',
+            '.c30l-launch-ico{font-size:3.2rem;line-height:1;}',
+            '.c30l-launch-title{font-size:1.65rem;font-weight:900;color:#0f172a;margin:0;line-height:1.2;}',
+            '.c30l-launch-sub{font-size:1.06rem;color:#334155;font-weight:700;max-width:780px;line-height:1.35;margin:0;}',
+            '.c30l-dur-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;}',
+            '.c30l-dur-pill{min-height:42px;padding:6px 16px;border-radius:999px;border:2px solid #cbd5e1;background:#ffffff;color:#0f172a;font-size:0.98rem;font-weight:900;cursor:pointer;}',
+            '.c30l-dur-pill.active{background:#0f766e;border-color:#0f766e;color:#ffffff;}',
+            '.c30l-launch-btn{min-height:66px;padding:12px 38px;border-radius:18px;border:none;background:linear-gradient(135deg,#0f766e,#0369a1);color:#ffffff;font-size:1.45rem;font-weight:900;cursor:pointer;display:inline-flex;align-items:center;gap:10px;box-shadow:0 8px 20px rgba(15,118,110,0.28);transition:transform 0.12s,box-shadow 0.12s;}',
+            '.c30l-launch-btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(15,118,110,0.34);}',
+            '.c30l-launch-btn:active{transform:scale(0.98);}',
+            '.c30l-expired-banner{background:#fef2f2;border:2.5px solid #dc2626;border-radius:13px;padding:8px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;color:#7f1d1d;font-weight:900;font-size:1.02rem;box-sizing:border-box;}',
+            '.c30l-side-locked{opacity:0.78;}',
+            '.c30l-side-locked button,.c30l-side-locked input{pointer-events:none;}',
+            '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-launch-card{padding:12px 16px;gap:8px;}',
+            '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-launch-ico{font-size:2.2rem;}',
+            '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-launch-title{font-size:1.25rem;}',
+            '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-launch-sub{font-size:0.9rem;}',
+            '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-launch-btn{min-height:50px;padding:8px 26px;font-size:1.15rem;}',
             '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]){gap:5px;flex:0 0 auto;}',
             '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-scene-img{width:170px;height:102px;}',
             '.c30l-shell:has(.l2-block-trans,.l2-word-trans-pill,[dir="rtl"]) .c30l-map-svg{height:180px;}',
@@ -1516,9 +1534,10 @@
     }
 
     /* ----------------------------------------------------------------------
-       3B. MOTORE A 5 SLIDE REALI (90 MIN) CON GIOCO 50/50 INTEGRATO IN SLIDE 1
+       3B. MOTORE LEZIONI 90 MIN: SCHEDA AVVIA + TEMI SFOGLIABILI (< >) + AUTO-TIMER
        ---------------------------------------------------------------------- */
     var embedRuns = {};
+    var embedDurations = {};
     var embedTimer = null;
 
     function stopEmbedTimer() {
@@ -1531,6 +1550,28 @@
         }
     }
 
+    function playTimeUpChime() {
+        try {
+            var AC = window.AudioContext || window.webkitAudioContext;
+            if (!AC) return;
+            var ctx = new AC();
+            var now = ctx.currentTime;
+            var notes = [660, 523.25];
+            for (var i = 0; i < notes.length; i++) {
+                var osc = ctx.createOscillator();
+                var gain = ctx.createGain();
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(notes[i], now + i * 0.22);
+                gain.gain.setValueAtTime(0.18, now + i * 0.22);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.22 + 0.32);
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start(now + i * 0.22);
+                osc.stop(now + i * 0.22 + 0.34);
+            }
+        } catch (e) {}
+    }
+
     function addTeamPoints(team, delta) {
         var st = getCoreState();
         if (team === 'blu') st.scoreBlue = Math.max(0, (parseInt(st.scoreBlue, 10) || 0) + delta);
@@ -1538,37 +1579,149 @@
         saveCoreState();
     }
 
-    function getEmbedRun(n, game) {
-        if (!embedRuns[n]) {
-            if (game.type === 'bomba') {
-                embedRuns[n] = { idx: 0, duration: 45, remaining: 45, running: false, pickedBlu: {}, pickedRed: {}, wordsBlu: [], wordsRed: [], roundBlu: 0, roundRed: 0 };
-            } else if (game.type === 'fabbrica') {
-                embedRuns[n] = { idx: 0, duration: 60, remaining: 60, running: false, usedBlu: [], usedRed: [], wordsBlu: [], wordsRed: [], usedWords: {}, fbBlu: { type: 'info', text: 'Tocca le lettere e premi ✓' }, fbRed: { type: 'info', text: 'Tocca le lettere e premi ✓' } };
-            } else if (game.type === 'frase') {
-                embedRuns[n] = { idx: 0, placedBlu: [], placedRed: [], solvedBlu: false, solvedRed: false, fbBlu: { type: 'info', text: 'Tocca i sintagmi in ordine!' }, fbRed: { type: 'info', text: 'Tocca i sintagmi in ordine!' } };
-            } else {
-                embedRuns[n] = { idx: 0, duration: 20, remaining: 20, running: false, winner: null, pickedBlu: null, pickedRed: null, fbBlu: { type: 'info', text: 'Pronti a toccare!' }, fbRed: { type: 'info', text: 'Pronti a toccare!' } };
-            }
-        }
-        return embedRuns[n];
+    function getGameDurationOptions(type) {
+        if (type === 'bomba') return [30, 45, 60];
+        if (type === 'lampo') return [15, 25, 35];
+        return [45, 60, 90];
     }
 
-    function renderRichSlide1(lesson, rich, ctx) {
+    function getDefaultDuration(type) {
+        if (type === 'bomba') return 45;
+        if (type === 'lampo') return 25;
+        return 60;
+    }
+
+    function getLessonDuration(n, type) {
+        return embedDurations[n] || getDefaultDuration(type);
+    }
+
+    function getRoundList(g) {
+        if (!g) return [];
+        if (g.type === 'bomba') return g.rounds || [];
+        if (g.type === 'fabbrica') return g.sets || [];
+        if (g.type === 'frase') return g.duels || [];
+        return g.items || [];
+    }
+
+    function runKey(n, rIdx) { return n + '_' + rIdx; }
+
+    function createFreshRun(n, game) {
+        var dur = getLessonDuration(n, game.type);
+        if (game.type === 'bomba') {
+            return { duration: dur, remaining: dur, started: false, running: false, expired: false, pickedBlu: {}, pickedRed: {}, wordsBlu: [], wordsRed: [], roundBlu: 0, roundRed: 0 };
+        }
+        if (game.type === 'fabbrica') {
+            return { duration: dur, remaining: dur, started: false, running: false, expired: false, usedBlu: [], usedRed: [], wordsBlu: [], wordsRed: [], usedWords: {}, roundBlu: 0, roundRed: 0, fbBlu: { type: 'info', text: 'Tocca le lettere e premi ✓' }, fbRed: { type: 'info', text: 'Tocca le lettere e premi ✓' } };
+        }
+        if (game.type === 'frase') {
+            return { duration: dur, remaining: dur, started: false, running: false, expired: false, placedBlu: [], placedRed: [], solvedBlu: false, solvedRed: false, roundBlu: 0, roundRed: 0, fbBlu: { type: 'info', text: 'Tocca i sintagmi in ordine!' }, fbRed: { type: 'info', text: 'Tocca i sintagmi in ordine!' } };
+        }
+        return { duration: dur, remaining: dur, started: false, running: false, expired: false, winner: null, pickedBlu: null, pickedRed: null, fbBlu: { type: 'info', text: 'Pronti a toccare!' }, fbRed: { type: 'info', text: 'Pronti a toccare!' } };
+    }
+
+    function getEmbedRun(n, rIdx, game) {
+        var k = runKey(n, rIdx);
+        if (!embedRuns[k]) embedRuns[k] = createFreshRun(n, game);
+        return embedRuns[k];
+    }
+
+    function buildExpiredSummary(g, rIdx, run, bluName, redName) {
+        if (g.type === 'lampo') {
+            var item = (g.items || [])[rIdx];
+            var exp = item ? item.explain : '';
+            if (run.winner === 'blu') return '🏆 Vince ' + bluName + '! ' + exp;
+            if (run.winner === 'rossa') return '🏆 Vince ' + redName + '! ' + exp;
+            return 'Nessuna risposta in tempo · Soluzione: ' + exp;
+        }
+        var b = run.roundBlu || 0;
+        var r = run.roundRed || 0;
+        if (b > r) return '🏆 Vince ' + bluName + ' (+' + b + ' vs +' + r + ')!';
+        if (r > b) return '🏆 Vince ' + redName + ' (+' + r + ' vs +' + b + ')!';
+        return '🤝 Pareggio (+' + b + ' a +' + r + ')!';
+    }
+
+    function renderRichLaunch(lesson, rich, ctx) {
+        stopEmbedTimer();
         var g = rich.game;
         var st = getCoreState();
-        var run = getEmbedRun(lesson.n, g);
         var bluName = st.teamBlueName || 'Squadra Blu';
         var redName = st.teamRedName || 'Squadra Rossa';
         var scoreB = parseInt(st.scoreBlue, 10) || 0;
         var scoreR = parseInt(st.scoreRed, 10) || 0;
+        var roundsCount = getRoundList(g).length;
+        var durOpts = getGameDurationOptions(g.type);
+        var curDur = getLessonDuration(lesson.n, g.type);
+        var gameIco = (g.type === 'bomba') ? '💣' : ((g.type === 'fabbrica') ? '🔤' : ((g.type === 'frase') ? '🧩' : '🎯'));
+        var unitWord = (g.type === 'bomba') ? 'Temi' : ((g.type === 'fabbrica') ? 'Set di lettere' : ((g.type === 'frase') ? 'Sfide' : 'Round'));
+
+        var durPills = '';
+        for (var i = 0; i < durOpts.length; i++) {
+            var sec = durOpts[i];
+            durPills += '<button type="button" class="c30l-dur-pill' + (curDur === sec ? ' active' : '') + '" onclick="PARLA_C30_LEZ.setLessonDuration(' + lesson.n + ',' + sec + ')">⏱ ' + sec + 's</button>';
+        }
+
+        return ctx.renderSheetHeader('Lezione ' + lesson.n + ' · Pronti al Gioco 50/50', ctx.pageId) +
+            '<p class="page-subheadline c30l-sub">Preparate le due squadre davanti alla LIM (Blu a sinistra, Rossa a destra) e premete AVVIA: il tempo partirà subito!</p>' +
+            '<div class="c30l-shell">' +
+                '<div class="c30-top-bar">' +
+                    '<div class="c30-score-pill c30-score-blu"><span>🔵 ' + hEsc(bluName) + '</span><span class="c30-score-num">' + scoreB + '</span></div>' +
+                    '<div style="display:flex;align-items:center;gap:8px;">' +
+                        '<span style="font-size:0.92rem;font-weight:900;color:#0f766e;background:#ccfbf1;padding:6px 14px;border-radius:999px;">' + roundsCount + ' ' + unitWord + ' · scorri con le frecce &lt; &gt;</span>' +
+                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(30001)">🏠 Regia</button>' +
+                    '</div>' +
+                    '<div class="c30-score-pill c30-score-rossa"><span>🔴 ' + hEsc(redName) + '</span><span class="c30-score-num">' + scoreR + '</span></div>' +
+                '</div>' +
+                '<div class="c30l-launch-card">' +
+                    '<div class="c30l-launch-ico">' + gameIco + '</div>' +
+                    '<h3 class="c30l-launch-title">' + hEsc(g.title) + '</h3>' +
+                    '<p class="c30l-launch-sub">' + hEsc(g.sub) + '</p>' +
+                    '<div class="c30l-dur-row"><span style="font-weight:800;color:#475569;font-size:0.95rem;">Durata per round:</span>' + durPills + '</div>' +
+                    '<button type="button" class="c30l-launch-btn" id="c30l-launch-start-btn" onclick="PARLA_C30_LEZ.startLessonGame(' + lesson.n + ')">▶ AVVIA IL GIOCO!</button>' +
+                '</div>' +
+            '</div>';
+    }
+
+    function renderRichGameRound(lesson, rich, rIdx, ctx) {
+        var g = rich.game;
+        var st = getCoreState();
+        var run = getEmbedRun(lesson.n, rIdx, g);
+        var k = runKey(lesson.n, rIdx);
+        var bluName = st.teamBlueName || 'Squadra Blu';
+        var redName = st.teamRedName || 'Squadra Rossa';
+        var scoreB = parseInt(st.scoreBlue, 10) || 0;
+        var scoreR = parseInt(st.scoreRed, 10) || 0;
+        var locked = !!run.expired;
+        var lockCls = locked ? ' c30l-side-locked' : '';
+        var disAttr = locked ? ' disabled' : '';
+        var pct = Math.round((run.remaining / Math.max(1, run.duration)) * 100);
+        var tCls = run.remaining <= 5 ? 'danger' : (run.remaining <= 15 ? 'warn' : '');
+        var bCol = run.remaining <= 5 ? '#dc2626' : (run.remaining <= 15 ? '#d97706' : '#0f766e');
+
+        if (!run.started && !run.expired) {
+            setTimeout(function () {
+                if (window.PARLA_C30_LEZ && typeof window.PARLA_C30_LEZ.ensureAutoStart === 'function') {
+                    window.PARLA_C30_LEZ.ensureAutoStart(lesson.n, rIdx);
+                }
+            }, 50);
+        }
+
+        var expiredHtml = '';
+        if (run.expired) {
+            expiredHtml =
+                '<div class="c30l-expired-banner" id="c30l-expired-' + k + '">' +
+                    '<span>⏰ TEMPO SCADUTO! · ' + hEsc(buildExpiredSummary(g, rIdx, run, bluName, redName)) + '</span>' +
+                    '<div style="display:flex;align-items:center;gap:8px;">' +
+                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egRestartRound(' + lesson.n + ',' + rIdx + ')">↺ Rigioca questo Tema</button>' +
+                        '<span style="font-size:0.86rem;color:#991b1b;">Avanti con &gt;</span>' +
+                    '</div>' +
+                '</div>';
+        }
+
         var bodyHtml = '';
 
         if (g.type === 'bomba') {
             var rounds = g.rounds || [];
-            var round = rounds[run.idx % rounds.length];
-            var pct = Math.round((run.remaining / run.duration) * 100);
-            var tCls = run.remaining <= 5 ? 'danger' : (run.remaining <= 15 ? 'warn' : '');
-            var bCol = run.remaining <= 5 ? '#dc2626' : (run.remaining <= 15 ? '#d97706' : '#0f766e');
+            var round = rounds[rIdx];
 
             function renderBombaTeam(team) {
                 var isB = team === 'blu';
@@ -1581,16 +1734,16 @@
                 for (var i = 0; i < tiles.length; i++) {
                     var tl = tiles[i];
                     var stMark = picked[i] || '';
-                    var cls = 'c30-bomba-tile' + (stMark === 'ok' ? ' is-ok' : (stMark === 'ko' ? ' is-ko' : ''));
+                    var cls = 'c30-bomba-tile' + (stMark === 'ok' ? ' is-ok' : (stMark === 'ko' ? ' is-ko' : (locked && tl.ok ? ' is-ok' : '')));
                     var ic = stMark === 'ok' ? '✓ ' : (stMark === 'ko' ? '✗ ' : '');
-                    tHtml += '<button type="button" class="' + cls + '" onclick="PARLA_C30_LEZ.egBombaTap(' + lesson.n + ',\'' + team + '\',' + i + ')">' + ic + hEsc(tl.w) + '</button>';
+                    tHtml += '<button type="button" class="' + cls + '"' + disAttr + ' onclick="PARLA_C30_LEZ.egBombaTap(' + lesson.n + ',' + rIdx + ',\'' + team + '\',' + i + ')">' + ic + hEsc(tl.w) + '</button>';
                 }
                 tHtml += '</div>';
                 var pills = '';
                 for (var w = 0; w < words.length; w++) {
-                    pills += '<span class="c30-word-pill ' + team + '">' + hEsc(words[w]) + ' <button type="button" style="border:none;background:transparent;color:inherit;font-weight:900;cursor:pointer;padding:0 2px;" onclick="PARLA_C30_LEZ.egBombaDel(' + lesson.n + ',\'' + team + '\',' + w + ')">×</button></span>';
+                    pills += '<span class="c30-word-pill ' + team + '">' + hEsc(words[w]) + (locked ? '' : ' <button type="button" style="border:none;background:transparent;color:inherit;font-weight:900;cursor:pointer;padding:0 2px;" onclick="PARLA_C30_LEZ.egBombaDel(' + lesson.n + ',' + rIdx + ',\'' + team + '\',' + w + ')">×</button>') + '</span>';
                 }
-                return '<div class="c30-side ' + team + '">' +
+                return '<div class="c30-side ' + team + lockCls + '">' +
                     '<div class="c30-side-head">' +
                         '<strong style="font-size:1.05rem;color:' + (isB ? '#1e3a8a' : '#7f1d1d') + ';">' + (isB ? '🔵 ' + hEsc(bluName) : '🔴 ' + hEsc(redName)) + '</strong>' +
                         '<div style="display:flex;gap:6px;align-items:center;">' +
@@ -1600,8 +1753,8 @@
                     '</div>' +
                     tHtml +
                     '<div style="display:flex;gap:6px;">' +
-                        '<input type="text" id="c30l-eg-bin-' + lesson.n + '-' + team + '" class="c30-input" style="flex:1;" placeholder="Parola libera..." onkeydown="if(event.key===\'Enter\'){event.preventDefault();PARLA_C30_LEZ.egBombaAdd(' + lesson.n + ',\'' + team + '\');}">' +
-                        '<button type="button" class="c30-btn ' + (isB ? 'c30-btn-blu' : 'c30-btn-rossa') + ' c30-btn-sm" onclick="PARLA_C30_LEZ.egBombaAdd(' + lesson.n + ',\'' + team + '\')">+ Parola</button>' +
+                        '<input type="text" id="c30l-eg-bin-' + k + '-' + team + '" class="c30-input" style="flex:1;" placeholder="Parola libera..."' + disAttr + ' onkeydown="if(event.key===\'Enter\'){event.preventDefault();PARLA_C30_LEZ.egBombaAdd(' + lesson.n + ',' + rIdx + ',\'' + team + '\');}">' +
+                        '<button type="button" class="c30-btn ' + (isB ? 'c30-btn-blu' : 'c30-btn-rossa') + ' c30-btn-sm"' + disAttr + ' onclick="PARLA_C30_LEZ.egBombaAdd(' + lesson.n + ',' + rIdx + ',\'' + team + '\')">+ Parola</button>' +
                     '</div>' +
                     (pills ? ('<div class="c30-words-wrap">' + pills + '</div>') : '') +
                 '</div>';
@@ -1609,20 +1762,20 @@
 
             bodyHtml =
                 '<div class="c30-banner">' +
-                    '<div class="c30-banner-title" style="flex:1;min-width:220px;">' + round.icon + ' ' + ((run.idx % rounds.length) + 1) + '/' + rounds.length + ' · ' + hEsc(round.topic) + '</div>' +
+                    '<div class="c30-banner-title" style="flex:1;min-width:220px;">' + round.icon + ' Tema ' + (rIdx + 1) + '/' + rounds.length + ' · ' + hEsc(round.topic) + '</div>' +
                     '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">' +
-                        '<span class="c30-timer-pill ' + tCls + '" id="c30l-eg-timer-' + lesson.n + '">' + run.remaining + 's</span>' +
-                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egToggleTimer(' + lesson.n + ')">' + (run.running ? '⏸ Pausa' : '▶ Avvia') + '</button>' +
-                        '<button type="button" class="c30-btn c30-btn-sm c30-btn-amber" onclick="PARLA_C30_LEZ.egNext(' + lesson.n + ')">⏭ Tema</button>' +
+                        '<span class="c30-timer-pill ' + tCls + '" id="c30l-eg-timer-' + k + '">' + run.remaining + 's</span>' +
+                        (locked ? '' : '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egToggleTimer(' + lesson.n + ',' + rIdx + ')">' + (run.running ? '⏸' : '▶') + '</button>') +
+                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egRestartRound(' + lesson.n + ',' + rIdx + ')">↺</button>' +
                         '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(30001)">🏠</button>' +
                     '</div>' +
                 '</div>' +
-                '<div class="c30-progress-wrap"><div class="c30-progress-bar" id="c30l-eg-bar-' + lesson.n + '" style="width:' + pct + '%;background:' + bCol + ';"></div></div>' +
+                '<div class="c30-progress-wrap"><div class="c30-progress-bar" id="c30l-eg-bar-' + k + '" style="width:' + pct + '%;background:' + bCol + ';"></div></div>' +
+                expiredHtml +
                 '<div class="c30-split">' + renderBombaTeam('blu') + renderBombaTeam('rossa') + '</div>';
         } else if (g.type === 'fabbrica') {
             var sets = g.sets || [];
-            var setObj = sets[run.idx % sets.length];
-            var tClsF = run.remaining <= 10 ? 'danger' : (run.remaining <= 20 ? 'warn' : '');
+            var setObj = sets[rIdx];
 
             function renderFabTeam(team) {
                 var isB = team === 'blu';
@@ -1634,7 +1787,7 @@
                 for (var i = 0; i < setObj.letters.length; i++) {
                     var isGold = (i === setObj.goldIdx);
                     var isUsed = usedArr.indexOf(i) !== -1;
-                    grid += '<button type="button" class="c30-letter-tile' + (isGold ? ' golden' : '') + (isUsed ? ' used' : '') + '" onclick="PARLA_C30_LEZ.egFabTap(' + lesson.n + ',\'' + team + '\',' + i + ')">' +
+                    grid += '<button type="button" class="c30-letter-tile' + (isGold ? ' golden' : '') + (isUsed ? ' used' : '') + '"' + disAttr + ' onclick="PARLA_C30_LEZ.egFabTap(' + lesson.n + ',' + rIdx + ',\'' + team + '\',' + i + ')">' +
                         (isGold ? '<span class="c30-gold-tag">⭐</span>' : '') + hEsc(setObj.letters[i]) + '</button>';
                 }
                 grid += '</div>';
@@ -1642,16 +1795,16 @@
                 for (var w = 0; w < words.length; w++) {
                     pills += '<span class="c30-word-pill ' + team + '">' + hEsc(words[w].word) + ' +' + words[w].pts + '</span>';
                 }
-                return '<div class="c30-side ' + team + '">' +
+                return '<div class="c30-side ' + team + lockCls + '">' +
                     '<div class="c30-side-head">' +
                         '<strong style="font-size:1.05rem;color:' + (isB ? '#1e3a8a' : '#7f1d1d') + ';">' + (isB ? '🔵 ' + hEsc(bluName) : '🔴 ' + hEsc(redName)) + '</strong>' +
                         '<span style="background:' + (isB ? '#1d4ed8' : '#b91c1c') + ';color:#ffffff;padding:3px 10px;border-radius:999px;font-size:0.86rem;font-weight:900;">Tot: ' + (isB ? scoreB : scoreR) + '</span>' +
                     '</div>' +
                     grid +
                     '<div style="display:flex;gap:6px;">' +
-                        '<input type="text" id="c30l-eg-fin-' + lesson.n + '-' + team + '" class="c30-input" style="flex:1;font-weight:900;text-transform:uppercase;letter-spacing:1.2px;" value="' + hEsc(curWord) + '" placeholder="Tocca lettere..." onkeydown="if(event.key===\'Enter\'){event.preventDefault();PARLA_C30_LEZ.egFabSubmit(' + lesson.n + ',\'' + team + '\');}">' +
-                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egFabBack(' + lesson.n + ',\'' + team + '\')">⌫</button>' +
-                        '<button type="button" class="c30-btn ' + (isB ? 'c30-btn-blu' : 'c30-btn-rossa') + ' c30-btn-sm" onclick="PARLA_C30_LEZ.egFabSubmit(' + lesson.n + ',\'' + team + '\')">✓</button>' +
+                        '<input type="text" id="c30l-eg-fin-' + k + '-' + team + '" class="c30-input" style="flex:1;font-weight:900;text-transform:uppercase;letter-spacing:1.2px;" value="' + hEsc(curWord) + '" placeholder="Tocca lettere..."' + disAttr + ' onkeydown="if(event.key===\'Enter\'){event.preventDefault();PARLA_C30_LEZ.egFabSubmit(' + lesson.n + ',' + rIdx + ',\'' + team + '\');}">' +
+                        '<button type="button" class="c30-btn c30-btn-sm"' + disAttr + ' onclick="PARLA_C30_LEZ.egFabBack(' + lesson.n + ',' + rIdx + ',\'' + team + '\')">⌫</button>' +
+                        '<button type="button" class="c30-btn ' + (isB ? 'c30-btn-blu' : 'c30-btn-rossa') + ' c30-btn-sm"' + disAttr + ' onclick="PARLA_C30_LEZ.egFabSubmit(' + lesson.n + ',' + rIdx + ',\'' + team + '\')">✓</button>' +
                     '</div>' +
                     '<div class="c30-mini-fb ' + fb.type + '">' + hEsc(fb.text) + '</div>' +
                     (pills ? ('<div class="c30-words-wrap">' + pills + '</div>') : '') +
@@ -1660,18 +1813,20 @@
 
             bodyHtml =
                 '<div class="c30-banner">' +
-                    '<div class="c30-banner-title">🔤 Set ' + ((run.idx % sets.length) + 1) + '/' + sets.length + ' · ⭐ «' + hEsc(setObj.letters[setObj.goldIdx]) + '» (+1 bonus)</div>' +
+                    '<div class="c30-banner-title">🔤 Set ' + (rIdx + 1) + '/' + sets.length + ' · ⭐ «' + hEsc(setObj.letters[setObj.goldIdx]) + '» (+1 bonus)</div>' +
                     '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">' +
-                        '<span class="c30-timer-pill ' + tClsF + '" id="c30l-eg-timer-' + lesson.n + '">' + run.remaining + 's</span>' +
-                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egToggleTimer(' + lesson.n + ')">' + (run.running ? '⏸' : '▶ Avvia') + '</button>' +
-                        '<button type="button" class="c30-btn c30-btn-sm c30-btn-amber" onclick="PARLA_C30_LEZ.egNext(' + lesson.n + ')">⏭ Set</button>' +
+                        '<span class="c30-timer-pill ' + tCls + '" id="c30l-eg-timer-' + k + '">' + run.remaining + 's</span>' +
+                        (locked ? '' : '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egToggleTimer(' + lesson.n + ',' + rIdx + ')">' + (run.running ? '⏸' : '▶') + '</button>') +
+                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egRestartRound(' + lesson.n + ',' + rIdx + ')">↺</button>' +
                         '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(30001)">🏠</button>' +
                     '</div>' +
                 '</div>' +
+                '<div class="c30-progress-wrap"><div class="c30-progress-bar" id="c30l-eg-bar-' + k + '" style="width:' + pct + '%;background:' + bCol + ';"></div></div>' +
+                expiredHtml +
                 '<div class="c30-split">' + renderFabTeam('blu') + renderFabTeam('rossa') + '</div>';
         } else if (g.type === 'frase') {
             var duels = g.duels || [];
-            var duel = duels[run.idx % duels.length];
+            var duel = duels[rIdx];
 
             function renderFraseTeam(team) {
                 var isB = team === 'blu';
@@ -1680,22 +1835,25 @@
                 var solved = isB ? run.solvedBlu : run.solvedRed;
                 var fb = isB ? run.fbBlu : run.fbRed;
                 var trackHtml = '';
-                if (!placed.length) {
+                if (locked && !solved) {
+                    var fullSol = data.chunks.map(function (c) { return c.t; }).join(' ');
+                    trackHtml = '<span style="color:#15803d;font-weight:900;font-size:1.02rem;">✓ ' + hEsc(fullSol) + '</span>';
+                } else if (!placed.length) {
                     trackHtml = '<span style="color:#64748b;font-weight:700;font-size:0.96rem;">Tocca i sintagmi in ordine...</span>';
                 } else {
                     for (var p = 0; p < placed.length; p++) {
                         var ch = data.chunks[placed[p]];
-                        trackHtml += '<button type="button" class="c30-synth-tile role-' + ch.r + '" onclick="PARLA_C30_LEZ.egFraseRem(' + lesson.n + ',\'' + team + '\',' + p + ')">' + hEsc(ch.t) + '</button>';
+                        trackHtml += '<button type="button" class="c30-synth-tile role-' + ch.r + '"' + disAttr + ' onclick="PARLA_C30_LEZ.egFraseRem(' + lesson.n + ',' + rIdx + ',\'' + team + '\',' + p + ')">' + hEsc(ch.t) + '</button>';
                     }
                 }
                 var poolHtml = '';
-                for (var k = 0; k < data.order.length; k++) {
-                    var oIdx = data.order[k];
+                for (var idx2 = 0; idx2 < data.order.length; idx2++) {
+                    var oIdx = data.order[idx2];
                     var ch2 = data.chunks[oIdx];
                     var isPl = placed.indexOf(oIdx) !== -1;
-                    poolHtml += '<button type="button" class="c30-synth-tile role-' + ch2.r + (isPl ? ' is-placed' : '') + '" onclick="PARLA_C30_LEZ.egFrasePick(' + lesson.n + ',\'' + team + '\',' + oIdx + ')">' + hEsc(ch2.t) + '</button>';
+                    poolHtml += '<button type="button" class="c30-synth-tile role-' + ch2.r + (isPl ? ' is-placed' : '') + '"' + disAttr + ' onclick="PARLA_C30_LEZ.egFrasePick(' + lesson.n + ',' + rIdx + ',\'' + team + '\',' + oIdx + ')">' + hEsc(ch2.t) + '</button>';
                 }
-                return '<div class="c30-side ' + team + '">' +
+                return '<div class="c30-side ' + team + lockCls + '">' +
                     '<div class="c30-side-head">' +
                         '<strong style="font-size:1.05rem;color:' + (isB ? '#1e3a8a' : '#7f1d1d') + ';">' + (isB ? '🔵 ' + hEsc(bluName) : '🔴 ' + hEsc(redName)) + '</strong>' +
                         '<span style="background:' + (isB ? '#1d4ed8' : '#b91c1c') + ';color:#ffffff;padding:3px 10px;border-radius:999px;font-size:0.86rem;font-weight:900;">Tot: ' + (isB ? scoreB : scoreR) + '</span>' +
@@ -1703,8 +1861,8 @@
                     '<div class="c30-synth-track">' + trackHtml + '</div>' +
                     '<div class="c30-synth-pool">' + poolHtml + '</div>' +
                     '<div style="display:flex;gap:8px;justify-content:center;">' +
-                        '<button type="button" class="c30-btn ' + (isB ? 'c30-btn-blu' : 'c30-btn-rossa') + ' c30-btn-sm" ' + (solved ? 'disabled' : '') + ' onclick="PARLA_C30_LEZ.egFraseCheck(' + lesson.n + ',\'' + team + '\')">✓ Verifica</button>' +
-                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egFraseClear(' + lesson.n + ',\'' + team + '\')">↺ Svuota</button>' +
+                        '<button type="button" class="c30-btn ' + (isB ? 'c30-btn-blu' : 'c30-btn-rossa') + ' c30-btn-sm"' + ((solved || locked) ? ' disabled' : '') + ' onclick="PARLA_C30_LEZ.egFraseCheck(' + lesson.n + ',' + rIdx + ',\'' + team + '\')">✓ Verifica</button>' +
+                        '<button type="button" class="c30-btn c30-btn-sm"' + disAttr + ' onclick="PARLA_C30_LEZ.egFraseClear(' + lesson.n + ',' + rIdx + ',\'' + team + '\')">↺ Svuota</button>' +
                     '</div>' +
                     '<div class="c30-mini-fb ' + fb.type + '">' + hEsc(fb.text) + '</div>' +
                 '</div>';
@@ -1712,17 +1870,21 @@
 
             bodyHtml =
                 '<div class="c30-banner">' +
-                    '<div class="c30-banner-title">🧩 Sfida ' + ((run.idx % duels.length) + 1) + '/' + duels.length + ' · ' + hEsc(duel.theme) + ' (' + (duel.level === 'sfida' ? '⭐⭐ +3 pt' : '⭐ +2 pt') + ')</div>' +
+                    '<div class="c30-banner-title">🧩 Sfida ' + (rIdx + 1) + '/' + duels.length + ' · ' + hEsc(duel.theme) + ' (' + (duel.level === 'sfida' ? '⭐⭐ +3 pt' : '⭐ +2 pt') + ')</div>' +
                     '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">' +
-                        '<button type="button" class="c30-btn c30-btn-sm c30-btn-amber" onclick="PARLA_C30_LEZ.egNext(' + lesson.n + ')">⏭ Prossima</button>' +
+                        '<span class="c30-timer-pill ' + tCls + '" id="c30l-eg-timer-' + k + '">' + run.remaining + 's</span>' +
+                        (locked ? '' : '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egToggleTimer(' + lesson.n + ',' + rIdx + ')">' + (run.running ? '⏸' : '▶') + '</button>') +
+                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egRestartRound(' + lesson.n + ',' + rIdx + ')">↺</button>' +
                         '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(30001)">🏠</button>' +
                     '</div>' +
                 '</div>' +
+                '<div class="c30-progress-wrap"><div class="c30-progress-bar" id="c30l-eg-bar-' + k + '" style="width:' + pct + '%;background:' + bCol + ';"></div></div>' +
+                expiredHtml +
                 '<div class="c30-split">' + renderFraseTeam('blu') + renderFraseTeam('rossa') + '</div>';
         } else {
             var items = g.items || [];
-            var item = items[run.idx % items.length];
-            var tClsL = run.remaining <= 5 ? 'danger' : (run.remaining <= 10 ? 'warn' : '');
+            var item = items[rIdx];
+            var revealRight = !!(run.winner || locked);
 
             function renderLampoTeam(team) {
                 var isB = team === 'blu';
@@ -1735,19 +1897,19 @@
                         var cd = item.cards[c];
                         var cls = 'c30-lampo-card';
                         if (picked === c) cls += cd.ok ? ' is-ok' : ' is-ko';
-                        else if (run.winner && cd.ok) cls += ' is-ok';
-                        content += '<button type="button" class="' + cls + '" onclick="PARLA_C30_LEZ.egLampoPick(' + lesson.n + ',\'' + team + '\',' + c + ')"><span style="font-size:2.1rem;line-height:1;">' + cd.icon + '</span><span>' + hEsc(cd.label) + '</span></button>';
+                        else if (revealRight && cd.ok) cls += ' is-ok';
+                        content += '<button type="button" class="' + cls + '"' + disAttr + ' onclick="PARLA_C30_LEZ.egLampoPick(' + lesson.n + ',' + rIdx + ',\'' + team + '\',' + c + ')"><span style="font-size:2.1rem;line-height:1;">' + cd.icon + '</span><span>' + hEsc(cd.label) + '</span></button>';
                     }
                     content += '</div>';
                 } else {
-                    var vCls = 'c30-lampo-card' + (picked === true ? (item.isTrue ? ' is-ok' : ' is-ko') : (run.winner && item.isTrue ? ' is-ok' : ''));
-                    var fCls = 'c30-lampo-card' + (picked === false ? (!item.isTrue ? ' is-ok' : ' is-ko') : (run.winner && !item.isTrue ? ' is-ok' : ''));
+                    var vCls = 'c30-lampo-card' + (picked === true ? (item.isTrue ? ' is-ok' : ' is-ko') : (revealRight && item.isTrue ? ' is-ok' : ''));
+                    var fCls = 'c30-lampo-card' + (picked === false ? (!item.isTrue ? ' is-ok' : ' is-ko') : (revealRight && !item.isTrue ? ' is-ok' : ''));
                     content = '<div class="c30-lampo-grid">' +
-                        '<button type="button" class="' + vCls + '" style="min-height:120px;font-size:1.3rem;color:#14532d;" onclick="PARLA_C30_LEZ.egLampoPick(' + lesson.n + ',\'' + team + '\',true)">✓ VERO</button>' +
-                        '<button type="button" class="' + fCls + '" style="min-height:120px;font-size:1.3rem;color:#7f1d1d;" onclick="PARLA_C30_LEZ.egLampoPick(' + lesson.n + ',\'' + team + '\',false)">✗ FALSO</button>' +
+                        '<button type="button" class="' + vCls + '" style="min-height:120px;font-size:1.3rem;color:#14532d;"' + disAttr + ' onclick="PARLA_C30_LEZ.egLampoPick(' + lesson.n + ',' + rIdx + ',\'' + team + '\',true)">✓ VERO</button>' +
+                        '<button type="button" class="' + fCls + '" style="min-height:120px;font-size:1.3rem;color:#7f1d1d;"' + disAttr + ' onclick="PARLA_C30_LEZ.egLampoPick(' + lesson.n + ',' + rIdx + ',\'' + team + '\',false)">✗ FALSO</button>' +
                     '</div>';
                 }
-                return '<div class="c30-side ' + team + '">' +
+                return '<div class="c30-side ' + team + lockCls + '">' +
                     '<div class="c30-side-head">' +
                         '<strong style="font-size:1.05rem;color:' + (isB ? '#1e3a8a' : '#7f1d1d') + ';">' + (isB ? '🔵 ' + hEsc(bluName) : '🔴 ' + hEsc(redName)) + '</strong>' +
                         '<span style="background:' + (isB ? '#1d4ed8' : '#b91c1c') + ';color:#ffffff;padding:3px 10px;border-radius:999px;font-size:0.86rem;font-weight:900;">Tot: ' + (isB ? scoreB : scoreR) + '</span>' +
@@ -1760,14 +1922,16 @@
             var bPrompt = item.type === 'intruso' ? ('🔍 ' + hEsc(item.prompt)) : (item.icons + ' «' + hEsc(item.statement) + '»');
             bodyHtml =
                 '<div class="c30-banner">' +
-                    '<div class="c30-banner-title" style="flex:1;min-width:220px;">' + ((run.idx % items.length) + 1) + '/' + items.length + ' · ' + bPrompt + '</div>' +
+                    '<div class="c30-banner-title" style="flex:1;min-width:220px;">' + (rIdx + 1) + '/' + items.length + ' · ' + bPrompt + '</div>' +
                     '<div style="display:flex;align-items:center;gap:6px;">' +
-                        '<span class="c30-timer-pill ' + tClsL + '" id="c30l-eg-timer-' + lesson.n + '">' + run.remaining + 's</span>' +
-                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egToggleTimer(' + lesson.n + ')">' + (run.running ? '⏸' : '▶') + '</button>' +
-                        '<button type="button" class="c30-btn c30-btn-sm c30-btn-amber" onclick="PARLA_C30_LEZ.egNext(' + lesson.n + ')">⏭ Prossima</button>' +
+                        '<span class="c30-timer-pill ' + tCls + '" id="c30l-eg-timer-' + k + '">' + run.remaining + 's</span>' +
+                        (locked ? '' : '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egToggleTimer(' + lesson.n + ',' + rIdx + ')">' + (run.running ? '⏸' : '▶') + '</button>') +
+                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30_LEZ.egRestartRound(' + lesson.n + ',' + rIdx + ')">↺</button>' +
                         '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(30001)">🏠</button>' +
                     '</div>' +
                 '</div>' +
+                '<div class="c30-progress-wrap"><div class="c30-progress-bar" id="c30l-eg-bar-' + k + '" style="width:' + pct + '%;background:' + bCol + ';"></div></div>' +
+                expiredHtml +
                 '<div class="c30-split">' + renderLampoTeam('blu') + renderLampoTeam('rossa') + '</div>';
         }
 
@@ -1777,6 +1941,7 @@
     }
 
     function renderRichSlide2(lesson, rich, ctx) {
+        stopEmbedTimer();
         var allVocab = lesson.vocab.concat(rich.extraVocab || []);
         var allDial = lesson.dialogue.concat(rich.extraDialogue || []);
 
@@ -1895,18 +2060,21 @@
     }
 
     function renderRichSlide3(lesson, rich, ctx) {
+        stopEmbedTimer();
         return ctx.renderSheetHeader('Lezione ' + lesson.n + ' · Esercizi 1 (Comprensione)', ctx.pageId) +
             '<p class="page-subheadline c30l-sub">Rispondete insieme alla LIM sul dialogo e sul lessico (Percorso Base ⭐ a sinistra, Percorso Sfida ⭐⭐ a destra):</p>' +
             '<div class="c30l-shell">' + renderRichQuizColumns(lesson, 'ex1', rich.ex1Base, rich.ex1Sfida, false) + '</div>';
     }
 
     function renderRichSlide4(lesson, rich, ctx) {
+        stopEmbedTimer();
         return ctx.renderSheetHeader('Lezione ' + lesson.n + ' · Esercizi 2 (Grammatica & Quaderno)', ctx.pageId) +
             '<p class="page-subheadline c30l-sub">Alleniamoci su strutture e frasi alla LIM, poi svolgete l\'attività guidata sul quaderno:</p>' +
             '<div class="c30l-shell">' + renderRichQuizColumns(lesson, 'ex2', rich.ex2Base, rich.ex2Sfida, true) + '</div>';
     }
 
     function renderRichSlide5(lesson, rich, ctx) {
+        stopEmbedTimer();
         var st = getCoreState();
         var isDone = !!(st.completedLessons && st.completedLessons[lesson.n]);
         var rp = rich.roleplay;
@@ -1985,7 +2153,6 @@
                 '<div class="c30l-exit-box">' +
                     '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">' +
                         '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(' + lesson.quadernoPage + ')">' + hEsc(lesson.quadernoLabel) + ' →</button>' +
-                        '<button type="button" class="c30-btn c30-btn-sm" onclick="PARLA_C30.jumpTo(30003)">⚡ Altri Giochi</button>' +
                     '</div>' +
                     '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">' +
                         '<button type="button" class="c30-btn c30-btn-sm ' + (isDone ? 'c30-btn-primary' : '') + '" id="c30l-done-btn" onclick="PARLA_C30_LEZ.toggleDone(' + lesson.n + ')">' + (isDone ? '✅ Lezione Svolta' : '☑️ Segna Lezione Svolta') + '</button>' +
@@ -2005,7 +2172,7 @@
                 pageId: pid,
                 section: window.currentSection || 'corso_30h',
                 sectionPage: window.currentSectionPage || 1,
-                sectionTotal: (typeof window.getSectionTotalPages === 'function') ? window.getSectionTotalPages('corso_30h') : 65,
+                sectionTotal: (typeof window.getSectionTotalPages === 'function') ? window.getSectionTotalPages('corso_30h') : 77,
                 savedName: (localStorage.getItem('l2_student_name') || '').toUpperCase(),
                 renderSheetHeader: window.renderSheetHeader
             });
@@ -2017,6 +2184,36 @@
 
     function getRichGame(n) {
         return (window.PARLA_C30_RICH && window.PARLA_C30_RICH[n] && window.PARLA_C30_RICH[n].game) ? window.PARLA_C30_RICH[n].game : null;
+    }
+
+    function startRoundCountdown(n, rIdx) {
+        var g = getRichGame(n); if (!g) return;
+        var run = getEmbedRun(n, rIdx, g);
+        var k = runKey(n, rIdx);
+        stopEmbedTimer();
+        if (run.expired) return;
+        run.started = true;
+        run.running = true;
+        embedTimer = setInterval(function () {
+            var el = document.getElementById('c30l-eg-timer-' + k);
+            if (!el) { stopEmbedTimer(); run.running = false; return; }
+            run.remaining = Math.max(0, run.remaining - 1);
+            el.textContent = run.remaining + 's';
+            el.className = 'c30-timer-pill' + (run.remaining <= 5 ? ' danger' : (run.remaining <= 15 ? ' warn' : ''));
+            var bar = document.getElementById('c30l-eg-bar-' + k);
+            if (bar) {
+                bar.style.width = Math.round((run.remaining / Math.max(1, run.duration)) * 100) + '%';
+                bar.style.background = run.remaining <= 5 ? '#dc2626' : (run.remaining <= 15 ? '#d97706' : '#0f766e');
+            }
+            if (run.remaining <= 0) {
+                stopEmbedTimer();
+                run.running = false;
+                run.expired = true;
+                playTimeUpChime();
+                speakSafe('Tempo scaduto!');
+                rerenderLessonNow();
+            }
+        }, 1000);
     }
 
     window.PARLA_C30_LEZ = {
@@ -2049,43 +2246,61 @@
             saveCoreState();
             rerenderLessonNow();
         },
-        /* --- Embedded Slide 1/5 Game Handlers --- */
-        egToggleTimer: function (n) {
+        /* --- Pre-game Launch & Flippable Round Handlers --- */
+        setLessonDuration: function (n, sec) {
+            embedDurations[n] = parseInt(sec, 10) || 45;
+            rerenderLessonNow();
+        },
+        startLessonGame: function (n) {
             var g = getRichGame(n); if (!g) return;
-            var run = getEmbedRun(n, g);
+            stopEmbedTimer();
+            var totalR = getRoundList(g).length;
+            for (var r = 0; r < totalR; r++) {
+                delete embedRuns[runKey(n, r)];
+            }
+            var firstRoundPage = 30100 + (n - 1) * 10 + 2;
+            if (typeof window.goToPage === 'function') window.goToPage(firstRoundPage);
+        },
+        ensureAutoStart: function (n, rIdx) {
+            var g = getRichGame(n); if (!g) return;
+            var run = getEmbedRun(n, rIdx, g);
+            var el = document.getElementById('c30l-eg-timer-' + runKey(n, rIdx));
+            if (!el || run.started || run.expired) return;
+            startRoundCountdown(n, rIdx);
+            var pauseBtn = el.nextElementSibling;
+            if (pauseBtn && pauseBtn.tagName === 'BUTTON' && pauseBtn.textContent.trim() === '▶') {
+                pauseBtn.textContent = '⏸';
+            }
+        },
+        egToggleTimer: function (n, rIdx) {
+            var g = getRichGame(n); if (!g) return;
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
             if (run.running) { stopEmbedTimer(); run.running = false; rerenderLessonNow(); return; }
-            if (run.remaining <= 0) run.remaining = run.duration;
-            run.running = true;
+            startRoundCountdown(n, rIdx);
             rerenderLessonNow();
-            stopEmbedTimer();
-            embedTimer = setInterval(function () {
-                var el = document.getElementById('c30l-eg-timer-' + n);
-                if (!el) { stopEmbedTimer(); run.running = false; return; }
-                run.remaining = Math.max(0, run.remaining - 1);
-                el.textContent = run.remaining + 's';
-                var bar = document.getElementById('c30l-eg-bar-' + n);
-                if (bar) {
-                    bar.style.width = Math.round((run.remaining / run.duration) * 100) + '%';
-                    bar.style.background = run.remaining <= 5 ? '#dc2626' : (run.remaining <= 15 ? '#d97706' : '#0f766e');
-                }
-                if (run.remaining <= 0) { stopEmbedTimer(); run.running = false; speakSafe('Tempo scaduto!'); rerenderLessonNow(); }
-            }, 1000);
         },
-        egNext: function (n) {
+        egRestartRound: function (n, rIdx) {
             var g = getRichGame(n); if (!g) return;
             stopEmbedTimer();
-            var run = getEmbedRun(n, g);
-            var len = (g.type === 'bomba') ? g.rounds.length : ((g.type === 'fabbrica') ? g.sets.length : ((g.type === 'frase') ? g.duels.length : g.items.length));
-            var nextIdx = (run.idx + 1) % Math.max(1, len);
-            delete embedRuns[n];
-            var fresh = getEmbedRun(n, g);
-            fresh.idx = nextIdx;
+            embedRuns[runKey(n, rIdx)] = createFreshRun(n, g);
             rerenderLessonNow();
         },
-        egBombaTap: function (n, team, tileIdx) {
+        egForceExpire: function (n, rIdx) {
+            var g = getRichGame(n); if (!g) return;
+            var run = getEmbedRun(n, rIdx, g);
+            stopEmbedTimer();
+            run.remaining = 0;
+            run.running = false;
+            run.started = true;
+            run.expired = true;
+            rerenderLessonNow();
+        },
+        egBombaTap: function (n, rIdx, team, tileIdx) {
             var g = getRichGame(n); if (!g || g.type !== 'bomba') return;
-            var run = getEmbedRun(n, g);
-            var round = g.rounds[run.idx % g.rounds.length];
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
+            var round = g.rounds[rIdx];
             var tiles = (team === 'blu') ? round.bluTiles : round.redTiles;
             var picked = (team === 'blu') ? run.pickedBlu : run.pickedRed;
             var tl = tiles[tileIdx];
@@ -2101,10 +2316,11 @@
             }
             rerenderLessonNow();
         },
-        egBombaAdd: function (n, team) {
+        egBombaAdd: function (n, rIdx, team) {
             var g = getRichGame(n); if (!g || g.type !== 'bomba') return;
-            var run = getEmbedRun(n, g);
-            var inp = document.getElementById('c30l-eg-bin-' + n + '-' + team);
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
+            var inp = document.getElementById('c30l-eg-bin-' + runKey(n, rIdx) + '-' + team);
             var raw = inp ? inp.value.trim() : '';
             if (!raw) return;
             var all = run.wordsBlu.concat(run.wordsRed).map(function (w) { return w.toLowerCase(); });
@@ -2115,32 +2331,36 @@
             speakSafe(raw);
             rerenderLessonNow();
         },
-        egBombaDel: function (n, team, idx) {
+        egBombaDel: function (n, rIdx, team, idx) {
             var g = getRichGame(n); if (!g || g.type !== 'bomba') return;
-            var run = getEmbedRun(n, g);
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
             if (team === 'blu' && run.wordsBlu[idx] != null) { run.wordsBlu.splice(idx, 1); run.roundBlu = Math.max(0, run.roundBlu - 1); addTeamPoints('blu', -1); }
             else if (team === 'rossa' && run.wordsRed[idx] != null) { run.wordsRed.splice(idx, 1); run.roundRed = Math.max(0, run.roundRed - 1); addTeamPoints('rossa', -1); }
             rerenderLessonNow();
         },
-        egFabTap: function (n, team, tileIdx) {
+        egFabTap: function (n, rIdx, team, tileIdx) {
             var g = getRichGame(n); if (!g || g.type !== 'fabbrica') return;
-            var run = getEmbedRun(n, g);
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
             var arr = (team === 'blu') ? run.usedBlu : run.usedRed;
             var pos = arr.indexOf(tileIdx);
             if (pos !== -1) arr.splice(pos, 1); else arr.push(tileIdx);
             rerenderLessonNow();
         },
-        egFabBack: function (n, team) {
+        egFabBack: function (n, rIdx, team) {
             var g = getRichGame(n); if (!g || g.type !== 'fabbrica') return;
-            var run = getEmbedRun(n, g);
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
             var arr = (team === 'blu') ? run.usedBlu : run.usedRed;
             if (arr.length) { arr.pop(); rerenderLessonNow(); }
         },
-        egFabSubmit: function (n, team) {
+        egFabSubmit: function (n, rIdx, team) {
             var g = getRichGame(n); if (!g || g.type !== 'fabbrica') return;
-            var run = getEmbedRun(n, g);
-            var setObj = g.sets[run.idx % g.sets.length];
-            var inp = document.getElementById('c30l-eg-fin-' + n + '-' + team);
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
+            var setObj = g.sets[rIdx];
+            var inp = document.getElementById('c30l-eg-fin-' + runKey(n, rIdx) + '-' + team);
             var raw = (inp ? inp.value : '').trim().toUpperCase().replace(/[^A-ZÀÈÉÌÒÙ]/g, '');
             var clean = raw.replace(/[À]/g, 'A').replace(/[ÈÉ]/g, 'E').replace(/[Ì]/g, 'I').replace(/[Ò]/g, 'O').replace(/[Ù]/g, 'U');
             var setFb = function (type, text) { if (team === 'blu') run.fbBlu = { type: type, text: text }; else run.fbRed = { type: type, text: text }; };
@@ -2157,39 +2377,43 @@
             if (run.usedWords[clean]) { setFb('ko', '«' + clean + '» già usata!'); rerenderLessonNow(); return; }
             var pts = (clean.length >= 5 ? 2 : 1) + (usedGold ? 1 : 0);
             run.usedWords[clean] = true;
-            if (team === 'blu') { run.wordsBlu.push({ word: clean, pts: pts }); run.usedBlu = []; }
-            else { run.wordsRed.push({ word: clean, pts: pts }); run.usedRed = []; }
+            if (team === 'blu') { run.wordsBlu.push({ word: clean, pts: pts }); run.roundBlu += pts; run.usedBlu = []; }
+            else { run.wordsRed.push({ word: clean, pts: pts }); run.roundRed += pts; run.usedRed = []; }
             addTeamPoints(team, pts);
             setFb('ok', '✓ ' + clean + ' (+' + pts + (usedGold ? ' ⭐' : '') + ')');
             speakSafe(clean.toLowerCase());
             rerenderLessonNow();
         },
-        egFrasePick: function (n, team, oIdx) {
+        egFrasePick: function (n, rIdx, team, oIdx) {
             var g = getRichGame(n); if (!g || g.type !== 'frase') return;
-            var run = getEmbedRun(n, g);
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
             if ((team === 'blu' && run.solvedBlu) || (team === 'rossa' && run.solvedRed)) return;
             var arr = (team === 'blu') ? run.placedBlu : run.placedRed;
             if (arr.indexOf(oIdx) === -1) { arr.push(oIdx); rerenderLessonNow(); }
         },
-        egFraseRem: function (n, team, pos) {
+        egFraseRem: function (n, rIdx, team, pos) {
             var g = getRichGame(n); if (!g || g.type !== 'frase') return;
-            var run = getEmbedRun(n, g);
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
             if ((team === 'blu' && run.solvedBlu) || (team === 'rossa' && run.solvedRed)) return;
             var arr = (team === 'blu') ? run.placedBlu : run.placedRed;
             arr.splice(pos, 1);
             rerenderLessonNow();
         },
-        egFraseClear: function (n, team) {
+        egFraseClear: function (n, rIdx, team) {
             var g = getRichGame(n); if (!g || g.type !== 'frase') return;
-            var run = getEmbedRun(n, g);
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
             if (team === 'blu' && !run.solvedBlu) run.placedBlu = [];
             if (team === 'rossa' && !run.solvedRed) run.placedRed = [];
             rerenderLessonNow();
         },
-        egFraseCheck: function (n, team) {
+        egFraseCheck: function (n, rIdx, team) {
             var g = getRichGame(n); if (!g || g.type !== 'frase') return;
-            var run = getEmbedRun(n, g);
-            var duel = g.duels[run.idx % g.duels.length];
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.expired) return;
+            var duel = g.duels[rIdx];
             var data = (team === 'blu') ? duel.blu : duel.red;
             var placed = (team === 'blu') ? run.placedBlu : run.placedRed;
             var setFb = function (type, text) { if (team === 'blu') run.fbBlu = { type: type, text: text }; else run.fbRed = { type: type, text: text }; };
@@ -2198,21 +2422,23 @@
             for (var i = 0; i < data.chunks.length; i++) { if (placed[i] !== i) { ok = false; break; } }
             if (ok) {
                 var pts = (duel.level === 'sfida') ? 3 : 2;
-                if (team === 'blu') run.solvedBlu = true; else run.solvedRed = true;
+                if (team === 'blu') { run.solvedBlu = true; run.roundBlu += pts; }
+                else { run.solvedRed = true; run.roundRed += pts; }
                 addTeamPoints(team, pts);
                 setFb('ok', '🎉 Esatto! +' + pts + ' pt!');
                 speakSafe(data.chunks.map(function (c) { return c.t; }).join(' '));
+                if (run.solvedBlu && run.solvedRed) { stopEmbedTimer(); run.running = false; }
             } else {
                 setFb('ko', 'Riprova l\'ordine!');
                 speakSafe('Riprova!');
             }
             rerenderLessonNow();
         },
-        egLampoPick: function (n, team, choice) {
+        egLampoPick: function (n, rIdx, team, choice) {
             var g = getRichGame(n); if (!g || g.type !== 'lampo') return;
-            var run = getEmbedRun(n, g);
-            if (run.winner) return;
-            var item = g.items[run.idx % g.items.length];
+            var run = getEmbedRun(n, rIdx, g);
+            if (run.winner || run.expired) return;
+            var item = g.items[rIdx];
             var isOk = (item.type === 'intruso') ? !!(item.cards[choice] && item.cards[choice].ok) : (choice === item.isTrue);
             if (team === 'blu') run.pickedBlu = choice; else run.pickedRed = choice;
             if (isOk) {
@@ -2237,7 +2463,7 @@
     };
 
     /* ----------------------------------------------------------------------
-       4. REGISTRAZIONE SLIDE SFOGLIABILI (5 SLIDE PER LEZIONI POTENZIATE, 3 FALLBACK)
+       4. REGISTRAZIONE SLIDE SFOGLIABILI: AVVIA + 1 SLIDE PER OGNI TEMA + 4 SLIDE LEZIONE
        ---------------------------------------------------------------------- */
     window.PARLA_C30_LEZ_MAP = window.PARLA_C30_LEZ_MAP || {};
     var lessonIds = [];
@@ -2245,44 +2471,68 @@
         (function (lez) {
             var rich = (window.PARLA_C30_RICH && window.PARLA_C30_RICH[lez.n]) ? window.PARLA_C30_RICH[lez.n] : null;
             if (rich) {
-                var base = 30100 + (lez.n - 1) * 5;
-                var r1 = base + 1, r2 = base + 2, r3 = base + 3, r4 = base + 4, r5 = base + 5;
-                window.PARLA_C30_LEZ_MAP[lez.n] = r1;
-                lessonIds.push(r1, r2, r3, r4, r5);
+                var base = 30100 + (lez.n - 1) * 10;
+                var rounds = getRoundList(rich.game);
+                var rCount = rounds.length;
+                var totalS = 1 + rCount + 4;
+                var pLaunch = base + 1;
+                window.PARLA_C30_LEZ_MAP[lez.n] = pLaunch;
+                lessonIds.push(pLaunch);
 
-                window.PARLA_EXTRA_SHEETS[r1] = {
+                window.PARLA_EXTRA_SHEETS[pLaunch] = {
                     unit: lez.mod + 1, unitName: lez.modName,
-                    badge: 'LEZIONE ' + lez.n + ' · 1/5',
-                    title: 'Lezione ' + lez.n + ' · Gioco 50/50',
-                    label: 'L' + lez.n + ' (1/5) · Gioco 50/50',
-                    render: function (ctx) { return renderRichSlide1(lez, rich, ctx); }
+                    badge: 'LEZIONE ' + lez.n + ' · 1/' + totalS,
+                    title: 'Lezione ' + lez.n + ' · Avvia Gioco',
+                    label: 'L' + lez.n + ' (1/' + totalS + ') · Pronti al Via',
+                    render: function (ctx) { return renderRichLaunch(lez, rich, ctx); }
                 };
-                window.PARLA_EXTRA_SHEETS[r2] = {
+
+                for (var r = 0; r < rCount; r++) {
+                    (function (rIdx) {
+                        var pidR = base + 2 + rIdx;
+                        lessonIds.push(pidR);
+                        window.PARLA_EXTRA_SHEETS[pidR] = {
+                            unit: lez.mod + 1, unitName: lez.modName,
+                            badge: 'LEZIONE ' + lez.n + ' · ' + (2 + rIdx) + '/' + totalS,
+                            title: 'Lezione ' + lez.n + ' · Tema ' + (rIdx + 1),
+                            label: 'L' + lez.n + ' (' + (2 + rIdx) + '/' + totalS + ') · Tema ' + (rIdx + 1),
+                            render: function (ctx) { return renderRichGameRound(lez, rich, rIdx, ctx); }
+                        };
+                    })(r);
+                }
+
+                var pVoc = base + 2 + rCount;
+                var pEx1 = pVoc + 1;
+                var pEx2 = pVoc + 2;
+                var pEnd = pVoc + 3;
+                lessonIds.push(pVoc, pEx1, pEx2, pEnd);
+
+                window.PARLA_EXTRA_SHEETS[pVoc] = {
                     unit: lez.mod + 1, unitName: lez.modName,
-                    badge: 'LEZIONE ' + lez.n + ' · 2/5',
+                    badge: 'LEZIONE ' + lez.n + ' · ' + (2 + rCount) + '/' + totalS,
                     title: 'Lezione ' + lez.n + ' · ' + lez.title,
-                    label: 'L' + lez.n + ' (2/5) · Lessico & Dialogo',
+                    label: 'L' + lez.n + ' (' + (2 + rCount) + '/' + totalS + ') · Lessico & Dialogo',
                     render: function (ctx) { return renderRichSlide2(lez, rich, ctx); }
                 };
-                window.PARLA_EXTRA_SHEETS[r3] = {
+                window.PARLA_EXTRA_SHEETS[pEx1] = {
                     unit: lez.mod + 1, unitName: lez.modName,
-                    badge: 'LEZIONE ' + lez.n + ' · 3/5',
+                    badge: 'LEZIONE ' + lez.n + ' · ' + (3 + rCount) + '/' + totalS,
                     title: 'Lezione ' + lez.n + ' · Esercizi 1',
-                    label: 'L' + lez.n + ' (3/5) · Comprensione & Lessico',
+                    label: 'L' + lez.n + ' (' + (3 + rCount) + '/' + totalS + ') · Comprensione & Lessico',
                     render: function (ctx) { return renderRichSlide3(lez, rich, ctx); }
                 };
-                window.PARLA_EXTRA_SHEETS[r4] = {
+                window.PARLA_EXTRA_SHEETS[pEx2] = {
                     unit: lez.mod + 1, unitName: lez.modName,
-                    badge: 'LEZIONE ' + lez.n + ' · 4/5',
+                    badge: 'LEZIONE ' + lez.n + ' · ' + (4 + rCount) + '/' + totalS,
                     title: 'Lezione ' + lez.n + ' · Esercizi 2',
-                    label: 'L' + lez.n + ' (4/5) · Grammatica & Quaderno',
+                    label: 'L' + lez.n + ' (' + (4 + rCount) + '/' + totalS + ') · Grammatica & Quaderno',
                     render: function (ctx) { return renderRichSlide4(lez, rich, ctx); }
                 };
-                window.PARLA_EXTRA_SHEETS[r5] = {
+                window.PARLA_EXTRA_SHEETS[pEnd] = {
                     unit: lez.mod + 1, unitName: lez.modName,
-                    badge: 'LEZIONE ' + lez.n + ' · 5/5',
+                    badge: 'LEZIONE ' + lez.n + ' · ' + totalS + '/' + totalS,
                     title: 'Lezione ' + lez.n + ' · Parlato & Intercultura',
-                    label: 'L' + lez.n + ' (5/5) · Parlato & Chiusura',
+                    label: 'L' + lez.n + ' (' + totalS + '/' + totalS + ') · Parlato & Chiusura',
                     render: function (ctx) { return renderRichSlide5(lez, rich, ctx); }
                 };
             } else {

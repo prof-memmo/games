@@ -34801,5 +34801,13 @@ Object.assign(window.PARLA_EXTRA_I18N, {
     "ar": "تحدٍّ متزامن على السبورة: كوّنوا كلمات إيطالية عن الملابس والجسم والطبيعة باستخدام الحروف الثمانية (+1 نجمة ذهبية ⭐)!",
     "uk": "Одночасний виклик на дошці: складайте італійські слова про одяг, тіло та природу з 8 літер (+1 Золота зірка ⭐)!",
     "zh": "白板同步挑战：用这8个字母拼出关于衣服、身体和自然的意大利语单词（+1 金星 ⭐）！"
+  },
+  "Preparate le due squadre davanti alla LIM (Blu a sinistra, Rossa a destra) e premete AVVIA: il tempo partirà subito!": {
+    "en": "Line up the two teams at the board (Blue left, Red right) and press START: the timer begins immediately!",
+    "fr": "Placez les deux équipes devant le tableau (Bleue à gauche, Rouge à droite) et appuyez sur DÉMARRER : le chrono démarre aussitôt !",
+    "es": "Colocad a los dos equipos frente a la pizarra (Azul izquierda, Rojo derecha) y pulsad INICIAR: ¡el tiempo empieza enseguida!",
+    "ar": "جهّزوا الفريقين أمام السبورة (الأزرق يساراً والأحمر يميناً) واضغطوا «ابدأ»: سيبدأ الوقت فوراً!",
+    "uk": "Підготуйте дві команди перед дошкою (Сині зліва, Червоні справа) і натисніть СТАРТ: таймер запуститься одразу!",
+    "zh": "请两队在白板前准备好（蓝队在左，红队在右），点击“开始”后倒计时立即启动！"
   }
 });

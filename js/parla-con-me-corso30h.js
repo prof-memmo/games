@@ -77,7 +77,12 @@
             '.c30-timer-pill.danger{background:#fee2e2;color:#991b1b;border-color:#dc2626;}',
             '.c30-progress-wrap{width:100%;height:8px;background:#e2e8f0;border-radius:999px;overflow:hidden;}',
             '.c30-progress-bar{height:100%;background:#0f766e;transition:width 0.35s linear,background-color 0.25s;}',
-            '.c30-words-wrap{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;min-height:130px;max-height:165px;overflow-y:auto;padding:4px 2px;}',
+            '.c30-words-wrap{display:flex;flex-wrap:wrap;gap:5px;align-content:flex-start;min-height:36px;max-height:66px;overflow-y:auto;padding:2px 2px;}',
+            '.c30-bomba-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%;}',
+            '.c30-bomba-tile{min-height:46px;padding:6px 8px;border-radius:11px;border:2px solid #cbd5e1;background:#ffffff;color:#0f172a;font-size:0.95rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:4px;text-align:center;line-height:1.15;transition:transform 0.1s,background-color 0.12s,border-color 0.12s;box-sizing:border-box;}',
+            '.c30-bomba-tile:hover{border-color:#0f766e;background:#f0fdfa;transform:translateY(-1px);}',
+            '.c30-bomba-tile.is-ok{background:#dcfce7;border-color:#15803d;color:#14532d;cursor:default;}',
+            '.c30-bomba-tile.is-ko{background:#fee2e2;border-color:#b91c1c;color:#7f1d1d;opacity:0.78;cursor:default;}',
             '.c30-word-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;font-size:0.9rem;font-weight:800;border:1.5px solid transparent;}',
             '.c30-word-pill.blu{background:#dbeafe;color:#1e3a8a;border-color:#93c5fd;}',
             '.c30-word-pill.rossa{background:#fee2e2;color:#7f1d1d;border-color:#fca5a5;}',
@@ -268,20 +273,68 @@
         }
     ];
 
-    /* GIOCO 1: 12 Temi Unici per Bomba di Parole */
+    /* GIOCO 1: 12 Temi Unici per Bomba di Parole (Tessere Touch Destra/Sinistra + Parole Libere) */
     var BOMBA_ROUNDS = [
-        { icon: '🏫', topic: 'Oggetti e persone della scuola', hint: 'es. banco, zaino, matita, docente, quaderno...' },
-        { icon: '🍎', topic: 'Cibi, frutta e bevande', hint: 'es. mela, pane, pasta, acqua, latte...' },
-        { icon: '🔤', topic: 'Parole che iniziano con la lettera M', hint: 'es. mare, mano, matita, mela, musica...' },
-        { icon: '🏠', topic: 'Stanze e oggetti della casa', hint: 'es. cucina, letto, tavolo, finestra, porta...' },
-        { icon: '⚽', topic: 'Sport, giochi e azioni del corpo', hint: 'es. calcio, correre, nuotare, pallavolo, saltare...' },
-        { icon: '🔤', topic: 'Parole che iniziano con la lettera S', hint: 'es. sole, scuola, sedia, strada, sport...' },
-        { icon: '🚌', topic: 'Luoghi della città e mezzi di trasporto', hint: 'es. piazza, autobus, parco, stazione, bici...' },
-        { icon: '👕', topic: 'Vestiti, scarpe e accessori', hint: 'es. giacca, scarpe, cappello, zaino, maglia...' },
-        { icon: '🔤', topic: 'Parole che iniziano con la lettera P', hint: 'es. pane, porta, penna, parco, pallone...' },
-        { icon: '🦁', topic: 'Animali della terra, del mare e del cielo', hint: 'es. cane, gatto, pesce, uccello, cavallo...' },
-        { icon: '🌤️', topic: 'Colori, stagioni e tempo atmosferico', hint: 'es. blu, verde, estate, pioggia, vento...' },
-        { icon: '🔤', topic: 'Parole che iniziano con la lettera C', hint: 'es. casa, cane, classe, colore, cuore...' }
+        {
+            icon: '🏫', topic: 'Oggetti e persone della scuola', hint: 'Tocca le parole del tema o aggiungi parole libere!',
+            bluTiles: [{ w: 'Zaino', ok: true }, { w: 'Banana', ok: false }, { w: 'Quaderno', ok: true }, { w: 'Docente', ok: true }, { w: 'Divano', ok: false }, { w: 'Matita', ok: true }],
+            redTiles: [{ w: 'Lavagna', ok: true }, { w: 'Nuvola', ok: false }, { w: 'Banco', ok: true }, { w: 'Diario', ok: true }, { w: 'Forchetta', ok: false }, { w: 'Astuccio', ok: true }]
+        },
+        {
+            icon: '🍎', topic: 'Cibi, frutta e bevande', hint: 'Tocca le parole del tema o aggiungi parole libere!',
+            bluTiles: [{ w: 'Mela', ok: true }, { w: 'Righello', ok: false }, { w: 'Pane', ok: true }, { w: 'Acqua', ok: true }, { w: 'Giacca', ok: false }, { w: 'Pasta', ok: true }],
+            redTiles: [{ w: 'Arancia', ok: true }, { w: 'Sedia', ok: false }, { w: 'Latte', ok: true }, { w: 'Formaggio', ok: true }, { w: 'Autobus', ok: false }, { w: 'Zuppa', ok: true }]
+        },
+        {
+            icon: '🔤', topic: 'Parole che iniziano con la lettera M', hint: 'Tocca solo parole con M o aggiungi parole libere!',
+            bluTiles: [{ w: 'Mare', ok: true }, { w: 'Sole', ok: false }, { w: 'Mano', ok: true }, { w: 'Musica', ok: true }, { w: 'Cane', ok: false }, { w: 'Mela', ok: true }],
+            redTiles: [{ w: 'Matita', ok: true }, { w: 'Treno', ok: false }, { w: 'Mensa', ok: true }, { w: 'Montagna', ok: true }, { w: 'Libro', ok: false }, { w: 'Mattina', ok: true }]
+        },
+        {
+            icon: '🏠', topic: 'Stanze e oggetti della casa', hint: 'Tocca le parole del tema o aggiungi parole libere!',
+            bluTiles: [{ w: 'Cucina', ok: true }, { w: 'Palestra', ok: false }, { w: 'Letto', ok: true }, { w: 'Finestra', ok: true }, { w: 'Cavallo', ok: false }, { w: 'Tavolo', ok: true }],
+            redTiles: [{ w: 'Divano', ok: true }, { w: 'Semaforo', ok: false }, { w: 'Porta', ok: true }, { w: 'Lampada', ok: true }, { w: 'Mela', ok: false }, { w: 'Bagno', ok: true }]
+        },
+        {
+            icon: '⚽', topic: 'Sport, giochi e azioni del corpo', hint: 'Tocca le parole del tema o aggiungi parole libere!',
+            bluTiles: [{ w: 'Calcio', ok: true }, { w: 'Armadio', ok: false }, { w: 'Correre', ok: true }, { w: 'Nuoto', ok: true }, { w: 'Piatto', ok: false }, { w: 'Saltare', ok: true }],
+            redTiles: [{ w: 'Pallavolo', ok: true }, { w: 'Gesso', ok: false }, { w: 'Basket', ok: true }, { w: 'Ciclismo', ok: true }, { w: 'Tende', ok: false }, { w: 'Danzare', ok: true }]
+        },
+        {
+            icon: '🔤', topic: 'Parole che iniziano con la lettera S', hint: 'Tocca solo parole con S o aggiungi parole libere!',
+            bluTiles: [{ w: 'Sole', ok: true }, { w: 'Pane', ok: false }, { w: 'Scuola', ok: true }, { w: 'Sedia', ok: true }, { w: 'Gatto', ok: false }, { w: 'Sport', ok: true }],
+            redTiles: [{ w: 'Strada', ok: true }, { w: 'Fiore', ok: false }, { w: 'Scarpe', ok: true }, { w: 'Stelle', ok: true }, { w: 'Banco', ok: false }, { w: 'Storia', ok: true }]
+        },
+        {
+            icon: '🚌', topic: 'Luoghi della città e trasporti', hint: 'Tocca le parole del tema o aggiungi parole libere!',
+            bluTiles: [{ w: 'Autobus', ok: true }, { w: 'Cuscino', ok: false }, { w: 'Piazza', ok: true }, { w: 'Parco', ok: true }, { w: 'Fragola', ok: false }, { w: 'Treno', ok: true }],
+            redTiles: [{ w: 'Stazione', ok: true }, { w: 'Gomma', ok: false }, { w: 'Bicicletta', ok: true }, { w: 'Biblioteca', ok: true }, { w: 'Cucchiaio', ok: false }, { w: 'Ponte', ok: true }]
+        },
+        {
+            icon: '👕', topic: 'Vestiti, scarpe e accessori', hint: 'Tocca le parole del tema o aggiungi parole libere!',
+            bluTiles: [{ w: 'Giacca', ok: true }, { w: 'Tavolo', ok: false }, { w: 'Scarpe', ok: true }, { w: 'Cappello', ok: true }, { w: 'Pesce', ok: false }, { w: 'Maglia', ok: true }],
+            redTiles: [{ w: 'Sciarpa', ok: true }, { w: 'Orologio', ok: false }, { w: 'Pantaloni', ok: true }, { w: 'Felpa', ok: true }, { w: 'Palla', ok: false }, { w: 'Guanti', ok: true }]
+        },
+        {
+            icon: '🔤', topic: 'Parole che iniziano con la lettera P', hint: 'Tocca solo parole con P o aggiungi parole libere!',
+            bluTiles: [{ w: 'Pane', ok: true }, { w: 'Casa', ok: false }, { w: 'Porta', ok: true }, { w: 'Penna', ok: true }, { w: 'Mano', ok: false }, { w: 'Parco', ok: true }],
+            redTiles: [{ w: 'Pallone', ok: true }, { w: 'Letto', ok: false }, { w: 'Piazza', ok: true }, { w: 'Piscina', ok: true }, { w: 'Zaino', ok: false }, { w: 'Pioggia', ok: true }]
+        },
+        {
+            icon: '🦁', topic: 'Animali di terra, mare e cielo', hint: 'Tocca le parole del tema o aggiungi parole libere!',
+            bluTiles: [{ w: 'Cane', ok: true }, { w: 'Albero', ok: false }, { w: 'Gatto', ok: true }, { w: 'Pesce', ok: true }, { w: 'Sedia', ok: false }, { w: 'Uccello', ok: true }],
+            redTiles: [{ w: 'Cavallo', ok: true }, { w: 'Nuvola', ok: false }, { w: 'Delfino', ok: true }, { w: 'Farfalla', ok: true }, { w: 'Matita', ok: false }, { w: 'Leone', ok: true }]
+        },
+        {
+            icon: '🌤️', topic: 'Colori, stagioni e meteo', hint: 'Tocca le parole del tema o aggiungi parole libere!',
+            bluTiles: [{ w: 'Estate', ok: true }, { w: 'Forchetta', ok: false }, { w: 'Pioggia', ok: true }, { w: 'Azzurro', ok: true }, { w: 'Banco', ok: false }, { w: 'Vento', ok: true }],
+            redTiles: [{ w: 'Inverno', ok: true }, { w: 'Zaino', ok: false }, { w: 'Neve', ok: true }, { w: 'Verde', ok: true }, { w: 'Pane', ok: false }, { w: 'Primavera', ok: true }]
+        },
+        {
+            icon: '🔤', topic: 'Parole che iniziano con la lettera C', hint: 'Tocca solo parole con C o aggiungi parole libere!',
+            bluTiles: [{ w: 'Casa', ok: true }, { w: 'Sole', ok: false }, { w: 'Classe', ok: true }, { w: 'Colore', ok: true }, { w: 'Mela', ok: false }, { w: 'Cuore', ok: true }],
+            redTiles: [{ w: 'Cane', ok: true }, { w: 'Libro', ok: false }, { w: 'Cucina', ok: true }, { w: 'Compagno', ok: true }, { w: 'Treno', ok: false }, { w: 'Cielo', ok: true }]
+        }
     ];
 
     /* GIOCO 2: 10 Set di 8 Lettere bilanciati per l'Italiano (con 1 Stella d'Oro) */
@@ -564,9 +617,11 @@
         running: false,
         wordsBlue: [],
         wordsRed: [],
+        pickedBlue: {},
+        pickedRed: {},
         roundPtsBlue: 0,
         roundPtsRed: 0,
-        msg: 'Pronti! Scegli la durata e premi Avvia (oppure aggiungi parole subito).'
+        msg: 'Pronti! Tocca le parole giuste alla LIM oppure scrivi altre parole libere.'
     };
 
     var fabbricaRun = {
@@ -837,9 +892,22 @@
         var timerCls = bombaRun.remaining <= 5 ? 'danger' : (bombaRun.remaining <= 15 ? 'warn' : '');
         var barColor = bombaRun.remaining <= 5 ? '#dc2626' : (bombaRun.remaining <= 15 ? '#d97706' : '#0f766e');
 
+        function tilesHtml(tiles, pickedMap, team) {
+            var out = '<div class="c30-bomba-grid">';
+            for (var t = 0; t < tiles.length; t++) {
+                var tile = tiles[t];
+                var st = pickedMap[t];
+                var cls = 'c30-bomba-tile' + (st === 'ok' ? ' is-ok' : (st === 'ko' ? ' is-ko' : ''));
+                var prefix = st === 'ok' ? '✓ ' : (st === 'ko' ? '✗ ' : '');
+                out += '<button type="button" class="' + cls + '" onclick="PARLA_C30.bombaTapTile(\'' + team + '\',' + t + ')">' + prefix + hEsc(tile.w) + '</button>';
+            }
+            out += '</div>';
+            return out;
+        }
+
         function pillsHtml(list, team) {
             if (!list.length) {
-                return '<span style="font-size:0.84rem;color:#475569;margin:auto;">Scrivi una parola o tocca +1 Orale!</span>';
+                return '<span style="font-size:0.8rem;color:#475569;">Parole libere aggiunte: nessuna ancora.</span>';
             }
             var out = '';
             for (var i = 0; i < list.length; i++) {
@@ -875,31 +943,31 @@
                 '<div class="c30-teams-split">' +
                     '<div class="c30-team-box blu">' +
                         '<div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">' +
-                            '<strong style="font-size:1.05rem;color:#1e3a8a;">🔵 ' + hEsc(state.teamBlueName) + '</strong>' +
+                            '<strong style="font-size:1.02rem;color:#1e3a8a;">🔵 ' + hEsc(state.teamBlueName) + '</strong>' +
                             '<div style="display:flex;gap:6px;align-items:center;">' +
                                 '<span style="background:#dbeafe;color:#1e3a8a;padding:3px 9px;border-radius:999px;font-size:0.82rem;font-weight:800;">Round: +' + bombaRun.roundPtsBlue + '</span>' +
                                 '<span style="background:#1d4ed8;color:#ffffff;padding:3px 10px;border-radius:999px;font-size:0.86rem;font-weight:900;" id="c30-bomba-tot-blu">Tot: ' + state.scoreBlue + '</span>' +
                             '</div>' +
                         '</div>' +
+                        tilesHtml(round.bluTiles || [], bombaRun.pickedBlue, 'blu') +
                         '<div style="display:flex;gap:6px;">' +
-                            '<input id="c30-bomba-in-blu" class="c30-input" type="text" maxlength="28" placeholder="Parola Squadra Blu..." style="flex:1;min-width:110px;" onkeydown="if(event.key===\'Enter\'){event.preventDefault();PARLA_C30.bombaAddWord(\'blu\');}">' +
+                            '<input id="c30-bomba-in-blu" class="c30-input" type="text" maxlength="28" placeholder="Altra parola libera..." style="flex:1;min-width:110px;" onkeydown="if(event.key===\'Enter\'){event.preventDefault();PARLA_C30.bombaAddWord(\'blu\');}">' +
                             '<button type="button" class="c30-btn c30-btn-blu" onclick="PARLA_C30.bombaAddWord(\'blu\')">+ Parola</button>' +
-                            '<button type="button" class="c30-btn" onclick="PARLA_C30.bombaQuickPoint(\'blu\')" title="Assegna +1 punto orale veloce">+1 Orale</button>' +
                         '</div>' +
                         '<div class="c30-words-wrap">' + pillsHtml(bombaRun.wordsBlue, 'blu') + '</div>' +
                     '</div>' +
                     '<div class="c30-team-box rossa">' +
                         '<div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">' +
-                            '<strong style="font-size:1.05rem;color:#7f1d1d;">🔴 ' + hEsc(state.teamRedName) + '</strong>' +
+                            '<strong style="font-size:1.02rem;color:#7f1d1d;">🔴 ' + hEsc(state.teamRedName) + '</strong>' +
                             '<div style="display:flex;gap:6px;align-items:center;">' +
                                 '<span style="background:#fee2e2;color:#7f1d1d;padding:3px 9px;border-radius:999px;font-size:0.82rem;font-weight:800;">Round: +' + bombaRun.roundPtsRed + '</span>' +
                                 '<span style="background:#b91c1c;color:#ffffff;padding:3px 10px;border-radius:999px;font-size:0.86rem;font-weight:900;" id="c30-bomba-tot-rossa">Tot: ' + state.scoreRed + '</span>' +
                             '</div>' +
                         '</div>' +
+                        tilesHtml(round.redTiles || [], bombaRun.pickedRed, 'rossa') +
                         '<div style="display:flex;gap:6px;">' +
-                            '<input id="c30-bomba-in-rossa" class="c30-input" type="text" maxlength="28" placeholder="Parola Squadra Rossa..." style="flex:1;min-width:110px;" onkeydown="if(event.key===\'Enter\'){event.preventDefault();PARLA_C30.bombaAddWord(\'rossa\');}">' +
+                            '<input id="c30-bomba-in-rossa" class="c30-input" type="text" maxlength="28" placeholder="Altra parola libera..." style="flex:1;min-width:110px;" onkeydown="if(event.key===\'Enter\'){event.preventDefault();PARLA_C30.bombaAddWord(\'rossa\');}">' +
                             '<button type="button" class="c30-btn c30-btn-rossa" onclick="PARLA_C30.bombaAddWord(\'rossa\')">+ Parola</button>' +
-                            '<button type="button" class="c30-btn" onclick="PARLA_C30.bombaQuickPoint(\'rossa\')" title="Assegna +1 punto orale veloce">+1 Orale</button>' +
                         '</div>' +
                         '<div class="c30-words-wrap">' + pillsHtml(bombaRun.wordsRed, 'rossa') + '</div>' +
                     '</div>' +
@@ -1165,6 +1233,8 @@
             bombaRun.roundPtsRed = 0;
             bombaRun.wordsBlue = [];
             bombaRun.wordsRed = [];
+            bombaRun.pickedBlue = {};
+            bombaRun.pickedRed = {};
             fabbricaRun.wordsBlue = [];
             fabbricaRun.wordsRed = [];
             fabbricaRun.usedWords = {};
@@ -1346,19 +1416,30 @@
             if (nextInp) nextInp.focus();
         },
 
-        bombaQuickPoint: function (team) {
-            if (team === 'blu') {
-                bombaRun.wordsBlue.push('🗣️ +1 Orale');
-                bombaRun.roundPtsBlue += 1;
-                state.scoreBlue += 1;
-                bombaRun.msg = '🔵 +1 punto orale a ' + state.teamBlueName + '!';
+        bombaTapTile: function (team, tileIdx) {
+            var round = BOMBA_ROUNDS[state.bombaIdx % BOMBA_ROUNDS.length];
+            var tiles = (team === 'blu') ? (round.bluTiles || []) : (round.redTiles || []);
+            var picked = (team === 'blu') ? bombaRun.pickedBlue : bombaRun.pickedRed;
+            var tile = tiles[tileIdx];
+            if (!tile || picked[tileIdx]) return;
+            if (tile.ok) {
+                picked[tileIdx] = 'ok';
+                if (team === 'blu') {
+                    bombaRun.roundPtsBlue += 1;
+                    state.scoreBlue += 1;
+                    bombaRun.msg = '🔵 +1 pt a ' + state.teamBlueName + ' per «' + tile.w + '»!';
+                } else {
+                    bombaRun.roundPtsRed += 1;
+                    state.scoreRed += 1;
+                    bombaRun.msg = '🔴 +1 pt a ' + state.teamRedName + ' per «' + tile.w + '»!';
+                }
+                speakSafe(tile.w);
+                saveState();
             } else {
-                bombaRun.wordsRed.push('🗣️ +1 Orale');
-                bombaRun.roundPtsRed += 1;
-                state.scoreRed += 1;
-                bombaRun.msg = '🔴 +1 punto orale a ' + state.teamRedName + '!';
+                picked[tileIdx] = 'ko';
+                bombaRun.msg = '❌ «' + tile.w + '» è fuori tema! Prova un\'altra tessera o scrivi una parola libera.';
+                speakSafe('Fuori tema!');
             }
-            saveState();
             rerenderCurrentPage();
         },
 
@@ -1383,9 +1464,11 @@
             bombaRun.running = false;
             bombaRun.wordsBlue = [];
             bombaRun.wordsRed = [];
+            bombaRun.pickedBlue = {};
+            bombaRun.pickedRed = {};
             bombaRun.roundPtsBlue = 0;
             bombaRun.roundPtsRed = 0;
-            bombaRun.msg = 'Nuovo tema pronto! Premi Avvia quando le squadre sono pronte.';
+            bombaRun.msg = 'Nuovo tema pronto! Tocca le parole giuste alla LIM o scrivi altre parole libere.';
             saveState();
             rerenderCurrentPage();
         },
